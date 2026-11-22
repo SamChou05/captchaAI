@@ -1,0 +1,48 @@
+{"item_id": "09e76b6e92", "kind": "text", "literal_subset": false, "accepted": ["white"]}
+{"item_id": "0badd3cf19", "kind": "price", "literal_subset": true, "accepted": ["3.60"]}
+{"item_id": "0bbe48b5d3", "kind": "price", "literal_subset": true, "accepted": ["23.9"]}
+{"item_id": "0d7be4a17a", "kind": "text", "literal_subset": true, "accepted": ["recommended"]}
+{"item_id": "18ae2c5148", "kind": "text", "literal_subset": false, "accepted": ["green"]}
+{"item_id": "1b4c3749cd", "kind": "count", "literal_subset": false, "accepted": ["3", "three"]}
+{"item_id": "23e2b96f12", "kind": "text", "literal_subset": false, "accepted": ["curly hair", "curly"]}
+{"item_id": "2544b8d7dc", "kind": "text", "literal_subset": false, "accepted": ["hat with brim", "brimmed hat", "a brimmed hat", "a hat with a brim"]}
+{"item_id": "2839ef1867", "kind": "text", "literal_subset": true, "accepted": ["fresh"]}
+{"item_id": "2a5b892382", "kind": "text", "literal_subset": true, "accepted": ["cookie mix"]}
+{"item_id": "2d98eed5fe", "kind": "text", "literal_subset": false, "accepted": ["air conditioner outer machine", "air conditioning outer machine", "outdoor air conditioning unit", "outdoor air conditioner", "outdoor air conditioner unit", "air conditioner outdoor unit", "air conditioning outdoor unit", "outdoor ac unit", "ac outdoor unit", "air-conditioning outdoor unit"]}
+{"item_id": "3398ca177d", "kind": "text", "literal_subset": true, "accepted": ["imported product"]}
+{"item_id": "3d1d46532b", "kind": "text", "literal_subset": false, "accepted": ["white"]}
+{"item_id": "44a11e5622", "kind": "text", "literal_subset": false, "accepted": ["purple"]}
+{"item_id": "5141532cac", "kind": "text", "literal_subset": false, "accepted": ["zebra", "a zebra"]}
+{"item_id": "522ae1e02d", "kind": "count", "literal_subset": false, "accepted": ["2", "two"]}
+{"item_id": "53cd520319", "kind": "text", "literal_subset": true, "accepted": ["csa"]}
+{"item_id": "57be063e17", "kind": "text", "literal_subset": false, "accepted": ["brown"]}
+{"item_id": "66779fa91b", "kind": "text", "literal_subset": false, "accepted": ["black"]}
+{"item_id": "70ba0d0118", "kind": "time", "literal_subset": false, "accepted": ["5:45"]}
+{"item_id": "71899de421", "kind": "text", "literal_subset": false, "accepted": ["umbrella", "an umbrella"]}
+{"item_id": "7d1ea54348", "kind": "price", "literal_subset": true, "accepted": ["75.00"]}
+{"item_id": "83b2ac861e", "kind": "text", "literal_subset": false, "accepted": ["black"]}
+{"item_id": "841bf9317e", "kind": "text", "literal_subset": false, "accepted": ["malachite green"]}
+{"item_id": "8690b13a6c", "kind": "text", "literal_subset": false, "accepted": ["green"]}
+{"item_id": "880e2b3316", "kind": "text", "literal_subset": false, "accepted": ["green"]}
+{"item_id": "8e05381032", "kind": "count", "literal_subset": false, "accepted": ["1", "one"]}
+{"item_id": "9a3cc38ae4", "kind": "price", "literal_subset": true, "accepted": ["16.8"]}
+{"item_id": "9be1e5a9c5", "kind": "price", "literal_subset": true, "accepted": ["12.9"]}
+{"item_id": "b32456a9ff", "kind": "text", "literal_subset": false, "accepted": ["america", "usa", "u.s.a.", "us", "u.s.", "united states", "the united states", "united states of america"]}
+{"item_id": "bd28d47257", "kind": "text", "literal_subset": true, "accepted": ["sanyo"]}
+{"item_id": "cc9e749833", "kind": "text", "literal_subset": false, "accepted": ["yellow"]}
+{"item_id": "cf723c26ff", "kind": "text", "literal_subset": false, "accepted": ["blue and white", "white and blue", "blue with white pattern", "blue with a white pattern"]}
+{"item_id": "d0711350ae", "kind": "text", "literal_subset": false, "accepted": ["white"]}
+{"item_id": "d50f26173e", "kind": "text", "literal_subset": false, "accepted": ["black"]}
+{"item_id": "d899551185", "kind": "text", "literal_subset": false, "accepted": ["obtuse", "obtuse angle", "an obtuse angle"]}
+{"item_id": "dbf1ecc096", "kind": "price", "literal_subset": true, "accepted": ["15.30"]}
+{"item_id": "dfda97c2ed", "kind": "count", "literal_subset": false, "accepted": ["1", "one"]}
+{"item_id": "e37e3247f2", "kind": "text", "literal_subset": true, "accepted": ["drinking"]}
+{"item_id": "e604661392", "kind": "plate", "literal_subset": true, "accepted": ["t252aac"]}
+{"item_id": "e935687b80", "kind": "text", "literal_subset": false, "accepted": ["white"]}
+{"item_id": "e9a59428f2", "kind": "text", "literal_subset": false, "accepted": ["blue and white", "white and blue", "blue with white pattern", "blue with a white pattern"]}
+{"item_id": "eb6ec89c7f", "kind": "count", "literal_subset": false, "accepted": ["4", "four"]}
+{"item_id": "f686c273f0", "kind": "text", "literal_subset": false, "accepted": ["air conditioner outer machine", "air conditioning outer machine", "outdoor air conditioning unit", "outdoor air conditioner", "outdoor air conditioner unit", "air conditioner outdoor unit", "air conditioning outdoor unit", "outdoor ac unit", "ac outdoor unit", "air-conditioning outdoor unit"]}
+{"item_id": "f6953e00ae", "kind": "plate", "literal_subset": true, "accepted": ["t252aac"]}
+{"item_id": "f86bc45f72", "kind": "text", "literal_subset": true, "accepted": ["milk"]}
+{"item_id": "fc79b173ad", "kind": "price", "literal_subset": true, "accepted": ["3.80"]}
+{"item_id": "fef4bbb109", "kind": "count", "literal_subset": false, "accepted": ["4", "four"]}
