@@ -1,0 +1,103 @@
+{
+  "n_positive": 20,
+  "mean_positive_at_16": 8.22,
+  "tap_frozen_correct_direction": 12,
+  "tap_margin_satisfied": 4,
+  "native_pair_frozen_correct_direction": 8,
+  "native_pair_margin_satisfied": 5,
+  "frozen": {
+    "advance_recall": 0.7547908219231748,
+    "decline_recall": 0.7,
+    "within_clip_auc": 0.7190089771339773,
+    "mae_points": 21.497791873809433,
+    "balanced_direction": 0.7273954109615874
+  },
+  "tap": {
+    "advance_recall": 0.6606804257833672,
+    "decline_recall": 0.562,
+    "within_clip_auc": 0.6429708444333444,
+    "mae_points": 21.81922267328148,
+    "balanced_direction": 0.6113402128916836
+  },
+  "native_pair": {
+    "advance_recall": 0.6704866045718989,
+    "decline_recall": 0.573,
+    "within_clip_auc": 0.6453404109779111,
+    "mae_points": 21.744923820789122,
+    "balanced_direction": 0.6217433022859494
+  },
+  "native_pair_minus_tap": {
+    "advance_recall": {
+      "point": 0.009806178788531739,
+      "ci95": [
+        -0.0011498116620017595,
+        0.020579042193186868
+      ]
+    },
+    "decline_recall": {
+      "point": 0.010999999999999899,
+      "ci95": [
+        -0.10947377232142848,
+        0.1508359374999999
+      ]
+    },
+    "within_clip_auc": {
+      "point": 0.002369566544566659,
+      "ci95": [
+        -0.047014159914159886,
+        0.06546348544973554
+      ]
+    },
+    "mae_points": {
+      "point": -0.07429885249235824,
+      "ci95": [
+        -0.4134240649866814,
+        0.3727547356735996
+      ]
+    },
+    "balanced_direction": {
+      "point": 0.010403089394265819,
+      "ci95": [
+        -0.05072344390626292,
+        0.08079897752115127
+      ]
+    }
+  },
+  "native_pair_minus_frozen": {
+    "advance_recall": {
+      "point": -0.08430421735127591,
+      "ci95": [
+        -0.11721264734448551,
+        -0.056764949738943374
+      ]
+    },
+    "decline_recall": {
+      "point": -0.127,
+      "ci95": [
+        -0.24263965311004784,
+        -0.013729779411764856
+      ]
+    },
+    "within_clip_auc": {
+      "point": -0.0736685661560662,
+      "ci95": [
+        -0.13314544382398988,
+        -0.019998933413078054
+      ]
+    },
+    "mae_points": {
+      "point": 0.24713194697968888,
+      "ci95": [
+        -0.6491033934919801,
+        1.0316988658092463
+      ]
+    },
+    "balanced_direction": {
+      "point": -0.10565210867563801,
+      "ci95": [
+        -0.16329856727174105,
+        -0.049014904200117185
+      ]
+    }
+  }
+}
