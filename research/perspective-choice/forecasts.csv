@@ -1,0 +1,17 @@
+arm,prior_layout,prior_seat,prior_cue,future_layout,future_seat,future_cue,pair_id,zero_id,original_id,p_left_original,p_left_zero,p_left_unknown,p_left_after_L,p_left_after_R
+1a,H,N,left,D2,W,right,P01,Z03,F09,0.54,0.37,0.14,0.06,0.20
+1a,D1,E,left,H,N,left,P02,Z06,F02,0.34,0.52,0.42,0.74,0.15
+1b,H,N,left,D2,W,right,P03,Z09,F23,0.69,0.50,0.64,0.29,0.87
+1a,D1,E,right,D2,W,left,P04,Z13,F27,0.46,0.63,0.86,0.78,0.95
+1b,D1,E,right,D2,W,left,P05,Z14,F30,0.31,0.50,0.36,0.09,0.84
+1b,D1,E,right,H,N,right,P06,Z08,F24,0.78,0.60,0.60,0.82,0.21
+1a,D2,W,left,H,N,left,P07,Z06,F02,0.34,0.52,0.42,0.46,0.20
+1b,D1,E,left,H,N,left,P08,Z02,F17,0.22,0.40,0.40,0.79,0.18
+1a,D1,E,right,H,N,right,P09,Z10,F22,0.66,0.48,0.58,0.85,0.26
+1a,D2,W,left,D1,N,right,P10,Z01,F10,0.64,0.52,0.61,0.58,0.80
+1a,D1,E,left,D2,N,left,P11,Z11,F14,0.36,0.39,0.40,0.71,0.14
+1a,D2,W,left,D1,E,left,P12,Z12,F04,0.46,0.63,0.46,0.50,0.22
+1b,D2,W,left,H,N,left,P13,Z02,F17,0.22,0.40,0.40,0.79,0.18
+1b,D2,W,left,D1,E,left,P14,Z04,F29,0.31,0.50,0.36,0.84,0.09
+1b,D2,W,left,D1,N,right,P15,Z07,F18,0.77,0.04,0.60,0.20,0.83
+1b,D1,E,left,D2,N,left,P16,Z05,F25,0.23,0.96,0.46,0.85,0.24
