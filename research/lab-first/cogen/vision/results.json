@@ -1,0 +1,195 @@
+{
+  "codex": {
+    "n": 128,
+    "human_hits": 97,
+    "model_hits": 85,
+    "human_errors_given_model_correct": 12,
+    "human_errors_given_model_wrong": 19,
+    "same_wrong_choice": 6
+  },
+  "qwen": {
+    "n": 128,
+    "human_hits": 97,
+    "model_hits": 60,
+    "human_errors_given_model_correct": 11,
+    "human_errors_given_model_wrong": 20,
+    "same_wrong_choice": 6
+  },
+  "specialist_above_half": 127,
+  "n_targets": 115,
+  "n_listeners": 30,
+  "models": {
+    "specialist": {
+      "brier": 0.1502043177117922,
+      "auc": 0.7855004988360492,
+      "misses_in_highest_risk_32": 17
+    },
+    "plus_codex": {
+      "brier": 0.13944623201253253,
+      "auc": 0.8167608912537413,
+      "misses_in_highest_risk_32": 18
+    },
+    "plus_qwen": {
+      "brier": 0.15474728421374206,
+      "auc": 0.7605586963751247,
+      "misses_in_highest_risk_32": 15
+    },
+    "plus_both": {
+      "brier": 0.14400963805464506,
+      "auc": 0.7951446624542734,
+      "misses_in_highest_risk_32": 18
+    },
+    "rich": {
+      "brier": 0.17438406983140942,
+      "auc": 0.6737612238111074,
+      "misses_in_highest_risk_32": 14
+    },
+    "rich_both": {
+      "brier": 0.1637875332233662,
+      "auc": 0.7096774193548387,
+      "misses_in_highest_risk_32": 16
+    }
+  },
+  "brier_reduction": {
+    "plus_codex vs specialist": [
+      0.010758085699259658,
+      -0.004422400726658328,
+      0.02620336925052121
+    ],
+    "plus_qwen vs specialist": [
+      -0.004542966501949866,
+      -0.011602042106815012,
+      0.003214304438982866
+    ],
+    "plus_both vs plus_codex": [
+      -0.004563406042112494,
+      -0.009807926844236653,
+      0.0006153604910697416
+    ],
+    "rich_both vs rich": [
+      0.010596536608043234,
+      -0.009144154215819952,
+      0.029933314843019906
+    ]
+  },
+  "early": {
+    "qwen": {
+      "n": 64,
+      "human_hits": 30,
+      "model_hits": 24,
+      "human_errors_given_model_correct": 12,
+      "human_errors_given_model_wrong": 22,
+      "same_wrong_choice": 5
+    },
+    "codex": {
+      "n": 64,
+      "human_hits": 30,
+      "model_hits": 35,
+      "human_errors_given_model_correct": 11,
+      "human_errors_given_model_wrong": 23,
+      "same_wrong_choice": 9
+    }
+  },
+  "transfer_qwen": {
+    "matched_train_pool": 128,
+    "labels_per_fit": [
+      109.0,
+      119.0,
+      128.0
+    ],
+    "test_pool": 2948,
+    "eval_shapes": 683,
+    "pairs": 5167,
+    "human": {
+      "success": 0.8238374740826561,
+      "delta_human": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "modern": {
+      "success": 0.8104709174161815,
+      "delta_human": [
+        0.013366556666474745,
+        -0.0003152920738668475,
+        0.02669517242491315
+      ]
+    },
+    "self_soft": {
+      "success": 0.8190495772379707,
+      "delta_human": [
+        0.004787896844685465,
+        -0.0054784457367294094,
+        0.015563993152977807
+      ]
+    },
+    "own_direct": {
+      "success": 0.8154190936908975,
+      "delta_human": [
+        0.008418380391758476,
+        -0.002778457278030665,
+        0.019491495801296665
+      ]
+    },
+    "random": {
+      "success": 0.7742848307858337,
+      "delta_human": [
+        0.04955264329682262,
+        0.03480962733666529,
+        0.06382939564040982
+      ]
+    }
+  },
+  "transfer_codex": {
+    "matched_train_pool": 128,
+    "labels_per_fit": [
+      109.0,
+      119.0,
+      128.0
+    ],
+    "test_pool": 2948,
+    "eval_shapes": 683,
+    "pairs": 5167,
+    "human": {
+      "success": 0.8238374740826561,
+      "delta_human": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "modern": {
+      "success": 0.8136287046512413,
+      "delta_human": [
+        0.01020876943141479,
+        -0.003321112227464713,
+        0.02383412820429765
+      ]
+    },
+    "self_soft": {
+      "success": 0.8190495772379707,
+      "delta_human": [
+        0.004787896844685465,
+        -0.0054784457367294094,
+        0.015563993152977807
+      ]
+    },
+    "own_direct": {
+      "success": 0.8154190936908975,
+      "delta_human": [
+        0.008418380391758476,
+        -0.002778457278030665,
+        0.019491495801296665
+      ]
+    },
+    "random": {
+      "success": 0.7742848307858337,
+      "delta_human": [
+        0.04955264329682262,
+        0.03480962733666529,
+        0.06382939564040982
+      ]
+    }
+  }
+}

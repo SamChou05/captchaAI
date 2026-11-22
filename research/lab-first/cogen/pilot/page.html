@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data:; base-uri 'none'; form-action 'none'">
+  <title>Paper Shapes</title>
+  <style>/* STYLES */</style>
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <div class="brand">
+        <svg width="39" height="39" viewBox="0 0 40 40" aria-hidden="true">
+          <path fill="#6243ce" d="M2 2h36L20 20Z"/><path fill="#b8a2f2" d="M2 2v36l18-18Z"/>
+          <path fill="#ef9775" d="M38 2v18l-9-9Z"/><path fill="#f2bd66" d="m20 20 9-9 9 9-9 9Z"/>
+          <path fill="#d1bef7" d="M38 20v18l-9-9Z"/><path fill="#392a61" d="M2 38h18l9-9H11Z"/>
+          <path fill="#967cdf" d="m11 29 9-9 9 9Z"/><path fill="#7660bf" d="m20 38 9-9 9 9Z"/>
+        </svg>
+        Paper Shapes
+      </div>
+      <a id="study-link" class="utility" href="#study" hidden>
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6m-5 0v6l-6 10a1.3 1.3 0 0 0 1 2h14a1.3 1.3 0 0 0 1-2l-6-10V3M8 15h8"/></svg>
+        Study mode
+      </a>
+      <button id="leave" class="utility" hidden>End &amp; discard</button>
+    </div>
+  </header>
+  <main>
+    <noscript>Enable JavaScript to play Paper Shapes.</noscript>
+    <section id="game" hidden>
+      <div class="topline">
+        <div>
+          <p class="eyebrow" id="play-label">Free play</p>
+          <h1 tabindex="-1" id="instruction">Tap the shape that matches</h1>
+        </div>
+        <div class="switch" id="modes" role="group" aria-label="Number of shapes">
+          <button type="button" value="4" aria-pressed="true">Quick <span>4</span></button>
+          <button type="button" value="10" aria-pressed="false">Original <span>10</span></button>
+        </div>
+      </div>
+      <div id="stimulus">
+        <div class="slip">
+          <div class="slip-inner">
+            <div class="print" aria-hidden="true"><i></i><b></b><em></em></div>
+            <p class="caption"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H10l-6 4Z"/></svg>The clue</p>
+            <blockquote id="clue"></blockquote>
+          </div>
+        </div>
+        <div class="options" id="options" role="group" aria-labelledby="instruction" aria-describedby="clue"></div>
+      </div>
+      <div id="actions" class="actionbar">
+        <div class="aux"><button id="unsure" class="outline"><span aria-hidden="true" class="question">?</span>Not sure</button>
+        <button class="text" id="skip">Skip</button></div>
+        <p id="hint" class="shortcut"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="5.5" width="21" height="13" rx="2"/><path stroke-dasharray="1 3" d="M5 10h15"/><path d="M8 14h8"/></svg>Press <kbd>A</kbd>–<kbd id="last-key">D</kbd> to choose</p>
+      </div>
+      <div class="actionbar" id="feedback" hidden>
+        <p role="status" id="verdict" tabindex="-1"></p>
+        <button id="next" class="primary">Next</button>
+        <button id="download" class="primary" hidden>Download response</button>
+      </div>
+      <p class="save-status" role="status" id="saved" hidden></p>
+    </section>
+    <section class="flow" id="consent" hidden>
+      <p class="eyebrow">Optional study</p>
+      <h1 tabindex="-1" id="consent-title">Try a single round</h1>
+      <p>Help measure how clearly a clue points to a shape. You’ll get one random clue with either four or ten shapes, then rate the task’s clarity and how much you enjoyed the round.</p>
+      <div class="notice"><strong>Your response stays in this tab.</strong>
+      <p>We record the item, layout, your first response, time to respond, interruptions, prior play and ratings. You can skip the choice or end and discard at any point. Downloading saves a local file for you to review. Sharing it is up to you.</p></div>
+      <label class="check"><input type="checkbox" id="prior"> I’ve seen or played Paper Shapes before.</label>
+      <div class="flow-actions"><button id="begin" class="primary">I agree, start round</button><button id="decline" class="text">Back to free play</button></div>
+    </section>
+    <section class="flow" id="ratings" hidden>
+      <p class="eyebrow">Study reflection</p>
+      <h1 tabindex="-1" id="ratings-title">How was the round?</h1>
+      <p>Rate your experience before seeing the intended shape.</p>
+      <form id="survey">
+        <fieldset><legend>How clear was the task?</legend><div class="scale" id="clarity"></div><div class="ends"><span>Very unclear</span><span>Very clear</span></div></fieldset>
+        <fieldset><legend>How much did you enjoy the round?</legend><div class="scale" id="enjoyment"></div><div class="ends"><span>Not at all</span><span>Very much</span></div></fieldset>
+        <div class="flow-actions"><button class="primary" type="submit">See result</button><button class="text" type="button" id="skip-ratings">Skip ratings</button></div>
+      </form>
+    </section>
+  </main>
+  <footer><div class="bar">
+    <span class="credit">Based on Cornell’s <strong>CoGen</strong> reference game</span>
+    <span class="local"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5.5" y="10" width="13" height="10" rx="2"/><path d="M9 10V7a3 3 0 1 1 6 0v3"/></svg>Local only</span>
+  </div></footer>
+  <script type="application/json" id="data">/* DATA */</script>
+  <script>/* GAME */</script>
+</body>
+</html>
