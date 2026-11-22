@@ -1,0 +1,26 @@
+{
+  "same_image": {
+    "count": 72,
+    "targets": 69,
+    "images": 49,
+    "rank_correct": 70,
+    "tie": 0,
+    "both_individually_correct": 58
+  },
+  "different_images": {
+    "count": 409,
+    "targets": 298,
+    "images": 209,
+    "rank_correct": 398,
+    "tie": 0,
+    "both_individually_correct": 328
+  },
+  "matched_area_different_images": {
+    "count": 247,
+    "targets": 191,
+    "images": 162,
+    "rank_correct": 240,
+    "tie": 0,
+    "both_individually_correct": 195
+  }
+}

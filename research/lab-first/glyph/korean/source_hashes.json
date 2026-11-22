@@ -1,0 +1,14 @@
+{
+  "gh/results/audit/human_audit_pilot.jsonl": "f60c16360f8571b4051bfdc3d6a69982f8a0ea90edd12085e764a04250008c94",
+  "gh/results/audit/human_audit_pilot_phase2.jsonl": "5d6294b0f4a6219c148138146180f13c1f38593e1c5f9b9c9cc5305a65b25d70",
+  "gh/results/template_match_full_eval.json": "b5b30e3e131d5a2a82df2581b732c55aa4d669a72f00640bd557e73b8137f71b",
+  "gh/results/pilot/pilot_results_v2.jsonl": "b7db1bed5fbab8911650c4649fbb3276e8d210534dfb3f146be2b1fed5d32c54",
+  "gh/results/wellformedness_eval.json": "520115cd5fb8d6b11c74907edb35b4813b43c6ed43254625325a04473eeecc7b",
+  "gh/results/clova_occ010_full_eval.json": "747b1243f0dc4cb733bee2dc1dcdd4870f20535ec933b8f20877bf83f4cdad34",
+  "gh/docs/figures/human_review_demo.gif": "c018834d1b17f8bd0edeaac415b12a872ef2071189e9441615a2287827d61c30",
+  "hf/docs/TECHNICAL_NOTE.pdf": "73acfb324f42fd28fecb85cd0de0240aed2c8971ab03acc5f98976600b0370b1",
+  "hf/human_labels/human_audit_pilot.jsonl": "cadc5bc2a27326417bf5530037801556a8eae69b421fb5a793d55d65679d735f",
+  "hf/human_labels/human_audit_pilot_phase2.jsonl": "32117c9df6c810b172944cfa590005837b3b24fad54b154e840343521e50856d",
+  "hf/data/synthetic_malformed/synthetic_malformed-00000-of-00001.parquet": "8d567a2c112eb22c24087d690e7937fbce38467e989e15a5895e4cc22573cbae",
+  "hf/data/gold_pilot/gold_pilot-00000-of-00001.parquet": "db4d8902bcd97b0bebbb4ee0461bab0ec15edf8573f41a0b4dd992d5829513d9"
+}

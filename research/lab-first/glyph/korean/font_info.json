@@ -1,0 +1,29 @@
+[
+  {
+    "font": "AppleSDGothicNeo.ttc",
+    "face": [
+      "Apple SD Gothic Neo",
+      "Regular"
+    ],
+    "sha256": "e33989af92c53dd2b80efd88f50c404094a046658d0e7a7692619587570e616c",
+    "covers": 11172
+  },
+  {
+    "font": "Supplemental/AppleGothic.ttf",
+    "face": [
+      "AppleGothic",
+      "Regular"
+    ],
+    "sha256": "def69dc2b5e12746049a5dcb189f95341ec460589f47587938567313af3020b1",
+    "covers": 11172
+  },
+  {
+    "font": "Supplemental/AppleMyungjo.ttf",
+    "face": [
+      "AppleMyungjo",
+      "Regular"
+    ],
+    "sha256": "f2017df4b5dd45cd790567f318791045b0379f6fda6e0348997d36edfdbcc70c",
+    "covers": 11172
+  }
+]

@@ -1,0 +1,138 @@
+{
+  "all300": {
+    "n": 300,
+    "syllables": 50,
+    "a_valid": 235,
+    "a_match": 186
+  },
+  "phase1256": {
+    "n": 256,
+    "syllables": 50,
+    "a_valid": 212,
+    "a_match": 165
+  },
+  "both87": {
+    "n": 87,
+    "syllables": 37,
+    "a_valid": 23,
+    "a_match": 21,
+    "valid": {
+      "agree": 85,
+      "alpha": 0.9427910052910053,
+      "matrix": {
+        "True/True": 23,
+        "False/False": 62,
+        "False/True": 2
+      }
+    },
+    "match": {
+      "agree": 87,
+      "alpha": 1.0,
+      "matrix": {
+        "True/True": 21,
+        "False/False": 66
+      }
+    },
+    "category": {
+      "agree": 56,
+      "alpha": 0.5175856795898173,
+      "matrix": {
+        "valid_syllable/valid_syllable": 23,
+        "malformed/malformed": 18,
+        "malformed/valid_syllable": 1,
+        "malformed/non_hangul": 6,
+        "non_hangul/non_hangul": 8,
+        "malformed/multi_syllable": 17,
+        "multi_syllable/multi_syllable": 7,
+        "non_hangul/no_text": 2,
+        "multi_syllable/valid_syllable": 1,
+        "non_hangul/multi_syllable": 1,
+        "multi_syllable/no_text": 1,
+        "non_hangul/malformed": 2
+      }
+    },
+    "transcription_agree_both_valid": 23
+  },
+  "fresh44": {
+    "n": 44,
+    "syllables": 24,
+    "a_valid": 23,
+    "a_match": 21,
+    "valid": {
+      "agree": 43,
+      "alpha": 0.9548521017125065,
+      "matrix": {
+        "True/True": 23,
+        "False/False": 20,
+        "False/True": 1
+      }
+    },
+    "match": {
+      "agree": 44,
+      "alpha": 1.0,
+      "matrix": {
+        "True/True": 21,
+        "False/False": 23
+      }
+    },
+    "category": {
+      "agree": 38,
+      "alpha": 0.7923627684964201,
+      "matrix": {
+        "valid_syllable/valid_syllable": 23,
+        "malformed/malformed": 5,
+        "non_hangul/non_hangul": 6,
+        "multi_syllable/multi_syllable": 4,
+        "non_hangul/no_text": 2,
+        "multi_syllable/valid_syllable": 1,
+        "non_hangul/multi_syllable": 1,
+        "multi_syllable/no_text": 1,
+        "non_hangul/malformed": 1
+      }
+    },
+    "transcription_agree_both_valid": 23
+  },
+  "cued43": {
+    "n": 43,
+    "syllables": 29,
+    "a_valid": 0,
+    "a_match": 0,
+    "valid": {
+      "agree": 42,
+      "alpha": 1.7763568394002505e-15,
+      "matrix": {
+        "False/True": 1,
+        "False/False": 42
+      }
+    },
+    "match": {
+      "agree": 43,
+      "alpha": null,
+      "matrix": {
+        "False/False": 43
+      }
+    },
+    "category": {
+      "agree": 18,
+      "alpha": -0.025579150579150722,
+      "matrix": {
+        "malformed/valid_syllable": 1,
+        "malformed/non_hangul": 6,
+        "malformed/multi_syllable": 17,
+        "multi_syllable/multi_syllable": 3,
+        "malformed/malformed": 13,
+        "non_hangul/non_hangul": 2,
+        "non_hangul/malformed": 1
+      }
+    },
+    "transcription_agree_both_valid": 0
+  },
+  "missing_viewer_readings": 23,
+  "matches_in_viewer": 165,
+  "b_positive_invalid_string": 1,
+  "extra_id_log": {
+    "n": 11,
+    "same_valid": 11,
+    "same_transcription": 11
+  }
+}

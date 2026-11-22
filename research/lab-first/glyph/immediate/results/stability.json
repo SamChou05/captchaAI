@@ -1,0 +1,134 @@
+[
+  {
+    "seed": 1224,
+    "correct": 259,
+    "full": 269,
+    "focus32": 266,
+    "release_count": 103,
+    "missed": 11,
+    "caught": 6,
+    "matched_caught": 3,
+    "selected_informed_by_both": 0
+  },
+  {
+    "seed": 1225,
+    "correct": 264,
+    "full": 271,
+    "focus32": 266,
+    "release_count": 106,
+    "missed": 10,
+    "caught": 5,
+    "matched_caught": 2,
+    "selected_informed_by_both": 0
+  },
+  {
+    "seed": 1226,
+    "correct": 260,
+    "full": 270,
+    "focus32": 266,
+    "release_count": 104,
+    "missed": 11,
+    "caught": 5,
+    "matched_caught": 3,
+    "selected_informed_by_both": 0
+  },
+  {
+    "seed": 1227,
+    "correct": 260,
+    "full": 270,
+    "focus32": 265,
+    "release_count": 106,
+    "missed": 12,
+    "caught": 7,
+    "matched_caught": 3,
+    "selected_informed_by_both": 1
+  },
+  {
+    "seed": 1228,
+    "correct": 261,
+    "full": 270,
+    "focus32": 265,
+    "release_count": 103,
+    "missed": 10,
+    "caught": 5,
+    "matched_caught": 2,
+    "selected_informed_by_both": 0
+  },
+  {
+    "seed": 1229,
+    "correct": 263,
+    "full": 271,
+    "focus32": 268,
+    "release_count": 105,
+    "missed": 10,
+    "caught": 6,
+    "matched_caught": 2,
+    "selected_informed_by_both": 0
+  },
+  {
+    "seed": 1230,
+    "correct": 261,
+    "full": 272,
+    "focus32": 264,
+    "release_count": 105,
+    "missed": 11,
+    "caught": 5,
+    "matched_caught": 3,
+    "selected_informed_by_both": 0
+  },
+  {
+    "seed": 1231,
+    "correct": 261,
+    "full": 270,
+    "focus32": 266,
+    "release_count": 103,
+    "missed": 10,
+    "caught": 5,
+    "matched_caught": 4,
+    "selected_informed_by_both": 0
+  },
+  {
+    "seed": 1232,
+    "correct": 263,
+    "full": 272,
+    "focus32": 267,
+    "release_count": 103,
+    "missed": 9,
+    "caught": 5,
+    "matched_caught": 1,
+    "selected_informed_by_both": 0
+  },
+  {
+    "seed": 1233,
+    "correct": 264,
+    "full": 272,
+    "focus32": 265,
+    "release_count": 100,
+    "missed": 7,
+    "caught": 3,
+    "matched_caught": 0,
+    "selected_informed_by_both": 0
+  },
+  {
+    "seed": 1234,
+    "correct": 262,
+    "full": 271,
+    "focus32": 267,
+    "release_count": 106,
+    "missed": 11,
+    "caught": 6,
+    "matched_caught": 3,
+    "selected_informed_by_both": 0
+  },
+  {
+    "seed": 1235,
+    "correct": 261,
+    "full": 270,
+    "focus32": 268,
+    "release_count": 107,
+    "missed": 12,
+    "caught": 8,
+    "matched_caught": 5,
+    "selected_informed_by_both": 0
+  }
+]

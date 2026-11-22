@@ -1,0 +1,356 @@
+{
+  "valid": {
+    "synthetic": {
+      "n": 581,
+      "positives": 84,
+      "results": {
+        "qwen": {
+          "hits": 497,
+          "accepted": 0,
+          "true_positives": 0,
+          "balanced": 0.5,
+          "auc": 0.7366939733639934,
+          "pair_wins": 363,
+          "pair_ties": 87
+        },
+        "always_reject": {
+          "hits": 497,
+          "accepted": 0,
+          "true_positives": 0,
+          "balanced": 0.5,
+          "auc": 0.5,
+          "pair_wins": 0,
+          "pair_ties": 497
+        },
+        "nearest": {
+          "hits": 84,
+          "accepted": 581,
+          "true_positives": 84,
+          "balanced": 0.5,
+          "auc": 0.5,
+          "pair_wins": 0,
+          "pair_ties": 497
+        },
+        "font_gate": {
+          "hits": 300,
+          "accepted": 331,
+          "true_positives": 67,
+          "balanced": 0.6332159624413146,
+          "auc": 0.6703434895084794,
+          "pair_wins": 255,
+          "pair_ties": 3
+        },
+        "font_vlm_gate": {
+          "hits": 378,
+          "accepted": 253,
+          "true_positives": 67,
+          "balanced": 0.7116867873910128,
+          "auc": 0.7816781642234358,
+          "pair_wins": 427,
+          "pair_ties": 3
+        }
+      }
+    },
+    "real": {
+      "n": 11,
+      "positives": 5,
+      "results": {
+        "qwen": {
+          "hits": 6,
+          "accepted": 0,
+          "true_positives": 0,
+          "balanced": 0.5,
+          "auc": 0.9333333333333333
+        },
+        "always_reject": {
+          "hits": 6,
+          "accepted": 0,
+          "true_positives": 0,
+          "balanced": 0.5,
+          "auc": 0.5
+        },
+        "nearest": {
+          "hits": 5,
+          "accepted": 11,
+          "true_positives": 5,
+          "balanced": 0.5,
+          "auc": 0.5
+        },
+        "font_gate": {
+          "hits": 6,
+          "accepted": 0,
+          "true_positives": 0,
+          "balanced": 0.5,
+          "auc": 0.5666666666666667
+        },
+        "font_vlm_gate": {
+          "hits": 8,
+          "accepted": 4,
+          "true_positives": 3,
+          "balanced": 0.7166666666666667,
+          "auc": 0.6666666666666667
+        },
+        "qwen_reading": {
+          "hits": 7,
+          "accepted": 1,
+          "true_positives": 1,
+          "balanced": 0.6,
+          "auc": 0.6
+        },
+        "gemma_reading": {
+          "hits": 6,
+          "accepted": 0,
+          "true_positives": 0,
+          "balanced": 0.5,
+          "auc": 0.5
+        },
+        "author_aware": {
+          "hits": 11,
+          "accepted": 5,
+          "true_positives": 5,
+          "balanced": 1.0,
+          "auc": 1.0
+        }
+      }
+    },
+    "gif": {
+      "n": 8,
+      "positives": 4,
+      "results": {
+        "qwen": {
+          "hits": 4,
+          "accepted": 0,
+          "true_positives": 0,
+          "balanced": 0.5,
+          "auc": 0.9375
+        },
+        "always_reject": {
+          "hits": 4,
+          "accepted": 0,
+          "true_positives": 0,
+          "balanced": 0.5,
+          "auc": 0.5
+        },
+        "nearest": {
+          "hits": 4,
+          "accepted": 8,
+          "true_positives": 4,
+          "balanced": 0.5,
+          "auc": 0.5
+        },
+        "font_gate": {
+          "hits": 4,
+          "accepted": 0,
+          "true_positives": 0,
+          "balanced": 0.5,
+          "auc": 0.5625
+        },
+        "font_vlm_gate": {
+          "hits": 6,
+          "accepted": 2,
+          "true_positives": 2,
+          "balanced": 0.75,
+          "auc": 0.625
+        },
+        "qwen_reading": {
+          "hits": 5,
+          "accepted": 1,
+          "true_positives": 1,
+          "balanced": 0.625,
+          "auc": 0.625
+        },
+        "gemma_reading": {
+          "hits": 4,
+          "accepted": 0,
+          "true_positives": 0,
+          "balanced": 0.5,
+          "auc": 0.5
+        },
+        "author_aware": {
+          "hits": 8,
+          "accepted": 4,
+          "true_positives": 4,
+          "balanced": 1.0,
+          "auc": 1.0
+        }
+      }
+    }
+  },
+  "match": {
+    "synthetic": {
+      "n": 581,
+      "positives": 84,
+      "results": {
+        "qwen": {
+          "hits": 492,
+          "accepted": 21,
+          "true_positives": 8,
+          "balanced": 0.5345405767940979,
+          "auc": 0.570159049535307,
+          "pair_wins": 296,
+          "pair_ties": 74
+        },
+        "always_reject": {
+          "hits": 497,
+          "accepted": 0,
+          "true_positives": 0,
+          "balanced": 0.5,
+          "auc": 0.5,
+          "pair_wins": 0,
+          "pair_ties": 497
+        },
+        "nearest": {
+          "hits": 177,
+          "accepted": 462,
+          "true_positives": 71,
+          "balanced": 0.5292588866532528,
+          "auc": 0.5292588866532528,
+          "pair_wins": 33,
+          "pair_ties": 459
+        },
+        "font_gate": {
+          "hits": 302,
+          "accepted": 331,
+          "true_positives": 68,
+          "balanced": 0.6401743796109993,
+          "auc": 0.6701279103190573,
+          "pair_wins": 255,
+          "pair_ties": 3
+        },
+        "font_vlm_gate": {
+          "hits": 318,
+          "accepted": 307,
+          "true_positives": 64,
+          "balanced": 0.636485580147552,
+          "auc": 0.689961195745904,
+          "pair_wins": 375,
+          "pair_ties": 3
+        }
+      }
+    },
+    "real": {
+      "n": 11,
+      "positives": 3,
+      "results": {
+        "qwen": {
+          "hits": 9,
+          "accepted": 1,
+          "true_positives": 1,
+          "balanced": 0.6666666666666666,
+          "auc": 0.7916666666666666
+        },
+        "always_reject": {
+          "hits": 8,
+          "accepted": 0,
+          "true_positives": 0,
+          "balanced": 0.5,
+          "auc": 0.5
+        },
+        "nearest": {
+          "hits": 9,
+          "accepted": 3,
+          "true_positives": 2,
+          "balanced": 0.7708333333333333,
+          "auc": 0.7708333333333333
+        },
+        "font_gate": {
+          "hits": 7,
+          "accepted": 1,
+          "true_positives": 0,
+          "balanced": 0.4375,
+          "auc": 0.5416666666666666
+        },
+        "font_vlm_gate": {
+          "hits": 9,
+          "accepted": 1,
+          "true_positives": 1,
+          "balanced": 0.6666666666666666,
+          "auc": 0.6249999999999999
+        },
+        "qwen_reading": {
+          "hits": 8,
+          "accepted": 0,
+          "true_positives": 0,
+          "balanced": 0.5,
+          "auc": 0.5
+        },
+        "gemma_reading": {
+          "hits": 8,
+          "accepted": 0,
+          "true_positives": 0,
+          "balanced": 0.5,
+          "auc": 0.5
+        },
+        "author_aware": {
+          "hits": 11,
+          "accepted": 3,
+          "true_positives": 3,
+          "balanced": 1.0,
+          "auc": 1.0
+        }
+      }
+    },
+    "gif": {
+      "n": 8,
+      "positives": 2,
+      "results": {
+        "qwen": {
+          "hits": 6,
+          "accepted": 0,
+          "true_positives": 0,
+          "balanced": 0.5,
+          "auc": 0.6666666666666667
+        },
+        "always_reject": {
+          "hits": 6,
+          "accepted": 0,
+          "true_positives": 0,
+          "balanced": 0.5,
+          "auc": 0.5
+        },
+        "nearest": {
+          "hits": 6,
+          "accepted": 2,
+          "true_positives": 1,
+          "balanced": 0.6666666666666667,
+          "auc": 0.6666666666666666
+        },
+        "font_gate": {
+          "hits": 5,
+          "accepted": 1,
+          "true_positives": 0,
+          "balanced": 0.4166666666666667,
+          "auc": 0.4166666666666667
+        },
+        "font_vlm_gate": {
+          "hits": 6,
+          "accepted": 0,
+          "true_positives": 0,
+          "balanced": 0.5,
+          "auc": 0.4166666666666667
+        },
+        "qwen_reading": {
+          "hits": 6,
+          "accepted": 0,
+          "true_positives": 0,
+          "balanced": 0.5,
+          "auc": 0.5
+        },
+        "gemma_reading": {
+          "hits": 6,
+          "accepted": 0,
+          "true_positives": 0,
+          "balanced": 0.5,
+          "auc": 0.5
+        },
+        "author_aware": {
+          "hits": 8,
+          "accepted": 2,
+          "true_positives": 2,
+          "balanced": 1.0,
+          "auc": 1.0
+        }
+      }
+    }
+  }
+}

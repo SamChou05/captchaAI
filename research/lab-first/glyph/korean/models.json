@@ -1,0 +1,1836 @@
+{
+  "valid": {
+    "all300": {
+      "n": 300,
+      "positive": 235,
+      "syllables": 50,
+      "results": {
+        "clova": {
+          "hits": 239.0,
+          "true_positive": 224.0,
+          "balanced_accuracy": 0.5919803600654665,
+          "brier": 0.20333333333333334
+        },
+        "easyocr": {
+          "hits": 233.0,
+          "true_positive": 222.0,
+          "balanced_accuracy": 0.5569558101472996,
+          "brier": 0.22333333333333333
+        },
+        "paddle": {
+          "hits": 243.0,
+          "true_positive": 229.0,
+          "balanced_accuracy": 0.5949263502454991,
+          "brier": 0.19
+        },
+        "majority": {
+          "hits": 245.0,
+          "true_positive": 234.0,
+          "balanced_accuracy": 0.5824877250409165,
+          "brier": 0.18333333333333332
+        },
+        "any": {
+          "hits": 240.0,
+          "true_positive": 235.0,
+          "balanced_accuracy": 0.5384615384615384,
+          "brier": 0.2
+        },
+        "no_ocr": {
+          "hits": 239.0,
+          "true_positive": 222.0,
+          "balanced_accuracy": 0.6031096563011457,
+          "brier": 0.12485000650376522
+        },
+        "ocr": {
+          "hits": 238.0,
+          "true_positive": 223.0,
+          "balanced_accuracy": 0.5898527004909984,
+          "brier": 0.15203137039577433
+        },
+        "full": {
+          "hits": 240.0,
+          "true_positive": 215.0,
+          "balanced_accuracy": 0.6497545008183306,
+          "brier": 0.12447203834783631
+        },
+        "informed": {
+          "hits": 244.0,
+          "true_positive": 214.0,
+          "balanced_accuracy": 0.6860883797054009,
+          "brier": 0.12380043967262085
+        },
+        "prior256": {
+          "hits": 242.0,
+          "true_positive": 224.0,
+          "balanced_accuracy": 0.6150572831423895,
+          "brier": 0.15214967144756783
+        },
+        "trees": {
+          "hits": 246.0,
+          "true_positive": 218.0,
+          "balanced_accuracy": 0.679214402618658,
+          "brier": 0.11074532518091892
+        },
+        "fresh_trees": {
+          "hits": 249.0,
+          "true_positive": 217.0,
+          "balanced_accuracy": 0.7078559738134207,
+          "brier": 0.11005667827534128
+        }
+      },
+      "difference": {
+        "trees minus majority": {
+          "accuracy": {
+            "point": 0.0033333333333333335,
+            "ci95": [
+              -0.03333333333333333,
+              0.04000000000000001
+            ]
+          },
+          "brier": {
+            "point": -0.07258800815241441,
+            "ci95": [
+              -0.10399463513754169,
+              -0.041796632622886444
+            ]
+          }
+        },
+        "full minus prior256": {
+          "accuracy": {
+            "point": -0.006666666666666667,
+            "ci95": [
+              -0.043333333333333335,
+              0.03
+            ]
+          },
+          "brier": {
+            "point": -0.02767763309973155,
+            "ci95": [
+              -0.05044456624440959,
+              -0.006951710541457452
+            ]
+          }
+        },
+        "full minus ocr": {
+          "accuracy": {
+            "point": 0.006666666666666667,
+            "ci95": [
+              -0.04,
+              0.05
+            ]
+          },
+          "brier": {
+            "point": -0.027559332047937996,
+            "ci95": [
+              -0.044902102598707784,
+              -0.011090182100735051
+            ]
+          }
+        }
+      }
+    },
+    "phase1256": {
+      "n": 256,
+      "positive": 212,
+      "syllables": 50,
+      "results": {
+        "clova": {
+          "hits": 212.0,
+          "true_positive": 212.0,
+          "balanced_accuracy": 0.5,
+          "brier": 0.171875
+        },
+        "easyocr": {
+          "hits": 205.0,
+          "true_positive": 201.0,
+          "balanced_accuracy": 0.5195111492281304,
+          "brier": 0.19921875
+        },
+        "paddle": {
+          "hits": 211.0,
+          "true_positive": 206.0,
+          "balanced_accuracy": 0.5426672384219554,
+          "brier": 0.17578125
+        },
+        "majority": {
+          "hits": 214.0,
+          "true_positive": 212.0,
+          "balanced_accuracy": 0.5227272727272727,
+          "brier": 0.1640625
+        },
+        "any": {
+          "hits": 212.0,
+          "true_positive": 212.0,
+          "balanced_accuracy": 0.5,
+          "brier": 0.171875
+        },
+        "template": {
+          "hits": 212.0,
+          "true_positive": 212.0,
+          "balanced_accuracy": 0.5,
+          "brier": 0.171875
+        },
+        "no_ocr": {
+          "hits": 217.0,
+          "true_positive": 201.0,
+          "balanced_accuracy": 0.6558747855917667,
+          "brier": 0.10065287550554455
+        },
+        "ocr": {
+          "hits": 211.0,
+          "true_positive": 206.0,
+          "balanced_accuracy": 0.5426672384219554,
+          "brier": 0.139093572728834
+        },
+        "full": {
+          "hits": 217.0,
+          "true_positive": 200.0,
+          "balanced_accuracy": 0.6648799313893654,
+          "brier": 0.10482560910783992
+        },
+        "informed": {
+          "hits": 215.0,
+          "true_positive": 196.0,
+          "balanced_accuracy": 0.6781732418524872,
+          "brier": 0.10696173220489341
+        },
+        "prior256": {
+          "hits": 219.0,
+          "true_positive": 201.0,
+          "balanced_accuracy": 0.6786020583190394,
+          "brier": 0.10115547873554442
+        },
+        "trees": {
+          "hits": 217.0,
+          "true_positive": 199.0,
+          "balanced_accuracy": 0.673885077186964,
+          "brier": 0.09462694545977061
+        },
+        "fresh_trees": {
+          "hits": 217.0,
+          "true_positive": 199.0,
+          "balanced_accuracy": 0.673885077186964,
+          "brier": 0.09462694545977061
+        }
+      },
+      "difference": {
+        "trees minus majority": {
+          "accuracy": {
+            "point": 0.01171875,
+            "ci95": [
+              -0.029665760182140153,
+              0.05384615384615385
+            ]
+          },
+          "brier": {
+            "point": -0.06943555454022937,
+            "ci95": [
+              -0.10498525820165186,
+              -0.03667967125704202
+            ]
+          }
+        },
+        "full minus prior256": {
+          "accuracy": {
+            "point": -0.0078125,
+            "ci95": [
+              -0.029048668741355463,
+              0.012606371662589067
+            ]
+          },
+          "brier": {
+            "point": 0.0036701303722954885,
+            "ci95": [
+              -0.001065677501643201,
+              0.008548067519211333
+            ]
+          }
+        },
+        "full minus ocr": {
+          "accuracy": {
+            "point": 0.0234375,
+            "ci95": [
+              -0.01568627450980392,
+              0.0669510710048085
+            ]
+          },
+          "brier": {
+            "point": -0.03426796362099411,
+            "ci95": [
+              -0.05520764807902583,
+              -0.01539588195403629
+            ]
+          }
+        }
+      }
+    },
+    "both87": {
+      "n": 87,
+      "positive": 25,
+      "syllables": 37,
+      "results": {
+        "clova": {
+          "hits": 29.0,
+          "true_positive": 14.0,
+          "balanced_accuracy": 0.4009677419354839,
+          "brier": 0.6666666666666666
+        },
+        "easyocr": {
+          "hits": 32.0,
+          "true_positive": 22.0,
+          "balanced_accuracy": 0.5206451612903226,
+          "brier": 0.632183908045977
+        },
+        "paddle": {
+          "hits": 37.0,
+          "true_positive": 24.0,
+          "balanced_accuracy": 0.5848387096774194,
+          "brier": 0.5747126436781609
+        },
+        "majority": {
+          "hits": 33.0,
+          "true_positive": 23.0,
+          "balanced_accuracy": 0.5406451612903226,
+          "brier": 0.6206896551724138
+        },
+        "any": {
+          "hits": 30.0,
+          "true_positive": 25.0,
+          "balanced_accuracy": 0.5403225806451613,
+          "brier": 0.6551724137931034
+        },
+        "human": {
+          "hits": 85.0,
+          "true_positive": 23.0,
+          "balanced_accuracy": 0.96,
+          "brier": 0.022988505747126436
+        },
+        "no_ocr": {
+          "hits": 40.0,
+          "true_positive": 23.0,
+          "balanced_accuracy": 0.5970967741935485,
+          "brier": 0.31615909121060637
+        },
+        "ocr": {
+          "hits": 32.0,
+          "true_positive": 18.0,
+          "balanced_accuracy": 0.4729032258064516,
+          "brier": 0.4066390052971229
+        },
+        "full": {
+          "hits": 40.0,
+          "true_positive": 16.0,
+          "balanced_accuracy": 0.5135483870967742,
+          "brier": 0.3015791003892646
+        },
+        "informed": {
+          "hits": 47.0,
+          "true_positive": 19.0,
+          "balanced_accuracy": 0.6058064516129033,
+          "brier": 0.29816689288594433
+        },
+        "prior256": {
+          "hits": 43.0,
+          "true_positive": 25.0,
+          "balanced_accuracy": 0.6451612903225806,
+          "brier": 0.3881986212942955
+        },
+        "trees": {
+          "hits": 46.0,
+          "true_positive": 20.0,
+          "balanced_accuracy": 0.6096774193548388,
+          "brier": 0.28308452954611235
+        },
+        "fresh_trees": {
+          "hits": 49.0,
+          "true_positive": 19.0,
+          "balanced_accuracy": 0.6219354838709678,
+          "brier": 0.2859792999504522
+        }
+      },
+      "difference": {
+        "human minus full": {
+          "accuracy": {
+            "point": 0.5172413793103449,
+            "ci95": [
+              0.39213554987212285,
+              0.6477312740076822
+            ]
+          },
+          "brier": {
+            "point": -0.27859059464213815,
+            "ci95": [
+              -0.34453421129516626,
+              -0.21594322254666937
+            ]
+          }
+        },
+        "human minus paddle": {
+          "accuracy": {
+            "point": 0.5517241379310345,
+            "ci95": [
+              0.425287356321839,
+              0.6790123456790123
+            ]
+          },
+          "brier": {
+            "point": -0.5517241379310345,
+            "ci95": [
+              -0.6790123456790123,
+              -0.425287356321839
+            ]
+          }
+        },
+        "human minus fresh_trees": {
+          "accuracy": {
+            "point": 0.41379310344827586,
+            "ci95": [
+              0.2840909090909091,
+              0.5543780193236709
+            ]
+          },
+          "brier": {
+            "point": -0.2629907942033257,
+            "ci95": [
+              -0.3312593962034496,
+              -0.19921520007029925
+            ]
+          }
+        },
+        "human minus trees": {
+          "accuracy": {
+            "point": 0.4482758620689655,
+            "ci95": [
+              0.3298969072164948,
+              0.5862183908045974
+            ]
+          },
+          "brier": {
+            "point": -0.2600960237989859,
+            "ci95": [
+              -0.3258580541234535,
+              -0.1996755005435061
+            ]
+          }
+        },
+        "human minus informed": {
+          "accuracy": {
+            "point": 0.4367816091954023,
+            "ci95": [
+              0.32953852549889134,
+              0.5534144581474675
+            ]
+          },
+          "brier": {
+            "point": -0.2751783871388179,
+            "ci95": [
+              -0.3371343588339979,
+              -0.21545601473375334
+            ]
+          }
+        },
+        "trees minus majority": {
+          "accuracy": {
+            "point": 0.14942528735632185,
+            "ci95": [
+              0.04255319148936172,
+              0.24999999999999994
+            ]
+          },
+          "brier": {
+            "point": -0.3376051256263015,
+            "ci95": [
+              -0.4302346845084325,
+              -0.25091320340589424
+            ]
+          }
+        },
+        "full minus prior256": {
+          "accuracy": {
+            "point": -0.034482758620689655,
+            "ci95": [
+              -0.14564197665539433,
+              0.07216805365793064
+            ]
+          },
+          "brier": {
+            "point": -0.08661952090503083,
+            "ci95": [
+              -0.15672817536087133,
+              -0.018097405861398696
+            ]
+          }
+        },
+        "full minus ocr": {
+          "accuracy": {
+            "point": 0.09195402298850575,
+            "ci95": [
+              -0.0449438202247191,
+              0.21348314606741572
+            ]
+          },
+          "brier": {
+            "point": -0.1050599049078582,
+            "ci95": [
+              -0.15657834321131675,
+              -0.0595068990066853
+            ]
+          }
+        }
+      }
+    },
+    "fresh44": {
+      "n": 44,
+      "positive": 24,
+      "syllables": 24,
+      "results": {
+        "clova": {
+          "hits": 28.0,
+          "true_positive": 13.0,
+          "balanced_accuracy": 0.6458333333333333,
+          "brier": 0.36363636363636365
+        },
+        "easyocr": {
+          "hits": 27.0,
+          "true_positive": 21.0,
+          "balanced_accuracy": 0.5875,
+          "brier": 0.38636363636363635
+        },
+        "paddle": {
+          "hits": 31.0,
+          "true_positive": 23.0,
+          "balanced_accuracy": 0.6791666666666667,
+          "brier": 0.29545454545454547
+        },
+        "majority": {
+          "hits": 30.0,
+          "true_positive": 22.0,
+          "balanced_accuracy": 0.6583333333333333,
+          "brier": 0.3181818181818182
+        },
+        "any": {
+          "hits": 29.0,
+          "true_positive": 24.0,
+          "balanced_accuracy": 0.625,
+          "brier": 0.3409090909090909
+        },
+        "human": {
+          "hits": 43.0,
+          "true_positive": 23.0,
+          "balanced_accuracy": 0.9791666666666667,
+          "brier": 0.022727272727272728
+        },
+        "no_ocr": {
+          "hits": 23.0,
+          "true_positive": 22.0,
+          "balanced_accuracy": 0.48333333333333334,
+          "brier": 0.2638768132145246
+        },
+        "ocr": {
+          "hits": 26.0,
+          "true_positive": 17.0,
+          "balanced_accuracy": 0.5791666666666667,
+          "brier": 0.23042832707104652
+        },
+        "full": {
+          "hits": 22.0,
+          "true_positive": 15.0,
+          "balanced_accuracy": 0.4875,
+          "brier": 0.24190695337718948
+        },
+        "informed": {
+          "hits": 28.0,
+          "true_positive": 18.0,
+          "balanced_accuracy": 0.625,
+          "brier": 0.2318482816353006
+        },
+        "prior256": {
+          "hits": 24.0,
+          "true_positive": 24.0,
+          "balanced_accuracy": 0.5,
+          "brier": 0.4261158835902497
+        },
+        "trees": {
+          "hits": 28.0,
+          "true_positive": 19.0,
+          "balanced_accuracy": 0.6208333333333333,
+          "brier": 0.21683319135735316
+        },
+        "fresh_trees": {
+          "hits": 31.0,
+          "true_positive": 18.0,
+          "balanced_accuracy": 0.7,
+          "brier": 0.22255694192957065
+        }
+      },
+      "difference": {
+        "human minus full": {
+          "accuracy": {
+            "point": 0.4772727272727273,
+            "ci95": [
+              0.32432432432432434,
+              0.6363636363636362
+            ]
+          },
+          "brier": {
+            "point": -0.21917968064991677,
+            "ci95": [
+              -0.27818893521674887,
+              -0.14940359703193815
+            ]
+          }
+        },
+        "human minus paddle": {
+          "accuracy": {
+            "point": 0.2727272727272727,
+            "ci95": [
+              0.15551282051282053,
+              0.41666666666666674
+            ]
+          },
+          "brier": {
+            "point": -0.2727272727272727,
+            "ci95": [
+              -0.41666666666666674,
+              -0.15551282051282114
+            ]
+          }
+        },
+        "human minus fresh_trees": {
+          "accuracy": {
+            "point": 0.2727272727272727,
+            "ci95": [
+              0.14634146341463414,
+              0.42857142857142855
+            ]
+          },
+          "brier": {
+            "point": -0.19982966920229792,
+            "ci95": [
+              -0.280047935766702,
+              -0.13083044973274807
+            ]
+          }
+        },
+        "human minus trees": {
+          "accuracy": {
+            "point": 0.3409090909090909,
+            "ci95": [
+              0.20833333333333331,
+              0.4999999999999999
+            ]
+          },
+          "brier": {
+            "point": -0.19410591863008042,
+            "ci95": [
+              -0.26282848800037223,
+              -0.13159701143262514
+            ]
+          }
+        },
+        "human minus informed": {
+          "accuracy": {
+            "point": 0.3409090909090909,
+            "ci95": [
+              0.22499999999999998,
+              0.4545454545454546
+            ]
+          },
+          "brier": {
+            "point": -0.20912100890802787,
+            "ci95": [
+              -0.2596984808205196,
+              -0.1496654138176396
+            ]
+          }
+        },
+        "trees minus majority": {
+          "accuracy": {
+            "point": -0.045454545454545456,
+            "ci95": [
+              -0.1794871794871795,
+              0.07142857142857142
+            ]
+          },
+          "brier": {
+            "point": -0.10134862682446504,
+            "ci95": [
+              -0.20643798513060013,
+              -0.012220843122139547
+            ]
+          }
+        },
+        "full minus prior256": {
+          "accuracy": {
+            "point": -0.045454545454545456,
+            "ci95": [
+              -0.26190476190476186,
+              0.16666666666666663
+            ]
+          },
+          "brier": {
+            "point": -0.1842089302130602,
+            "ci95": [
+              -0.32529101531384746,
+              -0.046457209918871756
+            ]
+          }
+        },
+        "full minus ocr": {
+          "accuracy": {
+            "point": -0.09090909090909091,
+            "ci95": [
+              -0.29411764705882354,
+              0.04548097251585585
+            ]
+          },
+          "brier": {
+            "point": 0.011478626306142952,
+            "ci95": [
+              -0.010198262780947657,
+              0.03441939890736913
+            ]
+          }
+        }
+      }
+    },
+    "cued43": {
+      "n": 43,
+      "positive": 1,
+      "syllables": 29,
+      "results": {
+        "clova": {
+          "hits": 1.0,
+          "true_positive": 1.0,
+          "balanced_accuracy": 0.5,
+          "brier": 0.9767441860465116
+        },
+        "easyocr": {
+          "hits": 5.0,
+          "true_positive": 1.0,
+          "balanced_accuracy": 0.5476190476190477,
+          "brier": 0.8837209302325582
+        },
+        "paddle": {
+          "hits": 6.0,
+          "true_positive": 1.0,
+          "balanced_accuracy": 0.5595238095238095,
+          "brier": 0.8604651162790697
+        },
+        "majority": {
+          "hits": 3.0,
+          "true_positive": 1.0,
+          "balanced_accuracy": 0.5238095238095238,
+          "brier": 0.9302325581395349
+        },
+        "any": {
+          "hits": 1.0,
+          "true_positive": 1.0,
+          "balanced_accuracy": 0.5,
+          "brier": 0.9767441860465116
+        },
+        "human": {
+          "hits": 42.0,
+          "true_positive": 0.0,
+          "balanced_accuracy": 0.5,
+          "brier": 0.023255813953488372
+        },
+        "template": {
+          "hits": 1.0,
+          "true_positive": 1.0,
+          "balanced_accuracy": 0.5,
+          "brier": 0.9767441860465116
+        },
+        "no_ocr": {
+          "hits": 17.0,
+          "true_positive": 1.0,
+          "balanced_accuracy": 0.6904761904761905,
+          "brier": 0.36965723613682966
+        },
+        "ocr": {
+          "hits": 6.0,
+          "true_positive": 1.0,
+          "balanced_accuracy": 0.5595238095238095,
+          "brier": 0.5869476062726428
+        },
+        "full": {
+          "hits": 18.0,
+          "true_positive": 1.0,
+          "balanced_accuracy": 0.7023809523809523,
+          "brier": 0.3626389717504578
+        },
+        "informed": {
+          "hits": 19.0,
+          "true_positive": 1.0,
+          "balanced_accuracy": 0.7142857142857143,
+          "brier": 0.3660277974214868
+        },
+        "prior256": {
+          "hits": 19.0,
+          "true_positive": 1.0,
+          "balanced_accuracy": 0.7142857142857143,
+          "brier": 0.3493995622007609
+        },
+        "trees": {
+          "hits": 18.0,
+          "true_positive": 1.0,
+          "balanced_accuracy": 0.7023809523809523,
+          "brier": 0.3508765965299589
+        },
+        "fresh_trees": {
+          "hits": 18.0,
+          "true_positive": 1.0,
+          "balanced_accuracy": 0.7023809523809523,
+          "brier": 0.3508765965299589
+        }
+      },
+      "difference": {
+        "human minus full": {
+          "accuracy": {
+            "point": 0.5581395348837209,
+            "ci95": [
+              0.36956521739130427,
+              0.7368421052631577
+            ]
+          },
+          "brier": {
+            "point": -0.3393831577969694,
+            "ci95": [
+              -0.43491464022345283,
+              -0.22694853889702743
+            ]
+          }
+        },
+        "human minus paddle": {
+          "accuracy": {
+            "point": 0.8372093023255814,
+            "ci95": [
+              0.6923076923076924,
+              0.9512195121951222
+            ]
+          },
+          "brier": {
+            "point": -0.8372093023255814,
+            "ci95": [
+              -0.9512195121951222,
+              -0.6923076923076924
+            ]
+          }
+        },
+        "human minus fresh_trees": {
+          "accuracy": {
+            "point": 0.5581395348837209,
+            "ci95": [
+              0.3888257575757576,
+              0.7142857142857144
+            ]
+          },
+          "brier": {
+            "point": -0.32762078257647054,
+            "ci95": [
+              -0.4073223773486352,
+              -0.22891992531778005
+            ]
+          }
+        },
+        "human minus trees": {
+          "accuracy": {
+            "point": 0.5581395348837209,
+            "ci95": [
+              0.3888257575757576,
+              0.7142857142857144
+            ]
+          },
+          "brier": {
+            "point": -0.32762078257647054,
+            "ci95": [
+              -0.4073223773486352,
+              -0.22891992531778005
+            ]
+          }
+        },
+        "human minus informed": {
+          "accuracy": {
+            "point": 0.5348837209302325,
+            "ci95": [
+              0.3555555555555555,
+              0.7058823529411762
+            ]
+          },
+          "brier": {
+            "point": -0.3427719834679984,
+            "ci95": [
+              -0.43514438677866746,
+              -0.23679408584002903
+            ]
+          }
+        },
+        "trees minus majority": {
+          "accuracy": {
+            "point": 0.3488372093023256,
+            "ci95": [
+              0.20512820512820512,
+              0.5
+            ]
+          },
+          "brier": {
+            "point": -0.579355961609576,
+            "ci95": [
+              -0.6600466523755004,
+              -0.49515100513480065
+            ]
+          }
+        },
+        "full minus prior256": {
+          "accuracy": {
+            "point": -0.023255813953488372,
+            "ci95": [
+              -0.07692307692307693,
+              0.0
+            ]
+          },
+          "brier": {
+            "point": 0.01323940954969687,
+            "ci95": [
+              -0.0041338296541662475,
+              0.029043817560833275
+            ]
+          }
+        },
+        "full minus ocr": {
+          "accuracy": {
+            "point": 0.27906976744186046,
+            "ci95": [
+              0.125,
+              0.4468085106382978
+            ]
+          },
+          "brier": {
+            "point": -0.224308634522185,
+            "ci95": [
+              -0.314788404581999,
+              -0.14250532264326896
+            ]
+          }
+        }
+      }
+    }
+  },
+  "match": {
+    "all300": {
+      "n": 300,
+      "positive": 186,
+      "syllables": 50,
+      "results": {
+        "clova": {
+          "hits": 190.0,
+          "true_positive": 80.0,
+          "balanced_accuracy": 0.6975099037917374,
+          "brier": 0.36666666666666664
+        },
+        "easyocr": {
+          "hits": 173.0,
+          "true_positive": 62.0,
+          "balanced_accuracy": 0.6535087719298246,
+          "brier": 0.42333333333333334
+        },
+        "paddle": {
+          "hits": 201.0,
+          "true_positive": 92.0,
+          "balanced_accuracy": 0.7253820033955858,
+          "brier": 0.33
+        },
+        "majority": {
+          "hits": 197.0,
+          "true_positive": 84.0,
+          "balanced_accuracy": 0.7214204867006225,
+          "brier": 0.3433333333333333
+        },
+        "any": {
+          "hits": 209.0,
+          "true_positive": 106.0,
+          "balanced_accuracy": 0.7367006225240521,
+          "brier": 0.30333333333333334
+        },
+        "no_ocr": {
+          "hits": 252.0,
+          "true_positive": 166.0,
+          "balanced_accuracy": 0.8234295415959253,
+          "brier": 0.11123780428625116
+        },
+        "ocr": {
+          "hits": 240.0,
+          "true_positive": 161.0,
+          "balanced_accuracy": 0.7792869269949066,
+          "brier": 0.1366186653335914
+        },
+        "full": {
+          "hits": 259.0,
+          "true_positive": 170.0,
+          "balanced_accuracy": 0.8473401245048104,
+          "brier": 0.09894759999006687
+        },
+        "informed": {
+          "hits": 259.0,
+          "true_positive": 170.0,
+          "balanced_accuracy": 0.8473401245048104,
+          "brier": 0.09894759999006687
+        },
+        "prior256": {
+          "hits": 260.0,
+          "true_positive": 179.0,
+          "balanced_accuracy": 0.8364459535936616,
+          "brier": 0.10324134432250183
+        },
+        "trees": {
+          "hits": 257.0,
+          "true_positive": 169.0,
+          "balanced_accuracy": 0.8402659875495189,
+          "brier": 0.09651269785882334
+        },
+        "fresh_trees": {
+          "hits": 256.0,
+          "true_positive": 168.0,
+          "balanced_accuracy": 0.8375778155065081,
+          "brier": 0.0968983874389845
+        }
+      },
+      "difference": {
+        "trees minus majority": {
+          "accuracy": {
+            "point": 0.2,
+            "ci95": [
+              0.11333333333333327,
+              0.29000000000000015
+            ]
+          },
+          "brier": {
+            "point": -0.24682063547451,
+            "ci95": [
+              -0.32895684092099553,
+              -0.1711417682227702
+            ]
+          }
+        },
+        "full minus prior256": {
+          "accuracy": {
+            "point": -0.0033333333333333335,
+            "ci95": [
+              -0.043333333333333335,
+              0.04
+            ]
+          },
+          "brier": {
+            "point": -0.004293744332434954,
+            "ci95": [
+              -0.019496970701439072,
+              0.010226250512314562
+            ]
+          }
+        },
+        "full minus ocr": {
+          "accuracy": {
+            "point": 0.06333333333333334,
+            "ci95": [
+              0.023333333333333338,
+              0.10666666666666665
+            ]
+          },
+          "brier": {
+            "point": -0.03767106534352452,
+            "ci95": [
+              -0.06028745330397683,
+              -0.015507798941345786
+            ]
+          }
+        }
+      }
+    },
+    "phase1256": {
+      "n": 256,
+      "positive": 165,
+      "syllables": 50,
+      "results": {
+        "clova": {
+          "hits": 168.0,
+          "true_positive": 80.0,
+          "balanced_accuracy": 0.725940725940726,
+          "brier": 0.34375
+        },
+        "easyocr": {
+          "hits": 149.0,
+          "true_positive": 61.0,
+          "balanced_accuracy": 0.6683649683649684,
+          "brier": 0.41796875
+        },
+        "paddle": {
+          "hits": 177.0,
+          "true_positive": 91.0,
+          "balanced_accuracy": 0.7482850482850483,
+          "brier": 0.30859375
+        },
+        "majority": {
+          "hits": 173.0,
+          "true_positive": 83.0,
+          "balanced_accuracy": 0.746020646020646,
+          "brier": 0.32421875
+        },
+        "any": {
+          "hits": 186.0,
+          "true_positive": 105.0,
+          "balanced_accuracy": 0.7632367632367631,
+          "brier": 0.2734375
+        },
+        "template": {
+          "hits": 214.0,
+          "true_positive": 128.0,
+          "balanced_accuracy": 0.8604062604062603,
+          "brier": 0.1640625
+        },
+        "no_ocr": {
+          "hits": 224.0,
+          "true_positive": 153.0,
+          "balanced_accuracy": 0.8537462537462537,
+          "brier": 0.08742688146711894
+        },
+        "ocr": {
+          "hits": 212.0,
+          "true_positive": 149.0,
+          "balanced_accuracy": 0.7976689976689977,
+          "brier": 0.12308647862554581
+        },
+        "full": {
+          "hits": 233.0,
+          "true_positive": 158.0,
+          "balanced_accuracy": 0.8908757908757908,
+          "brier": 0.07819008176304972
+        },
+        "informed": {
+          "hits": 233.0,
+          "true_positive": 158.0,
+          "balanced_accuracy": 0.8908757908757908,
+          "brier": 0.07819008176304972
+        },
+        "prior256": {
+          "hits": 236.0,
+          "true_positive": 159.0,
+          "balanced_accuracy": 0.9048951048951048,
+          "brier": 0.07295335899140859
+        },
+        "trees": {
+          "hits": 228.0,
+          "true_positive": 156.0,
+          "balanced_accuracy": 0.8683316683316683,
+          "brier": 0.07271096377550908
+        },
+        "fresh_trees": {
+          "hits": 228.0,
+          "true_positive": 156.0,
+          "balanced_accuracy": 0.8683316683316683,
+          "brier": 0.07271096377550908
+        }
+      },
+      "difference": {
+        "trees minus majority": {
+          "accuracy": {
+            "point": 0.21484375,
+            "ci95": [
+              0.11951463377260187,
+              0.31640625
+            ]
+          },
+          "brier": {
+            "point": -0.2515077862244909,
+            "ci95": [
+              -0.34472696744189546,
+              -0.16658402003347694
+            ]
+          }
+        },
+        "full minus prior256": {
+          "accuracy": {
+            "point": -0.01171875,
+            "ci95": [
+              -0.03750234962406015,
+              0.011765863825845282
+            ]
+          },
+          "brier": {
+            "point": 0.005236722771641122,
+            "ci95": [
+              -0.0023736492781115492,
+              0.013040203042608913
+            ]
+          }
+        },
+        "full minus ocr": {
+          "accuracy": {
+            "point": 0.08203125,
+            "ci95": [
+              0.03937007874015748,
+              0.13008597327352575
+            ]
+          },
+          "brier": {
+            "point": -0.0448963968624961,
+            "ci95": [
+              -0.07083583956712482,
+              -0.0194608655784103
+            ]
+          }
+        }
+      }
+    },
+    "both87": {
+      "n": 87,
+      "positive": 21,
+      "syllables": 37,
+      "results": {
+        "clova": {
+          "hits": 63.0,
+          "true_positive": 0.0,
+          "balanced_accuracy": 0.4772727272727273,
+          "brier": 0.27586206896551724
+        },
+        "easyocr": {
+          "hits": 64.0,
+          "true_positive": 1.0,
+          "balanced_accuracy": 0.5010822510822511,
+          "brier": 0.26436781609195403
+        },
+        "paddle": {
+          "hits": 64.0,
+          "true_positive": 1.0,
+          "balanced_accuracy": 0.5010822510822511,
+          "brier": 0.26436781609195403
+        },
+        "majority": {
+          "hits": 66.0,
+          "true_positive": 1.0,
+          "balanced_accuracy": 0.5162337662337663,
+          "brier": 0.2413793103448276
+        },
+        "any": {
+          "hits": 59.0,
+          "true_positive": 1.0,
+          "balanced_accuracy": 0.4632034632034632,
+          "brier": 0.3218390804597701
+        },
+        "human": {
+          "hits": 87.0,
+          "true_positive": 21.0,
+          "balanced_accuracy": 1.0,
+          "brier": 0.0
+        },
+        "no_ocr": {
+          "hits": 59.0,
+          "true_positive": 13.0,
+          "balanced_accuracy": 0.658008658008658,
+          "brier": 0.21722010258188243
+        },
+        "ocr": {
+          "hits": 56.0,
+          "true_positive": 12.0,
+          "balanced_accuracy": 0.6190476190476191,
+          "brier": 0.21355110243892597
+        },
+        "full": {
+          "hits": 60.0,
+          "true_positive": 12.0,
+          "balanced_accuracy": 0.6493506493506493,
+          "brier": 0.1987126235322869
+        },
+        "informed": {
+          "hits": 60.0,
+          "true_positive": 12.0,
+          "balanced_accuracy": 0.6493506493506493,
+          "brier": 0.1987126235322869
+        },
+        "prior256": {
+          "hits": 57.0,
+          "true_positive": 20.0,
+          "balanced_accuracy": 0.7564935064935064,
+          "brier": 0.2223360677063961
+        },
+        "trees": {
+          "hits": 61.0,
+          "true_positive": 13.0,
+          "balanced_accuracy": 0.6731601731601732,
+          "brier": 0.20198216704323219
+        },
+        "fresh_trees": {
+          "hits": 60.0,
+          "true_positive": 12.0,
+          "balanced_accuracy": 0.6493506493506493,
+          "brier": 0.2033121311127534
+        }
+      },
+      "difference": {
+        "human minus full": {
+          "accuracy": {
+            "point": 0.3103448275862069,
+            "ci95": [
+              0.1794871794871795,
+              0.44444444444444436
+            ]
+          },
+          "brier": {
+            "point": -0.1987126235322869,
+            "ci95": [
+              -0.26686562676457354,
+              -0.13464021834286707
+            ]
+          }
+        },
+        "human minus paddle": {
+          "accuracy": {
+            "point": 0.26436781609195403,
+            "ci95": [
+              0.15728644916745635,
+              0.37623762376237624
+            ]
+          },
+          "brier": {
+            "point": -0.26436781609195403,
+            "ci95": [
+              -0.37623762376237624,
+              -0.15728644916745657
+            ]
+          }
+        },
+        "human minus fresh_trees": {
+          "accuracy": {
+            "point": 0.3103448275862069,
+            "ci95": [
+              0.20430107526881724,
+              0.4175824175824175
+            ]
+          },
+          "brier": {
+            "point": -0.2033121311127534,
+            "ci95": [
+              -0.26822186845132123,
+              -0.14287513298813945
+            ]
+          }
+        },
+        "human minus trees": {
+          "accuracy": {
+            "point": 0.2988505747126437,
+            "ci95": [
+              0.19753086419753085,
+              0.40404040404040403
+            ]
+          },
+          "brier": {
+            "point": -0.20198216704323219,
+            "ci95": [
+              -0.2673200816219014,
+              -0.13963410115736238
+            ]
+          }
+        },
+        "human minus informed": {
+          "accuracy": {
+            "point": 0.3103448275862069,
+            "ci95": [
+              0.1794871794871795,
+              0.44444444444444436
+            ]
+          },
+          "brier": {
+            "point": -0.1987126235322869,
+            "ci95": [
+              -0.26686562676457354,
+              -0.13464021834286707
+            ]
+          }
+        },
+        "trees minus majority": {
+          "accuracy": {
+            "point": -0.05747126436781609,
+            "ci95": [
+              -0.18604651162790697,
+              0.06383660665575548
+            ]
+          },
+          "brier": {
+            "point": -0.039397143301595376,
+            "ci95": [
+              -0.14297012500676118,
+              0.06593785917624419
+            ]
+          }
+        },
+        "full minus prior256": {
+          "accuracy": {
+            "point": 0.034482758620689655,
+            "ci95": [
+              -0.08603146156909597,
+              0.1538461538461538
+            ]
+          },
+          "brier": {
+            "point": -0.023623444174109276,
+            "ci95": [
+              -0.0718384160829479,
+              0.02360883265276126
+            ]
+          }
+        },
+        "full minus ocr": {
+          "accuracy": {
+            "point": 0.04597701149425287,
+            "ci95": [
+              -0.045990376904570966,
+              0.1358164983164981
+            ]
+          },
+          "brier": {
+            "point": -0.01483847890663908,
+            "ci95": [
+              -0.05364674081738211,
+              0.02536162123272731
+            ]
+          }
+        }
+      }
+    },
+    "fresh44": {
+      "n": 44,
+      "positive": 21,
+      "syllables": 24,
+      "results": {
+        "clova": {
+          "hits": 22.0,
+          "true_positive": 0.0,
+          "balanced_accuracy": 0.4782608695652174,
+          "brier": 0.5
+        },
+        "easyocr": {
+          "hits": 24.0,
+          "true_positive": 1.0,
+          "balanced_accuracy": 0.5238095238095238,
+          "brier": 0.45454545454545453
+        },
+        "paddle": {
+          "hits": 24.0,
+          "true_positive": 1.0,
+          "balanced_accuracy": 0.5238095238095238,
+          "brier": 0.45454545454545453
+        },
+        "majority": {
+          "hits": 24.0,
+          "true_positive": 1.0,
+          "balanced_accuracy": 0.5238095238095238,
+          "brier": 0.45454545454545453
+        },
+        "any": {
+          "hits": 23.0,
+          "true_positive": 1.0,
+          "balanced_accuracy": 0.5020703933747412,
+          "brier": 0.4772727272727273
+        },
+        "human": {
+          "hits": 44.0,
+          "true_positive": 21.0,
+          "balanced_accuracy": 1.0,
+          "brier": 0.0
+        },
+        "no_ocr": {
+          "hits": 28.0,
+          "true_positive": 13.0,
+          "balanced_accuracy": 0.6356107660455487,
+          "brier": 0.24977408250665684
+        },
+        "ocr": {
+          "hits": 28.0,
+          "true_positive": 12.0,
+          "balanced_accuracy": 0.6335403726708074,
+          "brier": 0.21535138799858392
+        },
+        "full": {
+          "hits": 26.0,
+          "true_positive": 12.0,
+          "balanced_accuracy": 0.5900621118012422,
+          "brier": 0.2197186151290759
+        },
+        "informed": {
+          "hits": 26.0,
+          "true_positive": 12.0,
+          "balanced_accuracy": 0.5900621118012422,
+          "brier": 0.2197186151290759
+        },
+        "prior256": {
+          "hits": 24.0,
+          "true_positive": 20.0,
+          "balanced_accuracy": 0.5631469979296067,
+          "brier": 0.27946234988522617
+        },
+        "trees": {
+          "hits": 29.0,
+          "true_positive": 13.0,
+          "balanced_accuracy": 0.6573498964803313,
+          "brier": 0.23499551434356095
+        },
+        "fresh_trees": {
+          "hits": 28.0,
+          "true_positive": 12.0,
+          "balanced_accuracy": 0.6335403726708074,
+          "brier": 0.2376252160264779
+        }
+      },
+      "difference": {
+        "human minus full": {
+          "accuracy": {
+            "point": 0.4090909090909091,
+            "ci95": [
+              0.22727272727272732,
+              0.5833333333333334
+            ]
+          },
+          "brier": {
+            "point": -0.2197186151290759,
+            "ci95": [
+              -0.29147067199609045,
+              -0.14546186485485094
+            ]
+          }
+        },
+        "human minus paddle": {
+          "accuracy": {
+            "point": 0.45454545454545453,
+            "ci95": [
+              0.2727272727272727,
+              0.6227004716981123
+            ]
+          },
+          "brier": {
+            "point": -0.45454545454545453,
+            "ci95": [
+              -0.6227004716981132,
+              -0.2727272727272727
+            ]
+          }
+        },
+        "human minus fresh_trees": {
+          "accuracy": {
+            "point": 0.36363636363636365,
+            "ci95": [
+              0.20930232558139536,
+              0.5
+            ]
+          },
+          "brier": {
+            "point": -0.2376252160264779,
+            "ci95": [
+              -0.31525056914984645,
+              -0.15807242875623076
+            ]
+          }
+        },
+        "human minus trees": {
+          "accuracy": {
+            "point": 0.3409090909090909,
+            "ci95": [
+              0.21621621621621623,
+              0.45999999999999996
+            ]
+          },
+          "brier": {
+            "point": -0.23499551434356095,
+            "ci95": [
+              -0.3142643970406441,
+              -0.15150075986295186
+            ]
+          }
+        },
+        "human minus informed": {
+          "accuracy": {
+            "point": 0.4090909090909091,
+            "ci95": [
+              0.22727272727272732,
+              0.5833333333333334
+            ]
+          },
+          "brier": {
+            "point": -0.2197186151290759,
+            "ci95": [
+              -0.29147067199609045,
+              -0.14546186485485094
+            ]
+          }
+        },
+        "trees minus majority": {
+          "accuracy": {
+            "point": 0.11363636363636363,
+            "ci95": [
+              -0.048780487804878044,
+              0.2702702702702703
+            ]
+          },
+          "brier": {
+            "point": -0.21954994020189356,
+            "ci95": [
+              -0.3628655141361791,
+              -0.06832918138562648
+            ]
+          }
+        },
+        "full minus prior256": {
+          "accuracy": {
+            "point": 0.045454545454545456,
+            "ci95": [
+              -0.17650326797385618,
+              0.28571428571428575
+            ]
+          },
+          "brier": {
+            "point": -0.05974373475615029,
+            "ci95": [
+              -0.15455949787982842,
+              0.03127999903485775
+            ]
+          }
+        },
+        "full minus ocr": {
+          "accuracy": {
+            "point": -0.045454545454545456,
+            "ci95": [
+              -0.17149068322981365,
+              0.06
+            ]
+          },
+          "brier": {
+            "point": 0.004367227130491938,
+            "ci95": [
+              -0.02658583381292979,
+              0.0314535111608399
+            ]
+          }
+        }
+      }
+    },
+    "cued43": {
+      "n": 43,
+      "positive": 0,
+      "syllables": 29,
+      "results": {
+        "clova": {
+          "hits": 41.0,
+          "true_positive": 0.0,
+          "balanced_accuracy": null,
+          "brier": 0.046511627906976744
+        },
+        "easyocr": {
+          "hits": 40.0,
+          "true_positive": 0.0,
+          "balanced_accuracy": null,
+          "brier": 0.06976744186046512
+        },
+        "paddle": {
+          "hits": 40.0,
+          "true_positive": 0.0,
+          "balanced_accuracy": null,
+          "brier": 0.06976744186046512
+        },
+        "majority": {
+          "hits": 42.0,
+          "true_positive": 0.0,
+          "balanced_accuracy": null,
+          "brier": 0.023255813953488372
+        },
+        "any": {
+          "hits": 36.0,
+          "true_positive": 0.0,
+          "balanced_accuracy": null,
+          "brier": 0.16279069767441862
+        },
+        "human": {
+          "hits": 43.0,
+          "true_positive": 0.0,
+          "balanced_accuracy": null,
+          "brier": 0.0
+        },
+        "template": {
+          "hits": 38.0,
+          "true_positive": 0.0,
+          "balanced_accuracy": null,
+          "brier": 0.11627906976744186
+        },
+        "no_ocr": {
+          "hits": 31.0,
+          "true_positive": 0.0,
+          "balanced_accuracy": null,
+          "brier": 0.18390905335653188
+        },
+        "ocr": {
+          "hits": 28.0,
+          "true_positive": 0.0,
+          "balanced_accuracy": null,
+          "brier": 0.21170894977322935
+        },
+        "full": {
+          "hits": 34.0,
+          "true_positive": 0.0,
+          "balanced_accuracy": null,
+          "brier": 0.17721812050301436
+        },
+        "informed": {
+          "hits": 34.0,
+          "true_positive": 0.0,
+          "balanced_accuracy": null,
+          "brier": 0.17721812050301436
+        },
+        "prior256": {
+          "hits": 33.0,
+          "true_positive": 0.0,
+          "balanced_accuracy": null,
+          "brier": 0.16388126733736072
+        },
+        "trees": {
+          "hits": 32.0,
+          "true_positive": 0.0,
+          "balanced_accuracy": null,
+          "brier": 0.16820106748010516
+        },
+        "fresh_trees": {
+          "hits": 32.0,
+          "true_positive": 0.0,
+          "balanced_accuracy": null,
+          "brier": 0.16820106748010516
+        }
+      },
+      "difference": {
+        "human minus full": {
+          "accuracy": {
+            "point": 0.20930232558139536,
+            "ci95": [
+              0.08888888888888889,
+              0.3488372093023256
+            ]
+          },
+          "brier": {
+            "point": -0.17721812050301436,
+            "ci95": [
+              -0.2864689913444341,
+              -0.08615246872289825
+            ]
+          }
+        },
+        "human minus paddle": {
+          "accuracy": {
+            "point": 0.06976744186046512,
+            "ci95": [
+              0.0,
+              0.15384615384615385
+            ]
+          },
+          "brier": {
+            "point": -0.06976744186046512,
+            "ci95": [
+              -0.15384615384615385,
+              0.0
+            ]
+          }
+        },
+        "human minus fresh_trees": {
+          "accuracy": {
+            "point": 0.2558139534883721,
+            "ci95": [
+              0.11627906976744186,
+              0.4146456511734928
+            ]
+          },
+          "brier": {
+            "point": -0.16820106748010516,
+            "ci95": [
+              -0.2758860360060776,
+              -0.07978846343516666
+            ]
+          }
+        },
+        "human minus trees": {
+          "accuracy": {
+            "point": 0.2558139534883721,
+            "ci95": [
+              0.11627906976744186,
+              0.4146456511734928
+            ]
+          },
+          "brier": {
+            "point": -0.16820106748010516,
+            "ci95": [
+              -0.2758860360060776,
+              -0.07978846343516666
+            ]
+          }
+        },
+        "human minus informed": {
+          "accuracy": {
+            "point": 0.20930232558139536,
+            "ci95": [
+              0.08888888888888889,
+              0.3488372093023256
+            ]
+          },
+          "brier": {
+            "point": -0.17721812050301436,
+            "ci95": [
+              -0.2864689913444341,
+              -0.08615246872289825
+            ]
+          }
+        },
+        "trees minus majority": {
+          "accuracy": {
+            "point": -0.23255813953488372,
+            "ci95": [
+              -0.38639842300556587,
+              -0.0975609756097561
+            ]
+          },
+          "brier": {
+            "point": 0.14494525352661675,
+            "ci95": [
+              0.04663039565490586,
+              0.2588929512235033
+            ]
+          }
+        },
+        "full minus prior256": {
+          "accuracy": {
+            "point": 0.023255813953488372,
+            "ci95": [
+              -0.05405405405405406,
+              0.1020408163265306
+            ]
+          },
+          "brier": {
+            "point": 0.013336853165653638,
+            "ci95": [
+              -0.005784854387964915,
+              0.033851166085579705
+            ]
+          }
+        },
+        "full minus ocr": {
+          "accuracy": {
+            "point": 0.13953488372093023,
+            "ci95": [
+              0.02271464646464647,
+              0.2702702702702703
+            ]
+          },
+          "brier": {
+            "point": -0.03449082927021501,
+            "ci95": [
+              -0.11234017773619538,
+              0.050479953945843925
+            ]
+          }
+        }
+      }
+    }
+  }
+}

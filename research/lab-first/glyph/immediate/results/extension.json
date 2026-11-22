@@ -1,0 +1,2079 @@
+{
+  "rich": {
+    "scores": {
+      "auto": {
+        "tp": 168.0,
+        "fp": 12.0,
+        "fn": 10.0,
+        "tn": 91.0,
+        "correct": 259.0,
+        "brier": 0.06111744027265599,
+        "ap": 0.980981663298665
+      },
+      "review": {
+        "tp": 172.0,
+        "fp": 2.0,
+        "fn": 6.0,
+        "tn": 101.0,
+        "correct": 273.0,
+        "brier": 0.02096595178182691,
+        "ap": 0.9974981977759013
+      },
+      "gain": [
+        0.0498220640569395,
+        0.019230769230769232,
+        0.08118120604282965
+      ],
+      "arms": {
+        "logistic": {
+          "auto": {
+            "tp": 163.0,
+            "fp": 11.0,
+            "fn": 15.0,
+            "tn": 92.0,
+            "correct": 255.0,
+            "brier": 0.07614811238040993,
+            "ap": 0.9525320902676585
+          },
+          "review": {
+            "tp": 171.0,
+            "fp": 5.0,
+            "fn": 7.0,
+            "tn": 98.0,
+            "correct": 269.0,
+            "brier": 0.02840235737840828,
+            "ap": 0.9954762413140928
+          }
+        },
+        "direct_logistic": {
+          "auto": {
+            "tp": 163.0,
+            "fp": 12.0,
+            "fn": 15.0,
+            "tn": 91.0,
+            "correct": 254.0,
+            "brier": 0.07564975772651185,
+            "ap": 0.9581682834185629
+          },
+          "review": {
+            "tp": 171.0,
+            "fp": 2.0,
+            "fn": 7.0,
+            "tn": 101.0,
+            "correct": 272.0,
+            "brier": 0.026819095491931323,
+            "ap": 0.9957952132444533
+          }
+        },
+        "trees": {
+          "auto": {
+            "tp": 164.0,
+            "fp": 10.0,
+            "fn": 14.0,
+            "tn": 93.0,
+            "correct": 257.0,
+            "brier": 0.06975347576790523,
+            "ap": 0.9724057347671493
+          },
+          "review": {
+            "tp": 171.0,
+            "fp": 0.0,
+            "fn": 7.0,
+            "tn": 103.0,
+            "correct": 274.0,
+            "brier": 0.021952144106428984,
+            "ap": 0.9955893587025592
+          }
+        },
+        "direct_trees": {
+          "auto": {
+            "tp": 165.0,
+            "fp": 12.0,
+            "fn": 13.0,
+            "tn": 91.0,
+            "correct": 256.0,
+            "brier": 0.07193050690666952,
+            "ap": 0.9702483877400188
+          },
+          "review": {
+            "tp": 171.0,
+            "fp": 1.0,
+            "fn": 7.0,
+            "tn": 102.0,
+            "correct": 273.0,
+            "brier": 0.025805684447602558,
+            "ap": 0.9952345188343604
+          }
+        },
+        "rich_logistic": {
+          "auto": {
+            "tp": 162.0,
+            "fp": 10.0,
+            "fn": 16.0,
+            "tn": 93.0,
+            "correct": 255.0,
+            "brier": 0.07340412898528964,
+            "ap": 0.9554138618422641
+          },
+          "review": {
+            "tp": 171.0,
+            "fp": 4.0,
+            "fn": 7.0,
+            "tn": 99.0,
+            "correct": 270.0,
+            "brier": 0.031018384775497926,
+            "ap": 0.9947640832970936
+          }
+        },
+        "direct_rich_logistic": {
+          "auto": {
+            "tp": 162.0,
+            "fp": 10.0,
+            "fn": 16.0,
+            "tn": 93.0,
+            "correct": 255.0,
+            "brier": 0.07348370446745811,
+            "ap": 0.9597278312053416
+          },
+          "review": {
+            "tp": 171.0,
+            "fp": 2.0,
+            "fn": 7.0,
+            "tn": 101.0,
+            "correct": 272.0,
+            "brier": 0.02869158557160437,
+            "ap": 0.9951948031830874
+          }
+        },
+        "rich_trees": {
+          "auto": {
+            "tp": 167.0,
+            "fp": 13.0,
+            "fn": 11.0,
+            "tn": 90.0,
+            "correct": 257.0,
+            "brier": 0.06816363474535822,
+            "ap": 0.9779430262380988
+          },
+          "review": {
+            "tp": 171.0,
+            "fp": 1.0,
+            "fn": 7.0,
+            "tn": 102.0,
+            "correct": 273.0,
+            "brier": 0.023649899269710756,
+            "ap": 0.9943748146520329
+          }
+        },
+        "direct_rich_trees": {
+          "auto": {
+            "tp": 168.0,
+            "fp": 15.0,
+            "fn": 10.0,
+            "tn": 88.0,
+            "correct": 256.0,
+            "brier": 0.07869630256873644,
+            "ap": 0.9678810360034446
+          },
+          "review": {
+            "tp": 170.0,
+            "fp": 3.0,
+            "fn": 8.0,
+            "tn": 100.0,
+            "correct": 270.0,
+            "brier": 0.030281581276248644,
+            "ap": 0.9932710664847727
+          }
+        },
+        "independent": {
+          "auto": {
+            "tp": 166.0,
+            "fp": 19.0,
+            "fn": 12.0,
+            "tn": 84.0,
+            "correct": 250.0,
+            "brier": 0.07239125171408606,
+            "ap": 0.9778386449071774
+          },
+          "review": {
+            "tp": 175.0,
+            "fp": 9.0,
+            "fn": 3.0,
+            "tn": 94.0,
+            "correct": 269.0,
+            "brier": 0.038100184362845006,
+            "ap": 0.9961022108450646
+          }
+        },
+        "rich_crop_logistic": {
+          "auto": {
+            "tp": 167.0,
+            "fp": 12.0,
+            "fn": 11.0,
+            "tn": 91.0,
+            "correct": 258.0,
+            "brier": 0.06468232860143429,
+            "ap": 0.9796291260273928
+          },
+          "review": {
+            "tp": 175.0,
+            "fp": 7.0,
+            "fn": 3.0,
+            "tn": 96.0,
+            "correct": 271.0,
+            "brier": 0.03242656187714794,
+            "ap": 0.9966242787015741
+          }
+        },
+        "rich_crop_trees": {
+          "auto": {
+            "tp": 168.0,
+            "fp": 16.0,
+            "fn": 10.0,
+            "tn": 87.0,
+            "correct": 255.0,
+            "brier": 0.07446265276216486,
+            "ap": 0.9756133153853018
+          },
+          "review": {
+            "tp": 174.0,
+            "fp": 8.0,
+            "fn": 4.0,
+            "tn": 95.0,
+            "correct": 269.0,
+            "brier": 0.037664752606206525,
+            "ap": 0.9953411597318632
+          }
+        },
+        "stack": {
+          "auto": {
+            "tp": 168.0,
+            "fp": 12.0,
+            "fn": 10.0,
+            "tn": 91.0,
+            "correct": 259.0,
+            "brier": 0.06111744027265599,
+            "ap": 0.980981663298665
+          },
+          "review": {
+            "tp": 172.0,
+            "fp": 2.0,
+            "fn": 6.0,
+            "tn": 101.0,
+            "correct": 273.0,
+            "brier": 0.02096595178182691,
+            "ap": 0.9974981977759013
+          }
+        }
+      }
+    },
+    "independent": {
+      "auto": {
+        "tp": 168.0,
+        "fp": 10.0,
+        "fn": 10.0,
+        "tn": 93.0,
+        "correct": 261.0,
+        "brier": 0.05685161326749483,
+        "ap": 0.9746519932805268
+      },
+      "review": {
+        "tp": 172.0,
+        "fp": 4.0,
+        "fn": 6.0,
+        "tn": 99.0,
+        "correct": 271.0,
+        "brier": 0.02178392804198074,
+        "ap": 0.9973373148013222
+      },
+      "gain": [
+        0.03558718861209965,
+        0.010909090909090908,
+        0.0625
+      ],
+      "arms": {
+        "logistic": {
+          "auto": {
+            "tp": 163.0,
+            "fp": 8.0,
+            "fn": 15.0,
+            "tn": 95.0,
+            "correct": 258.0,
+            "brier": 0.06527609099855289,
+            "ap": 0.9605841976338259
+          },
+          "review": {
+            "tp": 171.0,
+            "fp": 5.0,
+            "fn": 7.0,
+            "tn": 98.0,
+            "correct": 269.0,
+            "brier": 0.02858675572632627,
+            "ap": 0.9954999934524275
+          }
+        },
+        "direct_logistic": {
+          "auto": {
+            "tp": 165.0,
+            "fp": 9.0,
+            "fn": 13.0,
+            "tn": 94.0,
+            "correct": 259.0,
+            "brier": 0.06524731829663906,
+            "ap": 0.9674468082388024
+          },
+          "review": {
+            "tp": 171.0,
+            "fp": 2.0,
+            "fn": 7.0,
+            "tn": 101.0,
+            "correct": 272.0,
+            "brier": 0.026707475794900695,
+            "ap": 0.9956514692022349
+          }
+        },
+        "trees": {
+          "auto": {
+            "tp": 166.0,
+            "fp": 9.0,
+            "fn": 12.0,
+            "tn": 94.0,
+            "correct": 260.0,
+            "brier": 0.06106370566424591,
+            "ap": 0.9683339765745524
+          },
+          "review": {
+            "tp": 171.0,
+            "fp": 0.0,
+            "fn": 7.0,
+            "tn": 103.0,
+            "correct": 274.0,
+            "brier": 0.0211259430038257,
+            "ap": 0.9956844131098691
+          }
+        },
+        "direct_trees": {
+          "auto": {
+            "tp": 167.0,
+            "fp": 11.0,
+            "fn": 11.0,
+            "tn": 92.0,
+            "correct": 259.0,
+            "brier": 0.06641246932086621,
+            "ap": 0.976115452676821
+          },
+          "review": {
+            "tp": 170.0,
+            "fp": 1.0,
+            "fn": 8.0,
+            "tn": 102.0,
+            "correct": 272.0,
+            "brier": 0.027103777688033865,
+            "ap": 0.9940469122506769
+          }
+        },
+        "rich_logistic": {
+          "auto": {
+            "tp": 163.0,
+            "fp": 9.0,
+            "fn": 15.0,
+            "tn": 94.0,
+            "correct": 257.0,
+            "brier": 0.06404306044998859,
+            "ap": 0.9638704023758948
+          },
+          "review": {
+            "tp": 171.0,
+            "fp": 4.0,
+            "fn": 7.0,
+            "tn": 99.0,
+            "correct": 270.0,
+            "brier": 0.031391564396157826,
+            "ap": 0.9945058133213633
+          }
+        },
+        "direct_rich_logistic": {
+          "auto": {
+            "tp": 164.0,
+            "fp": 10.0,
+            "fn": 14.0,
+            "tn": 93.0,
+            "correct": 257.0,
+            "brier": 0.06372574144990752,
+            "ap": 0.9683437434029786
+          },
+          "review": {
+            "tp": 171.0,
+            "fp": 3.0,
+            "fn": 7.0,
+            "tn": 100.0,
+            "correct": 271.0,
+            "brier": 0.02873362068168996,
+            "ap": 0.9950783768366209
+          }
+        },
+        "rich_trees": {
+          "auto": {
+            "tp": 166.0,
+            "fp": 10.0,
+            "fn": 12.0,
+            "tn": 93.0,
+            "correct": 259.0,
+            "brier": 0.06251879003690383,
+            "ap": 0.979184038421604
+          },
+          "review": {
+            "tp": 171.0,
+            "fp": 1.0,
+            "fn": 7.0,
+            "tn": 102.0,
+            "correct": 273.0,
+            "brier": 0.024479688885375078,
+            "ap": 0.9940001116527659
+          }
+        },
+        "direct_rich_trees": {
+          "auto": {
+            "tp": 166.0,
+            "fp": 12.0,
+            "fn": 12.0,
+            "tn": 91.0,
+            "correct": 257.0,
+            "brier": 0.07310062764455315,
+            "ap": 0.9747040796710084
+          },
+          "review": {
+            "tp": 171.0,
+            "fp": 4.0,
+            "fn": 7.0,
+            "tn": 99.0,
+            "correct": 270.0,
+            "brier": 0.03207232646600665,
+            "ap": 0.9919722167120109
+          }
+        },
+        "independent": {
+          "auto": {
+            "tp": 170.0,
+            "fp": 18.0,
+            "fn": 8.0,
+            "tn": 85.0,
+            "correct": 255.0,
+            "brier": 0.06451762550822189,
+            "ap": 0.9811378906119723
+          },
+          "review": {
+            "tp": 175.0,
+            "fp": 8.0,
+            "fn": 3.0,
+            "tn": 95.0,
+            "correct": 270.0,
+            "brier": 0.0381532040690354,
+            "ap": 0.996180200189931
+          }
+        },
+        "rich_crop_logistic": {
+          "auto": {
+            "tp": 168.0,
+            "fp": 10.0,
+            "fn": 10.0,
+            "tn": 93.0,
+            "correct": 261.0,
+            "brier": 0.05962067852980019,
+            "ap": 0.9807177456537948
+          },
+          "review": {
+            "tp": 175.0,
+            "fp": 7.0,
+            "fn": 3.0,
+            "tn": 96.0,
+            "correct": 271.0,
+            "brier": 0.032714177975885966,
+            "ap": 0.9966677950668134
+          }
+        },
+        "rich_crop_trees": {
+          "auto": {
+            "tp": 168.0,
+            "fp": 16.0,
+            "fn": 10.0,
+            "tn": 87.0,
+            "correct": 255.0,
+            "brier": 0.07353383449724585,
+            "ap": 0.9756599960443791
+          },
+          "review": {
+            "tp": 174.0,
+            "fp": 8.0,
+            "fn": 4.0,
+            "tn": 95.0,
+            "correct": 269.0,
+            "brier": 0.037775991901666785,
+            "ap": 0.995328706192101
+          }
+        },
+        "stack": {
+          "auto": {
+            "tp": 168.0,
+            "fp": 10.0,
+            "fn": 10.0,
+            "tn": 93.0,
+            "correct": 261.0,
+            "brier": 0.05685161326749483,
+            "ap": 0.9746519932805268
+          },
+          "review": {
+            "tp": 172.0,
+            "fp": 4.0,
+            "fn": 6.0,
+            "tn": 99.0,
+            "correct": 271.0,
+            "brier": 0.02178392804198074,
+            "ap": 0.9973373148013222
+          }
+        }
+      }
+    },
+    "ensemble": {
+      "auto": {
+        "tp": 169.0,
+        "fp": 9.0,
+        "fn": 9.0,
+        "tn": 94.0,
+        "correct": 263.0,
+        "brier": 0.05480564187269265,
+        "ap": 0.9812448280682526
+      },
+      "review": {
+        "tp": 172.0,
+        "fp": 5.0,
+        "fn": 6.0,
+        "tn": 98.0,
+        "correct": 270.0,
+        "brier": 0.022047499852985708,
+        "ap": 0.9972653207472053
+      },
+      "gain": [
+        0.02491103202846975,
+        0.0035971223021582753,
+        0.047472121760096395
+      ],
+      "arms": {
+        "logistic": {
+          "auto": {
+            "tp": 166.0,
+            "fp": 8.0,
+            "fn": 12.0,
+            "tn": 95.0,
+            "correct": 261.0,
+            "brier": 0.059345227165389064,
+            "ap": 0.9639512688622203
+          },
+          "review": {
+            "tp": 171.0,
+            "fp": 5.0,
+            "fn": 7.0,
+            "tn": 98.0,
+            "correct": 269.0,
+            "brier": 0.029000041844463018,
+            "ap": 0.9956314389051452
+          }
+        },
+        "direct_logistic": {
+          "auto": {
+            "tp": 167.0,
+            "fp": 8.0,
+            "fn": 11.0,
+            "tn": 95.0,
+            "correct": 262.0,
+            "brier": 0.05992203328621167,
+            "ap": 0.9699460148013761
+          },
+          "review": {
+            "tp": 171.0,
+            "fp": 2.0,
+            "fn": 7.0,
+            "tn": 101.0,
+            "correct": 272.0,
+            "brier": 0.02682398058831636,
+            "ap": 0.9961368076983228
+          }
+        },
+        "trees": {
+          "auto": {
+            "tp": 168.0,
+            "fp": 9.0,
+            "fn": 10.0,
+            "tn": 94.0,
+            "correct": 262.0,
+            "brier": 0.05902385629830984,
+            "ap": 0.9777283244540744
+          },
+          "review": {
+            "tp": 170.0,
+            "fp": 0.0,
+            "fn": 8.0,
+            "tn": 103.0,
+            "correct": 273.0,
+            "brier": 0.021977427007648407,
+            "ap": 0.995307086128219
+          }
+        },
+        "direct_trees": {
+          "auto": {
+            "tp": 164.0,
+            "fp": 10.0,
+            "fn": 14.0,
+            "tn": 93.0,
+            "correct": 257.0,
+            "brier": 0.06495627583695211,
+            "ap": 0.977487115191604
+          },
+          "review": {
+            "tp": 170.0,
+            "fp": 1.0,
+            "fn": 8.0,
+            "tn": 102.0,
+            "correct": 272.0,
+            "brier": 0.02567823387086314,
+            "ap": 0.9951648586874715
+          }
+        },
+        "rich_logistic": {
+          "auto": {
+            "tp": 165.0,
+            "fp": 7.0,
+            "fn": 13.0,
+            "tn": 96.0,
+            "correct": 261.0,
+            "brier": 0.05790892321026878,
+            "ap": 0.9666449144712967
+          },
+          "review": {
+            "tp": 171.0,
+            "fp": 4.0,
+            "fn": 7.0,
+            "tn": 99.0,
+            "correct": 270.0,
+            "brier": 0.031639083808751085,
+            "ap": 0.9947572371057878
+          }
+        },
+        "direct_rich_logistic": {
+          "auto": {
+            "tp": 166.0,
+            "fp": 8.0,
+            "fn": 12.0,
+            "tn": 95.0,
+            "correct": 261.0,
+            "brier": 0.0584164153903023,
+            "ap": 0.9711537937538371
+          },
+          "review": {
+            "tp": 171.0,
+            "fp": 4.0,
+            "fn": 7.0,
+            "tn": 99.0,
+            "correct": 270.0,
+            "brier": 0.028610018772024473,
+            "ap": 0.9955668280529928
+          }
+        },
+        "rich_trees": {
+          "auto": {
+            "tp": 165.0,
+            "fp": 10.0,
+            "fn": 13.0,
+            "tn": 93.0,
+            "correct": 258.0,
+            "brier": 0.06277728676229732,
+            "ap": 0.9816067713420333
+          },
+          "review": {
+            "tp": 170.0,
+            "fp": 1.0,
+            "fn": 8.0,
+            "tn": 102.0,
+            "correct": 272.0,
+            "brier": 0.023796978771111005,
+            "ap": 0.9938994974287116
+          }
+        },
+        "direct_rich_trees": {
+          "auto": {
+            "tp": 164.0,
+            "fp": 14.0,
+            "fn": 14.0,
+            "tn": 89.0,
+            "correct": 253.0,
+            "brier": 0.07523851510968137,
+            "ap": 0.9756994741684282
+          },
+          "review": {
+            "tp": 170.0,
+            "fp": 3.0,
+            "fn": 8.0,
+            "tn": 100.0,
+            "correct": 270.0,
+            "brier": 0.029760275003902558,
+            "ap": 0.9933505479357686
+          }
+        },
+        "independent": {
+          "auto": {
+            "tp": 171.0,
+            "fp": 15.0,
+            "fn": 7.0,
+            "tn": 88.0,
+            "correct": 259.0,
+            "brier": 0.0596396750099887,
+            "ap": 0.9827273102943621
+          },
+          "review": {
+            "tp": 175.0,
+            "fp": 8.0,
+            "fn": 3.0,
+            "tn": 95.0,
+            "correct": 270.0,
+            "brier": 0.03814248126153188,
+            "ap": 0.9961417260733929
+          }
+        },
+        "rich_crop_logistic": {
+          "auto": {
+            "tp": 169.0,
+            "fp": 9.0,
+            "fn": 9.0,
+            "tn": 94.0,
+            "correct": 263.0,
+            "brier": 0.05564052469988059,
+            "ap": 0.9820915669071641
+          },
+          "review": {
+            "tp": 175.0,
+            "fp": 7.0,
+            "fn": 3.0,
+            "tn": 96.0,
+            "correct": 271.0,
+            "brier": 0.03269125484385633,
+            "ap": 0.996643425446969
+          }
+        },
+        "rich_crop_trees": {
+          "auto": {
+            "tp": 167.0,
+            "fp": 16.0,
+            "fn": 11.0,
+            "tn": 87.0,
+            "correct": 254.0,
+            "brier": 0.07371498076540421,
+            "ap": 0.9752752173970758
+          },
+          "review": {
+            "tp": 174.0,
+            "fp": 8.0,
+            "fn": 4.0,
+            "tn": 95.0,
+            "correct": 269.0,
+            "brier": 0.037694186474816704,
+            "ap": 0.9953485780710456
+          }
+        },
+        "stack": {
+          "auto": {
+            "tp": 169.0,
+            "fp": 9.0,
+            "fn": 9.0,
+            "tn": 94.0,
+            "correct": 263.0,
+            "brier": 0.05480564187269265,
+            "ap": 0.9812448280682526
+          },
+          "review": {
+            "tp": 172.0,
+            "fp": 5.0,
+            "fn": 6.0,
+            "tn": 98.0,
+            "correct": 270.0,
+            "brier": 0.022047499852985708,
+            "ap": 0.9972653207472053
+          }
+        }
+      }
+    }
+  },
+  "veto": {
+    "8": {
+      "reviews": 8,
+      "perfect": {
+        "tp": 170.0,
+        "fp": 9.0,
+        "fn": 8.0,
+        "tn": 94.0,
+        "correct": 264.0,
+        "fixed_miss": 0.0,
+        "fixed_false_alarm": 0.0,
+        "added_miss": 0.0,
+        "added_false_alarm": 0.0
+      },
+      "matched_volume": {
+        "tp": 170.0,
+        "fp": 9.0,
+        "fn": 8.0,
+        "tn": 94.0,
+        "correct": 264.0,
+        "fixed_miss": 0.0,
+        "fixed_false_alarm": 0.0,
+        "added_miss": 0.0,
+        "added_false_alarm": 0.0
+      },
+      "gain_vs_matched": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "models": {
+        "independent": {
+          "tp": 170.0,
+          "fp": 13.0,
+          "fn": 8.0,
+          "tn": 90.0,
+          "correct": 260.0,
+          "fixed_miss": 0.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 4.0
+        },
+        "informed": {
+          "tp": 170.0,
+          "fp": 10.0,
+          "fn": 8.0,
+          "tn": 93.0,
+          "correct": 263.0,
+          "fixed_miss": 0.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 1.0
+        },
+        "ensemble": {
+          "tp": 170.0,
+          "fp": 13.0,
+          "fn": 8.0,
+          "tn": 90.0,
+          "correct": 260.0,
+          "fixed_miss": 0.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 4.0
+        }
+      },
+      "noise": {
+        "0.9/0.9": {
+          "tp": 170.1,
+          "fp": 9.700000000000001,
+          "fn": 7.900000000000006,
+          "tn": 93.3,
+          "correct": 263.4,
+          "fixed_miss": 0.09999999999999998,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 0.6999999999999998
+        },
+        "0.9/0.95": {
+          "tp": 170.05,
+          "fp": 9.35,
+          "fn": 7.949999999999989,
+          "tn": 93.65,
+          "correct": 263.70000000000005,
+          "fixed_miss": 0.050000000000000044,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 0.3500000000000003
+        },
+        "0.9/0.99": {
+          "tp": 170.01,
+          "fp": 9.07,
+          "fn": 7.990000000000009,
+          "tn": 93.93,
+          "correct": 263.94,
+          "fixed_miss": 0.010000000000000009,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 0.07000000000000006
+        }
+      }
+    },
+    "16": {
+      "reviews": 16,
+      "perfect": {
+        "tp": 172.0,
+        "fp": 9.0,
+        "fn": 6.0,
+        "tn": 94.0,
+        "correct": 266.0,
+        "fixed_miss": 2.0,
+        "fixed_false_alarm": 0.0,
+        "added_miss": 0.0,
+        "added_false_alarm": 0.0
+      },
+      "matched_volume": {
+        "tp": 170.0,
+        "fp": 11.0,
+        "fn": 8.0,
+        "tn": 92.0,
+        "correct": 262.0,
+        "fixed_miss": 0.0,
+        "fixed_false_alarm": 0.0,
+        "added_miss": 0.0,
+        "added_false_alarm": 2.0
+      },
+      "gain_vs_matched": [
+        0.014234875444839857,
+        0.0033112582781456954,
+        0.02973977695167286
+      ],
+      "models": {
+        "independent": {
+          "tp": 170.0,
+          "fp": 13.0,
+          "fn": 8.0,
+          "tn": 90.0,
+          "correct": 260.0,
+          "fixed_miss": 0.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 4.0
+        },
+        "informed": {
+          "tp": 171.0,
+          "fp": 11.0,
+          "fn": 7.0,
+          "tn": 92.0,
+          "correct": 263.0,
+          "fixed_miss": 1.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 2.0
+        },
+        "ensemble": {
+          "tp": 170.0,
+          "fp": 13.0,
+          "fn": 8.0,
+          "tn": 90.0,
+          "correct": 260.0,
+          "fixed_miss": 0.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 4.0
+        }
+      },
+      "noise": {
+        "0.9/0.9": {
+          "tp": 171.9,
+          "fp": 10.3,
+          "fn": 6.099999999999994,
+          "tn": 92.7,
+          "correct": 264.6,
+          "fixed_miss": 1.9,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 1.2999999999999996
+        },
+        "0.9/0.95": {
+          "tp": 171.85,
+          "fp": 9.65,
+          "fn": 6.150000000000006,
+          "tn": 93.35,
+          "correct": 265.2,
+          "fixed_miss": 1.85,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 0.6500000000000006
+        },
+        "0.9/0.99": {
+          "tp": 171.81,
+          "fp": 9.129999999999999,
+          "fn": 6.189999999999998,
+          "tn": 93.87,
+          "correct": 265.68,
+          "fixed_miss": 1.81,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 0.13000000000000012
+        }
+      }
+    },
+    "32": {
+      "reviews": 32,
+      "perfect": {
+        "tp": 174.0,
+        "fp": 9.0,
+        "fn": 4.0,
+        "tn": 94.0,
+        "correct": 268.0,
+        "fixed_miss": 4.0,
+        "fixed_false_alarm": 0.0,
+        "added_miss": 0.0,
+        "added_false_alarm": 0.0
+      },
+      "matched_volume": {
+        "tp": 170.0,
+        "fp": 13.0,
+        "fn": 8.0,
+        "tn": 90.0,
+        "correct": 260.0,
+        "fixed_miss": 0.0,
+        "fixed_false_alarm": 0.0,
+        "added_miss": 0.0,
+        "added_false_alarm": 4.0
+      },
+      "gain_vs_matched": [
+        0.028469750889679714,
+        0.010869565217391304,
+        0.04887218045112782
+      ],
+      "models": {
+        "independent": {
+          "tp": 170.0,
+          "fp": 13.0,
+          "fn": 8.0,
+          "tn": 90.0,
+          "correct": 260.0,
+          "fixed_miss": 0.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 4.0
+        },
+        "informed": {
+          "tp": 171.0,
+          "fp": 12.0,
+          "fn": 7.0,
+          "tn": 91.0,
+          "correct": 262.0,
+          "fixed_miss": 1.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 3.0
+        },
+        "ensemble": {
+          "tp": 170.0,
+          "fp": 13.0,
+          "fn": 8.0,
+          "tn": 90.0,
+          "correct": 260.0,
+          "fixed_miss": 0.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 4.0
+        }
+      },
+      "noise": {
+        "0.9/0.9": {
+          "tp": 173.7,
+          "fp": 11.700000000000001,
+          "fn": 4.300000000000011,
+          "tn": 91.3,
+          "correct": 265.0,
+          "fixed_miss": 3.6999999999999997,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 2.6999999999999993
+        },
+        "0.9/0.95": {
+          "tp": 173.65,
+          "fp": 10.350000000000001,
+          "fn": 4.349999999999994,
+          "tn": 92.65,
+          "correct": 266.3,
+          "fixed_miss": 3.65,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 1.3500000000000012
+        },
+        "0.9/0.99": {
+          "tp": 173.61,
+          "fp": 9.27,
+          "fn": 4.389999999999986,
+          "tn": 93.73,
+          "correct": 267.34000000000003,
+          "fixed_miss": 3.61,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 0.27000000000000024
+        }
+      }
+    },
+    "64": {
+      "reviews": 64,
+      "perfect": {
+        "tp": 175.0,
+        "fp": 9.0,
+        "fn": 3.0,
+        "tn": 94.0,
+        "correct": 269.0,
+        "fixed_miss": 5.0,
+        "fixed_false_alarm": 0.0,
+        "added_miss": 0.0,
+        "added_false_alarm": 0.0
+      },
+      "matched_volume": {
+        "tp": 171.0,
+        "fp": 13.0,
+        "fn": 7.0,
+        "tn": 90.0,
+        "correct": 261.0,
+        "fixed_miss": 1.0,
+        "fixed_false_alarm": 0.0,
+        "added_miss": 0.0,
+        "added_false_alarm": 4.0
+      },
+      "gain_vs_matched": [
+        0.028469750889679714,
+        0.007326007326007324,
+        0.05072605298913041
+      ],
+      "models": {
+        "independent": {
+          "tp": 170.0,
+          "fp": 13.0,
+          "fn": 8.0,
+          "tn": 90.0,
+          "correct": 260.0,
+          "fixed_miss": 0.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 4.0
+        },
+        "informed": {
+          "tp": 172.0,
+          "fp": 16.0,
+          "fn": 6.0,
+          "tn": 87.0,
+          "correct": 259.0,
+          "fixed_miss": 2.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 7.0
+        },
+        "ensemble": {
+          "tp": 170.0,
+          "fp": 13.0,
+          "fn": 8.0,
+          "tn": 90.0,
+          "correct": 260.0,
+          "fixed_miss": 0.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 4.0
+        }
+      },
+      "noise": {
+        "0.9/0.9": {
+          "tp": 174.7,
+          "fp": 14.700000000000001,
+          "fn": 3.3000000000000114,
+          "tn": 88.3,
+          "correct": 263.0,
+          "fixed_miss": 4.699999999999999,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 5.6999999999999975
+        },
+        "0.9/0.95": {
+          "tp": 174.6,
+          "fp": 11.850000000000001,
+          "fn": 3.4000000000000057,
+          "tn": 91.15,
+          "correct": 265.75,
+          "fixed_miss": 4.6,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 2.8500000000000023
+        },
+        "0.9/0.99": {
+          "tp": 174.51999999999998,
+          "fp": 9.569999999999997,
+          "fn": 3.480000000000018,
+          "tn": 93.43,
+          "correct": 267.95,
+          "fixed_miss": 4.52,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 0.5700000000000005
+        }
+      }
+    },
+    "128": {
+      "reviews": 102,
+      "perfect": {
+        "tp": 175.0,
+        "fp": 9.0,
+        "fn": 3.0,
+        "tn": 94.0,
+        "correct": 269.0,
+        "fixed_miss": 5.0,
+        "fixed_false_alarm": 0.0,
+        "added_miss": 0.0,
+        "added_false_alarm": 0.0
+      },
+      "matched_volume": {
+        "tp": 171.0,
+        "fp": 13.0,
+        "fn": 7.0,
+        "tn": 90.0,
+        "correct": 261.0,
+        "fixed_miss": 1.0,
+        "fixed_false_alarm": 0.0,
+        "added_miss": 0.0,
+        "added_false_alarm": 4.0
+      },
+      "gain_vs_matched": [
+        0.028469750889679714,
+        0.007326007326007324,
+        0.05072605298913041
+      ],
+      "models": {
+        "independent": {
+          "tp": 170.0,
+          "fp": 13.0,
+          "fn": 8.0,
+          "tn": 90.0,
+          "correct": 260.0,
+          "fixed_miss": 0.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 4.0
+        },
+        "informed": {
+          "tp": 172.0,
+          "fp": 16.0,
+          "fn": 6.0,
+          "tn": 87.0,
+          "correct": 259.0,
+          "fixed_miss": 2.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 7.0
+        },
+        "ensemble": {
+          "tp": 170.0,
+          "fp": 13.0,
+          "fn": 8.0,
+          "tn": 90.0,
+          "correct": 260.0,
+          "fixed_miss": 0.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 4.0
+        }
+      },
+      "noise": {
+        "0.9/0.9": {
+          "tp": 174.8,
+          "fp": 18.40000000000001,
+          "fn": 3.1999999999999886,
+          "tn": 84.6,
+          "correct": 259.4,
+          "fixed_miss": 4.8,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 9.399999999999995
+        },
+        "0.9/0.95": {
+          "tp": 174.65,
+          "fp": 13.700000000000006,
+          "fn": 3.3499999999999943,
+          "tn": 89.3,
+          "correct": 263.95,
+          "fixed_miss": 4.65,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 4.700000000000003
+        },
+        "0.9/0.99": {
+          "tp": 174.52999999999997,
+          "fp": 9.939999999999998,
+          "fn": 3.4700000000000273,
+          "tn": 93.06,
+          "correct": 267.59,
+          "fixed_miss": 4.53,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 0.9400000000000008
+        }
+      }
+    },
+    "281": {
+      "reviews": 102,
+      "perfect": {
+        "tp": 175.0,
+        "fp": 9.0,
+        "fn": 3.0,
+        "tn": 94.0,
+        "correct": 269.0,
+        "fixed_miss": 5.0,
+        "fixed_false_alarm": 0.0,
+        "added_miss": 0.0,
+        "added_false_alarm": 0.0
+      },
+      "matched_volume": {
+        "tp": 171.0,
+        "fp": 13.0,
+        "fn": 7.0,
+        "tn": 90.0,
+        "correct": 261.0,
+        "fixed_miss": 1.0,
+        "fixed_false_alarm": 0.0,
+        "added_miss": 0.0,
+        "added_false_alarm": 4.0
+      },
+      "gain_vs_matched": [
+        0.028469750889679714,
+        0.007326007326007324,
+        0.05072605298913041
+      ],
+      "models": {
+        "independent": {
+          "tp": 170.0,
+          "fp": 13.0,
+          "fn": 8.0,
+          "tn": 90.0,
+          "correct": 260.0,
+          "fixed_miss": 0.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 4.0
+        },
+        "informed": {
+          "tp": 172.0,
+          "fp": 16.0,
+          "fn": 6.0,
+          "tn": 87.0,
+          "correct": 259.0,
+          "fixed_miss": 2.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 7.0
+        },
+        "ensemble": {
+          "tp": 170.0,
+          "fp": 13.0,
+          "fn": 8.0,
+          "tn": 90.0,
+          "correct": 260.0,
+          "fixed_miss": 0.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 4.0
+        }
+      },
+      "noise": {
+        "0.9/0.9": {
+          "tp": 174.8,
+          "fp": 18.40000000000001,
+          "fn": 3.1999999999999886,
+          "tn": 84.6,
+          "correct": 259.4,
+          "fixed_miss": 4.8,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 9.399999999999995
+        },
+        "0.9/0.95": {
+          "tp": 174.65,
+          "fp": 13.700000000000006,
+          "fn": 3.3499999999999943,
+          "tn": 89.3,
+          "correct": 263.95,
+          "fixed_miss": 4.65,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 4.700000000000003
+        },
+        "0.9/0.99": {
+          "tp": 174.52999999999997,
+          "fp": 9.939999999999998,
+          "fn": 3.4700000000000273,
+          "tn": 93.06,
+          "correct": 267.59,
+          "fixed_miss": 4.53,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 0.9400000000000008
+        }
+      }
+    }
+  },
+  "volume": {
+    "0.2": {
+      "0": {
+        "released": 56,
+        "defective": 2
+      },
+      "32": {
+        "released": 56,
+        "defective": 1
+      },
+      "64": {
+        "released": 56,
+        "defective": 1
+      },
+      "281": {
+        "released": 56,
+        "defective": 1
+      }
+    },
+    "0.3": {
+      "0": {
+        "released": 83,
+        "defective": 6
+      },
+      "32": {
+        "released": 83,
+        "defective": 7
+      },
+      "64": {
+        "released": 83,
+        "defective": 7
+      },
+      "281": {
+        "released": 83,
+        "defective": 6
+      }
+    },
+    "0.4": {
+      "0": {
+        "released": 112,
+        "defective": 17
+      },
+      "32": {
+        "released": 112,
+        "defective": 16
+      },
+      "64": {
+        "released": 112,
+        "defective": 15
+      },
+      "281": {
+        "released": 112,
+        "defective": 12
+      }
+    }
+  },
+  "post_review": {
+    "32": {
+      "vendor": {
+        "tp": 171.0,
+        "fp": 6.0,
+        "fn": 7.0,
+        "tn": 97.0,
+        "correct": 268.0,
+        "fixed_miss": 3.0,
+        "fixed_false_alarm": 3.0,
+        "added_miss": 2.0,
+        "added_false_alarm": 0.0,
+        "gain": [
+          0.014234875444839857,
+          -0.0038910505836575876,
+          0.033003300330033
+        ]
+      },
+      "top_label": {
+        "tp": 170.0,
+        "fp": 6.0,
+        "fn": 8.0,
+        "tn": 97.0,
+        "correct": 267.0,
+        "fixed_miss": 2.0,
+        "fixed_false_alarm": 3.0,
+        "added_miss": 2.0,
+        "added_false_alarm": 0.0,
+        "gain": [
+          0.010676156583629894,
+          -0.00749063670411985,
+          0.02857142857142857
+        ]
+      },
+      "score_update": {
+        "tp": 170.0,
+        "fp": 6.0,
+        "fn": 8.0,
+        "tn": 97.0,
+        "correct": 267.0,
+        "fixed_miss": 2.0,
+        "fixed_false_alarm": 3.0,
+        "added_miss": 2.0,
+        "added_false_alarm": 0.0,
+        "gain": [
+          0.010676156583629894,
+          -0.00749063670411985,
+          0.02857142857142857
+        ]
+      },
+      "rich_update": {
+        "tp": 170.0,
+        "fp": 6.0,
+        "fn": 8.0,
+        "tn": 97.0,
+        "correct": 267.0,
+        "fixed_miss": 2.0,
+        "fixed_false_alarm": 3.0,
+        "added_miss": 2.0,
+        "added_false_alarm": 0.0,
+        "gain": [
+          0.010676156583629894,
+          -0.00749063670411985,
+          0.02857142857142857
+        ]
+      }
+    },
+    "64": {
+      "vendor": {
+        "tp": 173.0,
+        "fp": 5.0,
+        "fn": 5.0,
+        "tn": 98.0,
+        "correct": 271.0,
+        "fixed_miss": 5.0,
+        "fixed_false_alarm": 4.0,
+        "added_miss": 2.0,
+        "added_false_alarm": 0.0,
+        "gain": [
+          0.02491103202846975,
+          0.006535947712418302,
+          0.0449438202247191
+        ]
+      },
+      "top_label": {
+        "tp": 171.0,
+        "fp": 5.0,
+        "fn": 7.0,
+        "tn": 98.0,
+        "correct": 269.0,
+        "fixed_miss": 4.0,
+        "fixed_false_alarm": 4.0,
+        "added_miss": 3.0,
+        "added_false_alarm": 0.0,
+        "gain": [
+          0.017793594306049824,
+          -0.003584551713467935,
+          0.03780068728522337
+        ]
+      },
+      "score_update": {
+        "tp": 171.0,
+        "fp": 5.0,
+        "fn": 7.0,
+        "tn": 98.0,
+        "correct": 269.0,
+        "fixed_miss": 4.0,
+        "fixed_false_alarm": 4.0,
+        "added_miss": 3.0,
+        "added_false_alarm": 0.0,
+        "gain": [
+          0.017793594306049824,
+          -0.003584551713467935,
+          0.03780068728522337
+        ]
+      },
+      "rich_update": {
+        "tp": 172.0,
+        "fp": 5.0,
+        "fn": 6.0,
+        "tn": 98.0,
+        "correct": 270.0,
+        "fixed_miss": 4.0,
+        "fixed_false_alarm": 4.0,
+        "added_miss": 2.0,
+        "added_false_alarm": 0.0,
+        "gain": [
+          0.021352313167259787,
+          0.0035971223021582736,
+          0.04014904717581928
+        ]
+      }
+    },
+    "128": {
+      "vendor": {
+        "tp": 173.0,
+        "fp": 5.0,
+        "fn": 5.0,
+        "tn": 98.0,
+        "correct": 271.0,
+        "fixed_miss": 6.0,
+        "fixed_false_alarm": 4.0,
+        "added_miss": 3.0,
+        "added_false_alarm": 0.0,
+        "gain": [
+          0.02491103202846975,
+          0.0035842293906810036,
+          0.04713804713804714
+        ]
+      },
+      "top_label": {
+        "tp": 171.0,
+        "fp": 5.0,
+        "fn": 7.0,
+        "tn": 98.0,
+        "correct": 269.0,
+        "fixed_miss": 5.0,
+        "fixed_false_alarm": 4.0,
+        "added_miss": 4.0,
+        "added_false_alarm": 0.0,
+        "gain": [
+          0.017793594306049824,
+          -0.0038910505836575876,
+          0.04
+        ]
+      },
+      "score_update": {
+        "tp": 172.0,
+        "fp": 5.0,
+        "fn": 6.0,
+        "tn": 98.0,
+        "correct": 270.0,
+        "fixed_miss": 5.0,
+        "fixed_false_alarm": 4.0,
+        "added_miss": 3.0,
+        "added_false_alarm": 0.0,
+        "gain": [
+          0.021352313167259787,
+          0.0,
+          0.04248366013071895
+        ]
+      },
+      "rich_update": {
+        "tp": 172.0,
+        "fp": 5.0,
+        "fn": 6.0,
+        "tn": 98.0,
+        "correct": 270.0,
+        "fixed_miss": 5.0,
+        "fixed_false_alarm": 4.0,
+        "added_miss": 3.0,
+        "added_false_alarm": 0.0,
+        "gain": [
+          0.021352313167259787,
+          0.0,
+          0.04195804195804196
+        ]
+      }
+    },
+    "281": {
+      "vendor": {
+        "tp": 173.0,
+        "fp": 4.0,
+        "fn": 5.0,
+        "tn": 99.0,
+        "correct": 272.0,
+        "fixed_miss": 6.0,
+        "fixed_false_alarm": 5.0,
+        "added_miss": 3.0,
+        "added_false_alarm": 0.0,
+        "gain": [
+          0.028469750889679714,
+          0.006734006734006734,
+          0.05179373967544455
+        ]
+      },
+      "top_label": {
+        "tp": 169.0,
+        "fp": 0.0,
+        "fn": 9.0,
+        "tn": 103.0,
+        "correct": 272.0,
+        "fixed_miss": 5.0,
+        "fixed_false_alarm": 9.0,
+        "added_miss": 6.0,
+        "added_false_alarm": 0.0,
+        "gain": [
+          0.028469750889679714,
+          -8.673617379884035e-19,
+          0.0570469798657718
+        ]
+      },
+      "score_update": {
+        "tp": 172.0,
+        "fp": 2.0,
+        "fn": 6.0,
+        "tn": 101.0,
+        "correct": 273.0,
+        "fixed_miss": 5.0,
+        "fixed_false_alarm": 7.0,
+        "added_miss": 3.0,
+        "added_false_alarm": 0.0,
+        "gain": [
+          0.03202846975088968,
+          0.007604562737642585,
+          0.05725430244329527
+        ]
+      },
+      "rich_update": {
+        "tp": 172.0,
+        "fp": 2.0,
+        "fn": 6.0,
+        "tn": 101.0,
+        "correct": 273.0,
+        "fixed_miss": 5.0,
+        "fixed_false_alarm": 7.0,
+        "added_miss": 3.0,
+        "added_false_alarm": 0.0,
+        "gain": [
+          0.03202846975088968,
+          0.0076335877862595426,
+          0.056291390728476824
+        ]
+      }
+    }
+  },
+  "concentration": {
+    "32": {
+      "independent": {
+        "0.9": {
+          "selected_accuracy": 0.6366379310344829,
+          "tp": 162.24827586206897,
+          "fp": 9.875862068965517,
+          "fn": 15.751724137931035,
+          "tn": 93.12413793103448,
+          "correct": 255.37241379310345,
+          "fixed_miss": 0.062068965517241725,
+          "fixed_false_alarm": 2.0310344827586206,
+          "added_miss": 7.813793103448274,
+          "added_false_alarm": 2.906896551724137
+        },
+        "0.95": {
+          "selected_accuracy": 0.8183189655172411,
+          "tp": 166.12413793103445,
+          "fp": 7.9379310344827605,
+          "fn": 11.875862068965546,
+          "tn": 95.06206896551724,
+          "correct": 261.1862068965517,
+          "fixed_miss": 1.0310344827586198,
+          "fixed_false_alarm": 2.51551724137931,
+          "added_miss": 4.906896551724141,
+          "added_false_alarm": 1.4534482758620704
+        },
+        "0.98": {
+          "selected_accuracy": 0.9273275862068965,
+          "tp": 168.4496551724138,
+          "fp": 6.775172413793104,
+          "fn": 9.550344827586201,
+          "tn": 96.2248275862069,
+          "correct": 264.6744827586207,
+          "fixed_miss": 1.612413793103448,
+          "fixed_false_alarm": 2.806206896551724,
+          "added_miss": 3.1627586206896563,
+          "added_false_alarm": 0.581379310344828
+        }
+      },
+      "informed": {
+        "0.9": {
+          "selected_accuracy": 0.7733870967741936,
+          "tp": 167.28064516129032,
+          "fp": 8.719354838709677,
+          "fn": 10.719354838709677,
+          "tn": 94.28064516129032,
+          "correct": 261.56129032258065,
+          "fixed_miss": 1.0935483870967744,
+          "fixed_false_alarm": 2.0935483870967744,
+          "added_miss": 3.8129032258064512,
+          "added_false_alarm": 1.8129032258064512
+        },
+        "0.95": {
+          "selected_accuracy": 0.8866935483870967,
+          "tp": 168.64032258064515,
+          "fp": 7.35967741935484,
+          "fn": 9.359677419354853,
+          "tn": 95.64032258064516,
+          "correct": 264.2806451612903,
+          "fixed_miss": 1.5467741935483867,
+          "fixed_false_alarm": 2.5467741935483867,
+          "added_miss": 2.9064516129032265,
+          "added_false_alarm": 0.9064516129032266
+        },
+        "0.98": {
+          "selected_accuracy": 0.9546774193548386,
+          "tp": 169.45612903225805,
+          "fp": 6.543870967741936,
+          "fn": 8.543870967741952,
+          "tn": 96.45612903225806,
+          "correct": 265.9122580645161,
+          "fixed_miss": 1.8187096774193547,
+          "fixed_false_alarm": 2.8187096774193545,
+          "added_miss": 2.3625806451612905,
+          "added_false_alarm": 0.3625806451612906
+        }
+      },
+      "ensemble": {
+        "0.9": {
+          "selected_accuracy": 0.6487500000000002,
+          "tp": 164.38,
+          "fp": 9.746666666666666,
+          "fn": 13.620000000000005,
+          "tn": 93.25333333333333,
+          "correct": 257.6333333333333,
+          "fixed_miss": 0.12666666666666715,
+          "fixed_false_alarm": 2.0633333333333335,
+          "added_miss": 5.746666666666666,
+          "added_false_alarm": 2.809999999999999
+        },
+        "0.95": {
+          "selected_accuracy": 0.8243749999999999,
+          "tp": 167.19,
+          "fp": 7.873333333333335,
+          "fn": 10.810000000000002,
+          "tn": 95.12666666666667,
+          "correct": 262.31666666666666,
+          "fixed_miss": 1.0633333333333326,
+          "fixed_false_alarm": 2.5316666666666663,
+          "added_miss": 3.873333333333335,
+          "added_false_alarm": 1.4050000000000014
+        },
+        "0.98": {
+          "selected_accuracy": 0.92975,
+          "tp": 168.876,
+          "fp": 6.749333333333334,
+          "fn": 9.123999999999995,
+          "tn": 96.25066666666666,
+          "correct": 265.12666666666667,
+          "fixed_miss": 1.625333333333333,
+          "fixed_false_alarm": 2.8126666666666664,
+          "added_miss": 2.749333333333334,
+          "added_false_alarm": 0.5620000000000005
+        }
+      }
+    },
+    "64": {
+      "independent": {
+        "0.9": {
+          "selected_accuracy": 0.7123383620689656,
+          "tp": 157.43448275862067,
+          "fp": 9.844827586206897,
+          "fn": 20.565517241379325,
+          "tn": 93.15517241379311,
+          "correct": 250.58965517241379,
+          "fixed_miss": 0.12413793103448345,
+          "fixed_false_alarm": 3.0310344827586206,
+          "added_miss": 12.689655172413792,
+          "added_false_alarm": 3.8758620689655165
+        },
+        "0.95": {
+          "selected_accuracy": 0.8561691810344826,
+          "tp": 164.21724137931034,
+          "fp": 7.42241379310345,
+          "fn": 13.782758620689663,
+          "tn": 95.57758620689656,
+          "correct": 259.7948275862069,
+          "fixed_miss": 2.0620689655172395,
+          "fixed_false_alarm": 3.51551724137931,
+          "added_miss": 7.844827586206901,
+          "added_false_alarm": 1.9379310344827605
+        },
+        "0.98": {
+          "selected_accuracy": 0.942467672413793,
+          "tp": 168.28689655172414,
+          "fp": 5.96896551724138,
+          "fn": 9.71310344827586,
+          "tn": 97.03103448275861,
+          "correct": 265.31793103448274,
+          "fixed_miss": 3.224827586206896,
+          "fixed_false_alarm": 3.806206896551724,
+          "added_miss": 4.9379310344827605,
+          "added_false_alarm": 0.7751724137931041
+        }
+      },
+      "informed": {
+        "0.9": {
+          "selected_accuracy": 0.7450604838709678,
+          "tp": 163.7483870967742,
+          "fp": 10.438709677419354,
+          "fn": 14.251612903225805,
+          "tn": 92.56129032258065,
+          "correct": 256.30967741935484,
+          "fixed_miss": 1.2806451612903231,
+          "fixed_false_alarm": 3.0935483870967744,
+          "added_miss": 7.532258064516128,
+          "added_false_alarm": 4.532258064516128
+        },
+        "0.95": {
+          "selected_accuracy": 0.8725302419354838,
+          "tp": 167.3741935483871,
+          "fp": 7.7193548387096795,
+          "fn": 10.625806451612902,
+          "tn": 95.28064516129032,
+          "correct": 262.6548387096774,
+          "fixed_miss": 2.6403225806451602,
+          "fixed_false_alarm": 3.5467741935483867,
+          "added_miss": 5.266129032258066,
+          "added_false_alarm": 2.2661290322580667
+        },
+        "0.98": {
+          "selected_accuracy": 0.9490120967741935,
+          "tp": 169.54967741935482,
+          "fp": 6.087741935483872,
+          "fn": 8.450322580645178,
+          "tn": 96.91225806451612,
+          "correct": 266.46193548387095,
+          "fixed_miss": 3.4561290322580644,
+          "fixed_false_alarm": 3.8187096774193545,
+          "added_miss": 3.9064516129032265,
+          "added_false_alarm": 0.9064516129032265
+        }
+      },
+      "ensemble": {
+        "0.9": {
+          "selected_accuracy": 0.7072916666666668,
+          "tp": 160.69666666666666,
+          "fp": 9.683333333333334,
+          "fn": 17.30333333333334,
+          "tn": 93.31666666666666,
+          "correct": 254.01333333333332,
+          "fixed_miss": 0.2533333333333343,
+          "fixed_false_alarm": 3.0633333333333335,
+          "added_miss": 9.556666666666665,
+          "added_false_alarm": 3.7466666666666657
+        },
+        "0.95": {
+          "selected_accuracy": 0.8536458333333332,
+          "tp": 165.84833333333333,
+          "fp": 7.341666666666669,
+          "fn": 12.15166666666667,
+          "tn": 95.65833333333333,
+          "correct": 261.50666666666666,
+          "fixed_miss": 2.126666666666665,
+          "fixed_false_alarm": 3.5316666666666663,
+          "added_miss": 6.278333333333336,
+          "added_false_alarm": 1.873333333333335
+        },
+        "0.98": {
+          "selected_accuracy": 0.9414583333333333,
+          "tp": 168.93933333333337,
+          "fp": 5.936666666666667,
+          "fn": 9.060666666666634,
+          "tn": 97.06333333333333,
+          "correct": 266.0026666666667,
+          "fixed_miss": 3.250666666666666,
+          "fixed_false_alarm": 3.8126666666666664,
+          "added_miss": 4.311333333333335,
+          "added_false_alarm": 0.749333333333334
+        }
+      }
+    },
+    "128": {
+      "independent": {
+        "0.9": {
+          "selected_accuracy": 0.8485991379310345,
+          "tp": 156.4655172413793,
+          "fp": 9.844827586206897,
+          "fn": 21.534482758620697,
+          "tn": 93.15517241379311,
+          "correct": 249.6206896551724,
+          "fixed_miss": 0.1551724137931043,
+          "fixed_false_alarm": 3.0310344827586206,
+          "added_miss": 13.689655172413792,
+          "added_false_alarm": 3.8758620689655165
+        },
+        "0.95": {
+          "selected_accuracy": 0.9242995689655171,
+          "tp": 163.73275862068965,
+          "fp": 7.42241379310345,
+          "fn": 14.267241379310349,
+          "tn": 95.57758620689656,
+          "correct": 259.3103448275862,
+          "fixed_miss": 2.5775862068965494,
+          "fixed_false_alarm": 3.51551724137931,
+          "added_miss": 8.8448275862069,
+          "added_false_alarm": 1.9379310344827605
+        },
+        "0.98": {
+          "selected_accuracy": 0.9697198275862069,
+          "tp": 168.09310344827588,
+          "fp": 5.96896551724138,
+          "fn": 9.906896551724117,
+          "tn": 97.03103448275861,
+          "correct": 265.1241379310345,
+          "fixed_miss": 4.03103448275862,
+          "fixed_false_alarm": 3.806206896551724,
+          "added_miss": 5.9379310344827605,
+          "added_false_alarm": 0.7751724137931041
+        }
+      },
+      "informed": {
+        "0.9": {
+          "selected_accuracy": 0.8300403225806452,
+          "tp": 161.93548387096774,
+          "fp": 12.251612903225805,
+          "fn": 16.064516129032256,
+          "tn": 90.7483870967742,
+          "correct": 252.68387096774194,
+          "fixed_miss": 2.280645161290323,
+          "fixed_false_alarm": 3.0935483870967744,
+          "added_miss": 10.34516129032258,
+          "added_false_alarm": 6.345161290322579
+        },
+        "0.95": {
+          "selected_accuracy": 0.9150201612903225,
+          "tp": 166.46774193548387,
+          "fp": 8.625806451612906,
+          "fn": 11.532258064516128,
+          "tn": 94.3741935483871,
+          "correct": 260.841935483871,
+          "fixed_miss": 3.6403225806451602,
+          "fixed_false_alarm": 3.5467741935483867,
+          "added_miss": 7.172580645161293,
+          "added_false_alarm": 3.1725806451612932
+        },
+        "0.98": {
+          "selected_accuracy": 0.966008064516129,
+          "tp": 169.18709677419355,
+          "fp": 6.450322580645163,
+          "fn": 8.812903225806451,
+          "tn": 96.54967741935484,
+          "correct": 265.7367741935484,
+          "fixed_miss": 4.4561290322580644,
+          "fixed_false_alarm": 3.8187096774193545,
+          "added_miss": 5.269032258064517,
+          "added_false_alarm": 1.2690322580645172
+        }
+      },
+      "ensemble": {
+        "0.9": {
+          "selected_accuracy": 0.8390104166666668,
+          "tp": 158.82333333333332,
+          "fp": 9.683333333333334,
+          "fn": 19.176666666666677,
+          "tn": 93.31666666666666,
+          "correct": 252.14,
+          "fixed_miss": 0.3166666666666679,
+          "fixed_false_alarm": 3.0633333333333335,
+          "added_miss": 11.493333333333332,
+          "added_false_alarm": 3.7466666666666657
+        },
+        "0.95": {
+          "selected_accuracy": 0.9195052083333333,
+          "tp": 164.91166666666666,
+          "fp": 7.341666666666669,
+          "fn": 13.088333333333338,
+          "tn": 95.65833333333333,
+          "correct": 260.57,
+          "fixed_miss": 2.6583333333333314,
+          "fixed_false_alarm": 3.5316666666666663,
+          "added_miss": 7.74666666666667,
+          "added_false_alarm": 1.873333333333335
+        },
+        "0.98": {
+          "selected_accuracy": 0.9678020833333333,
+          "tp": 168.56466666666665,
+          "fp": 5.936666666666667,
+          "fn": 9.435333333333347,
+          "tn": 97.06333333333333,
+          "correct": 265.628,
+          "fixed_miss": 4.063333333333333,
+          "fixed_false_alarm": 3.8126666666666664,
+          "added_miss": 5.498666666666669,
+          "added_false_alarm": 0.749333333333334
+        }
+      }
+    }
+  }
+}

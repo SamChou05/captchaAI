@@ -1,0 +1,522 @@
+{
+  "valid": {
+    "items": {
+      "groups": 44,
+      "valid_ships": 24.0,
+      "results": {
+        "always_ship": {
+          "hits": 24.0,
+          "false_ship": 20.0,
+          "false_hold": 0.0
+        },
+        "human_typeable": {
+          "hits": 43.0,
+          "false_ship": 0.0,
+          "false_hold": 1.0
+        },
+        "human_task": {
+          "hits": 43.0,
+          "false_ship": 0.0,
+          "false_hold": 1.0
+        },
+        "calibrated_jamo": {
+          "hits": 25.0,
+          "false_ship": 10.0,
+          "false_hold": 9.0
+        },
+        "full": {
+          "hits": 22.0,
+          "false_ship": 13.0,
+          "false_hold": 9.0
+        },
+        "trees": {
+          "hits": 28.0,
+          "false_ship": 11.0,
+          "false_hold": 5.0
+        },
+        "fresh_trees": {
+          "hits": 31.0,
+          "false_ship": 7.0,
+          "false_hold": 6.0
+        },
+        "paddle": {
+          "hits": 31.0,
+          "false_ship": 12.0,
+          "false_hold": 1.0
+        },
+        "jamo_one": {
+          "hits": 30.0,
+          "false_ship": 3.0,
+          "false_hold": 11.0
+        }
+      },
+      "human_typeable_minus": {
+        "calibrated_jamo": {
+          "point": 0.4090909090909091,
+          "ci95": [
+            0.2608695652173913,
+            0.5526315789473684
+          ]
+        },
+        "trees": {
+          "point": 0.3409090909090909,
+          "ci95": [
+            0.20833333333333331,
+            0.4999999999999999
+          ]
+        },
+        "fresh_trees": {
+          "point": 0.2727272727272727,
+          "ci95": [
+            0.14634146341463414,
+            0.42857142857142855
+          ]
+        },
+        "paddle": {
+          "point": 0.2727272727272727,
+          "ci95": [
+            0.15551282051282053,
+            0.41666666666666674
+          ]
+        }
+      }
+    },
+    "all_targets": {
+      "groups": 24,
+      "valid_ships": 16.0,
+      "results": {
+        "always_ship": {
+          "hits": 16.0,
+          "false_ship": 8.0,
+          "false_hold": 0.0
+        },
+        "human_typeable": {
+          "hits": 23.0,
+          "false_ship": 0.0,
+          "false_hold": 1.0
+        },
+        "human_task": {
+          "hits": 23.0,
+          "false_ship": 0.0,
+          "false_hold": 1.0
+        },
+        "calibrated_jamo": {
+          "hits": 16.0,
+          "false_ship": 5.0,
+          "false_hold": 3.0
+        },
+        "full": {
+          "hits": 14.5,
+          "false_ship": 6.5,
+          "false_hold": 3.0
+        },
+        "trees": {
+          "hits": 14.5,
+          "false_ship": 5.5,
+          "false_hold": 4.0
+        },
+        "fresh_trees": {
+          "hits": 15.0,
+          "false_ship": 4.0,
+          "false_hold": 5.0
+        },
+        "paddle": {
+          "hits": 16.5,
+          "false_ship": 6.5,
+          "false_hold": 1.0
+        },
+        "jamo_one": {
+          "hits": 17.0,
+          "false_ship": 2.0,
+          "false_hold": 5.0
+        }
+      },
+      "human_typeable_minus": {
+        "calibrated_jamo": {
+          "point": 0.2916666666666667,
+          "ci95": [
+            0.08333333333333331,
+            0.5
+          ]
+        },
+        "trees": {
+          "point": 0.3541666666666667,
+          "ci95": [
+            0.16666666666666666,
+            0.5416666666666666
+          ]
+        },
+        "fresh_trees": {
+          "point": 0.3333333333333333,
+          "ci95": [
+            0.16666666666666666,
+            0.5
+          ]
+        },
+        "paddle": {
+          "point": 0.2708333333333333,
+          "ci95": [
+            0.10416666666666666,
+            0.45833333333333326
+          ]
+        }
+      }
+    },
+    "multiple": {
+      "groups": 11,
+      "valid_ships": 10.0,
+      "results": {
+        "always_ship": {
+          "hits": 10.0,
+          "false_ship": 1.0,
+          "false_hold": 0.0
+        },
+        "human_typeable": {
+          "hits": 11.0,
+          "false_ship": 0.0,
+          "false_hold": 0.0
+        },
+        "human_task": {
+          "hits": 11.0,
+          "false_ship": 0.0,
+          "false_hold": 0.0
+        },
+        "calibrated_jamo": {
+          "hits": 11.0,
+          "false_ship": 0.0,
+          "false_hold": 0.0
+        },
+        "full": {
+          "hits": 9.5,
+          "false_ship": 0.5,
+          "false_hold": 1.0
+        },
+        "trees": {
+          "hits": 8.5,
+          "false_ship": 0.5,
+          "false_hold": 2.0
+        },
+        "fresh_trees": {
+          "hits": 8.0,
+          "false_ship": 0.0,
+          "false_hold": 3.0
+        },
+        "paddle": {
+          "hits": 10.5,
+          "false_ship": 0.5,
+          "false_hold": 0.0
+        },
+        "jamo_one": {
+          "hits": 10.0,
+          "false_ship": 0.0,
+          "false_hold": 1.0
+        }
+      },
+      "human_typeable_minus": {
+        "calibrated_jamo": {
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "trees": {
+          "point": 0.22727272727272727,
+          "ci95": [
+            0.0,
+            0.5
+          ]
+        },
+        "fresh_trees": {
+          "point": 0.2727272727272727,
+          "ci95": [
+            0.0,
+            0.5454545454545454
+          ]
+        },
+        "paddle": {
+          "point": 0.045454545454545456,
+          "ci95": [
+            0.0,
+            0.13636363636363635
+          ]
+        }
+      }
+    }
+  },
+  "match": {
+    "items": {
+      "groups": 44,
+      "valid_ships": 21.0,
+      "results": {
+        "always_ship": {
+          "hits": 21.0,
+          "false_ship": 23.0,
+          "false_hold": 0.0
+        },
+        "human_typeable": {
+          "hits": 42.0,
+          "false_ship": 2.0,
+          "false_hold": 0.0
+        },
+        "human_task": {
+          "hits": 44.0,
+          "false_ship": 0.0,
+          "false_hold": 0.0
+        },
+        "calibrated_jamo": {
+          "hits": 29.0,
+          "false_ship": 6.0,
+          "false_hold": 9.0
+        },
+        "full": {
+          "hits": 26.0,
+          "false_ship": 9.0,
+          "false_hold": 9.0
+        },
+        "trees": {
+          "hits": 29.0,
+          "false_ship": 7.0,
+          "false_hold": 8.0
+        },
+        "fresh_trees": {
+          "hits": 28.0,
+          "false_ship": 7.0,
+          "false_hold": 9.0
+        },
+        "paddle": {
+          "hits": 24.0,
+          "false_ship": 0.0,
+          "false_hold": 20.0
+        },
+        "jamo_one": {
+          "hits": 31.0,
+          "false_ship": 4.0,
+          "false_hold": 9.0
+        },
+        "paddle_validity": {
+          "hits": 30.0,
+          "false_ship": 14.0,
+          "false_hold": 0.0
+        },
+        "fresh_trees_validity": {
+          "hits": 32.0,
+          "false_ship": 8.0,
+          "false_hold": 4.0
+        }
+      },
+      "human_typeable_minus": {
+        "calibrated_jamo": {
+          "point": 0.29545454545454547,
+          "ci95": [
+            0.16666666666666666,
+            0.43181818181818177
+          ]
+        },
+        "trees": {
+          "point": 0.29545454545454547,
+          "ci95": [
+            0.13636363636363638,
+            0.44186046511627897
+          ]
+        },
+        "fresh_trees": {
+          "point": 0.3181818181818182,
+          "ci95": [
+            0.1388480392156863,
+            0.4871951219512193
+          ]
+        },
+        "paddle": {
+          "point": 0.4090909090909091,
+          "ci95": [
+            0.18604651162790697,
+            0.6122448979591837
+          ]
+        }
+      }
+    },
+    "all_targets": {
+      "groups": 24,
+      "valid_ships": 13.0,
+      "results": {
+        "always_ship": {
+          "hits": 13.0,
+          "false_ship": 11.0,
+          "false_hold": 0.0
+        },
+        "human_typeable": {
+          "hits": 22.0,
+          "false_ship": 2.0,
+          "false_hold": 0.0
+        },
+        "human_task": {
+          "hits": 24.0,
+          "false_ship": 0.0,
+          "false_hold": 0.0
+        },
+        "calibrated_jamo": {
+          "hits": 17.0,
+          "false_ship": 4.0,
+          "false_hold": 3.0
+        },
+        "full": {
+          "hits": 15.0,
+          "false_ship": 4.0,
+          "false_hold": 5.0
+        },
+        "trees": {
+          "hits": 16.0,
+          "false_ship": 3.0,
+          "false_hold": 5.0
+        },
+        "fresh_trees": {
+          "hits": 16.0,
+          "false_ship": 4.0,
+          "false_hold": 4.0
+        },
+        "paddle": {
+          "hits": 12.0,
+          "false_ship": 0.0,
+          "false_hold": 12.0
+        },
+        "jamo_one": {
+          "hits": 18.0,
+          "false_ship": 3.0,
+          "false_hold": 3.0
+        },
+        "paddle_validity": {
+          "hits": 15.5,
+          "false_ship": 8.5,
+          "false_hold": 0.0
+        },
+        "fresh_trees_validity": {
+          "hits": 16.0,
+          "false_ship": 5.0,
+          "false_hold": 3.0
+        }
+      },
+      "human_typeable_minus": {
+        "calibrated_jamo": {
+          "point": 0.20833333333333334,
+          "ci95": [
+            0.08333333333333333,
+            0.375
+          ]
+        },
+        "trees": {
+          "point": 0.25,
+          "ci95": [
+            0.04166666666666666,
+            0.4583333333333333
+          ]
+        },
+        "fresh_trees": {
+          "point": 0.25,
+          "ci95": [
+            0.041666666666666664,
+            0.4583333333333333
+          ]
+        },
+        "paddle": {
+          "point": 0.4166666666666667,
+          "ci95": [
+            0.16666666666666663,
+            0.6666666666666666
+          ]
+        }
+      }
+    },
+    "multiple": {
+      "groups": 11,
+      "valid_ships": 8.0,
+      "results": {
+        "always_ship": {
+          "hits": 8.0,
+          "false_ship": 3.0,
+          "false_hold": 0.0
+        },
+        "human_typeable": {
+          "hits": 9.0,
+          "false_ship": 2.0,
+          "false_hold": 0.0
+        },
+        "human_task": {
+          "hits": 11.0,
+          "false_ship": 0.0,
+          "false_hold": 0.0
+        },
+        "calibrated_jamo": {
+          "hits": 9.0,
+          "false_ship": 2.0,
+          "false_hold": 0.0
+        },
+        "full": {
+          "hits": 7.0,
+          "false_ship": 1.0,
+          "false_hold": 3.0
+        },
+        "trees": {
+          "hits": 7.0,
+          "false_ship": 1.0,
+          "false_hold": 3.0
+        },
+        "fresh_trees": {
+          "hits": 7.0,
+          "false_ship": 1.0,
+          "false_hold": 3.0
+        },
+        "paddle": {
+          "hits": 3.0,
+          "false_ship": 0.0,
+          "false_hold": 8.0
+        },
+        "jamo_one": {
+          "hits": 10.0,
+          "false_ship": 1.0,
+          "false_hold": 0.0
+        },
+        "paddle_validity": {
+          "hits": 8.5,
+          "false_ship": 2.5,
+          "false_hold": 0.0
+        },
+        "fresh_trees_validity": {
+          "hits": 8.0,
+          "false_ship": 1.0,
+          "false_hold": 2.0
+        }
+      },
+      "human_typeable_minus": {
+        "calibrated_jamo": {
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "trees": {
+          "point": 0.18181818181818182,
+          "ci95": [
+            -0.1818181818181818,
+            0.5454545454545454
+          ]
+        },
+        "fresh_trees": {
+          "point": 0.18181818181818182,
+          "ci95": [
+            -0.1818181818181818,
+            0.5454545454545454
+          ]
+        },
+        "paddle": {
+          "point": 0.5454545454545454,
+          "ci95": [
+            0.09090909090909088,
+            0.9090909090909093
+          ]
+        }
+      }
+    }
+  }
+}

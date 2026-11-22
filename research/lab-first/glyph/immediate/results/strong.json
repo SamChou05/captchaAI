@@ -1,0 +1,983 @@
+{
+  "mass_min": 0.9982035160064697,
+  "qwen_top": {
+    "tp": 65.0,
+    "fp": 6.0,
+    "fn": 104.0,
+    "tn": 106.0,
+    "correct": 171.0
+  },
+  "qwen_or": {
+    "tp": 128.0,
+    "fp": 8.0,
+    "fn": 50.0,
+    "tn": 95.0,
+    "correct": 223.0
+  },
+  "qwen_veto32": {
+    "tp": 170.0,
+    "fp": 10.0,
+    "fn": 8.0,
+    "tn": 93.0,
+    "correct": 263.0,
+    "fixed_miss": 0.0,
+    "fixed_false_alarm": 0.0,
+    "added_miss": 0.0,
+    "added_false_alarm": 1.0
+  },
+  "pivotal_probs": {
+    "075-0002": 0.2689414322376251,
+    "171-0016": 0.3775406777858734,
+    "187-0004": 0.3208213150501251,
+    "291-0021": 0.4073334336280823
+  },
+  "models": {
+    "qwen": {
+      "auto": {
+        "tp": 165.0,
+        "fp": 11.0,
+        "fn": 13.0,
+        "tn": 92.0,
+        "correct": 257.0,
+        "brier": 0.06338885134464096,
+        "ap": 0.9752770565825704
+      },
+      "perfect": {
+        "tp": 171.0,
+        "fp": 3.0,
+        "fn": 7.0,
+        "tn": 100.0,
+        "correct": 271.0,
+        "brier": 0.022917935734554324,
+        "ap": 0.9975288865725349
+      },
+      "review_gain": [
+        0.0498220640569395,
+        0.01886792452830189,
+        0.0826771653543307
+      ],
+      "focus": {
+        "32": {
+          "tp": 171.0,
+          "fp": 8.0,
+          "fn": 7.0,
+          "tn": 95.0,
+          "correct": 266.0,
+          "fixed_miss": 8.0,
+          "fixed_false_alarm": 3.0,
+          "added_miss": 2.0,
+          "added_false_alarm": 0.0
+        },
+        "64": {
+          "tp": 172.0,
+          "fp": 5.0,
+          "fn": 6.0,
+          "tn": 98.0,
+          "correct": 270.0,
+          "fixed_miss": 10.0,
+          "fixed_false_alarm": 6.0,
+          "added_miss": 3.0,
+          "added_false_alarm": 0.0
+        },
+        "128": {
+          "tp": 171.0,
+          "fp": 4.0,
+          "fn": 7.0,
+          "tn": 99.0,
+          "correct": 270.0,
+          "fixed_miss": 11.0,
+          "fixed_false_alarm": 7.0,
+          "added_miss": 5.0,
+          "added_false_alarm": 0.0
+        }
+      },
+      "audit": {
+        "tp": 174.0,
+        "fp": 11.0,
+        "fn": 4.0,
+        "tn": 92.0,
+        "correct": 266.0,
+        "fixed_miss": 9.0,
+        "fixed_false_alarm": 0.0,
+        "added_miss": 0.0,
+        "added_false_alarm": 0.0
+      },
+      "matched": {
+        "tp": 172.0,
+        "fp": 13.0,
+        "fn": 6.0,
+        "tn": 90.0,
+        "correct": 262.0
+      },
+      "audit_gain": [
+        0.03202846975088968,
+        0.013745704467353952,
+        0.054349674652469655
+      ],
+      "at_98": {
+        "tp": 169.0,
+        "fp": 14.0,
+        "fn": 9.0,
+        "tn": 89.0,
+        "correct": 258.0
+      },
+      "audit_noise95": {
+        "tp": 173.55,
+        "fp": 12.150000000000002,
+        "fn": 4.449999999999989,
+        "tn": 90.85,
+        "correct": 264.4,
+        "fixed_miss": 8.55,
+        "fixed_false_alarm": 0.0,
+        "added_miss": 0.0,
+        "added_false_alarm": 1.1500000000000001
+      }
+    },
+    "all": {
+      "auto": {
+        "tp": 169.0,
+        "fp": 9.0,
+        "fn": 9.0,
+        "tn": 94.0,
+        "correct": 263.0,
+        "brier": 0.0554779650218416,
+        "ap": 0.9759055069453981
+      },
+      "perfect": {
+        "tp": 171.0,
+        "fp": 4.0,
+        "fn": 7.0,
+        "tn": 99.0,
+        "correct": 270.0,
+        "brier": 0.024709020258253275,
+        "ap": 0.9972535340942463
+      },
+      "review_gain": [
+        0.02491103202846975,
+        0.0,
+        0.04869142230748147
+      ],
+      "focus": {
+        "32": {
+          "tp": 169.0,
+          "fp": 6.0,
+          "fn": 9.0,
+          "tn": 97.0,
+          "correct": 266.0,
+          "fixed_miss": 2.0,
+          "fixed_false_alarm": 3.0,
+          "added_miss": 2.0,
+          "added_false_alarm": 0.0
+        },
+        "64": {
+          "tp": 170.0,
+          "fp": 5.0,
+          "fn": 8.0,
+          "tn": 98.0,
+          "correct": 268.0,
+          "fixed_miss": 4.0,
+          "fixed_false_alarm": 4.0,
+          "added_miss": 3.0,
+          "added_false_alarm": 0.0
+        },
+        "128": {
+          "tp": 171.0,
+          "fp": 5.0,
+          "fn": 7.0,
+          "tn": 98.0,
+          "correct": 269.0,
+          "fixed_miss": 5.0,
+          "fixed_false_alarm": 4.0,
+          "added_miss": 3.0,
+          "added_false_alarm": 0.0
+        }
+      },
+      "audit": {
+        "tp": 172.0,
+        "fp": 9.0,
+        "fn": 6.0,
+        "tn": 94.0,
+        "correct": 266.0,
+        "fixed_miss": 3.0,
+        "fixed_false_alarm": 0.0,
+        "added_miss": 0.0,
+        "added_false_alarm": 0.0
+      },
+      "matched": {
+        "tp": 170.0,
+        "fp": 11.0,
+        "fn": 8.0,
+        "tn": 92.0,
+        "correct": 262.0
+      },
+      "audit_gain": [
+        0.010676156583629894,
+        0.0,
+        0.02414001909080059
+      ],
+      "at_98": {
+        "tp": 170.0,
+        "fp": 13.0,
+        "fn": 8.0,
+        "tn": 90.0,
+        "correct": 260.0
+      },
+      "audit_noise95": {
+        "tp": 171.95,
+        "fp": 10.35,
+        "fn": 6.050000000000011,
+        "tn": 92.65,
+        "correct": 264.6,
+        "fixed_miss": 2.9499999999999997,
+        "fixed_false_alarm": 0.0,
+        "added_miss": 0.0,
+        "added_false_alarm": 1.35
+      }
+    },
+    "all_rich": {
+      "auto": {
+        "tp": 169.0,
+        "fp": 7.0,
+        "fn": 9.0,
+        "tn": 96.0,
+        "correct": 265.0,
+        "brier": 0.05471163473474987,
+        "ap": 0.9808278553227541
+      },
+      "perfect": {
+        "tp": 171.0,
+        "fp": 4.0,
+        "fn": 7.0,
+        "tn": 99.0,
+        "correct": 270.0,
+        "brier": 0.02244010718913191,
+        "ap": 0.9974036880936354
+      },
+      "review_gain": [
+        0.017793594306049824,
+        -0.0037735849056603765,
+        0.041353383458646614
+      ],
+      "focus": {
+        "32": {
+          "tp": 168.0,
+          "fp": 6.0,
+          "fn": 10.0,
+          "tn": 97.0,
+          "correct": 265.0,
+          "fixed_miss": 1.0,
+          "fixed_false_alarm": 1.0,
+          "added_miss": 2.0,
+          "added_false_alarm": 0.0
+        },
+        "64": {
+          "tp": 171.0,
+          "fp": 6.0,
+          "fn": 7.0,
+          "tn": 97.0,
+          "correct": 268.0,
+          "fixed_miss": 4.0,
+          "fixed_false_alarm": 1.0,
+          "added_miss": 2.0,
+          "added_false_alarm": 0.0
+        },
+        "128": {
+          "tp": 172.0,
+          "fp": 6.0,
+          "fn": 6.0,
+          "tn": 97.0,
+          "correct": 269.0,
+          "fixed_miss": 5.0,
+          "fixed_false_alarm": 1.0,
+          "added_miss": 2.0,
+          "added_false_alarm": 0.0
+        }
+      },
+      "audit": {
+        "tp": 172.0,
+        "fp": 7.0,
+        "fn": 6.0,
+        "tn": 96.0,
+        "correct": 268.0,
+        "fixed_miss": 3.0,
+        "fixed_false_alarm": 0.0,
+        "added_miss": 0.0,
+        "added_false_alarm": 0.0
+      },
+      "matched": {
+        "tp": 170.0,
+        "fp": 9.0,
+        "fn": 8.0,
+        "tn": 94.0,
+        "correct": 264.0
+      },
+      "audit_gain": [
+        0.010676156583629894,
+        0.0,
+        0.024054982817869417
+      ],
+      "at_98": {
+        "tp": 171.0,
+        "fp": 12.0,
+        "fn": 7.0,
+        "tn": 91.0,
+        "correct": 262.0
+      },
+      "audit_noise95": {
+        "tp": 171.95,
+        "fp": 8.350000000000001,
+        "fn": 6.050000000000011,
+        "tn": 94.65,
+        "correct": 266.6,
+        "fixed_miss": 2.9499999999999997,
+        "fixed_false_alarm": 0.0,
+        "added_miss": 0.0,
+        "added_false_alarm": 1.35
+      }
+    }
+  },
+  "veto_policy": {
+    "8": {
+      "reviews": 8,
+      "perfect": {
+        "tp": 169.0,
+        "fp": 7.0,
+        "fn": 9.0,
+        "tn": 96.0,
+        "correct": 265.0,
+        "fixed_miss": 0.0,
+        "fixed_false_alarm": 0.0,
+        "added_miss": 0.0,
+        "added_false_alarm": 0.0
+      },
+      "matched_volume": {
+        "tp": 169.0,
+        "fp": 7.0,
+        "fn": 9.0,
+        "tn": 96.0,
+        "correct": 265.0,
+        "fixed_miss": 0.0,
+        "fixed_false_alarm": 0.0,
+        "added_miss": 0.0,
+        "added_false_alarm": 0.0
+      },
+      "gain_vs_matched": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "models": {
+        "independent": {
+          "tp": 169.0,
+          "fp": 11.0,
+          "fn": 9.0,
+          "tn": 92.0,
+          "correct": 261.0,
+          "fixed_miss": 0.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 4.0
+        },
+        "informed": {
+          "tp": 169.0,
+          "fp": 8.0,
+          "fn": 9.0,
+          "tn": 95.0,
+          "correct": 264.0,
+          "fixed_miss": 0.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 1.0
+        },
+        "qwen": {
+          "tp": 169.0,
+          "fp": 8.0,
+          "fn": 9.0,
+          "tn": 95.0,
+          "correct": 264.0,
+          "fixed_miss": 0.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 1.0
+        }
+      },
+      "noise": {
+        "0.9/0.9": {
+          "tp": 169.0,
+          "fp": 7.800000000000001,
+          "fn": 9.0,
+          "tn": 95.2,
+          "correct": 264.2,
+          "fixed_miss": 0.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 0.7999999999999998
+        },
+        "0.9/0.95": {
+          "tp": 169.0,
+          "fp": 7.3999999999999995,
+          "fn": 9.0,
+          "tn": 95.6,
+          "correct": 264.6,
+          "fixed_miss": 0.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 0.40000000000000036
+        },
+        "0.9/0.99": {
+          "tp": 169.0,
+          "fp": 7.079999999999999,
+          "fn": 9.0,
+          "tn": 95.92,
+          "correct": 264.92,
+          "fixed_miss": 0.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 0.08000000000000007
+        }
+      }
+    },
+    "16": {
+      "reviews": 16,
+      "perfect": {
+        "tp": 170.0,
+        "fp": 7.0,
+        "fn": 8.0,
+        "tn": 96.0,
+        "correct": 266.0,
+        "fixed_miss": 1.0,
+        "fixed_false_alarm": 0.0,
+        "added_miss": 0.0,
+        "added_false_alarm": 0.0
+      },
+      "matched_volume": {
+        "tp": 169.0,
+        "fp": 8.0,
+        "fn": 9.0,
+        "tn": 95.0,
+        "correct": 264.0,
+        "fixed_miss": 0.0,
+        "fixed_false_alarm": 0.0,
+        "added_miss": 0.0,
+        "added_false_alarm": 1.0
+      },
+      "gain_vs_matched": [
+        0.0071174377224199285,
+        0.0,
+        0.018796992481203006
+      ],
+      "models": {
+        "independent": {
+          "tp": 169.0,
+          "fp": 11.0,
+          "fn": 9.0,
+          "tn": 92.0,
+          "correct": 261.0,
+          "fixed_miss": 0.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 4.0
+        },
+        "informed": {
+          "tp": 170.0,
+          "fp": 10.0,
+          "fn": 8.0,
+          "tn": 93.0,
+          "correct": 263.0,
+          "fixed_miss": 1.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 3.0
+        },
+        "qwen": {
+          "tp": 169.0,
+          "fp": 8.0,
+          "fn": 9.0,
+          "tn": 95.0,
+          "correct": 264.0,
+          "fixed_miss": 0.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 1.0
+        }
+      },
+      "noise": {
+        "0.9/0.9": {
+          "tp": 170.1,
+          "fp": 8.299999999999999,
+          "fn": 7.900000000000006,
+          "tn": 94.7,
+          "correct": 264.8,
+          "fixed_miss": 1.1,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 1.2999999999999998
+        },
+        "0.9/0.95": {
+          "tp": 170.0,
+          "fp": 7.6499999999999995,
+          "fn": 8.0,
+          "tn": 95.35,
+          "correct": 265.35,
+          "fixed_miss": 1.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 0.6500000000000006
+        },
+        "0.9/0.99": {
+          "tp": 169.92,
+          "fp": 7.129999999999999,
+          "fn": 8.080000000000013,
+          "tn": 95.87,
+          "correct": 265.78999999999996,
+          "fixed_miss": 0.92,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 0.13000000000000012
+        }
+      }
+    },
+    "32": {
+      "reviews": 32,
+      "perfect": {
+        "tp": 172.0,
+        "fp": 7.0,
+        "fn": 6.0,
+        "tn": 96.0,
+        "correct": 268.0,
+        "fixed_miss": 3.0,
+        "fixed_false_alarm": 0.0,
+        "added_miss": 0.0,
+        "added_false_alarm": 0.0
+      },
+      "matched_volume": {
+        "tp": 170.0,
+        "fp": 9.0,
+        "fn": 8.0,
+        "tn": 94.0,
+        "correct": 264.0,
+        "fixed_miss": 1.0,
+        "fixed_false_alarm": 0.0,
+        "added_miss": 0.0,
+        "added_false_alarm": 2.0
+      },
+      "gain_vs_matched": [
+        0.014234875444839857,
+        -8.89045781438094e-19,
+        0.03125
+      ],
+      "models": {
+        "independent": {
+          "tp": 169.0,
+          "fp": 12.0,
+          "fn": 9.0,
+          "tn": 91.0,
+          "correct": 260.0,
+          "fixed_miss": 0.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 5.0
+        },
+        "informed": {
+          "tp": 170.0,
+          "fp": 12.0,
+          "fn": 8.0,
+          "tn": 91.0,
+          "correct": 261.0,
+          "fixed_miss": 1.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 5.0
+        },
+        "qwen": {
+          "tp": 169.0,
+          "fp": 9.0,
+          "fn": 9.0,
+          "tn": 94.0,
+          "correct": 263.0,
+          "fixed_miss": 0.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 2.0
+        }
+      },
+      "noise": {
+        "0.9/0.9": {
+          "tp": 171.9,
+          "fp": 9.7,
+          "fn": 6.099999999999994,
+          "tn": 93.3,
+          "correct": 265.2,
+          "fixed_miss": 2.9,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 2.6999999999999993
+        },
+        "0.9/0.95": {
+          "tp": 171.79999999999998,
+          "fp": 8.350000000000003,
+          "fn": 6.200000000000017,
+          "tn": 94.64999999999999,
+          "correct": 266.45,
+          "fixed_miss": 2.8,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 1.3500000000000012
+        },
+        "0.9/0.99": {
+          "tp": 171.72,
+          "fp": 7.27,
+          "fn": 6.280000000000001,
+          "tn": 95.73,
+          "correct": 267.45,
+          "fixed_miss": 2.7199999999999998,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 0.27000000000000024
+        }
+      }
+    },
+    "64": {
+      "reviews": 64,
+      "perfect": {
+        "tp": 174.0,
+        "fp": 7.0,
+        "fn": 4.0,
+        "tn": 96.0,
+        "correct": 270.0,
+        "fixed_miss": 5.0,
+        "fixed_false_alarm": 0.0,
+        "added_miss": 0.0,
+        "added_false_alarm": 0.0
+      },
+      "matched_volume": {
+        "tp": 171.0,
+        "fp": 10.0,
+        "fn": 7.0,
+        "tn": 93.0,
+        "correct": 264.0,
+        "fixed_miss": 2.0,
+        "fixed_false_alarm": 0.0,
+        "added_miss": 0.0,
+        "added_false_alarm": 3.0
+      },
+      "gain_vs_matched": [
+        0.021352313167259787,
+        0.0,
+        0.04498269896193772
+      ],
+      "models": {
+        "independent": {
+          "tp": 169.0,
+          "fp": 12.0,
+          "fn": 9.0,
+          "tn": 91.0,
+          "correct": 260.0,
+          "fixed_miss": 0.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 5.0
+        },
+        "informed": {
+          "tp": 170.0,
+          "fp": 15.0,
+          "fn": 8.0,
+          "tn": 88.0,
+          "correct": 258.0,
+          "fixed_miss": 1.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 8.0
+        },
+        "qwen": {
+          "tp": 169.0,
+          "fp": 9.0,
+          "fn": 9.0,
+          "tn": 94.0,
+          "correct": 263.0,
+          "fixed_miss": 0.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 2.0
+        }
+      },
+      "noise": {
+        "0.9/0.9": {
+          "tp": 173.7,
+          "fp": 12.700000000000001,
+          "fn": 4.300000000000011,
+          "tn": 90.3,
+          "correct": 264.0,
+          "fixed_miss": 4.699999999999999,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 5.699999999999999
+        },
+        "0.9/0.95": {
+          "tp": 173.6,
+          "fp": 9.850000000000001,
+          "fn": 4.400000000000006,
+          "tn": 93.15,
+          "correct": 266.75,
+          "fixed_miss": 4.6,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 2.8500000000000023
+        },
+        "0.9/0.99": {
+          "tp": 173.51999999999998,
+          "fp": 7.5699999999999985,
+          "fn": 4.480000000000018,
+          "tn": 95.43,
+          "correct": 268.95,
+          "fixed_miss": 4.52,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 0.5700000000000005
+        }
+      }
+    },
+    "128": {
+      "reviews": 105,
+      "perfect": {
+        "tp": 174.0,
+        "fp": 7.0,
+        "fn": 4.0,
+        "tn": 96.0,
+        "correct": 270.0,
+        "fixed_miss": 5.0,
+        "fixed_false_alarm": 0.0,
+        "added_miss": 0.0,
+        "added_false_alarm": 0.0
+      },
+      "matched_volume": {
+        "tp": 171.0,
+        "fp": 10.0,
+        "fn": 7.0,
+        "tn": 93.0,
+        "correct": 264.0,
+        "fixed_miss": 2.0,
+        "fixed_false_alarm": 0.0,
+        "added_miss": 0.0,
+        "added_false_alarm": 3.0
+      },
+      "gain_vs_matched": [
+        0.021352313167259787,
+        0.0,
+        0.04498269896193772
+      ],
+      "models": {
+        "independent": {
+          "tp": 169.0,
+          "fp": 12.0,
+          "fn": 9.0,
+          "tn": 91.0,
+          "correct": 260.0,
+          "fixed_miss": 0.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 5.0
+        },
+        "informed": {
+          "tp": 171.0,
+          "fp": 15.0,
+          "fn": 7.0,
+          "tn": 88.0,
+          "correct": 259.0,
+          "fixed_miss": 2.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 8.0
+        },
+        "qwen": {
+          "tp": 169.0,
+          "fp": 9.0,
+          "fn": 9.0,
+          "tn": 94.0,
+          "correct": 263.0,
+          "fixed_miss": 0.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 2.0
+        }
+      },
+      "noise": {
+        "0.9/0.9": {
+          "tp": 173.89999999999998,
+          "fp": 16.600000000000012,
+          "fn": 4.100000000000023,
+          "tn": 86.39999999999999,
+          "correct": 260.29999999999995,
+          "fixed_miss": 4.8999999999999995,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 9.599999999999998
+        },
+        "0.9/0.95": {
+          "tp": 173.7,
+          "fp": 11.800000000000008,
+          "fn": 4.300000000000011,
+          "tn": 91.19999999999999,
+          "correct": 264.9,
+          "fixed_miss": 4.7,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 4.800000000000004
+        },
+        "0.9/0.99": {
+          "tp": 173.54,
+          "fp": 7.959999999999997,
+          "fn": 4.460000000000008,
+          "tn": 95.04,
+          "correct": 268.58,
+          "fixed_miss": 4.54,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 0.9600000000000009
+        }
+      }
+    },
+    "281": {
+      "reviews": 105,
+      "perfect": {
+        "tp": 174.0,
+        "fp": 7.0,
+        "fn": 4.0,
+        "tn": 96.0,
+        "correct": 270.0,
+        "fixed_miss": 5.0,
+        "fixed_false_alarm": 0.0,
+        "added_miss": 0.0,
+        "added_false_alarm": 0.0
+      },
+      "matched_volume": {
+        "tp": 171.0,
+        "fp": 10.0,
+        "fn": 7.0,
+        "tn": 93.0,
+        "correct": 264.0,
+        "fixed_miss": 2.0,
+        "fixed_false_alarm": 0.0,
+        "added_miss": 0.0,
+        "added_false_alarm": 3.0
+      },
+      "gain_vs_matched": [
+        0.021352313167259787,
+        0.0,
+        0.04498269896193772
+      ],
+      "models": {
+        "independent": {
+          "tp": 169.0,
+          "fp": 12.0,
+          "fn": 9.0,
+          "tn": 91.0,
+          "correct": 260.0,
+          "fixed_miss": 0.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 5.0
+        },
+        "informed": {
+          "tp": 171.0,
+          "fp": 15.0,
+          "fn": 7.0,
+          "tn": 88.0,
+          "correct": 259.0,
+          "fixed_miss": 2.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 8.0
+        },
+        "qwen": {
+          "tp": 169.0,
+          "fp": 9.0,
+          "fn": 9.0,
+          "tn": 94.0,
+          "correct": 263.0,
+          "fixed_miss": 0.0,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 2.0
+        }
+      },
+      "noise": {
+        "0.9/0.9": {
+          "tp": 173.89999999999998,
+          "fp": 16.600000000000012,
+          "fn": 4.100000000000023,
+          "tn": 86.39999999999999,
+          "correct": 260.29999999999995,
+          "fixed_miss": 4.8999999999999995,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 9.599999999999998
+        },
+        "0.9/0.95": {
+          "tp": 173.7,
+          "fp": 11.800000000000008,
+          "fn": 4.300000000000011,
+          "tn": 91.19999999999999,
+          "correct": 264.9,
+          "fixed_miss": 4.7,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 4.800000000000004
+        },
+        "0.9/0.99": {
+          "tp": 173.54,
+          "fp": 7.959999999999997,
+          "fn": 4.460000000000008,
+          "tn": 95.04,
+          "correct": 268.58,
+          "fixed_miss": 4.54,
+          "fixed_false_alarm": 0.0,
+          "added_miss": 0.0,
+          "added_false_alarm": 0.9600000000000009
+        }
+      }
+    }
+  },
+  "selection": {
+    "asked": [
+      "004-0065",
+      "006-0001",
+      "021-0000",
+      "030-0001",
+      "037-0000",
+      "047-0016",
+      "058-0017",
+      "068-0038",
+      "075-0002",
+      "079-0000",
+      "088-0007",
+      "092-0000",
+      "102-0024",
+      "113-0001",
+      "123-0006",
+      "127-0003",
+      "133-0001",
+      "136-0001",
+      "162-0041",
+      "171-0016",
+      "174-0001",
+      "176-0017",
+      "179-0023",
+      "187-0004",
+      "196-0023",
+      "211-0033",
+      "232-0018",
+      "241-0003",
+      "278-0039",
+      "290-0001",
+      "303-0007",
+      "307-0018"
+    ],
+    "pivotal": [
+      "075-0002",
+      "171-0016",
+      "187-0004"
+    ],
+    "other_only": 2
+  }
+}

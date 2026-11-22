@@ -1,0 +1,428 @@
+{
+  "all300": {
+    "valid": {
+      "groups": 50,
+      "cases": 300,
+      "mixed": 36,
+      "hits": {
+        "possible": 50.0,
+        "random": 39.16666666666668,
+        "majority": 40.58333333333334,
+        "paddle": 40.51666666666667,
+        "no_ocr": 49.0,
+        "ocr": 43.0,
+        "prior256": 42.08333333333333,
+        "full": 50.0,
+        "trees": 47.0,
+        "fresh_trees": 46.5,
+        "max_terms": 44.416666666666664,
+        "mean_terms": 46.5,
+        "mean_confidence": 45.0
+      },
+      "difference": {
+        "full minus ocr": {
+          "point": 0.14,
+          "ci95": [
+            0.06,
+            0.24000000000000002
+          ]
+        },
+        "trees minus majority": {
+          "point": 0.12833333333333333,
+          "ci95": [
+            0.07031666666666664,
+            0.18399999999999997
+          ]
+        }
+      }
+    },
+    "match": {
+      "groups": 50,
+      "cases": 300,
+      "mixed": 37,
+      "hits": {
+        "possible": 46.0,
+        "random": 31.000000000000007,
+        "majority": 34.0,
+        "paddle": 33.20000000000001,
+        "no_ocr": 42.66666666666667,
+        "ocr": 39.9,
+        "prior256": 44.16666666666667,
+        "full": 42.66666666666667,
+        "trees": 43.0,
+        "fresh_trees": 44.0,
+        "max_terms": 39.516666666666666,
+        "mean_terms": 42.166666666666664,
+        "mean_confidence": 30.0
+      },
+      "difference": {
+        "full minus ocr": {
+          "point": 0.05533333333333333,
+          "ci95": [
+            -0.006666666666666665,
+            0.132
+          ]
+        },
+        "trees minus majority": {
+          "point": 0.18,
+          "ci95": [
+            0.09666666666666668,
+            0.2633333333333333
+          ]
+        }
+      }
+    }
+  },
+  "both87": {
+    "valid": {
+      "groups": 28,
+      "cases": 78,
+      "mixed": 15,
+      "hits": {
+        "possible": 16.0,
+        "random": 8.283333333333331,
+        "majority": 9.249999999999998,
+        "paddle": 9.416666666666666,
+        "no_ocr": 7.0,
+        "ocr": 9.0,
+        "prior256": 13.083333333333332,
+        "full": 12.0,
+        "trees": 10.0,
+        "fresh_trees": 11.5,
+        "max_terms": 10.0,
+        "mean_terms": 10.0,
+        "mean_confidence": 9.5,
+        "trees_valid": 15.0,
+        "trees_match": 14.0,
+        "trees_auto_valid": 10.0,
+        "fresh_trees_valid": 15.0,
+        "fresh_trees_match": 14.0,
+        "fresh_trees_auto_valid": 11.5,
+        "full_valid": 14.0,
+        "full_match": 12.0,
+        "full_auto_valid": 9.0
+      },
+      "difference": {
+        "trees_valid minus trees": {
+          "point": 0.17857142857142858,
+          "ci95": [
+            0.03571428571428571,
+            0.3214285714285714
+          ]
+        },
+        "trees_match minus trees": {
+          "point": 0.14285714285714285,
+          "ci95": [
+            0.0,
+            0.3214285714285714
+          ]
+        },
+        "trees_valid minus trees_auto_valid": {
+          "point": 0.17857142857142858,
+          "ci95": [
+            0.03571428571428571,
+            0.3214285714285714
+          ]
+        },
+        "full_valid minus full": {
+          "point": 0.07142857142857142,
+          "ci95": [
+            -0.10714285714285714,
+            0.25
+          ]
+        },
+        "fresh_trees_valid minus fresh_trees": {
+          "point": 0.125,
+          "ci95": [
+            0.017857142857142856,
+            0.25
+          ]
+        },
+        "fresh_trees_match minus fresh_trees": {
+          "point": 0.08928571428571429,
+          "ci95": [
+            -0.03571428571428571,
+            0.23214285714285712
+          ]
+        },
+        "full minus ocr": {
+          "point": 0.10714285714285714,
+          "ci95": [
+            -0.07142857142857142,
+            0.2857142857142857
+          ]
+        },
+        "trees minus majority": {
+          "point": 0.0267857142857143,
+          "ci95": [
+            -0.09821428571428568,
+            0.15178571428571427
+          ]
+        }
+      }
+    },
+    "match": {
+      "groups": 28,
+      "cases": 78,
+      "mixed": 12,
+      "hits": {
+        "possible": 13.0,
+        "random": 6.949999999999999,
+        "majority": 6.949999999999999,
+        "paddle": 6.949999999999999,
+        "no_ocr": 7.0,
+        "ocr": 9.5,
+        "prior256": 11.0,
+        "full": 10.0,
+        "trees": 8.0,
+        "fresh_trees": 10.0,
+        "max_terms": 8.75,
+        "mean_terms": 9.0,
+        "mean_confidence": 7.0,
+        "trees_valid": 12.0,
+        "trees_match": 12.0,
+        "trees_auto_valid": 9.0,
+        "fresh_trees_valid": 13.0,
+        "fresh_trees_match": 13.0,
+        "fresh_trees_auto_valid": 11.0,
+        "full_valid": 13.0,
+        "full_match": 13.0,
+        "full_auto_valid": 9.0
+      },
+      "difference": {
+        "trees_valid minus trees": {
+          "point": 0.14285714285714285,
+          "ci95": [
+            0.03571428571428571,
+            0.2857142857142857
+          ]
+        },
+        "trees_match minus trees": {
+          "point": 0.14285714285714285,
+          "ci95": [
+            0.03571428571428571,
+            0.2857142857142857
+          ]
+        },
+        "trees_valid minus trees_auto_valid": {
+          "point": 0.10714285714285714,
+          "ci95": [
+            0.0,
+            0.24999999999999997
+          ]
+        },
+        "full_valid minus full": {
+          "point": 0.10714285714285714,
+          "ci95": [
+            0.0,
+            0.2142857142857143
+          ]
+        },
+        "fresh_trees_valid minus fresh_trees": {
+          "point": 0.10714285714285714,
+          "ci95": [
+            0.0,
+            0.24999999999999997
+          ]
+        },
+        "fresh_trees_match minus fresh_trees": {
+          "point": 0.10714285714285714,
+          "ci95": [
+            0.0,
+            0.24999999999999997
+          ]
+        },
+        "full minus ocr": {
+          "point": 0.017857142857142856,
+          "ci95": [
+            -0.125,
+            0.1607142857142857
+          ]
+        },
+        "trees minus majority": {
+          "point": 0.0375,
+          "ci95": [
+            -0.09227678571428573,
+            0.16904761904761903
+          ]
+        }
+      }
+    }
+  },
+  "fresh44": {
+    "valid": {
+      "groups": 11,
+      "cases": 31,
+      "mixed": 8,
+      "hits": {
+        "possible": 10.0,
+        "random": 6.3,
+        "majority": 7.5,
+        "paddle": 7.5,
+        "no_ocr": 5.0,
+        "ocr": 8.0,
+        "prior256": 7.083333333333334,
+        "full": 7.0,
+        "trees": 8.0,
+        "fresh_trees": 8.0,
+        "max_terms": 9.25,
+        "mean_terms": 10.0,
+        "mean_confidence": 6.0,
+        "trees_valid": 10.0,
+        "trees_match": 8.0,
+        "trees_auto_valid": 7.0,
+        "fresh_trees_valid": 10.0,
+        "fresh_trees_match": 8.5,
+        "fresh_trees_auto_valid": 8.0,
+        "full_valid": 10.0,
+        "full_match": 8.0,
+        "full_auto_valid": 6.0
+      },
+      "difference": {
+        "trees_valid minus trees": {
+          "point": 0.18181818181818182,
+          "ci95": [
+            0.0,
+            0.45454545454545453
+          ]
+        },
+        "trees_match minus trees": {
+          "point": 0.0,
+          "ci95": [
+            -0.36363636363636365,
+            0.36363636363636365
+          ]
+        },
+        "trees_valid minus trees_auto_valid": {
+          "point": 0.2727272727272727,
+          "ci95": [
+            0.0,
+            0.5454545454545454
+          ]
+        },
+        "full_valid minus full": {
+          "point": 0.2727272727272727,
+          "ci95": [
+            0.0,
+            0.5454545454545454
+          ]
+        },
+        "fresh_trees_valid minus fresh_trees": {
+          "point": 0.18181818181818182,
+          "ci95": [
+            0.0,
+            0.40909090909090906
+          ]
+        },
+        "fresh_trees_match minus fresh_trees": {
+          "point": 0.045454545454545456,
+          "ci95": [
+            -0.22727272727272724,
+            0.3181818181818182
+          ]
+        },
+        "full minus ocr": {
+          "point": -0.09090909090909091,
+          "ci95": [
+            -0.2727272727272727,
+            0.0
+          ]
+        },
+        "trees minus majority": {
+          "point": 0.045454545454545456,
+          "ci95": [
+            -0.13636363636363635,
+            0.2272727272727273
+          ]
+        }
+      }
+    },
+    "match": {
+      "groups": 11,
+      "cases": 31,
+      "mixed": 6,
+      "hits": {
+        "possible": 8.0,
+        "random": 5.716666666666667,
+        "majority": 5.716666666666667,
+        "paddle": 5.716666666666667,
+        "no_ocr": 5.0,
+        "ocr": 7.0,
+        "prior256": 7.0,
+        "full": 7.0,
+        "trees": 6.0,
+        "fresh_trees": 7.0,
+        "max_terms": 7.75,
+        "mean_terms": 8.0,
+        "mean_confidence": 5.0,
+        "trees_valid": 8.0,
+        "trees_match": 8.0,
+        "trees_auto_valid": 6.0,
+        "fresh_trees_valid": 8.0,
+        "fresh_trees_match": 8.0,
+        "fresh_trees_auto_valid": 7.0,
+        "full_valid": 8.0,
+        "full_match": 8.0,
+        "full_auto_valid": 7.0
+      },
+      "difference": {
+        "trees_valid minus trees": {
+          "point": 0.18181818181818182,
+          "ci95": [
+            0.0,
+            0.45454545454545453
+          ]
+        },
+        "trees_match minus trees": {
+          "point": 0.18181818181818182,
+          "ci95": [
+            0.0,
+            0.45454545454545453
+          ]
+        },
+        "trees_valid minus trees_auto_valid": {
+          "point": 0.18181818181818182,
+          "ci95": [
+            0.0,
+            0.45454545454545453
+          ]
+        },
+        "full_valid minus full": {
+          "point": 0.09090909090909091,
+          "ci95": [
+            0.0,
+            0.2727272727272727
+          ]
+        },
+        "fresh_trees_valid minus fresh_trees": {
+          "point": 0.09090909090909091,
+          "ci95": [
+            0.0,
+            0.2727272727272727
+          ]
+        },
+        "fresh_trees_match minus fresh_trees": {
+          "point": 0.09090909090909091,
+          "ci95": [
+            0.0,
+            0.2727272727272727
+          ]
+        },
+        "full minus ocr": {
+          "point": 0.0,
+          "ci95": [
+            -0.2727272727272727,
+            0.2727272727272727
+          ]
+        },
+        "trees minus majority": {
+          "point": 0.025757575757575757,
+          "ci95": [
+            -0.19696969696969696,
+            0.2303030303030303
+          ]
+        }
+      }
+    }
+  }
+}
