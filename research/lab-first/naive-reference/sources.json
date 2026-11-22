@@ -1,0 +1,50 @@
+{
+  "sources/tg.zip": {
+    "url": "https://codeload.github.com/vboyce/tg-matcher/zip/88c0384c714032b48b06bbd9ee04886a455e63cb",
+    "sha": "77716ae2636e0c51f7c1698e5f1c89427549e0950c7e24eef36b1290b7c6b4aa"
+  },
+  "sources/banana_repo.zip": {
+    "url": "https://codeload.github.com/benpry/vlm-tg-context-v2/zip/0d01d1fc294588a06a7538c7d6b64cf587bf1838",
+    "sha": "8a49d81e42599478c718d4f0795ecd9f760acf1e9e7c32e0fc2c0e2a84e808bd"
+  },
+  "sources/Data lme4 models.zip": {
+    "url": "https://osf.io/download/3szhm/",
+    "sha": "49fd5c637c05869edad32015a61bc7ada4d9cda38c85b175f02919163b23a396"
+  },
+  "sources/full_feedback/no_context_Kimi-VL-A3B-Instruct_logprobs.csv": {
+    "url": "https://osf.io/download/69b609aa4dafbf9d63dc79ba/",
+    "sha": "85098e5c383125c016940e07026f7d5af14c12e88855d7e5a1fe41e39a863bad"
+  },
+  "sources/full_feedback/no_context_Llama-3.2-11B-Vision-Instruct_logprobs.csv": {
+    "url": "https://osf.io/download/69b609b4ea44d06da70eab7d/",
+    "sha": "d8a6f93c97be5ebbea96372414020deefdf8a50f36083d8dc76c15463075f17f"
+  },
+  "sources/full_feedback/no_context_Molmo2-8B_logprobs.csv": {
+    "url": "https://osf.io/download/69b609b9714eaf60cf4f7e34/",
+    "sha": "bde8709b81f36c722b3beb9a90c9dcd693ef29938e733cced0d780594375e4b6"
+  },
+  "sources/full_feedback/no_context_Qwen3-VL-32B-Instruct_logprobs.csv": {
+    "url": "https://osf.io/download/69b609c649998701acdc7431/",
+    "sha": "fad7b66748146d679caebde311bd002679003c688ae13d4489811ba78f34adcb"
+  },
+  "sources/full_feedback/no_context_gemma-3-27b-it_logprobs.csv": {
+    "url": "https://osf.io/download/q2wnt/",
+    "sha": "a66786ce36ef578b93b730021169ec84d05e52616d24b1a2b751dcef4637ad3d"
+  },
+  "sources/frontier/no_context_claude-sonnet-4-6_logprobs.csv": {
+    "url": "https://osf.io/download/mtdr9/",
+    "sha": "54a1e90b8bc0491e163249fe61053f25d766d89f58ad4f7bb64a29df037eeeb8"
+  },
+  "sources/frontier/no_context_gemini-3-flash-preview_logprobs.csv": {
+    "url": "https://osf.io/download/rma9q/",
+    "sha": "5aff7d02e912c6a73bfa729bc58048405962baba898295e427f01eac5aee7446"
+  },
+  "sources/frontier/no_context_gpt-5.2_logprobs.csv": {
+    "url": "https://osf.io/download/69b609e1965444f93fdc7a15/",
+    "sha": "9374be5c5602783a3ec998cf08bc635a4486086c6a0710b6f0cf7116c23db955"
+  },
+  "sources/ET CRITICAL DISPLAYS.zip": {
+    "url": "https://osf.io/download/hdks6/",
+    "sha": "a727e3d2b05b388ea837c05810fdc3eea8fb3f376c6ceea4612010dd82714e3d"
+  }
+}

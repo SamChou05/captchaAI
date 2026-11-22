@@ -1,0 +1,23 @@
+{
+  "data/times.npy": "487d6852f83e9266ecb83e558a1a19ca96280d44456e7c5d8fa5b101b9cf44fe",
+  "data/tan.jsonl": "ce938b4decc73dbe7e1356aa4063351ef4a1e7deedbd1e850406d860d7f355cf",
+  "data/calibration.jsonl": "bf58e89dc136f81160e6c06d6aa02dc796dd135fda6c62f2a66335248305e547",
+  "data/outside_calibration.json": "9c03eff8a80a27dc36382965e16107e5420c5e60e9e44b36ddfa04cafbf14bf4",
+  "data/outside_tan.json": "3fe7b3f7771dd0b834dbb5f1fad1f8aad8a79c6f95e8b46ce3b688019e692276",
+  "results/tan.json": "87049c61d7d0dfb584fb23c212901dab042e7c66cf888c363991aed4e72ae3ff",
+  "results/strong_calibration.json": "df6a44d6e3c943c892cd9e9fc22977316578ba5d84a91001f65f51f74783133a",
+  "results/direct_calibration.json": "6e41609ed3817b9a0254bce6bab7cc80a42192aca2f4d90fb3468fd96294f705",
+  "results/outside.json": "403c26041f18a4f2731c7c190f2eee7aaebd49847d188edd39a04d9f50adfd3d",
+  "results/calibration.json": "13a41b9a4bae3ffafb9103b537b5c4aa43265886040a0d43d9b479f7c971a192",
+  "results/foils.json": "f6d641b1f42fdaf4f2d8b614c287fd8758742748dccb40c76d9e0bc7829ef07e",
+  "results/timed.json": "10a5f1930b449ac9a1adfb7ee2d9ea3566613b939617aa6f886c278370741d8d",
+  "results/strong_tan.json": "476df97aac6e7f6a7acc676de580ab27e034999179d65d2a15854c019adc5632",
+  "results/direct_tan.json": "f3f3e52bcd21836a9965387c5b74666baebbe0cbe32a4584c3fda9da74018158",
+  "results/four.json": "1d295eb7352e9bcb33bc9b653f8b102bb1e29a149051b971f9f60ac90e2d3d6b",
+  "packet.jsonl": "5556bf2b058b82c634afc38e7a8505e90103ad1ffed420f4e2fb3913104d3647",
+  "tan_packet.jsonl": "42b0a77b8bb8b10c76dcc1a9bf52c1ce36e53eb79a1196833007136f9095b343",
+  "board.png": "6f78a122f172ba787605c278fabab086f286b67b3f01387e13fff3af1f106472",
+  "four_sheet.png": "1d8bfa4ca8badb221707f8fecf3789699628b8f6e5583bbaa18ce1f1f3d34769",
+  "results/four_model.json": "5375beb485f1193a32a72c3deb84999eb1a204c1447a22b6858fe758d5115ccd",
+  "summary.json": "d7873a26411cb0bdb9fece75908c1f69289ee75d337de19b73f1b1b87f02b3cf"
+}

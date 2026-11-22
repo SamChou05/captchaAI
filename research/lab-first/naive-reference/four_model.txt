@@ -1,0 +1,8 @@
+pink
+blue
+pink
+blue
+red
+yellow
+red
+yellow
