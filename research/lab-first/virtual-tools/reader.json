@@ -1,0 +1,366 @@
+{
+  "FallingAlt": {
+    "stage": "Validation",
+    "tool": 3,
+    "x": 310.0,
+    "y": 244.0,
+    "all_tools": [
+      1,
+      1,
+      1
+    ],
+    "selected_outcome": 1,
+    "fixed_outcome": 1
+  },
+  "Remove": {
+    "stage": "Validation",
+    "tool": 3,
+    "x": 335.0,
+    "y": 335.0,
+    "all_tools": [
+      1,
+      -1,
+      1
+    ],
+    "selected_outcome": 1,
+    "fixed_outcome": 1
+  },
+  "Gap": {
+    "stage": "Original",
+    "tool": 1,
+    "x": 350.0,
+    "y": 153.0,
+    "all_tools": [
+      1,
+      1,
+      0
+    ],
+    "selected_outcome": 1,
+    "fixed_outcome": 1
+  },
+  "Table_B": {
+    "stage": "Original",
+    "tool": 1,
+    "x": 285.0,
+    "y": 50.0,
+    "all_tools": [
+      -1,
+      0,
+      0
+    ],
+    "selected_outcome": -1,
+    "fixed_outcome": -1
+  },
+  "Falling_B": {
+    "stage": "Original",
+    "tool": 2,
+    "x": 242.0,
+    "y": 555.0,
+    "all_tools": [
+      0,
+      0,
+      0
+    ],
+    "selected_outcome": 0,
+    "fixed_outcome": 0
+  },
+  "BasicAlt": {
+    "stage": "Validation",
+    "tool": 1,
+    "x": 517.0,
+    "y": 472.0,
+    "all_tools": [
+      1,
+      0,
+      0
+    ],
+    "selected_outcome": 1,
+    "fixed_outcome": 1
+  },
+  "Prevention_B": {
+    "stage": "Original",
+    "tool": 3,
+    "x": 472.5,
+    "y": 320.0,
+    "all_tools": [
+      0,
+      0,
+      0
+    ],
+    "selected_outcome": 0,
+    "fixed_outcome": 0
+  },
+  "Balance": {
+    "stage": "Validation",
+    "tool": 1,
+    "x": 238.0,
+    "y": 395.0,
+    "all_tools": [
+      1,
+      -1,
+      0
+    ],
+    "selected_outcome": 1,
+    "fixed_outcome": 0
+  },
+  "DoubleLaunch": {
+    "stage": "Validation",
+    "tool": 1,
+    "x": 78.0,
+    "y": 570.0,
+    "all_tools": [
+      1,
+      0,
+      -1
+    ],
+    "selected_outcome": 1,
+    "fixed_outcome": 1
+  },
+  "Chaining": {
+    "stage": "Original",
+    "tool": 1,
+    "x": 56.0,
+    "y": 570.0,
+    "all_tools": [
+      1,
+      0,
+      0
+    ],
+    "selected_outcome": 1,
+    "fixed_outcome": 1
+  },
+  "Table_A": {
+    "stage": "Original",
+    "tool": 2,
+    "x": 425.0,
+    "y": 40.0,
+    "all_tools": [
+      -1,
+      1,
+      0
+    ],
+    "selected_outcome": 1,
+    "fixed_outcome": 1
+  },
+  "Catapult": {
+    "stage": "Original",
+    "tool": 2,
+    "x": 384.0,
+    "y": 558.0,
+    "all_tools": [
+      0,
+      1,
+      0
+    ],
+    "selected_outcome": 1,
+    "fixed_outcome": 1
+  },
+  "Unbox": {
+    "stage": "Original",
+    "tool": 1,
+    "x": 543.0,
+    "y": 460.0,
+    "all_tools": [
+      1,
+      1,
+      0
+    ],
+    "selected_outcome": 1,
+    "fixed_outcome": 1
+  },
+  "TableAlt": {
+    "stage": "Validation",
+    "tool": 1,
+    "x": 170.0,
+    "y": 55.0,
+    "all_tools": [
+      1,
+      0,
+      0
+    ],
+    "selected_outcome": 1,
+    "fixed_outcome": 1
+  },
+  "Bridge": {
+    "stage": "Original",
+    "tool": 1,
+    "x": 300.0,
+    "y": 54.0,
+    "all_tools": [
+      1,
+      1,
+      0
+    ],
+    "selected_outcome": 1,
+    "fixed_outcome": 1
+  },
+  "Prevention_A": {
+    "stage": "Original",
+    "tool": 3,
+    "x": 475.0,
+    "y": 320.0,
+    "all_tools": [
+      0,
+      0,
+      1
+    ],
+    "selected_outcome": 1,
+    "fixed_outcome": 0
+  },
+  "Falling_A": {
+    "stage": "Original",
+    "tool": 1,
+    "x": 333.0,
+    "y": 49.0,
+    "all_tools": [
+      1,
+      1,
+      1
+    ],
+    "selected_outcome": 1,
+    "fixed_outcome": 1
+  },
+  "Unsupport": {
+    "stage": "Original",
+    "tool": 1,
+    "x": 54.0,
+    "y": 567.0,
+    "all_tools": [
+      1,
+      0,
+      0
+    ],
+    "selected_outcome": 1,
+    "fixed_outcome": 0
+  },
+  "SeeSaw": {
+    "stage": "Original",
+    "tool": 1,
+    "x": 314.0,
+    "y": 47.0,
+    "all_tools": [
+      1,
+      0,
+      0
+    ],
+    "selected_outcome": 1,
+    "fixed_outcome": 0
+  },
+  "Shafts_A": {
+    "stage": "Original",
+    "tool": 1,
+    "x": 495.0,
+    "y": 538.0,
+    "all_tools": [
+      1,
+      1,
+      1
+    ],
+    "selected_outcome": 1,
+    "fixed_outcome": 1
+  },
+  "Shove": {
+    "stage": "Validation",
+    "tool": 2,
+    "x": 416.0,
+    "y": 97.0,
+    "all_tools": [
+      -1,
+      -1,
+      0
+    ],
+    "selected_outcome": -1,
+    "fixed_outcome": -1
+  },
+  "Spiky": {
+    "stage": "Validation",
+    "tool": 3,
+    "x": 179.0,
+    "y": 387.0,
+    "all_tools": [
+      0,
+      0,
+      0
+    ],
+    "selected_outcome": 0,
+    "fixed_outcome": 0
+  },
+  "Launch_A": {
+    "stage": "Original",
+    "tool": 2,
+    "x": 115.0,
+    "y": 560.0,
+    "all_tools": [
+      0,
+      1,
+      -1
+    ],
+    "selected_outcome": 1,
+    "fixed_outcome": 1
+  },
+  "Collapse": {
+    "stage": "Validation",
+    "tool": 1,
+    "x": 255.0,
+    "y": 454.0,
+    "all_tools": [
+      0,
+      1,
+      0
+    ],
+    "selected_outcome": 0,
+    "fixed_outcome": 1
+  },
+  "Trap": {
+    "stage": "Validation",
+    "tool": 2,
+    "x": 87.0,
+    "y": 323.0,
+    "all_tools": [
+      0,
+      1,
+      0
+    ],
+    "selected_outcome": 1,
+    "fixed_outcome": 1
+  },
+  "Basic": {
+    "stage": "Original",
+    "tool": 1,
+    "x": 83.0,
+    "y": 319.0,
+    "all_tools": [
+      1,
+      0,
+      0
+    ],
+    "selected_outcome": 1,
+    "fixed_outcome": 1
+  },
+  "Launch_B": {
+    "stage": "Original",
+    "tool": 1,
+    "x": 48.0,
+    "y": 519.0,
+    "all_tools": [
+      1,
+      1,
+      0
+    ],
+    "selected_outcome": 1,
+    "fixed_outcome": 1
+  },
+  "Shafts_B": {
+    "stage": "Original",
+    "tool": 2,
+    "x": 75.0,
+    "y": 551.0,
+    "all_tools": [
+      0,
+      0,
+      1
+    ],
+    "selected_outcome": 0,
+    "fixed_outcome": 0
+  }
+}

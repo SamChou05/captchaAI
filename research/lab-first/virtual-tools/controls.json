@@ -1,0 +1,282 @@
+{
+  "Shafts_B": {
+    "instruction": "Get either ball into the green goal",
+    "guessing": [
+      0.0,
+      0.16992010026633245,
+      0.15483594252627064
+    ],
+    "dqn": 0.1,
+    "stage": "Original"
+  },
+  "Table_A": {
+    "instruction": "Get the red ball into the green goal",
+    "guessing": [
+      0.0,
+      0.020760721321412334,
+      0.0
+    ],
+    "dqn": 0.05555555555555555,
+    "stage": "Original"
+  },
+  "SeeSaw": {
+    "instruction": "Get the red ball into the goal",
+    "guessing": [
+      0.0001363794339813556,
+      0.001478205730003047,
+      0.0009978839514422542
+    ],
+    "dqn": 0.004,
+    "stage": "Original"
+  },
+  "Bridge": {
+    "instruction": "Get the red ball into the green goal",
+    "guessing": [
+      0.005350410145962944,
+      0.0005203632411722449,
+      1.3954332122407401e-05
+    ],
+    "dqn": 0.0,
+    "stage": "Original"
+  },
+  "Chaining": {
+    "instruction": "Get any red ball into the goal",
+    "guessing": [
+      0.04117342261548886,
+      0.009584170660071108,
+      0.0
+    ],
+    "dqn": 0.0,
+    "stage": "Original"
+  },
+  "Unsupport": {
+    "instruction": "Get any red ball into the goal",
+    "guessing": [
+      0.038171033861401006,
+      0.02484617638441254,
+      0.02357374364955645
+    ],
+    "dqn": 0.12301587301587301,
+    "stage": "Original"
+  },
+  "Catapult": {
+    "instruction": "Get the red ball into the green goal",
+    "guessing": [
+      0.0,
+      0.09203405030035104,
+      0.0
+    ],
+    "dqn": 0.176,
+    "stage": "Original"
+  },
+  "Falling_A": {
+    "instruction": "Get the red ball onto the floor",
+    "guessing": [
+      0.07160594998634186,
+      0.1199065180634367,
+      0.08129949436174828
+    ],
+    "dqn": 0.432,
+    "stage": "Original"
+  },
+  "Gap": {
+    "instruction": "Get the red ball into the green goal",
+    "guessing": [
+      0.15643103386999324,
+      0.12596886897892795,
+      0.0043124239152904425
+    ],
+    "dqn": 0.236,
+    "stage": "Original"
+  },
+  "Launch_B": {
+    "instruction": "Get the red ball into the green goal",
+    "guessing": [
+      0.11139701760287028,
+      0.09292654424955972,
+      0.0
+    ],
+    "dqn": 0.152,
+    "stage": "Original"
+  },
+  "Unbox": {
+    "instruction": "Get the red ball into the green goal",
+    "guessing": [
+      0.6168766096932803,
+      0.3377848566527812,
+      0.31075206770532793
+    ],
+    "dqn": 0.652,
+    "stage": "Original"
+  },
+  "Basic": {
+    "instruction": "Get the red ball into the green goal",
+    "guessing": [
+      0.037321498683159884,
+      0.023948726626618157,
+      0.03849704537852604
+    ],
+    "dqn": 0.252,
+    "stage": "Original"
+  },
+  "Prevention_A": {
+    "instruction": "Get the red ball into the green goal",
+    "guessing": [
+      0.003471340276013885,
+      0.00017022656344992503,
+      0.007052159723915449
+    ],
+    "dqn": 0.04,
+    "stage": "Original"
+  },
+  "Launch_A": {
+    "instruction": "Get the red ball into the green goal",
+    "guessing": [
+      9.910164360075912e-06,
+      0.014211181864110889,
+      3.333222225925803e-05
+    ],
+    "dqn": 0.02,
+    "stage": "Original"
+  },
+  "Falling_B": {
+    "instruction": "Get the red ball onto the floor",
+    "guessing": [
+      8.481918367594226e-05,
+      0.036539570650432555,
+      1.710249525405757e-05
+    ],
+    "dqn": 0.084,
+    "stage": "Original"
+  },
+  "Prevention_B": {
+    "instruction": "Get the red ball into the green goal",
+    "guessing": [
+      0.017621886113516557,
+      0.001969084574972696,
+      0.0023934265576118505
+    ],
+    "dqn": 0.072,
+    "stage": "Original"
+  },
+  "Table_B": {
+    "instruction": "Get the red ball onto the ground",
+    "guessing": [
+      0.0009441987449282721,
+      0.0017053812456557231,
+      0.0
+    ],
+    "dqn": 0.0,
+    "stage": "Original"
+  },
+  "Shafts_A": {
+    "instruction": "Get either ball into the green goal",
+    "guessing": [
+      0.20962973391524709,
+      0.3006583760058522,
+      0.21229176046825754
+    ],
+    "dqn": 0.144,
+    "stage": "Original"
+  },
+  "Balance": {
+    "instruction": "Get the red ball into the green goal",
+    "guessing": [
+      0.001214040643969385,
+      0.00602782329532154,
+      0.01645516944011311
+    ],
+    "dqn": 0.07692307692307693,
+    "stage": "Validation"
+  },
+  "BasicAlt": {
+    "instruction": "Get the red ball into the green goal",
+    "guessing": [
+      0.010993278697929768,
+      8.502895235827799e-06,
+      0.0
+    ],
+    "dqn": 0.0,
+    "stage": "Validation"
+  },
+  "Collapse": {
+    "instruction": "Get the red ball into the green goal",
+    "guessing": [
+      0.14989984752907412,
+      0.1718634524019004,
+      0.005590918855359707
+    ],
+    "dqn": 0.404,
+    "stage": "Validation"
+  },
+  "DoubleLaunch": {
+    "instruction": "Get a red ball into the green goal",
+    "guessing": [
+      0.021977475078757597,
+      0.010360384899194247,
+      0.0009388263004688576
+    ],
+    "dqn": 0.0,
+    "stage": "Validation"
+  },
+  "Spiky": {
+    "instruction": "Get the red ball into the green goal",
+    "guessing": [
+      7.134024541044421e-05,
+      0.012849190412038332,
+      0.0009412800185811121
+    ],
+    "dqn": 0.0,
+    "stage": "Validation"
+  },
+  "TableAlt": {
+    "instruction": "Get the red ball into the green goal",
+    "guessing": [
+      0.02404021169947635,
+      0.001655510575468956,
+      0.0038328997801312897
+    ],
+    "dqn": 0.04,
+    "stage": "Validation"
+  },
+  "Trap": {
+    "instruction": "Get the red ball into the green goal",
+    "guessing": [
+      0.0026279910687822326,
+      0.06012845996380574,
+      0.02806769427427196
+    ],
+    "dqn": 0.12,
+    "stage": "Validation"
+  },
+  "Remove": {
+    "instruction": "Get the red ball into the green goal",
+    "guessing": [
+      0.014744020372135168,
+      0.02328305414095498,
+      0.03362916878116054
+    ],
+    "dqn": 0.2,
+    "stage": "Validation"
+  },
+  "Shove": {
+    "instruction": "Get the red ball to touch the ground",
+    "guessing": [
+      0.13517754914127866,
+      0.08624720756499668,
+      0.001602447374171462
+    ],
+    "dqn": 0.476,
+    "stage": "Validation"
+  },
+  "FallingAlt": {
+    "instruction": "Get the red ball into the green goal",
+    "guessing": [
+      0.003325508607198748,
+      0.012776713902719264,
+      0.003785934291581109
+    ],
+    "dqn": 0.0,
+    "stage": "Validation"
+  }
+}
