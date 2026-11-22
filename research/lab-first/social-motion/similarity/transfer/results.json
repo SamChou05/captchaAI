@@ -1,0 +1,1047 @@
+{
+  "draws": 40,
+  "seed": 79046,
+  "screening_cost": 932,
+  "costs": {
+    "all": {
+      "attempts": 466.0,
+      "accept": 347.5167,
+      "reject": 118.4833,
+      "split_accept": 155.3667,
+      "accept_within_5": 167.3167,
+      "accept_within_10": 294.75,
+      "auto_pass_fixed": 349.5,
+      "auto_pass_historical": 353.0,
+      "auto_pass_caption": 330.4333,
+      "auto_pass_pose": 260.3667
+    },
+    "split": {
+      "attempts": 196.1667,
+      "accept": 155.3667,
+      "reject": 40.8,
+      "split_accept": 155.3667,
+      "accept_within_5": 72.2333,
+      "accept_within_10": 130.1,
+      "auto_pass_fixed": 157.0,
+      "auto_pass_historical": 159.9333,
+      "auto_pass_caption": 157.0667,
+      "auto_pass_pose": 142.9667
+    },
+    "unanimous": {
+      "attempts": 269.8333,
+      "accept": 192.15,
+      "reject": 77.6833,
+      "split_accept": 0.0,
+      "accept_within_5": 95.0833,
+      "accept_within_10": 164.65,
+      "auto_pass_fixed": 192.5,
+      "auto_pass_historical": 193.0667,
+      "auto_pass_caption": 173.3667,
+      "auto_pass_pose": 117.4
+    },
+    "hard": {
+      "attempts": 36.2333,
+      "accept": 22.6333,
+      "reject": 13.6,
+      "split_accept": 22.6333,
+      "accept_within_5": 9.8667,
+      "accept_within_10": 16.8833,
+      "auto_pass_fixed": 17.1667,
+      "auto_pass_historical": 0.0,
+      "auto_pass_caption": 17.8,
+      "auto_pass_pose": 22.4
+    }
+  },
+  "metrics": {
+    "accuracy": {
+      "scores": {
+        "screen": 0.539265,
+        "all/status": 0.541291,
+        "all/human": 0.541951,
+        "all/fixed": 0.543955,
+        "all/historical": 0.545412,
+        "all/soft_history": 0.54441,
+        "all/keep_rejected": 0.542213,
+        "all/extra": 0.547507,
+        "split/status": 0.538809,
+        "split/human": 0.540255,
+        "split/fixed": 0.541906,
+        "split/historical": 0.543955,
+        "split/soft_history": 0.542908,
+        "split/keep_rejected": 0.539902,
+        "split/extra": 0.541894,
+        "hard/status": 0.538536,
+        "hard/human": 0.538126,
+        "hard/fixed": 0.539492,
+        "hard/historical": 0.539048,
+        "hard/soft_history": 0.538274,
+        "hard/keep_rejected": 0.540938,
+        "hard/extra": 0.539276,
+        "split5/status": 0.539276,
+        "split5/human": 0.541985,
+        "split5/fixed": 0.541177,
+        "split5/historical": 0.543488,
+        "split5/soft_history": 0.542145,
+        "split5/keep_rejected": 0.541667
+      },
+      "differences": {
+        "all/human_minus_screen": [
+          0.00269,
+          -0.00942,
+          0.01431
+        ],
+        "all/human_minus_status": [
+          0.00066,
+          -0.01285,
+          0.01347
+        ],
+        "all/human_minus_fixed": [
+          -0.002,
+          -0.01413,
+          0.00943
+        ],
+        "all/human_minus_historical": [
+          -0.00346,
+          -0.01672,
+          0.00971
+        ],
+        "all/human_minus_soft_history": [
+          -0.00246,
+          -0.01281,
+          0.0081
+        ],
+        "all/human_minus_keep_rejected": [
+          -0.00026,
+          -0.01365,
+          0.01463
+        ],
+        "all/human_minus_extra": [
+          -0.00556,
+          -0.02604,
+          0.01278
+        ],
+        "split/human_minus_screen": [
+          0.00099,
+          -0.01137,
+          0.01246
+        ],
+        "split/human_minus_status": [
+          0.00145,
+          -0.01282,
+          0.01504
+        ],
+        "split/human_minus_fixed": [
+          -0.00165,
+          -0.01417,
+          0.01056
+        ],
+        "split/human_minus_historical": [
+          -0.0037,
+          -0.01769,
+          0.01048
+        ],
+        "split/human_minus_soft_history": [
+          -0.00265,
+          -0.01377,
+          0.00842
+        ],
+        "split/human_minus_keep_rejected": [
+          0.00035,
+          -0.00601,
+          0.007
+        ],
+        "split/human_minus_extra": [
+          -0.00164,
+          -0.01811,
+          0.01386
+        ],
+        "hard/human_minus_screen": [
+          -0.00114,
+          -0.00633,
+          0.00399
+        ],
+        "hard/human_minus_status": [
+          -0.00041,
+          -0.005,
+          0.00385
+        ],
+        "hard/human_minus_fixed": [
+          -0.00137,
+          -0.0065,
+          0.00342
+        ],
+        "hard/human_minus_historical": [
+          -0.00092,
+          -0.00712,
+          0.00492
+        ],
+        "hard/human_minus_soft_history": [
+          -0.00015,
+          -0.0046,
+          0.00416
+        ],
+        "hard/human_minus_keep_rejected": [
+          -0.00281,
+          -0.00779,
+          0.00202
+        ],
+        "hard/human_minus_extra": [
+          -0.00115,
+          -0.00942,
+          0.00678
+        ],
+        "split5/human_minus_screen": [
+          0.00272,
+          -0.00413,
+          0.00931
+        ],
+        "split5/human_minus_status": [
+          0.00271,
+          -0.00533,
+          0.01078
+        ],
+        "split5/human_minus_fixed": [
+          0.00081,
+          -0.00718,
+          0.00936
+        ],
+        "split5/human_minus_historical": [
+          -0.0015,
+          -0.00916,
+          0.00631
+        ],
+        "split5/human_minus_soft_history": [
+          -0.00016,
+          -0.00592,
+          0.00611
+        ],
+        "split5/human_minus_keep_rejected": [
+          0.00032,
+          -0.00505,
+          0.00615
+        ]
+      },
+      "allocation_sd_of_difference": {
+        "all/human_minus_screen": 0.005349,
+        "all/human_minus_status": 0.004988,
+        "all/human_minus_fixed": 0.005219,
+        "all/human_minus_historical": 0.005128,
+        "all/human_minus_soft_history": 0.004214,
+        "all/human_minus_keep_rejected": 0.005932,
+        "all/human_minus_extra": 0.009668,
+        "split/human_minus_screen": 0.00472,
+        "split/human_minus_status": 0.005464,
+        "split/human_minus_fixed": 0.004723,
+        "split/human_minus_historical": 0.0052,
+        "split/human_minus_soft_history": 0.004612,
+        "split/human_minus_keep_rejected": 0.005651,
+        "split/human_minus_extra": 0.007934,
+        "hard/human_minus_screen": 0.002904,
+        "hard/human_minus_status": 0.003013,
+        "hard/human_minus_fixed": 0.003679,
+        "hard/human_minus_historical": 0.003527,
+        "hard/human_minus_soft_history": 0.003067,
+        "hard/human_minus_keep_rejected": 0.002985,
+        "hard/human_minus_extra": 0.005372,
+        "split5/human_minus_screen": 0.004813,
+        "split5/human_minus_status": 0.005109,
+        "split5/human_minus_fixed": 0.004532,
+        "split5/human_minus_historical": 0.004195,
+        "split5/human_minus_soft_history": 0.00454,
+        "split5/human_minus_keep_rejected": 0.00425
+      }
+    },
+    "brier": {
+      "scores": {
+        "screen": 0.628308,
+        "all/status": 0.627598,
+        "all/human": 0.627622,
+        "all/fixed": 0.62893,
+        "all/historical": 0.630511,
+        "all/soft_history": 0.628874,
+        "all/keep_rejected": 0.619153,
+        "all/extra": 0.61644,
+        "split/status": 0.625464,
+        "split/human": 0.62519,
+        "split/fixed": 0.626152,
+        "split/historical": 0.627582,
+        "split/soft_history": 0.625875,
+        "split/keep_rejected": 0.622142,
+        "split/extra": 0.623611,
+        "hard/status": 0.628313,
+        "hard/human": 0.628472,
+        "hard/fixed": 0.627975,
+        "hard/historical": 0.629145,
+        "hard/soft_history": 0.628619,
+        "hard/keep_rejected": 0.626325,
+        "hard/extra": 0.627748,
+        "split5/status": 0.626312,
+        "split5/human": 0.62475,
+        "split5/fixed": 0.62706,
+        "split5/historical": 0.626288,
+        "split5/soft_history": 0.626204,
+        "split5/keep_rejected": 0.622383
+      },
+      "differences": {
+        "all/human_minus_screen": [
+          -0.00069,
+          -0.0115,
+          0.01116
+        ],
+        "all/human_minus_status": [
+          2e-05,
+          -0.01186,
+          0.01341
+        ],
+        "all/human_minus_fixed": [
+          -0.00131,
+          -0.01313,
+          0.01084
+        ],
+        "all/human_minus_historical": [
+          -0.00289,
+          -0.01766,
+          0.01197
+        ],
+        "all/human_minus_soft_history": [
+          -0.00125,
+          -0.01228,
+          0.01009
+        ],
+        "all/human_minus_keep_rejected": [
+          0.00847,
+          -0.00369,
+          0.02048
+        ],
+        "all/human_minus_extra": [
+          0.01118,
+          -0.00833,
+          0.03204
+        ],
+        "split/human_minus_screen": [
+          -0.00312,
+          -0.01429,
+          0.00958
+        ],
+        "split/human_minus_status": [
+          -0.00027,
+          -0.01343,
+          0.01439
+        ],
+        "split/human_minus_fixed": [
+          -0.00096,
+          -0.01358,
+          0.01249
+        ],
+        "split/human_minus_historical": [
+          -0.00239,
+          -0.01797,
+          0.01347
+        ],
+        "split/human_minus_soft_history": [
+          -0.00069,
+          -0.01256,
+          0.01138
+        ],
+        "split/human_minus_keep_rejected": [
+          0.00305,
+          -0.00069,
+          0.00676
+        ],
+        "split/human_minus_extra": [
+          0.00158,
+          -0.0143,
+          0.01873
+        ],
+        "hard/human_minus_screen": [
+          0.00016,
+          -0.00407,
+          0.00438
+        ],
+        "hard/human_minus_status": [
+          0.00016,
+          -0.00307,
+          0.0036
+        ],
+        "hard/human_minus_fixed": [
+          0.0005,
+          -0.0037,
+          0.00461
+        ],
+        "hard/human_minus_historical": [
+          -0.00067,
+          -0.00562,
+          0.00432
+        ],
+        "hard/human_minus_soft_history": [
+          -0.00015,
+          -0.00342,
+          0.00334
+        ],
+        "hard/human_minus_keep_rejected": [
+          0.00215,
+          -0.00214,
+          0.00627
+        ],
+        "hard/human_minus_extra": [
+          0.00072,
+          -0.00571,
+          0.00722
+        ],
+        "split5/human_minus_screen": [
+          -0.00356,
+          -0.00941,
+          0.00183
+        ],
+        "split5/human_minus_status": [
+          -0.00156,
+          -0.00842,
+          0.00524
+        ],
+        "split5/human_minus_fixed": [
+          -0.00231,
+          -0.01029,
+          0.00493
+        ],
+        "split5/human_minus_historical": [
+          -0.00154,
+          -0.00905,
+          0.00565
+        ],
+        "split5/human_minus_soft_history": [
+          -0.00145,
+          -0.0068,
+          0.00362
+        ],
+        "split5/human_minus_keep_rejected": [
+          0.00237,
+          -0.00103,
+          0.00594
+        ]
+      },
+      "allocation_sd_of_difference": {
+        "all/human_minus_screen": 0.004408,
+        "all/human_minus_status": 0.004028,
+        "all/human_minus_fixed": 0.004233,
+        "all/human_minus_historical": 0.00354,
+        "all/human_minus_soft_history": 0.002975,
+        "all/human_minus_keep_rejected": 0.005963,
+        "all/human_minus_extra": 0.010383,
+        "split/human_minus_screen": 0.004388,
+        "split/human_minus_status": 0.004684,
+        "split/human_minus_fixed": 0.004485,
+        "split/human_minus_historical": 0.00361,
+        "split/human_minus_soft_history": 0.003287,
+        "split/human_minus_keep_rejected": 0.004498,
+        "split/human_minus_extra": 0.008656,
+        "hard/human_minus_screen": 0.002452,
+        "hard/human_minus_status": 0.001951,
+        "hard/human_minus_fixed": 0.002105,
+        "hard/human_minus_historical": 0.0025,
+        "hard/human_minus_soft_history": 0.002011,
+        "hard/human_minus_keep_rejected": 0.00213,
+        "hard/human_minus_extra": 0.004926,
+        "split5/human_minus_screen": 0.003198,
+        "split5/human_minus_status": 0.003227,
+        "split5/human_minus_fixed": 0.003865,
+        "split5/human_minus_historical": 0.002964,
+        "split5/human_minus_soft_history": 0.002514,
+        "split5/human_minus_keep_rejected": 0.002945
+      }
+    },
+    "joint_mae": {
+      "scores": {
+        "screen": 0.189066,
+        "all/status": 0.189727,
+        "all/human": 0.191815,
+        "all/fixed": 0.191741,
+        "all/historical": 0.192259,
+        "all/soft_history": 0.191099,
+        "all/keep_rejected": 0.191054,
+        "all/extra": 0.186762,
+        "split/status": 0.188253,
+        "split/human": 0.189957,
+        "split/fixed": 0.189535,
+        "split/historical": 0.190843,
+        "split/soft_history": 0.189691,
+        "split/keep_rejected": 0.191693,
+        "split/extra": 0.185442,
+        "hard/status": 0.188947,
+        "hard/human": 0.189163,
+        "hard/fixed": 0.189236,
+        "hard/historical": 0.188201,
+        "hard/soft_history": 0.188788,
+        "hard/keep_rejected": 0.188969,
+        "hard/extra": 0.188369,
+        "split5/status": 0.190003,
+        "split5/human": 0.188481,
+        "split5/fixed": 0.18915,
+        "split5/historical": 0.188507,
+        "split5/soft_history": 0.188781,
+        "split5/keep_rejected": 0.189045
+      },
+      "differences": {
+        "all/human_minus_screen": [
+          0.00275,
+          -0.00122,
+          0.0069
+        ],
+        "all/human_minus_status": [
+          0.00209,
+          -0.00162,
+          0.00598
+        ],
+        "all/human_minus_fixed": [
+          7e-05,
+          -0.00462,
+          0.00493
+        ],
+        "all/human_minus_historical": [
+          -0.00044,
+          -0.00477,
+          0.00416
+        ],
+        "all/human_minus_soft_history": [
+          0.00072,
+          -0.00315,
+          0.00482
+        ],
+        "all/human_minus_keep_rejected": [
+          0.00076,
+          -0.00506,
+          0.00636
+        ],
+        "all/human_minus_extra": [
+          0.00505,
+          -0.00268,
+          0.01337
+        ],
+        "split/human_minus_screen": [
+          0.00089,
+          -0.0029,
+          0.00454
+        ],
+        "split/human_minus_status": [
+          0.0017,
+          -0.0028,
+          0.00657
+        ],
+        "split/human_minus_fixed": [
+          0.00042,
+          -0.00365,
+          0.00456
+        ],
+        "split/human_minus_historical": [
+          -0.00089,
+          -0.00502,
+          0.00362
+        ],
+        "split/human_minus_soft_history": [
+          0.00027,
+          -0.00377,
+          0.00426
+        ],
+        "split/human_minus_keep_rejected": [
+          -0.00174,
+          -0.00487,
+          0.00135
+        ],
+        "split/human_minus_extra": [
+          0.00452,
+          -0.00075,
+          0.00999
+        ],
+        "hard/human_minus_screen": [
+          0.0001,
+          -0.00195,
+          0.00213
+        ],
+        "hard/human_minus_status": [
+          0.00022,
+          -0.00186,
+          0.00224
+        ],
+        "hard/human_minus_fixed": [
+          -7e-05,
+          -0.00251,
+          0.00225
+        ],
+        "hard/human_minus_historical": [
+          0.00096,
+          -0.00136,
+          0.0032
+        ],
+        "hard/human_minus_soft_history": [
+          0.00038,
+          -0.00171,
+          0.00226
+        ],
+        "hard/human_minus_keep_rejected": [
+          0.00019,
+          -0.0023,
+          0.00256
+        ],
+        "hard/human_minus_extra": [
+          0.00079,
+          -0.00246,
+          0.00423
+        ],
+        "split5/human_minus_screen": [
+          -0.00059,
+          -0.00306,
+          0.00176
+        ],
+        "split5/human_minus_status": [
+          -0.00152,
+          -0.00379,
+          0.00085
+        ],
+        "split5/human_minus_fixed": [
+          -0.00067,
+          -0.00427,
+          0.00281
+        ],
+        "split5/human_minus_historical": [
+          -3e-05,
+          -0.00215,
+          0.00215
+        ],
+        "split5/human_minus_soft_history": [
+          -0.0003,
+          -0.00232,
+          0.00181
+        ],
+        "split5/human_minus_keep_rejected": [
+          -0.00056,
+          -0.003,
+          0.00183
+        ]
+      },
+      "allocation_sd_of_difference": {
+        "all/human_minus_screen": 0.007073,
+        "all/human_minus_status": 0.00815,
+        "all/human_minus_fixed": 0.009204,
+        "all/human_minus_historical": 0.010352,
+        "all/human_minus_soft_history": 0.007758,
+        "all/human_minus_keep_rejected": 0.009706,
+        "all/human_minus_extra": 0.012618,
+        "split/human_minus_screen": 0.007594,
+        "split/human_minus_status": 0.007551,
+        "split/human_minus_fixed": 0.007825,
+        "split/human_minus_historical": 0.009805,
+        "split/human_minus_soft_history": 0.007972,
+        "split/human_minus_keep_rejected": 0.006972,
+        "split/human_minus_extra": 0.011013,
+        "hard/human_minus_screen": 0.005383,
+        "hard/human_minus_status": 0.005008,
+        "hard/human_minus_fixed": 0.005571,
+        "hard/human_minus_historical": 0.005938,
+        "hard/human_minus_soft_history": 0.005301,
+        "hard/human_minus_keep_rejected": 0.006666,
+        "hard/human_minus_extra": 0.00816,
+        "split5/human_minus_screen": 0.006745,
+        "split5/human_minus_status": 0.007354,
+        "split5/human_minus_fixed": 0.007578,
+        "split5/human_minus_historical": 0.00747,
+        "split5/human_minus_soft_history": 0.006572,
+        "split5/human_minus_keep_rejected": 0.006132
+      }
+    },
+    "cooperation_mae": {
+      "scores": {
+        "screen": 0.123396,
+        "all/status": 0.123681,
+        "all/human": 0.126908,
+        "all/fixed": 0.125768,
+        "all/historical": 0.124695,
+        "all/soft_history": 0.124519,
+        "all/keep_rejected": 0.124811,
+        "all/extra": 0.122192,
+        "split/status": 0.123297,
+        "split/human": 0.126767,
+        "split/fixed": 0.125616,
+        "split/historical": 0.12447,
+        "split/soft_history": 0.123835,
+        "split/keep_rejected": 0.125428,
+        "split/extra": 0.121095,
+        "hard/status": 0.124435,
+        "hard/human": 0.124568,
+        "hard/fixed": 0.124539,
+        "hard/historical": 0.123816,
+        "hard/soft_history": 0.123653,
+        "hard/keep_rejected": 0.123508,
+        "hard/extra": 0.12305,
+        "split5/status": 0.12342,
+        "split5/human": 0.124988,
+        "split5/fixed": 0.124117,
+        "split5/historical": 0.123264,
+        "split5/soft_history": 0.123731,
+        "split5/keep_rejected": 0.124087
+      },
+      "differences": {
+        "all/human_minus_screen": [
+          0.00351,
+          0.00067,
+          0.00649
+        ],
+        "all/human_minus_status": [
+          0.00323,
+          0.00044,
+          0.00614
+        ],
+        "all/human_minus_fixed": [
+          0.00114,
+          -0.00183,
+          0.00427
+        ],
+        "all/human_minus_historical": [
+          0.00221,
+          -0.00084,
+          0.00546
+        ],
+        "all/human_minus_soft_history": [
+          0.00239,
+          0.00018,
+          0.00479
+        ],
+        "all/human_minus_keep_rejected": [
+          0.0021,
+          -0.00223,
+          0.0061
+        ],
+        "all/human_minus_extra": [
+          0.00472,
+          0.00048,
+          0.00939
+        ],
+        "split/human_minus_screen": [
+          0.00337,
+          0.00073,
+          0.00602
+        ],
+        "split/human_minus_status": [
+          0.00347,
+          0.0009,
+          0.00609
+        ],
+        "split/human_minus_fixed": [
+          0.00115,
+          -0.00154,
+          0.00388
+        ],
+        "split/human_minus_historical": [
+          0.0023,
+          -0.00095,
+          0.00588
+        ],
+        "split/human_minus_soft_history": [
+          0.00293,
+          0.00071,
+          0.00542
+        ],
+        "split/human_minus_keep_rejected": [
+          0.00134,
+          -0.00063,
+          0.00335
+        ],
+        "split/human_minus_extra": [
+          0.00567,
+          0.00238,
+          0.00924
+        ],
+        "hard/human_minus_screen": [
+          0.00117,
+          -1e-05,
+          0.00244
+        ],
+        "hard/human_minus_status": [
+          0.00013,
+          -0.00092,
+          0.0012
+        ],
+        "hard/human_minus_fixed": [
+          3e-05,
+          -0.00143,
+          0.00145
+        ],
+        "hard/human_minus_historical": [
+          0.00075,
+          -0.0008,
+          0.00226
+        ],
+        "hard/human_minus_soft_history": [
+          0.00092,
+          -0.00032,
+          0.00219
+        ],
+        "hard/human_minus_keep_rejected": [
+          0.00106,
+          -0.00056,
+          0.00274
+        ],
+        "hard/human_minus_extra": [
+          0.00152,
+          -0.00053,
+          0.00373
+        ],
+        "split5/human_minus_screen": [
+          0.00159,
+          -0.00019,
+          0.00334
+        ],
+        "split5/human_minus_status": [
+          0.00157,
+          -0.00025,
+          0.00339
+        ],
+        "split5/human_minus_fixed": [
+          0.00087,
+          -0.00123,
+          0.00299
+        ],
+        "split5/human_minus_historical": [
+          0.00172,
+          -0.00022,
+          0.00395
+        ],
+        "split5/human_minus_soft_history": [
+          0.00126,
+          -0.00017,
+          0.00279
+        ],
+        "split5/human_minus_keep_rejected": [
+          0.0009,
+          -0.00031,
+          0.00213
+        ]
+      },
+      "allocation_sd_of_difference": {
+        "all/human_minus_screen": 0.007102,
+        "all/human_minus_status": 0.006641,
+        "all/human_minus_fixed": 0.007557,
+        "all/human_minus_historical": 0.006943,
+        "all/human_minus_soft_history": 0.006698,
+        "all/human_minus_keep_rejected": 0.007787,
+        "all/human_minus_extra": 0.006012,
+        "split/human_minus_screen": 0.006957,
+        "split/human_minus_status": 0.007101,
+        "split/human_minus_fixed": 0.007234,
+        "split/human_minus_historical": 0.006927,
+        "split/human_minus_soft_history": 0.006158,
+        "split/human_minus_keep_rejected": 0.006269,
+        "split/human_minus_extra": 0.008008,
+        "hard/human_minus_screen": 0.003027,
+        "hard/human_minus_status": 0.003112,
+        "hard/human_minus_fixed": 0.004035,
+        "hard/human_minus_historical": 0.003643,
+        "hard/human_minus_soft_history": 0.003529,
+        "hard/human_minus_keep_rejected": 0.004361,
+        "hard/human_minus_extra": 0.005934,
+        "split5/human_minus_screen": 0.00633,
+        "split5/human_minus_status": 0.005608,
+        "split5/human_minus_fixed": 0.006468,
+        "split5/human_minus_historical": 0.005989,
+        "split5/human_minus_soft_history": 0.005215,
+        "split5/human_minus_keep_rejected": 0.005619
+      }
+    },
+    "communicating_mae": {
+      "scores": {
+        "screen": 0.173087,
+        "all/status": 0.171832,
+        "all/human": 0.171434,
+        "all/fixed": 0.170629,
+        "all/historical": 0.171013,
+        "all/soft_history": 0.170186,
+        "all/keep_rejected": 0.166243,
+        "all/extra": 0.17492,
+        "split/status": 0.172989,
+        "split/human": 0.170275,
+        "split/fixed": 0.171045,
+        "split/historical": 0.171256,
+        "split/soft_history": 0.171852,
+        "split/keep_rejected": 0.169775,
+        "split/extra": 0.176025,
+        "hard/status": 0.172666,
+        "hard/human": 0.171349,
+        "hard/fixed": 0.171332,
+        "hard/historical": 0.171865,
+        "hard/soft_history": 0.172539,
+        "hard/keep_rejected": 0.17046,
+        "hard/extra": 0.172506,
+        "split5/status": 0.172511,
+        "split5/human": 0.172192,
+        "split5/fixed": 0.171379,
+        "split5/historical": 0.171923,
+        "split5/soft_history": 0.171801,
+        "split5/keep_rejected": 0.170077
+      },
+      "differences": {
+        "all/human_minus_screen": [
+          -0.00165,
+          -0.00679,
+          0.00321
+        ],
+        "all/human_minus_status": [
+          -0.0004,
+          -0.00439,
+          0.00357
+        ],
+        "all/human_minus_fixed": [
+          0.00081,
+          -0.00481,
+          0.00648
+        ],
+        "all/human_minus_historical": [
+          0.00042,
+          -0.0045,
+          0.00537
+        ],
+        "all/human_minus_soft_history": [
+          0.00125,
+          -0.00293,
+          0.0057
+        ],
+        "all/human_minus_keep_rejected": [
+          0.00519,
+          -0.00099,
+          0.01146
+        ],
+        "all/human_minus_extra": [
+          -0.00349,
+          -0.01362,
+          0.00711
+        ],
+        "split/human_minus_screen": [
+          -0.00281,
+          -0.00755,
+          0.00179
+        ],
+        "split/human_minus_status": [
+          -0.00271,
+          -0.00693,
+          0.00145
+        ],
+        "split/human_minus_fixed": [
+          -0.00077,
+          -0.00593,
+          0.00472
+        ],
+        "split/human_minus_historical": [
+          -0.00098,
+          -0.00561,
+          0.00374
+        ],
+        "split/human_minus_soft_history": [
+          -0.00158,
+          -0.00576,
+          0.00267
+        ],
+        "split/human_minus_keep_rejected": [
+          0.0005,
+          -0.00281,
+          0.00343
+        ],
+        "split/human_minus_extra": [
+          -0.00575,
+          -0.01282,
+          0.00114
+        ],
+        "hard/human_minus_screen": [
+          -0.00174,
+          -0.00483,
+          0.00129
+        ],
+        "hard/human_minus_status": [
+          -0.00132,
+          -0.00383,
+          0.00119
+        ],
+        "hard/human_minus_fixed": [
+          2e-05,
+          -0.00304,
+          0.00301
+        ],
+        "hard/human_minus_historical": [
+          -0.00052,
+          -0.00326,
+          0.00204
+        ],
+        "hard/human_minus_soft_history": [
+          -0.00119,
+          -0.00354,
+          0.00121
+        ],
+        "hard/human_minus_keep_rejected": [
+          0.00089,
+          -0.00109,
+          0.00282
+        ],
+        "hard/human_minus_extra": [
+          -0.00116,
+          -0.00516,
+          0.003
+        ],
+        "split5/human_minus_screen": [
+          -0.0009,
+          -0.00465,
+          0.00281
+        ],
+        "split5/human_minus_status": [
+          -0.00032,
+          -0.0034,
+          0.00271
+        ],
+        "split5/human_minus_fixed": [
+          0.00081,
+          -0.00303,
+          0.00466
+        ],
+        "split5/human_minus_historical": [
+          0.00027,
+          -0.00253,
+          0.00308
+        ],
+        "split5/human_minus_soft_history": [
+          0.00039,
+          -0.00269,
+          0.00328
+        ],
+        "split5/human_minus_keep_rejected": [
+          0.00211,
+          -0.00025,
+          0.00441
+        ]
+      },
+      "allocation_sd_of_difference": {
+        "all/human_minus_screen": 0.008468,
+        "all/human_minus_status": 0.007252,
+        "all/human_minus_fixed": 0.007126,
+        "all/human_minus_historical": 0.008032,
+        "all/human_minus_soft_history": 0.007121,
+        "all/human_minus_keep_rejected": 0.009819,
+        "all/human_minus_extra": 0.011434,
+        "split/human_minus_screen": 0.008886,
+        "split/human_minus_status": 0.007481,
+        "split/human_minus_fixed": 0.009238,
+        "split/human_minus_historical": 0.010336,
+        "split/human_minus_soft_history": 0.008777,
+        "split/human_minus_keep_rejected": 0.008465,
+        "split/human_minus_extra": 0.012762,
+        "hard/human_minus_screen": 0.007283,
+        "hard/human_minus_status": 0.007415,
+        "hard/human_minus_fixed": 0.00849,
+        "hard/human_minus_historical": 0.00818,
+        "hard/human_minus_soft_history": 0.007096,
+        "hard/human_minus_keep_rejected": 0.006882,
+        "hard/human_minus_extra": 0.0105,
+        "split5/human_minus_screen": 0.007668,
+        "split5/human_minus_status": 0.007717,
+        "split5/human_minus_fixed": 0.00741,
+        "split5/human_minus_historical": 0.008589,
+        "split5/human_minus_soft_history": 0.007727,
+        "split5/human_minus_keep_rejected": 0.007477
+      }
+    }
+  }
+}

@@ -1,0 +1,1759 @@
+{
+  "novel": {
+    "all": {
+      "n": 2196,
+      "scores": {
+        "social": 0.3871,
+        "body": 0.4331,
+        "motion": 0.3816,
+        "distance": 0.3934,
+        "auto": 0.5087,
+        "human": 0.5587,
+        "vision": 0.4854,
+        "pose": 0.4449,
+        "ensemble": 0.536,
+        "all_small_32_one_person": 0.507,
+        "all_small_32_auto": 0.5072,
+        "all_small_32_ensemble": 0.5284,
+        "all_small_32_human": 0.5157,
+        "all_rich_32_one_person": 0.5022,
+        "all_rich_32_auto": 0.5139,
+        "all_rich_32_ensemble": 0.529,
+        "all_rich_32_human": 0.5186,
+        "all_small_256_one_person": 0.5261,
+        "all_small_256_auto": 0.5111,
+        "all_small_256_ensemble": 0.5343,
+        "all_small_256_human": 0.5288,
+        "all_rich_256_one_person": 0.5377,
+        "all_rich_256_auto": 0.5168,
+        "all_rich_256_ensemble": 0.5381,
+        "all_rich_256_human": 0.5322,
+        "all_small_2048_one_person": 0.5308,
+        "all_small_2048_auto": 0.5094,
+        "all_small_2048_ensemble": 0.5339,
+        "all_small_2048_human": 0.5296,
+        "all_rich_2048_one_person": 0.542,
+        "all_rich_2048_auto": 0.5156,
+        "all_rich_2048_ensemble": 0.5379,
+        "all_rich_2048_human": 0.5356,
+        "disputed_small_32_one_person": 0.4812,
+        "disputed_small_32_auto": 0.4809,
+        "disputed_small_32_ensemble": 0.529,
+        "disputed_small_32_human": 0.5058,
+        "disputed_rich_32_one_person": 0.4854,
+        "disputed_rich_32_auto": 0.4817,
+        "disputed_rich_32_ensemble": 0.5273,
+        "disputed_rich_32_human": 0.5052,
+        "disputed_small_256_one_person": 0.5199,
+        "disputed_small_256_auto": 0.4849,
+        "disputed_small_256_ensemble": 0.5325,
+        "disputed_small_256_human": 0.5231,
+        "disputed_rich_256_one_person": 0.5284,
+        "disputed_rich_256_auto": 0.4873,
+        "disputed_rich_256_ensemble": 0.5352,
+        "disputed_rich_256_human": 0.527,
+        "disputed_small_2048_one_person": 0.5224,
+        "disputed_small_2048_auto": 0.4838,
+        "disputed_small_2048_ensemble": 0.5347,
+        "disputed_small_2048_human": 0.5211,
+        "disputed_rich_2048_one_person": 0.5339,
+        "disputed_rich_2048_auto": 0.4876,
+        "disputed_rich_2048_ensemble": 0.5346,
+        "disputed_rich_2048_human": 0.5301
+      },
+      "median_seconds": 4.5905000000000005,
+      "gains": {
+        "all_small_32_one_person_minus_ensemble": [
+          -0.02901,
+          -0.07152,
+          0.01522
+        ],
+        "all_small_32_one_person_minus_all_small_32_ensemble": [
+          -0.02143,
+          -0.05147,
+          0.00778
+        ],
+        "all_small_32_one_person_minus_all_small_32_auto": [
+          -0.00025,
+          -0.0348,
+          0.0387
+        ],
+        "all_small_32_one_person_minus_all_small_32_human": [
+          -0.00874,
+          -0.02652,
+          0.00882
+        ],
+        "all_rich_32_one_person_minus_ensemble": [
+          -0.03381,
+          -0.08208,
+          0.01634
+        ],
+        "all_rich_32_one_person_minus_all_rich_32_ensemble": [
+          -0.0268,
+          -0.05977,
+          0.00749
+        ],
+        "all_rich_32_one_person_minus_all_rich_32_auto": [
+          -0.01175,
+          -0.04775,
+          0.02736
+        ],
+        "all_rich_32_one_person_minus_all_rich_32_human": [
+          -0.01644,
+          -0.03841,
+          0.00509
+        ],
+        "all_small_256_one_person_minus_ensemble": [
+          -0.00988,
+          -0.04515,
+          0.02678
+        ],
+        "all_small_256_one_person_minus_all_small_256_ensemble": [
+          -0.00817,
+          -0.04172,
+          0.02482
+        ],
+        "all_small_256_one_person_minus_all_small_256_auto": [
+          0.01498,
+          -0.02744,
+          0.05792
+        ],
+        "all_small_256_one_person_minus_all_small_256_human": [
+          -0.00273,
+          -0.01726,
+          0.0115
+        ],
+        "all_rich_256_one_person_minus_ensemble": [
+          0.00168,
+          -0.03469,
+          0.04079
+        ],
+        "all_rich_256_one_person_minus_all_rich_256_ensemble": [
+          -0.00048,
+          -0.03376,
+          0.03217
+        ],
+        "all_rich_256_one_person_minus_all_rich_256_auto": [
+          0.02088,
+          -0.01777,
+          0.063
+        ],
+        "all_rich_256_one_person_minus_all_rich_256_human": [
+          0.00546,
+          -0.01076,
+          0.02147
+        ],
+        "all_small_2048_one_person_minus_ensemble": [
+          -0.00521,
+          -0.04099,
+          0.03082
+        ],
+        "all_small_2048_one_person_minus_all_small_2048_ensemble": [
+          -0.00319,
+          -0.04236,
+          0.03619
+        ],
+        "all_small_2048_one_person_minus_all_small_2048_auto": [
+          0.02138,
+          -0.0305,
+          0.07717
+        ],
+        "all_small_2048_one_person_minus_all_small_2048_human": [
+          0.00116,
+          -0.02136,
+          0.02692
+        ],
+        "all_rich_2048_one_person_minus_ensemble": [
+          0.00606,
+          -0.0317,
+          0.04865
+        ],
+        "all_rich_2048_one_person_minus_all_rich_2048_ensemble": [
+          0.00414,
+          -0.03282,
+          0.04564
+        ],
+        "all_rich_2048_one_person_minus_all_rich_2048_auto": [
+          0.02641,
+          -0.02091,
+          0.07541
+        ],
+        "all_rich_2048_one_person_minus_all_rich_2048_human": [
+          0.00644,
+          -0.01871,
+          0.03087
+        ],
+        "disputed_small_32_one_person_minus_ensemble": [
+          -0.05474,
+          -0.1057,
+          -0.00343
+        ],
+        "disputed_small_32_one_person_minus_disputed_small_32_ensemble": [
+          -0.04779,
+          -0.08684,
+          -0.0097
+        ],
+        "disputed_small_32_one_person_minus_disputed_small_32_auto": [
+          0.00036,
+          -0.04967,
+          0.05344
+        ],
+        "disputed_small_32_one_person_minus_disputed_small_32_human": [
+          -0.02454,
+          -0.04716,
+          -0.00229
+        ],
+        "disputed_rich_32_one_person_minus_ensemble": [
+          -0.05061,
+          -0.09995,
+          0.00113
+        ],
+        "disputed_rich_32_one_person_minus_disputed_rich_32_ensemble": [
+          -0.04189,
+          -0.078,
+          -0.00321
+        ],
+        "disputed_rich_32_one_person_minus_disputed_rich_32_auto": [
+          0.00369,
+          -0.04222,
+          0.05422
+        ],
+        "disputed_rich_32_one_person_minus_disputed_rich_32_human": [
+          -0.01985,
+          -0.04362,
+          0.00448
+        ],
+        "disputed_small_256_one_person_minus_ensemble": [
+          -0.01607,
+          -0.06129,
+          0.02777
+        ],
+        "disputed_small_256_one_person_minus_disputed_small_256_ensemble": [
+          -0.01261,
+          -0.04928,
+          0.02112
+        ],
+        "disputed_small_256_one_person_minus_disputed_small_256_auto": [
+          0.035,
+          -0.02686,
+          0.10399
+        ],
+        "disputed_small_256_one_person_minus_disputed_small_256_human": [
+          -0.00321,
+          -0.02399,
+          0.01773
+        ],
+        "disputed_rich_256_one_person_minus_ensemble": [
+          -0.00758,
+          -0.05132,
+          0.03861
+        ],
+        "disputed_rich_256_one_person_minus_disputed_rich_256_ensemble": [
+          -0.00685,
+          -0.0403,
+          0.02662
+        ],
+        "disputed_rich_256_one_person_minus_disputed_rich_256_auto": [
+          0.0411,
+          -0.01668,
+          0.1031
+        ],
+        "disputed_rich_256_one_person_minus_disputed_rich_256_human": [
+          0.00134,
+          -0.02107,
+          0.024
+        ],
+        "disputed_small_2048_one_person_minus_ensemble": [
+          -0.01352,
+          -0.06169,
+          0.03425
+        ],
+        "disputed_small_2048_one_person_minus_disputed_small_2048_ensemble": [
+          -0.0123,
+          -0.05612,
+          0.02649
+        ],
+        "disputed_small_2048_one_person_minus_disputed_small_2048_auto": [
+          0.03866,
+          -0.02878,
+          0.11428
+        ],
+        "disputed_small_2048_one_person_minus_disputed_small_2048_human": [
+          0.00139,
+          -0.02443,
+          0.02954
+        ],
+        "disputed_rich_2048_one_person_minus_ensemble": [
+          -0.00203,
+          -0.05095,
+          0.04509
+        ],
+        "disputed_rich_2048_one_person_minus_disputed_rich_2048_ensemble": [
+          -0.00061,
+          -0.04714,
+          0.03983
+        ],
+        "disputed_rich_2048_one_person_minus_disputed_rich_2048_auto": [
+          0.04636,
+          -0.01718,
+          0.11574
+        ],
+        "disputed_rich_2048_one_person_minus_disputed_rich_2048_human": [
+          0.0038,
+          -0.0216,
+          0.02909
+        ]
+      }
+    },
+    "disputed": {
+      "n": 1193,
+      "scores": {
+        "social": 0.3445,
+        "body": 0.3889,
+        "motion": 0.337,
+        "distance": 0.3286,
+        "auto": 0.451,
+        "human": 0.5289,
+        "vision": 0.4761,
+        "pose": 0.3336,
+        "ensemble": 0.4971,
+        "all_small_32_one_person": 0.4736,
+        "all_small_32_auto": 0.458,
+        "all_small_32_ensemble": 0.4909,
+        "all_small_32_human": 0.4795,
+        "all_rich_32_one_person": 0.4702,
+        "all_rich_32_auto": 0.4687,
+        "all_rich_32_ensemble": 0.4925,
+        "all_rich_32_human": 0.4833,
+        "all_small_256_one_person": 0.4916,
+        "all_small_256_auto": 0.4577,
+        "all_small_256_ensemble": 0.4965,
+        "all_small_256_human": 0.4905,
+        "all_rich_256_one_person": 0.5046,
+        "all_rich_256_auto": 0.4655,
+        "all_rich_256_ensemble": 0.5021,
+        "all_rich_256_human": 0.4944,
+        "all_small_2048_one_person": 0.4969,
+        "all_small_2048_auto": 0.4544,
+        "all_small_2048_ensemble": 0.4971,
+        "all_small_2048_human": 0.4909,
+        "all_rich_2048_one_person": 0.5072,
+        "all_rich_2048_auto": 0.4638,
+        "all_rich_2048_ensemble": 0.5017,
+        "all_rich_2048_human": 0.4965,
+        "disputed_small_32_one_person": 0.4591,
+        "disputed_small_32_auto": 0.4451,
+        "disputed_small_32_ensemble": 0.4943,
+        "disputed_small_32_human": 0.4713,
+        "disputed_rich_32_one_person": 0.4628,
+        "disputed_rich_32_auto": 0.4516,
+        "disputed_rich_32_ensemble": 0.4918,
+        "disputed_rich_32_human": 0.4712,
+        "disputed_small_256_one_person": 0.4932,
+        "disputed_small_256_auto": 0.4455,
+        "disputed_small_256_ensemble": 0.4947,
+        "disputed_small_256_human": 0.4882,
+        "disputed_rich_256_one_person": 0.5012,
+        "disputed_rich_256_auto": 0.4493,
+        "disputed_rich_256_ensemble": 0.499,
+        "disputed_rich_256_human": 0.4922,
+        "disputed_small_2048_one_person": 0.4926,
+        "disputed_small_2048_auto": 0.4453,
+        "disputed_small_2048_ensemble": 0.4971,
+        "disputed_small_2048_human": 0.4876,
+        "disputed_rich_2048_one_person": 0.5013,
+        "disputed_rich_2048_auto": 0.4495,
+        "disputed_rich_2048_ensemble": 0.4978,
+        "disputed_rich_2048_human": 0.4971
+      },
+      "median_seconds": 4.715,
+      "gains": {
+        "all_small_32_one_person_minus_ensemble": [
+          -0.02343,
+          -0.08494,
+          0.03304
+        ],
+        "all_small_32_one_person_minus_all_small_32_ensemble": [
+          -0.01727,
+          -0.05553,
+          0.01742
+        ],
+        "all_small_32_one_person_minus_all_small_32_auto": [
+          0.01559,
+          -0.03622,
+          0.06897
+        ],
+        "all_small_32_one_person_minus_all_small_32_human": [
+          -0.00591,
+          -0.02826,
+          0.01704
+        ],
+        "all_rich_32_one_person_minus_ensemble": [
+          -0.02687,
+          -0.09625,
+          0.03829
+        ],
+        "all_rich_32_one_person_minus_all_rich_32_ensemble": [
+          -0.02234,
+          -0.06289,
+          0.01956
+        ],
+        "all_rich_32_one_person_minus_all_rich_32_auto": [
+          0.00155,
+          -0.04977,
+          0.05518
+        ],
+        "all_rich_32_one_person_minus_all_rich_32_human": [
+          -0.01308,
+          -0.04065,
+          0.01384
+        ],
+        "all_small_256_one_person_minus_ensemble": [
+          -0.00549,
+          -0.05313,
+          0.04046
+        ],
+        "all_small_256_one_person_minus_all_small_256_ensemble": [
+          -0.00495,
+          -0.04903,
+          0.03859
+        ],
+        "all_small_256_one_person_minus_all_small_256_auto": [
+          0.03391,
+          -0.03159,
+          0.10018
+        ],
+        "all_small_256_one_person_minus_all_small_256_human": [
+          0.00105,
+          -0.02091,
+          0.02233
+        ],
+        "all_rich_256_one_person_minus_ensemble": [
+          0.00754,
+          -0.05052,
+          0.06678
+        ],
+        "all_rich_256_one_person_minus_all_rich_256_ensemble": [
+          0.00251,
+          -0.04648,
+          0.04885
+        ],
+        "all_rich_256_one_person_minus_all_rich_256_auto": [
+          0.03906,
+          -0.0207,
+          0.10187
+        ],
+        "all_rich_256_one_person_minus_all_rich_256_human": [
+          0.01018,
+          -0.01499,
+          0.03709
+        ],
+        "all_small_2048_one_person_minus_ensemble": [
+          -0.00021,
+          -0.04584,
+          0.04479
+        ],
+        "all_small_2048_one_person_minus_all_small_2048_ensemble": [
+          -0.00021,
+          -0.0535,
+          0.05319
+        ],
+        "all_small_2048_one_person_minus_all_small_2048_auto": [
+          0.04241,
+          -0.03598,
+          0.12595
+        ],
+        "all_small_2048_one_person_minus_all_small_2048_human": [
+          0.00595,
+          -0.03135,
+          0.04569
+        ],
+        "all_rich_2048_one_person_minus_ensemble": [
+          0.0101,
+          -0.05042,
+          0.07205
+        ],
+        "all_rich_2048_one_person_minus_all_rich_2048_ensemble": [
+          0.00545,
+          -0.05701,
+          0.06263
+        ],
+        "all_rich_2048_one_person_minus_all_rich_2048_auto": [
+          0.04338,
+          -0.03332,
+          0.11741
+        ],
+        "all_rich_2048_one_person_minus_all_rich_2048_human": [
+          0.01065,
+          -0.02635,
+          0.05112
+        ],
+        "disputed_small_32_one_person_minus_ensemble": [
+          -0.03801,
+          -0.10094,
+          0.02319
+        ],
+        "disputed_small_32_one_person_minus_disputed_small_32_ensemble": [
+          -0.03529,
+          -0.076,
+          0.00695
+        ],
+        "disputed_small_32_one_person_minus_disputed_small_32_auto": [
+          0.01391,
+          -0.05523,
+          0.08162
+        ],
+        "disputed_small_32_one_person_minus_disputed_small_32_human": [
+          -0.01228,
+          -0.03847,
+          0.01455
+        ],
+        "disputed_rich_32_one_person_minus_ensemble": [
+          -0.03428,
+          -0.0996,
+          0.03216
+        ],
+        "disputed_rich_32_one_person_minus_disputed_rich_32_ensemble": [
+          -0.02904,
+          -0.07272,
+          0.01576
+        ],
+        "disputed_rich_32_one_person_minus_disputed_rich_32_auto": [
+          0.01115,
+          -0.05307,
+          0.07819
+        ],
+        "disputed_rich_32_one_person_minus_disputed_rich_32_human": [
+          -0.00842,
+          -0.03707,
+          0.02183
+        ],
+        "disputed_small_256_one_person_minus_ensemble": [
+          -0.00386,
+          -0.06109,
+          0.05065
+        ],
+        "disputed_small_256_one_person_minus_disputed_small_256_ensemble": [
+          -0.00151,
+          -0.04346,
+          0.0364
+        ],
+        "disputed_small_256_one_person_minus_disputed_small_256_auto": [
+          0.04769,
+          -0.03451,
+          0.1303
+        ],
+        "disputed_small_256_one_person_minus_disputed_small_256_human": [
+          0.00499,
+          -0.02336,
+          0.0364
+        ],
+        "disputed_rich_256_one_person_minus_ensemble": [
+          0.00411,
+          -0.05988,
+          0.0674
+        ],
+        "disputed_rich_256_one_person_minus_disputed_rich_256_ensemble": [
+          0.00222,
+          -0.04341,
+          0.04861
+        ],
+        "disputed_rich_256_one_person_minus_disputed_rich_256_auto": [
+          0.05184,
+          -0.02442,
+          0.13282
+        ],
+        "disputed_rich_256_one_person_minus_disputed_rich_256_human": [
+          0.00897,
+          -0.02449,
+          0.04383
+        ],
+        "disputed_small_2048_one_person_minus_ensemble": [
+          -0.00444,
+          -0.06496,
+          0.05576
+        ],
+        "disputed_small_2048_one_person_minus_disputed_small_2048_ensemble": [
+          -0.00444,
+          -0.05593,
+          0.04442
+        ],
+        "disputed_small_2048_one_person_minus_disputed_small_2048_auto": [
+          0.04736,
+          -0.04122,
+          0.13895
+        ],
+        "disputed_small_2048_one_person_minus_disputed_small_2048_human": [
+          0.00503,
+          -0.03378,
+          0.04884
+        ],
+        "disputed_rich_2048_one_person_minus_ensemble": [
+          0.00423,
+          -0.06739,
+          0.07132
+        ],
+        "disputed_rich_2048_one_person_minus_disputed_rich_2048_ensemble": [
+          0.00348,
+          -0.06123,
+          0.05704
+        ],
+        "disputed_rich_2048_one_person_minus_disputed_rich_2048_auto": [
+          0.0518,
+          -0.03108,
+          0.14028
+        ],
+        "disputed_rich_2048_one_person_minus_disputed_rich_2048_human": [
+          0.00423,
+          -0.03376,
+          0.04322
+        ]
+      }
+    }
+  },
+  "earlier": {
+    "all": {
+      "n": 226,
+      "scores": {
+        "social": 0.3717,
+        "body": 0.3761,
+        "motion": 0.3142,
+        "distance": 0.3496,
+        "auto": 0.469,
+        "human": 0.5752,
+        "vision": 0.5044,
+        "pose": 0.3451,
+        "ensemble": 0.5,
+        "all_small_32_one_person": 0.4878,
+        "all_small_32_auto": 0.49,
+        "all_small_32_ensemble": 0.5124,
+        "all_small_32_human": 0.5004,
+        "all_rich_32_one_person": 0.4996,
+        "all_rich_32_auto": 0.4907,
+        "all_rich_32_ensemble": 0.5066,
+        "all_rich_32_human": 0.5002,
+        "all_small_256_one_person": 0.5095,
+        "all_small_256_auto": 0.4803,
+        "all_small_256_ensemble": 0.5044,
+        "all_small_256_human": 0.5119,
+        "all_rich_256_one_person": 0.5235,
+        "all_rich_256_auto": 0.4754,
+        "all_rich_256_ensemble": 0.5073,
+        "all_rich_256_human": 0.5044,
+        "all_small_2048_one_person": 0.5128,
+        "all_small_2048_auto": 0.4794,
+        "all_small_2048_ensemble": 0.504,
+        "all_small_2048_human": 0.4949,
+        "all_rich_2048_one_person": 0.5226,
+        "all_rich_2048_auto": 0.4648,
+        "all_rich_2048_ensemble": 0.5049,
+        "all_rich_2048_human": 0.4925,
+        "disputed_small_32_one_person": 0.4949,
+        "disputed_small_32_auto": 0.4914,
+        "disputed_small_32_ensemble": 0.5095,
+        "disputed_small_32_human": 0.5044,
+        "disputed_rich_32_one_person": 0.4903,
+        "disputed_rich_32_auto": 0.4927,
+        "disputed_rich_32_ensemble": 0.5086,
+        "disputed_rich_32_human": 0.4958,
+        "disputed_small_256_one_person": 0.5186,
+        "disputed_small_256_auto": 0.4838,
+        "disputed_small_256_ensemble": 0.5011,
+        "disputed_small_256_human": 0.5069,
+        "disputed_rich_256_one_person": 0.5265,
+        "disputed_rich_256_auto": 0.4905,
+        "disputed_rich_256_ensemble": 0.5015,
+        "disputed_rich_256_human": 0.4958,
+        "disputed_small_2048_one_person": 0.5142,
+        "disputed_small_2048_auto": 0.483,
+        "disputed_small_2048_ensemble": 0.5033,
+        "disputed_small_2048_human": 0.4909,
+        "disputed_rich_2048_one_person": 0.523,
+        "disputed_rich_2048_auto": 0.4838,
+        "disputed_rich_2048_ensemble": 0.504,
+        "disputed_rich_2048_human": 0.485
+      },
+      "median_seconds": 4.9085
+    },
+    "disputed": {
+      "n": 129,
+      "scores": {
+        "social": 0.3798,
+        "body": 0.3488,
+        "motion": 0.3256,
+        "distance": 0.3488,
+        "auto": 0.5039,
+        "human": 0.5814,
+        "vision": 0.5116,
+        "pose": 0.2868,
+        "ensemble": 0.5504,
+        "all_small_32_one_person": 0.4911,
+        "all_small_32_auto": 0.5105,
+        "all_small_32_ensemble": 0.5353,
+        "all_small_32_human": 0.5109,
+        "all_rich_32_one_person": 0.5054,
+        "all_rich_32_auto": 0.5128,
+        "all_rich_32_ensemble": 0.5287,
+        "all_rich_32_human": 0.5035,
+        "all_small_256_one_person": 0.5186,
+        "all_small_256_auto": 0.5066,
+        "all_small_256_ensemble": 0.5477,
+        "all_small_256_human": 0.5252,
+        "all_rich_256_one_person": 0.5318,
+        "all_rich_256_auto": 0.5012,
+        "all_rich_256_ensemble": 0.5477,
+        "all_rich_256_human": 0.5109,
+        "all_small_2048_one_person": 0.531,
+        "all_small_2048_auto": 0.5066,
+        "all_small_2048_ensemble": 0.5566,
+        "all_small_2048_human": 0.5275,
+        "all_rich_2048_one_person": 0.5438,
+        "all_rich_2048_auto": 0.4946,
+        "all_rich_2048_ensemble": 0.5581,
+        "all_rich_2048_human": 0.5132,
+        "disputed_small_32_one_person": 0.4992,
+        "disputed_small_32_auto": 0.495,
+        "disputed_small_32_ensemble": 0.5368,
+        "disputed_small_32_human": 0.5151,
+        "disputed_rich_32_one_person": 0.4965,
+        "disputed_rich_32_auto": 0.4903,
+        "disputed_rich_32_ensemble": 0.526,
+        "disputed_rich_32_human": 0.5004,
+        "disputed_small_256_one_person": 0.5264,
+        "disputed_small_256_auto": 0.4907,
+        "disputed_small_256_ensemble": 0.5368,
+        "disputed_small_256_human": 0.5225,
+        "disputed_rich_256_one_person": 0.531,
+        "disputed_rich_256_auto": 0.4938,
+        "disputed_rich_256_ensemble": 0.5314,
+        "disputed_rich_256_human": 0.5105,
+        "disputed_small_2048_one_person": 0.5244,
+        "disputed_small_2048_auto": 0.4884,
+        "disputed_small_2048_ensemble": 0.5403,
+        "disputed_small_2048_human": 0.519,
+        "disputed_rich_2048_one_person": 0.538,
+        "disputed_rich_2048_auto": 0.4915,
+        "disputed_rich_2048_ensemble": 0.5403,
+        "disputed_rich_2048_human": 0.4977
+      },
+      "median_seconds": 4.772
+    }
+  },
+  "retrieval": {
+    "mean": {
+      "social": {
+        "joint": 0.2193,
+        "cooperation": 0.1551,
+        "communicating": 0.1802
+      },
+      "body": {
+        "joint": 0.2153,
+        "cooperation": 0.1473,
+        "communicating": 0.1966
+      },
+      "motion": {
+        "joint": 0.1797,
+        "cooperation": 0.1294,
+        "communicating": 0.1972
+      },
+      "distance": {
+        "joint": 0.2069,
+        "cooperation": 0.1644,
+        "communicating": 0.1973
+      },
+      "auto": {
+        "joint": 0.186,
+        "cooperation": 0.134,
+        "communicating": 0.1834
+      },
+      "human": {
+        "joint": 0.1789,
+        "cooperation": 0.1217,
+        "communicating": 0.1692
+      },
+      "vision": {
+        "joint": 0.2006,
+        "cooperation": 0.1385,
+        "communicating": 0.2295
+      },
+      "pose": {
+        "joint": 0.2088,
+        "cooperation": 0.1561,
+        "communicating": 0.1598
+      },
+      "ensemble": {
+        "joint": 0.1939,
+        "cooperation": 0.122,
+        "communicating": 0.1745
+      },
+      "all_small_32_one_person": {
+        "joint": 0.1897,
+        "cooperation": 0.1271,
+        "communicating": 0.1913
+      },
+      "all_small_32_auto": {
+        "joint": 0.1848,
+        "cooperation": 0.1293,
+        "communicating": 0.1843
+      },
+      "all_small_32_ensemble": {
+        "joint": 0.185,
+        "cooperation": 0.1255,
+        "communicating": 0.1802
+      },
+      "all_small_32_human": {
+        "joint": 0.1856,
+        "cooperation": 0.1254,
+        "communicating": 0.1853
+      },
+      "all_rich_32_one_person": {
+        "joint": 0.1853,
+        "cooperation": 0.1302,
+        "communicating": 0.1936
+      },
+      "all_rich_32_auto": {
+        "joint": 0.1872,
+        "cooperation": 0.1291,
+        "communicating": 0.184
+      },
+      "all_rich_32_ensemble": {
+        "joint": 0.1861,
+        "cooperation": 0.1248,
+        "communicating": 0.1809
+      },
+      "all_rich_32_human": {
+        "joint": 0.1852,
+        "cooperation": 0.1265,
+        "communicating": 0.1863
+      },
+      "all_small_256_one_person": {
+        "joint": 0.188,
+        "cooperation": 0.1248,
+        "communicating": 0.182
+      },
+      "all_small_256_auto": {
+        "joint": 0.1835,
+        "cooperation": 0.1319,
+        "communicating": 0.183
+      },
+      "all_small_256_ensemble": {
+        "joint": 0.1855,
+        "cooperation": 0.1209,
+        "communicating": 0.1763
+      },
+      "all_small_256_human": {
+        "joint": 0.1882,
+        "cooperation": 0.1255,
+        "communicating": 0.1774
+      },
+      "all_rich_256_one_person": {
+        "joint": 0.186,
+        "cooperation": 0.1238,
+        "communicating": 0.1821
+      },
+      "all_rich_256_auto": {
+        "joint": 0.1831,
+        "cooperation": 0.1311,
+        "communicating": 0.182
+      },
+      "all_rich_256_ensemble": {
+        "joint": 0.1849,
+        "cooperation": 0.1211,
+        "communicating": 0.1766
+      },
+      "all_rich_256_human": {
+        "joint": 0.1853,
+        "cooperation": 0.1255,
+        "communicating": 0.1756
+      },
+      "all_small_2048_one_person": {
+        "joint": 0.1862,
+        "cooperation": 0.1238,
+        "communicating": 0.1808
+      },
+      "all_small_2048_auto": {
+        "joint": 0.1849,
+        "cooperation": 0.1334,
+        "communicating": 0.1814
+      },
+      "all_small_2048_ensemble": {
+        "joint": 0.1868,
+        "cooperation": 0.118,
+        "communicating": 0.1741
+      },
+      "all_small_2048_human": {
+        "joint": 0.1875,
+        "cooperation": 0.1265,
+        "communicating": 0.1747
+      },
+      "all_rich_2048_one_person": {
+        "joint": 0.1854,
+        "cooperation": 0.1246,
+        "communicating": 0.1826
+      },
+      "all_rich_2048_auto": {
+        "joint": 0.1845,
+        "cooperation": 0.1333,
+        "communicating": 0.1819
+      },
+      "all_rich_2048_ensemble": {
+        "joint": 0.1866,
+        "cooperation": 0.119,
+        "communicating": 0.1756
+      },
+      "all_rich_2048_human": {
+        "joint": 0.1852,
+        "cooperation": 0.1251,
+        "communicating": 0.1729
+      },
+      "disputed_small_32_one_person": {
+        "joint": 0.1949,
+        "cooperation": 0.131,
+        "communicating": 0.1985
+      },
+      "disputed_small_32_auto": {
+        "joint": 0.1912,
+        "cooperation": 0.1279,
+        "communicating": 0.1901
+      },
+      "disputed_small_32_ensemble": {
+        "joint": 0.1849,
+        "cooperation": 0.1239,
+        "communicating": 0.1793
+      },
+      "disputed_small_32_human": {
+        "joint": 0.1932,
+        "cooperation": 0.1272,
+        "communicating": 0.1911
+      },
+      "disputed_rich_32_one_person": {
+        "joint": 0.1917,
+        "cooperation": 0.1302,
+        "communicating": 0.2025
+      },
+      "disputed_rich_32_auto": {
+        "joint": 0.1886,
+        "cooperation": 0.1288,
+        "communicating": 0.1913
+      },
+      "disputed_rich_32_ensemble": {
+        "joint": 0.1854,
+        "cooperation": 0.1247,
+        "communicating": 0.1804
+      },
+      "disputed_rich_32_human": {
+        "joint": 0.1895,
+        "cooperation": 0.1264,
+        "communicating": 0.1902
+      },
+      "disputed_small_256_one_person": {
+        "joint": 0.1877,
+        "cooperation": 0.126,
+        "communicating": 0.1897
+      },
+      "disputed_small_256_auto": {
+        "joint": 0.1949,
+        "cooperation": 0.1278,
+        "communicating": 0.1796
+      },
+      "disputed_small_256_ensemble": {
+        "joint": 0.1859,
+        "cooperation": 0.1243,
+        "communicating": 0.1765
+      },
+      "disputed_small_256_human": {
+        "joint": 0.1883,
+        "cooperation": 0.1281,
+        "communicating": 0.1783
+      },
+      "disputed_rich_256_one_person": {
+        "joint": 0.1853,
+        "cooperation": 0.1241,
+        "communicating": 0.1917
+      },
+      "disputed_rich_256_auto": {
+        "joint": 0.1948,
+        "cooperation": 0.1289,
+        "communicating": 0.1816
+      },
+      "disputed_rich_256_ensemble": {
+        "joint": 0.186,
+        "cooperation": 0.1238,
+        "communicating": 0.1752
+      },
+      "disputed_rich_256_human": {
+        "joint": 0.1877,
+        "cooperation": 0.1282,
+        "communicating": 0.178
+      },
+      "disputed_small_2048_one_person": {
+        "joint": 0.1882,
+        "cooperation": 0.1252,
+        "communicating": 0.1844
+      },
+      "disputed_small_2048_auto": {
+        "joint": 0.1955,
+        "cooperation": 0.1281,
+        "communicating": 0.1781
+      },
+      "disputed_small_2048_ensemble": {
+        "joint": 0.1872,
+        "cooperation": 0.1241,
+        "communicating": 0.1769
+      },
+      "disputed_small_2048_human": {
+        "joint": 0.187,
+        "cooperation": 0.1262,
+        "communicating": 0.1765
+      },
+      "disputed_rich_2048_one_person": {
+        "joint": 0.1878,
+        "cooperation": 0.1263,
+        "communicating": 0.1855
+      },
+      "disputed_rich_2048_auto": {
+        "joint": 0.1927,
+        "cooperation": 0.1271,
+        "communicating": 0.1775
+      },
+      "disputed_rich_2048_ensemble": {
+        "joint": 0.1856,
+        "cooperation": 0.1244,
+        "communicating": 0.1747
+      },
+      "disputed_rich_2048_human": {
+        "joint": 0.1859,
+        "cooperation": 0.1276,
+        "communicating": 0.1728
+      }
+    },
+    "gains": {
+      "joint": {
+        "all_small_32_one_person_minus_ensemble": [
+          0.00418,
+          -0.00995,
+          0.01892
+        ],
+        "all_small_32_one_person_minus_all_small_32_ensemble": [
+          -0.00474,
+          -0.01379,
+          0.00454
+        ],
+        "all_small_32_one_person_minus_all_small_32_auto": [
+          -0.00497,
+          -0.01905,
+          0.00896
+        ],
+        "all_small_32_one_person_minus_all_small_32_human": [
+          -0.00416,
+          -0.01,
+          0.00173
+        ],
+        "all_rich_32_one_person_minus_ensemble": [
+          0.00865,
+          -0.00725,
+          0.02505
+        ],
+        "all_rich_32_one_person_minus_all_rich_32_ensemble": [
+          0.00081,
+          -0.00871,
+          0.01082
+        ],
+        "all_rich_32_one_person_minus_all_rich_32_auto": [
+          0.00199,
+          -0.01281,
+          0.01697
+        ],
+        "all_rich_32_one_person_minus_all_rich_32_human": [
+          -2e-05,
+          -0.00699,
+          0.00713
+        ],
+        "all_small_256_one_person_minus_ensemble": [
+          0.00591,
+          -0.00811,
+          0.01939
+        ],
+        "all_small_256_one_person_minus_all_small_256_ensemble": [
+          -0.00254,
+          -0.0171,
+          0.01093
+        ],
+        "all_small_256_one_person_minus_all_small_256_auto": [
+          -0.00451,
+          -0.02445,
+          0.01415
+        ],
+        "all_small_256_one_person_minus_all_small_256_human": [
+          0.00022,
+          -0.00478,
+          0.00533
+        ],
+        "all_rich_256_one_person_minus_ensemble": [
+          0.00787,
+          -0.00606,
+          0.02195
+        ],
+        "all_rich_256_one_person_minus_all_rich_256_ensemble": [
+          -0.00111,
+          -0.01527,
+          0.01251
+        ],
+        "all_rich_256_one_person_minus_all_rich_256_auto": [
+          -0.00295,
+          -0.02202,
+          0.01533
+        ],
+        "all_rich_256_one_person_minus_all_rich_256_human": [
+          -0.00077,
+          -0.00697,
+          0.0058
+        ],
+        "all_small_2048_one_person_minus_ensemble": [
+          0.00772,
+          -0.00673,
+          0.02159
+        ],
+        "all_small_2048_one_person_minus_all_small_2048_ensemble": [
+          0.00057,
+          -0.01594,
+          0.0159
+        ],
+        "all_small_2048_one_person_minus_all_small_2048_auto": [
+          -0.00133,
+          -0.02163,
+          0.01769
+        ],
+        "all_small_2048_one_person_minus_all_small_2048_human": [
+          0.00131,
+          -0.00438,
+          0.00765
+        ],
+        "all_rich_2048_one_person_minus_ensemble": [
+          0.00855,
+          -0.00525,
+          0.02146
+        ],
+        "all_rich_2048_one_person_minus_all_rich_2048_ensemble": [
+          0.00127,
+          -0.01432,
+          0.01662
+        ],
+        "all_rich_2048_one_person_minus_all_rich_2048_auto": [
+          -0.00087,
+          -0.02046,
+          0.01808
+        ],
+        "all_rich_2048_one_person_minus_all_rich_2048_human": [
+          -0.00013,
+          -0.00743,
+          0.00788
+        ],
+        "disputed_small_32_one_person_minus_ensemble": [
+          -0.00104,
+          -0.01782,
+          0.01578
+        ],
+        "disputed_small_32_one_person_minus_disputed_small_32_ensemble": [
+          -0.01007,
+          -0.02101,
+          0.00083
+        ],
+        "disputed_small_32_one_person_minus_disputed_small_32_auto": [
+          -0.00377,
+          -0.01926,
+          0.01182
+        ],
+        "disputed_small_32_one_person_minus_disputed_small_32_human": [
+          -0.00173,
+          -0.00818,
+          0.00501
+        ],
+        "disputed_rich_32_one_person_minus_ensemble": [
+          0.00223,
+          -0.01645,
+          0.02108
+        ],
+        "disputed_rich_32_one_person_minus_disputed_rich_32_ensemble": [
+          -0.00632,
+          -0.01899,
+          0.00631
+        ],
+        "disputed_rich_32_one_person_minus_disputed_rich_32_auto": [
+          -0.00309,
+          -0.01804,
+          0.01195
+        ],
+        "disputed_rich_32_one_person_minus_disputed_rich_32_human": [
+          -0.00218,
+          -0.01008,
+          0.00606
+        ],
+        "disputed_small_256_one_person_minus_ensemble": [
+          0.00622,
+          -0.00971,
+          0.0222
+        ],
+        "disputed_small_256_one_person_minus_disputed_small_256_ensemble": [
+          -0.0018,
+          -0.01369,
+          0.01017
+        ],
+        "disputed_small_256_one_person_minus_disputed_small_256_auto": [
+          0.0072,
+          -0.01432,
+          0.02853
+        ],
+        "disputed_small_256_one_person_minus_disputed_small_256_human": [
+          0.00057,
+          -0.00644,
+          0.00774
+        ],
+        "disputed_rich_256_one_person_minus_ensemble": [
+          0.00864,
+          -0.00833,
+          0.02541
+        ],
+        "disputed_rich_256_one_person_minus_disputed_rich_256_ensemble": [
+          0.00075,
+          -0.01144,
+          0.01348
+        ],
+        "disputed_rich_256_one_person_minus_disputed_rich_256_auto": [
+          0.00958,
+          -0.01133,
+          0.0301
+        ],
+        "disputed_rich_256_one_person_minus_disputed_rich_256_human": [
+          0.00242,
+          -0.00545,
+          0.01074
+        ],
+        "disputed_small_2048_one_person_minus_ensemble": [
+          0.00569,
+          -0.01047,
+          0.02097
+        ],
+        "disputed_small_2048_one_person_minus_disputed_small_2048_ensemble": [
+          -0.00099,
+          -0.01471,
+          0.01265
+        ],
+        "disputed_small_2048_one_person_minus_disputed_small_2048_auto": [
+          0.00732,
+          -0.01506,
+          0.02914
+        ],
+        "disputed_small_2048_one_person_minus_disputed_small_2048_human": [
+          -0.00119,
+          -0.00982,
+          0.00717
+        ],
+        "disputed_rich_2048_one_person_minus_ensemble": [
+          0.00608,
+          -0.01011,
+          0.02157
+        ],
+        "disputed_rich_2048_one_person_minus_disputed_rich_2048_ensemble": [
+          -0.00227,
+          -0.0166,
+          0.01218
+        ],
+        "disputed_rich_2048_one_person_minus_disputed_rich_2048_auto": [
+          0.00485,
+          -0.01689,
+          0.02659
+        ],
+        "disputed_rich_2048_one_person_minus_disputed_rich_2048_human": [
+          -0.00194,
+          -0.00929,
+          0.00458
+        ]
+      },
+      "cooperation": {
+        "all_small_32_one_person_minus_ensemble": [
+          -0.00512,
+          -0.01517,
+          0.00498
+        ],
+        "all_small_32_one_person_minus_all_small_32_ensemble": [
+          -0.00157,
+          -0.00743,
+          0.00425
+        ],
+        "all_small_32_one_person_minus_all_small_32_auto": [
+          0.00221,
+          -0.00556,
+          0.00996
+        ],
+        "all_small_32_one_person_minus_all_small_32_human": [
+          -0.0017,
+          -0.00604,
+          0.00266
+        ],
+        "all_rich_32_one_person_minus_ensemble": [
+          -0.00822,
+          -0.01894,
+          0.00268
+        ],
+        "all_rich_32_one_person_minus_all_rich_32_ensemble": [
+          -0.00542,
+          -0.01219,
+          0.00146
+        ],
+        "all_rich_32_one_person_minus_all_rich_32_auto": [
+          -0.00104,
+          -0.00883,
+          0.00688
+        ],
+        "all_rich_32_one_person_minus_all_rich_32_human": [
+          -0.00371,
+          -0.00778,
+          0.00064
+        ],
+        "all_small_256_one_person_minus_ensemble": [
+          -0.00284,
+          -0.01172,
+          0.00687
+        ],
+        "all_small_256_one_person_minus_all_small_256_ensemble": [
+          -0.00387,
+          -0.0133,
+          0.0055
+        ],
+        "all_small_256_one_person_minus_all_small_256_auto": [
+          0.00714,
+          -0.00467,
+          0.01947
+        ],
+        "all_small_256_one_person_minus_all_small_256_human": [
+          0.00068,
+          -0.00331,
+          0.00481
+        ],
+        "all_rich_256_one_person_minus_ensemble": [
+          -0.00185,
+          -0.01097,
+          0.00755
+        ],
+        "all_rich_256_one_person_minus_all_rich_256_ensemble": [
+          -0.00273,
+          -0.01225,
+          0.00654
+        ],
+        "all_rich_256_one_person_minus_all_rich_256_auto": [
+          0.00734,
+          -0.00407,
+          0.01943
+        ],
+        "all_rich_256_one_person_minus_all_rich_256_human": [
+          0.00169,
+          -0.00298,
+          0.00645
+        ],
+        "all_small_2048_one_person_minus_ensemble": [
+          -0.00188,
+          -0.01049,
+          0.00709
+        ],
+        "all_small_2048_one_person_minus_all_small_2048_ensemble": [
+          -0.00587,
+          -0.01573,
+          0.00376
+        ],
+        "all_small_2048_one_person_minus_all_small_2048_auto": [
+          0.00953,
+          -0.00318,
+          0.02263
+        ],
+        "all_small_2048_one_person_minus_all_small_2048_human": [
+          0.00271,
+          -0.00315,
+          0.00873
+        ],
+        "all_rich_2048_one_person_minus_ensemble": [
+          -0.00263,
+          -0.01151,
+          0.00687
+        ],
+        "all_rich_2048_one_person_minus_all_rich_2048_ensemble": [
+          -0.00558,
+          -0.01598,
+          0.00431
+        ],
+        "all_rich_2048_one_person_minus_all_rich_2048_auto": [
+          0.00876,
+          -0.00495,
+          0.02268
+        ],
+        "all_rich_2048_one_person_minus_all_rich_2048_human": [
+          0.00056,
+          -0.00597,
+          0.00696
+        ],
+        "disputed_small_32_one_person_minus_ensemble": [
+          -0.00904,
+          -0.01958,
+          0.00119
+        ],
+        "disputed_small_32_one_person_minus_disputed_small_32_ensemble": [
+          -0.00714,
+          -0.0133,
+          -0.00106
+        ],
+        "disputed_small_32_one_person_minus_disputed_small_32_auto": [
+          -0.00313,
+          -0.01253,
+          0.00656
+        ],
+        "disputed_small_32_one_person_minus_disputed_small_32_human": [
+          -0.00382,
+          -0.0088,
+          0.00127
+        ],
+        "disputed_rich_32_one_person_minus_ensemble": [
+          -0.00821,
+          -0.01958,
+          0.00247
+        ],
+        "disputed_rich_32_one_person_minus_disputed_rich_32_ensemble": [
+          -0.00546,
+          -0.0128,
+          0.00137
+        ],
+        "disputed_rich_32_one_person_minus_disputed_rich_32_auto": [
+          -0.00135,
+          -0.01152,
+          0.00916
+        ],
+        "disputed_rich_32_one_person_minus_disputed_rich_32_human": [
+          -0.00373,
+          -0.00898,
+          0.00126
+        ],
+        "disputed_small_256_one_person_minus_ensemble": [
+          -0.004,
+          -0.01536,
+          0.00715
+        ],
+        "disputed_small_256_one_person_minus_disputed_small_256_ensemble": [
+          -0.00162,
+          -0.01052,
+          0.00759
+        ],
+        "disputed_small_256_one_person_minus_disputed_small_256_auto": [
+          0.00184,
+          -0.01315,
+          0.01621
+        ],
+        "disputed_small_256_one_person_minus_disputed_small_256_human": [
+          0.00214,
+          -0.00426,
+          0.00911
+        ],
+        "disputed_rich_256_one_person_minus_ensemble": [
+          -0.0021,
+          -0.01326,
+          0.009
+        ],
+        "disputed_rich_256_one_person_minus_disputed_rich_256_ensemble": [
+          -0.00027,
+          -0.00932,
+          0.00894
+        ],
+        "disputed_rich_256_one_person_minus_disputed_rich_256_auto": [
+          0.00485,
+          -0.00853,
+          0.01823
+        ],
+        "disputed_rich_256_one_person_minus_disputed_rich_256_human": [
+          0.00417,
+          -0.00249,
+          0.01095
+        ],
+        "disputed_small_2048_one_person_minus_ensemble": [
+          -0.00327,
+          -0.01417,
+          0.00779
+        ],
+        "disputed_small_2048_one_person_minus_disputed_small_2048_ensemble": [
+          -0.00113,
+          -0.01132,
+          0.00909
+        ],
+        "disputed_small_2048_one_person_minus_disputed_small_2048_auto": [
+          0.00291,
+          -0.01266,
+          0.01765
+        ],
+        "disputed_small_2048_one_person_minus_disputed_small_2048_human": [
+          0.00097,
+          -0.00536,
+          0.00772
+        ],
+        "disputed_rich_2048_one_person_minus_ensemble": [
+          -0.00437,
+          -0.01596,
+          0.00688
+        ],
+        "disputed_rich_2048_one_person_minus_disputed_rich_2048_ensemble": [
+          -0.00189,
+          -0.01279,
+          0.00901
+        ],
+        "disputed_rich_2048_one_person_minus_disputed_rich_2048_auto": [
+          0.00075,
+          -0.01495,
+          0.01538
+        ],
+        "disputed_rich_2048_one_person_minus_disputed_rich_2048_human": [
+          0.00126,
+          -0.00505,
+          0.00814
+        ]
+      },
+      "communicating": {
+        "all_small_32_one_person_minus_ensemble": [
+          -0.01677,
+          -0.02964,
+          -0.00414
+        ],
+        "all_small_32_one_person_minus_all_small_32_ensemble": [
+          -0.01112,
+          -0.02049,
+          -0.00231
+        ],
+        "all_small_32_one_person_minus_all_small_32_auto": [
+          -0.007,
+          -0.02294,
+          0.00841
+        ],
+        "all_small_32_one_person_minus_all_small_32_human": [
+          -0.00599,
+          -0.01219,
+          0.00028
+        ],
+        "all_rich_32_one_person_minus_ensemble": [
+          -0.0191,
+          -0.03407,
+          -0.00405
+        ],
+        "all_rich_32_one_person_minus_all_rich_32_ensemble": [
+          -0.01273,
+          -0.02365,
+          -0.00244
+        ],
+        "all_rich_32_one_person_minus_all_rich_32_auto": [
+          -0.00964,
+          -0.02759,
+          0.00842
+        ],
+        "all_rich_32_one_person_minus_all_rich_32_human": [
+          -0.00729,
+          -0.01529,
+          0.00061
+        ],
+        "all_small_256_one_person_minus_ensemble": [
+          -0.00752,
+          -0.02205,
+          0.0059
+        ],
+        "all_small_256_one_person_minus_all_small_256_ensemble": [
+          -0.00577,
+          -0.02022,
+          0.00742
+        ],
+        "all_small_256_one_person_minus_all_small_256_auto": [
+          0.00094,
+          -0.02104,
+          0.02249
+        ],
+        "all_small_256_one_person_minus_all_small_256_human": [
+          -0.00467,
+          -0.01237,
+          0.00229
+        ],
+        "all_rich_256_one_person_minus_ensemble": [
+          -0.00762,
+          -0.02155,
+          0.00564
+        ],
+        "all_rich_256_one_person_minus_all_rich_256_ensemble": [
+          -0.00556,
+          -0.01944,
+          0.00736
+        ],
+        "all_rich_256_one_person_minus_all_rich_256_auto": [
+          -8e-05,
+          -0.02132,
+          0.02126
+        ],
+        "all_rich_256_one_person_minus_all_rich_256_human": [
+          -0.00651,
+          -0.01356,
+          0.00041
+        ],
+        "all_small_2048_one_person_minus_ensemble": [
+          -0.00629,
+          -0.02217,
+          0.00924
+        ],
+        "all_small_2048_one_person_minus_all_small_2048_ensemble": [
+          -0.00665,
+          -0.02259,
+          0.00867
+        ],
+        "all_small_2048_one_person_minus_all_small_2048_auto": [
+          0.00064,
+          -0.02294,
+          0.02448
+        ],
+        "all_small_2048_one_person_minus_all_small_2048_human": [
+          -0.00612,
+          -0.01626,
+          0.0034
+        ],
+        "all_rich_2048_one_person_minus_ensemble": [
+          -0.00809,
+          -0.02406,
+          0.00743
+        ],
+        "all_rich_2048_one_person_minus_all_rich_2048_ensemble": [
+          -0.00704,
+          -0.02392,
+          0.00898
+        ],
+        "all_rich_2048_one_person_minus_all_rich_2048_auto": [
+          -0.00075,
+          -0.02563,
+          0.02434
+        ],
+        "all_rich_2048_one_person_minus_all_rich_2048_human": [
+          -0.00965,
+          -0.01955,
+          -0.00054
+        ],
+        "disputed_small_32_one_person_minus_ensemble": [
+          -0.02403,
+          -0.04049,
+          -0.00799
+        ],
+        "disputed_small_32_one_person_minus_disputed_small_32_ensemble": [
+          -0.01921,
+          -0.03222,
+          -0.00696
+        ],
+        "disputed_small_32_one_person_minus_disputed_small_32_auto": [
+          -0.00839,
+          -0.02862,
+          0.01111
+        ],
+        "disputed_small_32_one_person_minus_disputed_small_32_human": [
+          -0.00742,
+          -0.01851,
+          0.00275
+        ],
+        "disputed_rich_32_one_person_minus_ensemble": [
+          -0.02803,
+          -0.04449,
+          -0.01187
+        ],
+        "disputed_rich_32_one_person_minus_disputed_rich_32_ensemble": [
+          -0.0221,
+          -0.03575,
+          -0.00877
+        ],
+        "disputed_rich_32_one_person_minus_disputed_rich_32_auto": [
+          -0.01129,
+          -0.03074,
+          0.008
+        ],
+        "disputed_rich_32_one_person_minus_disputed_rich_32_human": [
+          -0.01234,
+          -0.02266,
+          -0.00207
+        ],
+        "disputed_small_256_one_person_minus_ensemble": [
+          -0.01514,
+          -0.031,
+          -0.00045
+        ],
+        "disputed_small_256_one_person_minus_disputed_small_256_ensemble": [
+          -0.01319,
+          -0.02497,
+          -0.00219
+        ],
+        "disputed_small_256_one_person_minus_disputed_small_256_auto": [
+          -0.01007,
+          -0.03626,
+          0.01626
+        ],
+        "disputed_small_256_one_person_minus_disputed_small_256_human": [
+          -0.01133,
+          -0.02204,
+          -0.00165
+        ],
+        "disputed_rich_256_one_person_minus_ensemble": [
+          -0.01718,
+          -0.03375,
+          -0.00126
+        ],
+        "disputed_rich_256_one_person_minus_disputed_rich_256_ensemble": [
+          -0.01647,
+          -0.0291,
+          -0.00426
+        ],
+        "disputed_rich_256_one_person_minus_disputed_rich_256_auto": [
+          -0.01004,
+          -0.03653,
+          0.01699
+        ],
+        "disputed_rich_256_one_person_minus_disputed_rich_256_human": [
+          -0.01365,
+          -0.02395,
+          -0.00411
+        ],
+        "disputed_small_2048_one_person_minus_ensemble": [
+          -0.00992,
+          -0.02733,
+          0.0067
+        ],
+        "disputed_small_2048_one_person_minus_disputed_small_2048_ensemble": [
+          -0.00749,
+          -0.02124,
+          0.0049
+        ],
+        "disputed_small_2048_one_person_minus_disputed_small_2048_auto": [
+          -0.00632,
+          -0.03684,
+          0.02356
+        ],
+        "disputed_small_2048_one_person_minus_disputed_small_2048_human": [
+          -0.00788,
+          -0.01766,
+          0.0013
+        ],
+        "disputed_rich_2048_one_person_minus_ensemble": [
+          -0.01098,
+          -0.0286,
+          0.00634
+        ],
+        "disputed_rich_2048_one_person_minus_disputed_rich_2048_ensemble": [
+          -0.01079,
+          -0.02621,
+          0.00345
+        ],
+        "disputed_rich_2048_one_person_minus_disputed_rich_2048_auto": [
+          -0.00799,
+          -0.03787,
+          0.02053
+        ],
+        "disputed_rich_2048_one_person_minus_disputed_rich_2048_human": [
+          -0.01273,
+          -0.0212,
+          -0.00448
+        ]
+      }
+    }
+  }
+}

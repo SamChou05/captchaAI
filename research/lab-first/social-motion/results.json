@@ -1,0 +1,2151 @@
+{
+  "people": {
+    "all": {
+      "n": 64,
+      "heldout": {
+        "human": 0.8399,
+        "planner": 0.8125,
+        "gnn": 0.8125,
+        "lstm": 0.5,
+        "codex": 0.7812,
+        "simulator": 0.9219,
+        "qwen_clip": 0.0312,
+        "qwen_prefix": 0.0312,
+        "trajectory_sim_all": 0.9062,
+        "video_sim_all": 0.7812,
+        "visual_motion_sim_all": 0.9219,
+        "last_sim_all": 0.9219,
+        "prefix_sim_all": 0.5312,
+        "trajectory_panel_all": 0.8906,
+        "video_panel_all": 0.75,
+        "operator_panel_all": 0.9062,
+        "qwen_binary": 0.4062
+      },
+      "heldout_gain": {
+        "planner": [
+          0.0274,
+          -0.0595,
+          0.1218
+        ],
+        "gnn": [
+          0.0274,
+          -0.0682,
+          0.1278
+        ],
+        "codex": [
+          0.0587,
+          -0.0361,
+          0.1581
+        ],
+        "trajectory_sim_all": [
+          -0.0663,
+          -0.1379,
+          0.0137
+        ],
+        "visual_motion_sim_all": [
+          -0.082,
+          -0.1462,
+          -0.0111
+        ]
+      },
+      "vs_sim": {
+        "human": 0.7991,
+        "planner": 0.8906,
+        "gnn": 0.8281,
+        "lstm": 0.4688,
+        "codex": 0.7969,
+        "simulator": 1.0,
+        "qwen_clip": 0.0,
+        "qwen_prefix": 0.0,
+        "trajectory_sim_all": 0.9531,
+        "video_sim_all": 0.8281,
+        "visual_motion_sim_all": 0.9688,
+        "last_sim_all": 0.9062,
+        "prefix_sim_all": 0.5625,
+        "trajectory_panel_all": 0.9375,
+        "video_panel_all": 0.7969,
+        "operator_panel_all": 0.9844,
+        "qwen_binary": 0.4219
+      },
+      "vs_sim_gain": {
+        "planner": [
+          -0.0915,
+          -0.1812,
+          0.002
+        ],
+        "gnn": [
+          -0.029,
+          -0.1249,
+          0.0661
+        ],
+        "codex": [
+          0.0023,
+          -0.0901,
+          0.0962
+        ],
+        "trajectory_sim_all": [
+          -0.154,
+          -0.2232,
+          -0.0841
+        ],
+        "visual_motion_sim_all": [
+          -0.1696,
+          -0.2298,
+          -0.1099
+        ]
+      },
+      "vs_sim_binary": {
+        "human": 0.851,
+        "planner": 0.9375,
+        "gnn": 0.8594,
+        "lstm": 0.6719,
+        "codex": 0.7969,
+        "simulator": 1.0,
+        "qwen_clip": 0.4219,
+        "qwen_prefix": 0.4219,
+        "trajectory_sim_all": 0.9531,
+        "video_sim_all": 0.8281,
+        "visual_motion_sim_all": 0.9688,
+        "last_sim_all": 0.9062,
+        "prefix_sim_all": 0.5625,
+        "trajectory_panel_all": 0.9375,
+        "video_panel_all": 0.7969,
+        "operator_panel_all": 0.9844,
+        "qwen_binary": 0.4219
+      },
+      "vs_sim_binary_gain": {
+        "planner": [
+          -0.0865,
+          -0.1479,
+          -0.0214
+        ],
+        "gnn": [
+          -0.0083,
+          -0.1032,
+          0.0882
+        ],
+        "codex": [
+          0.0542,
+          -0.0428,
+          0.1523
+        ],
+        "trajectory_sim_all": [
+          -0.1021,
+          -0.1619,
+          -0.0364
+        ],
+        "visual_motion_sim_all": [
+          -0.1177,
+          -0.1694,
+          -0.0653
+        ]
+      },
+      "vs_person": {
+        "human": 0.7353,
+        "planner": 0.7259,
+        "gnn": 0.708,
+        "lstm": 0.4408,
+        "codex": 0.7102,
+        "simulator": 0.7991,
+        "qwen_clip": 0.0835,
+        "qwen_prefix": 0.0835,
+        "trajectory_sim_all": 0.7806,
+        "video_sim_all": 0.7058,
+        "visual_motion_sim_all": 0.7962,
+        "last_sim_all": 0.7884,
+        "prefix_sim_all": 0.4608,
+        "trajectory_panel_all": 0.7877,
+        "video_panel_all": 0.692,
+        "operator_panel_all": 0.795,
+        "qwen_binary": 0.4238
+      },
+      "vs_person_gain": {
+        "planner": [
+          0.0095,
+          -0.0517,
+          0.0779
+        ],
+        "gnn": [
+          0.0274,
+          -0.047,
+          0.1082
+        ],
+        "codex": [
+          0.0251,
+          -0.0391,
+          0.0956
+        ],
+        "trajectory_sim_all": [
+          -0.0452,
+          -0.0933,
+          0.0121
+        ],
+        "visual_motion_sim_all": [
+          -0.0608,
+          -0.0992,
+          -0.0165
+        ]
+      }
+    },
+    "disputed": {
+      "n": 20,
+      "heldout": {
+        "human": 0.774,
+        "planner": 0.5,
+        "gnn": 0.8,
+        "lstm": 0.45,
+        "codex": 0.4,
+        "simulator": 0.85,
+        "qwen_clip": 0.1,
+        "qwen_prefix": 0.1,
+        "trajectory_sim_all": 0.85,
+        "video_sim_all": 0.65,
+        "visual_motion_sim_all": 0.85,
+        "last_sim_all": 0.85,
+        "prefix_sim_all": 0.55,
+        "trajectory_panel_all": 0.75,
+        "video_panel_all": 0.5,
+        "operator_panel_all": 0.8,
+        "qwen_binary": 0.35
+      },
+      "heldout_gain": {
+        "planner": [
+          0.274,
+          0.059,
+          0.5012
+        ],
+        "gnn": [
+          -0.026,
+          -0.2168,
+          0.1854
+        ],
+        "codex": [
+          0.374,
+          0.1346,
+          0.595
+        ],
+        "trajectory_sim_all": [
+          -0.076,
+          -0.2352,
+          0.1067
+        ],
+        "visual_motion_sim_all": [
+          -0.076,
+          -0.2352,
+          0.1067
+        ]
+      },
+      "vs_sim": {
+        "human": 0.674,
+        "planner": 0.65,
+        "gnn": 0.8,
+        "lstm": 0.3,
+        "codex": 0.35,
+        "simulator": 1.0,
+        "qwen_clip": 0.0,
+        "qwen_prefix": 0.0,
+        "trajectory_sim_all": 0.9,
+        "video_sim_all": 0.7,
+        "visual_motion_sim_all": 0.9,
+        "last_sim_all": 0.8,
+        "prefix_sim_all": 0.55,
+        "trajectory_panel_all": 0.8,
+        "video_panel_all": 0.65,
+        "operator_panel_all": 0.95,
+        "qwen_binary": 0.5
+      },
+      "vs_sim_gain": {
+        "planner": [
+          0.024,
+          -0.2294,
+          0.2903
+        ],
+        "gnn": [
+          -0.126,
+          -0.2937,
+          0.0697
+        ],
+        "codex": [
+          0.324,
+          0.0998,
+          0.5409
+        ],
+        "trajectory_sim_all": [
+          -0.226,
+          -0.3775,
+          -0.0551
+        ],
+        "visual_motion_sim_all": [
+          -0.226,
+          -0.3775,
+          -0.0551
+        ]
+      },
+      "vs_sim_binary": {
+        "human": 0.7818,
+        "planner": 0.8,
+        "gnn": 0.9,
+        "lstm": 0.55,
+        "codex": 0.35,
+        "simulator": 1.0,
+        "qwen_clip": 0.5,
+        "qwen_prefix": 0.5,
+        "trajectory_sim_all": 0.9,
+        "video_sim_all": 0.7,
+        "visual_motion_sim_all": 0.9,
+        "last_sim_all": 0.8,
+        "prefix_sim_all": 0.55,
+        "trajectory_panel_all": 0.8,
+        "video_panel_all": 0.65,
+        "operator_panel_all": 0.95,
+        "qwen_binary": 0.5
+      },
+      "vs_sim_binary_gain": {
+        "planner": [
+          -0.0182,
+          -0.1769,
+          0.1533
+        ],
+        "gnn": [
+          -0.1182,
+          -0.2751,
+          0.0724
+        ],
+        "codex": [
+          0.4318,
+          0.1998,
+          0.6402
+        ],
+        "trajectory_sim_all": [
+          -0.1182,
+          -0.2352,
+          0.0339
+        ],
+        "visual_motion_sim_all": [
+          -0.1182,
+          -0.2352,
+          0.0339
+        ]
+      },
+      "vs_person": {
+        "human": 0.6453,
+        "planner": 0.4396,
+        "gnn": 0.6295,
+        "lstm": 0.3513,
+        "codex": 0.3895,
+        "simulator": 0.674,
+        "qwen_clip": 0.1466,
+        "qwen_prefix": 0.1466,
+        "trajectory_sim_all": 0.6645,
+        "video_sim_all": 0.5802,
+        "visual_motion_sim_all": 0.6645,
+        "last_sim_all": 0.6695,
+        "prefix_sim_all": 0.4101,
+        "trajectory_panel_all": 0.6375,
+        "video_panel_all": 0.5163,
+        "operator_panel_all": 0.6608,
+        "qwen_binary": 0.4239
+      },
+      "vs_person_gain": {
+        "planner": [
+          0.2057,
+          0.0492,
+          0.3746
+        ],
+        "gnn": [
+          0.0157,
+          -0.1165,
+          0.178
+        ],
+        "codex": [
+          0.2558,
+          0.0885,
+          0.4201
+        ],
+        "trajectory_sim_all": [
+          -0.0193,
+          -0.1251,
+          0.1104
+        ],
+        "visual_motion_sim_all": [
+          -0.0193,
+          -0.1251,
+          0.1104
+        ]
+      }
+    },
+    "high_consensus": {
+      "n": 44,
+      "heldout": {
+        "human": 0.9186,
+        "planner": 0.8864,
+        "gnn": 0.8409,
+        "lstm": 0.4318,
+        "codex": 0.8409,
+        "simulator": 0.9773,
+        "qwen_clip": 0.0227,
+        "qwen_prefix": 0.0227,
+        "trajectory_sim_all": 0.9318,
+        "video_sim_all": 0.8182,
+        "visual_motion_sim_all": 0.9545,
+        "last_sim_all": 0.9318,
+        "prefix_sim_all": 0.4545,
+        "trajectory_panel_all": 0.9545,
+        "video_panel_all": 0.8182,
+        "operator_panel_all": 0.9773,
+        "qwen_binary": 0.4545
+      },
+      "heldout_gain": {
+        "planner": [
+          0.0323,
+          -0.0521,
+          0.1313
+        ],
+        "gnn": [
+          0.0777,
+          -0.0268,
+          0.1962
+        ],
+        "codex": [
+          0.0777,
+          -0.022,
+          0.1918
+        ],
+        "trajectory_sim_all": [
+          -0.0132,
+          -0.0793,
+          0.0737
+        ],
+        "visual_motion_sim_all": [
+          -0.0359,
+          -0.0882,
+          0.0338
+        ]
+      },
+      "vs_sim": {
+        "human": 0.905,
+        "planner": 0.9091,
+        "gnn": 0.8636,
+        "lstm": 0.4091,
+        "codex": 0.8409,
+        "simulator": 1.0,
+        "qwen_clip": 0.0,
+        "qwen_prefix": 0.0,
+        "trajectory_sim_all": 0.9545,
+        "video_sim_all": 0.8409,
+        "visual_motion_sim_all": 0.9773,
+        "last_sim_all": 0.9318,
+        "prefix_sim_all": 0.4545,
+        "trajectory_panel_all": 0.9773,
+        "video_panel_all": 0.8409,
+        "operator_panel_all": 1.0,
+        "qwen_binary": 0.4773
+      },
+      "vs_sim_gain": {
+        "planner": [
+          -0.0041,
+          -0.0902,
+          0.0904
+        ],
+        "gnn": [
+          0.0414,
+          -0.0672,
+          0.1601
+        ],
+        "codex": [
+          0.0641,
+          -0.0301,
+          0.1718
+        ],
+        "trajectory_sim_all": [
+          -0.0495,
+          -0.1189,
+          0.0322
+        ],
+        "visual_motion_sim_all": [
+          -0.0723,
+          -0.1289,
+          -0.0102
+        ]
+      },
+      "vs_sim_binary": {
+        "human": 0.9419,
+        "planner": 0.9773,
+        "gnn": 0.8636,
+        "lstm": 0.6136,
+        "codex": 0.8409,
+        "simulator": 1.0,
+        "qwen_clip": 0.4773,
+        "qwen_prefix": 0.4773,
+        "trajectory_sim_all": 0.9545,
+        "video_sim_all": 0.8409,
+        "visual_motion_sim_all": 0.9773,
+        "last_sim_all": 0.9318,
+        "prefix_sim_all": 0.4545,
+        "trajectory_panel_all": 0.9773,
+        "video_panel_all": 0.8409,
+        "operator_panel_all": 1.0,
+        "qwen_binary": 0.4773
+      },
+      "vs_sim_binary_gain": {
+        "planner": [
+          -0.0354,
+          -0.0734,
+          0.0181
+        ],
+        "gnn": [
+          0.0782,
+          -0.0205,
+          0.1929
+        ],
+        "codex": [
+          0.101,
+          0.0027,
+          0.2157
+        ],
+        "trajectory_sim_all": [
+          -0.0127,
+          -0.0679,
+          0.0615
+        ],
+        "visual_motion_sim_all": [
+          -0.0354,
+          -0.074,
+          0.0207
+        ]
+      },
+      "vs_person": {
+        "human": 0.8453,
+        "planner": 0.8305,
+        "gnn": 0.778,
+        "lstm": 0.4161,
+        "codex": 0.7886,
+        "simulator": 0.905,
+        "qwen_clip": 0.0529,
+        "qwen_prefix": 0.0529,
+        "trajectory_sim_all": 0.8621,
+        "video_sim_all": 0.7775,
+        "visual_motion_sim_all": 0.8848,
+        "last_sim_all": 0.8575,
+        "prefix_sim_all": 0.4378,
+        "trajectory_panel_all": 0.8848,
+        "video_panel_all": 0.7775,
+        "operator_panel_all": 0.905,
+        "qwen_binary": 0.4583
+      },
+      "vs_person_gain": {
+        "planner": [
+          0.0148,
+          -0.0532,
+          0.0951
+        ],
+        "gnn": [
+          0.0673,
+          -0.027,
+          0.1769
+        ],
+        "codex": [
+          0.0567,
+          -0.0261,
+          0.1537
+        ],
+        "trajectory_sim_all": [
+          -0.0168,
+          -0.0742,
+          0.058
+        ],
+        "visual_motion_sim_all": [
+          -0.0395,
+          -0.0806,
+          0.0152
+        ]
+      }
+    },
+    "short": {
+      "n": 4,
+      "heldout": {
+        "human": 0.7889,
+        "planner": 1.0,
+        "gnn": 0.75,
+        "lstm": 1.0,
+        "codex": 1.0,
+        "simulator": 1.0,
+        "qwen_clip": 0.0,
+        "qwen_prefix": 0.0,
+        "trajectory_sim_all": 1.0,
+        "video_sim_all": 1.0,
+        "visual_motion_sim_all": 1.0,
+        "last_sim_all": 1.0,
+        "prefix_sim_all": 0.5,
+        "trajectory_panel_all": 1.0,
+        "video_panel_all": 1.0,
+        "operator_panel_all": 1.0,
+        "qwen_binary": 0.5
+      },
+      "heldout_gain": {
+        "planner": [
+          -0.2111,
+          -0.2806,
+          -0.1306
+        ],
+        "gnn": [
+          0.0389,
+          -0.2611,
+          0.5278
+        ],
+        "codex": [
+          -0.2111,
+          -0.2806,
+          -0.1306
+        ],
+        "trajectory_sim_all": [
+          -0.2111,
+          -0.2806,
+          -0.1306
+        ],
+        "visual_motion_sim_all": [
+          -0.2111,
+          -0.2806,
+          -0.1306
+        ]
+      },
+      "vs_sim": {
+        "human": 0.7889,
+        "planner": 1.0,
+        "gnn": 0.75,
+        "lstm": 1.0,
+        "codex": 1.0,
+        "simulator": 1.0,
+        "qwen_clip": 0.0,
+        "qwen_prefix": 0.0,
+        "trajectory_sim_all": 1.0,
+        "video_sim_all": 1.0,
+        "visual_motion_sim_all": 1.0,
+        "last_sim_all": 1.0,
+        "prefix_sim_all": 0.5,
+        "trajectory_panel_all": 1.0,
+        "video_panel_all": 1.0,
+        "operator_panel_all": 1.0,
+        "qwen_binary": 0.5
+      },
+      "vs_sim_gain": {
+        "planner": [
+          -0.2111,
+          -0.2806,
+          -0.1306
+        ],
+        "gnn": [
+          0.0389,
+          -0.2611,
+          0.5278
+        ],
+        "codex": [
+          -0.2111,
+          -0.2806,
+          -0.1306
+        ],
+        "trajectory_sim_all": [
+          -0.2111,
+          -0.2806,
+          -0.1306
+        ],
+        "visual_motion_sim_all": [
+          -0.2111,
+          -0.2806,
+          -0.1306
+        ]
+      },
+      "vs_sim_binary": {
+        "human": 0.8639,
+        "planner": 1.0,
+        "gnn": 0.75,
+        "lstm": 1.0,
+        "codex": 1.0,
+        "simulator": 1.0,
+        "qwen_clip": 0.5,
+        "qwen_prefix": 0.5,
+        "trajectory_sim_all": 1.0,
+        "video_sim_all": 1.0,
+        "visual_motion_sim_all": 1.0,
+        "last_sim_all": 1.0,
+        "prefix_sim_all": 0.5,
+        "trajectory_panel_all": 1.0,
+        "video_panel_all": 1.0,
+        "operator_panel_all": 1.0,
+        "qwen_binary": 0.5
+      },
+      "vs_sim_binary_gain": {
+        "planner": [
+          -0.1361,
+          -0.2222,
+          -0.05
+        ],
+        "gnn": [
+          0.1139,
+          -0.1667,
+          0.5583
+        ],
+        "codex": [
+          -0.1361,
+          -0.2222,
+          -0.05
+        ],
+        "trajectory_sim_all": [
+          -0.1361,
+          -0.2222,
+          -0.05
+        ],
+        "visual_motion_sim_all": [
+          -0.1361,
+          -0.2222,
+          -0.05
+        ]
+      },
+      "vs_person": {
+        "human": 0.6327,
+        "planner": 0.7889,
+        "gnn": 0.6222,
+        "lstm": 0.7889,
+        "codex": 0.7889,
+        "simulator": 0.7889,
+        "qwen_clip": 0.1583,
+        "qwen_prefix": 0.1583,
+        "trajectory_sim_all": 0.7889,
+        "video_sim_all": 0.7889,
+        "visual_motion_sim_all": 0.7889,
+        "last_sim_all": 0.7889,
+        "prefix_sim_all": 0.4139,
+        "trajectory_panel_all": 0.7889,
+        "video_panel_all": 0.7889,
+        "operator_panel_all": 0.7889,
+        "qwen_binary": 0.4278
+      },
+      "vs_person_gain": {
+        "planner": [
+          -0.1562,
+          -0.1943,
+          -0.1175
+        ],
+        "gnn": [
+          0.0105,
+          -0.1833,
+          0.3366
+        ],
+        "codex": [
+          -0.1562,
+          -0.1943,
+          -0.1175
+        ],
+        "trajectory_sim_all": [
+          -0.1562,
+          -0.1943,
+          -0.1175
+        ],
+        "visual_motion_sim_all": [
+          -0.1562,
+          -0.1943,
+          -0.1175
+        ]
+      }
+    },
+    "first": {
+      "n": 39,
+      "correct": {
+        "human": 28.0,
+        "human_vs_panel": 29.0,
+        "planner": 33.0,
+        "gnn": 33.0,
+        "lstm": 21.0,
+        "codex": 33.0,
+        "simulator": 39.0,
+        "qwen_clip": 0.0,
+        "qwen_prefix": 0.0,
+        "trajectory_sim_all": 37.0,
+        "video_sim_all": 37.0,
+        "visual_motion_sim_all": 38.0,
+        "last_sim_all": 36.0,
+        "prefix_sim_all": 28.0,
+        "trajectory_panel_all": 35.0,
+        "video_panel_all": 34.0,
+        "operator_panel_all": 37.0,
+        "qwen_binary": 14.0
+      }
+    },
+    "first_complete": {
+      "n": 58,
+      "correct": {
+        "human": 38.0,
+        "human_vs_panel": 40.0,
+        "planner": 47.0,
+        "gnn": 50.0,
+        "lstm": 32.0,
+        "codex": 46.0,
+        "simulator": 58.0,
+        "qwen_clip": 0.0,
+        "qwen_prefix": 0.0,
+        "trajectory_sim_all": 56.0,
+        "video_sim_all": 51.0,
+        "visual_motion_sim_all": 57.0,
+        "last_sim_all": 54.0,
+        "prefix_sim_all": 40.0,
+        "trajectory_panel_all": 53.0,
+        "video_panel_all": 47.0,
+        "operator_panel_all": 56.0,
+        "qwen_binary": 20.0
+      }
+    },
+    "seconds": {
+      "clip_q": [
+        2.7425742574257423,
+        10.044554455445544,
+        12.51980198019802,
+        17.336603104754918,
+        25.0
+      ],
+      "interval_q": [
+        4.0,
+        12.0,
+        15.0,
+        24.0,
+        70917.0
+      ],
+      "n_intervals": 804,
+      "over_1h": 2,
+      "median_under_1h": 15.0
+    }
+  },
+  "transfer": {
+    "all": {
+      "n": 64,
+      "intent_friendly": 37,
+      "metrics": {
+        "trajectory_sim_all": {
+          "brier": 0.1341,
+          "rated_friendly": 0.8291,
+          "mean_accuracy": 0.8278
+        },
+        "trajectory_planner_all": {
+          "brier": 0.1507,
+          "rated_friendly": 0.8336,
+          "mean_accuracy": 0.7736
+        },
+        "trajectory_qwen_all": {
+          "brier": 0.4373,
+          "rated_friendly": 0.8296,
+          "mean_accuracy": 0.5073
+        },
+        "trajectory_panel_all": {
+          "brier": 0.1349,
+          "rated_friendly": 0.8224,
+          "mean_accuracy": 0.8358
+        },
+        "trajectory_sim_32": {
+          "brier": 0.151,
+          "rated_friendly": 0.8283,
+          "mean_accuracy": 0.8119
+        },
+        "trajectory_planner_32": {
+          "brier": 0.2067,
+          "rated_friendly": 0.8174,
+          "mean_accuracy": 0.694
+        },
+        "trajectory_qwen_32": {
+          "brier": 0.4384,
+          "rated_friendly": 0.8263,
+          "mean_accuracy": 0.5073
+        },
+        "trajectory_panel_32": {
+          "brier": 0.1483,
+          "rated_friendly": 0.8328,
+          "mean_accuracy": 0.8032
+        },
+        "trajectory_single_32": {
+          "brier": 0.1787,
+          "rated_friendly": 0.8237,
+          "mean_accuracy": 0.7497
+        },
+        "prefix_sim_all": {
+          "brier": 0.3055,
+          "rated_friendly": 0.7634,
+          "mean_accuracy": 0.4758
+        },
+        "prefix_planner_all": {
+          "brier": 0.3047,
+          "rated_friendly": 0.776,
+          "mean_accuracy": 0.5008
+        },
+        "prefix_qwen_all": {
+          "brier": 0.4423,
+          "rated_friendly": 0.7888,
+          "mean_accuracy": 0.5073
+        },
+        "prefix_panel_all": {
+          "brier": 0.2944,
+          "rated_friendly": 0.7725,
+          "mean_accuracy": 0.4901
+        },
+        "video_sim_all": {
+          "brier": 0.1652,
+          "rated_friendly": 0.8169,
+          "mean_accuracy": 0.7618
+        },
+        "video_planner_all": {
+          "brier": 0.2248,
+          "rated_friendly": 0.8176,
+          "mean_accuracy": 0.6394
+        },
+        "video_qwen_all": {
+          "brier": 0.4384,
+          "rated_friendly": 0.7999,
+          "mean_accuracy": 0.5073
+        },
+        "video_panel_all": {
+          "brier": 0.1693,
+          "rated_friendly": 0.8379,
+          "mean_accuracy": 0.7535
+        },
+        "video_sim_32": {
+          "brier": 0.229,
+          "rated_friendly": 0.7902,
+          "mean_accuracy": 0.6359
+        },
+        "video_planner_32": {
+          "brier": 0.253,
+          "rated_friendly": 0.7971,
+          "mean_accuracy": 0.5853
+        },
+        "video_qwen_32": {
+          "brier": 0.441,
+          "rated_friendly": 0.7994,
+          "mean_accuracy": 0.5073
+        },
+        "video_panel_32": {
+          "brier": 0.2171,
+          "rated_friendly": 0.8038,
+          "mean_accuracy": 0.6574
+        },
+        "video_single_32": {
+          "brier": 0.2353,
+          "rated_friendly": 0.8016,
+          "mean_accuracy": 0.6176
+        },
+        "last_sim_all": {
+          "brier": 0.1641,
+          "rated_friendly": 0.8232,
+          "mean_accuracy": 0.8122
+        },
+        "last_planner_all": {
+          "brier": 0.1604,
+          "rated_friendly": 0.8017,
+          "mean_accuracy": 0.7997
+        },
+        "last_qwen_all": {
+          "brier": 0.4393,
+          "rated_friendly": 0.8473,
+          "mean_accuracy": 0.5073
+        },
+        "last_panel_all": {
+          "brier": 0.1447,
+          "rated_friendly": 0.852,
+          "mean_accuracy": 0.8017
+        },
+        "visual_motion_sim_all": {
+          "brier": 0.1279,
+          "rated_friendly": 0.83,
+          "mean_accuracy": 0.8434
+        },
+        "visual_motion_planner_all": {
+          "brier": 0.1646,
+          "rated_friendly": 0.8334,
+          "mean_accuracy": 0.7544
+        },
+        "visual_motion_qwen_all": {
+          "brier": 0.4378,
+          "rated_friendly": 0.8098,
+          "mean_accuracy": 0.5073
+        },
+        "visual_motion_panel_all": {
+          "brier": 0.1343,
+          "rated_friendly": 0.8337,
+          "mean_accuracy": 0.8077
+        },
+        "visual_motion_sim_32": {
+          "brier": 0.1566,
+          "rated_friendly": 0.8297,
+          "mean_accuracy": 0.8027
+        },
+        "visual_motion_planner_32": {
+          "brier": 0.2024,
+          "rated_friendly": 0.8161,
+          "mean_accuracy": 0.6879
+        },
+        "visual_motion_qwen_32": {
+          "brier": 0.4393,
+          "rated_friendly": 0.8256,
+          "mean_accuracy": 0.5073
+        },
+        "visual_motion_panel_32": {
+          "brier": 0.1568,
+          "rated_friendly": 0.8379,
+          "mean_accuracy": 0.7938
+        },
+        "visual_motion_single_32": {
+          "brier": 0.1775,
+          "rated_friendly": 0.8265,
+          "mean_accuracy": 0.7479
+        },
+        "operator_sim_all": {
+          "brier": 0.1426,
+          "rated_friendly": 0.7954,
+          "mean_accuracy": 0.851
+        },
+        "operator_planner_all": {
+          "brier": 0.1632,
+          "rated_friendly": 0.8037,
+          "mean_accuracy": 0.8303
+        },
+        "operator_qwen_all": {
+          "brier": 0.4366,
+          "rated_friendly": 0.8262,
+          "mean_accuracy": 0.5073
+        },
+        "operator_panel_all": {
+          "brier": 0.1224,
+          "rated_friendly": 0.8271,
+          "mean_accuracy": 0.8469
+        },
+        "operator_sim_32": {
+          "brier": 0.1335,
+          "rated_friendly": 0.8204,
+          "mean_accuracy": 0.8466
+        },
+        "operator_planner_32": {
+          "brier": 0.1451,
+          "rated_friendly": 0.8089,
+          "mean_accuracy": 0.8307
+        },
+        "operator_qwen_32": {
+          "brier": 0.4383,
+          "rated_friendly": 0.8262,
+          "mean_accuracy": 0.5073
+        },
+        "operator_panel_32": {
+          "brier": 0.1283,
+          "rated_friendly": 0.8339,
+          "mean_accuracy": 0.839
+        },
+        "operator_single_32": {
+          "brier": 0.1505,
+          "rated_friendly": 0.8186,
+          "mean_accuracy": 0.7998
+        },
+        "intent_sim_all": {
+          "brier": 0.1489,
+          "rated_friendly": 0.7973,
+          "mean_accuracy": 0.851
+        },
+        "intent_planner_all": {
+          "brier": 0.1421,
+          "rated_friendly": 0.7973,
+          "mean_accuracy": 0.851
+        },
+        "intent_qwen_all": {
+          "brier": 0.4399,
+          "rated_friendly": 0.7973,
+          "mean_accuracy": 0.5073
+        },
+        "intent_panel_all": {
+          "brier": 0.1241,
+          "rated_friendly": 0.7973,
+          "mean_accuracy": 0.851
+        },
+        "intent_sim_32": {
+          "brier": 0.1482,
+          "rated_friendly": 0.7973,
+          "mean_accuracy": 0.851
+        },
+        "intent_planner_32": {
+          "brier": 0.1547,
+          "rated_friendly": 0.7973,
+          "mean_accuracy": 0.7889
+        },
+        "intent_qwen_32": {
+          "brier": 0.4393,
+          "rated_friendly": 0.7973,
+          "mean_accuracy": 0.5073
+        },
+        "intent_panel_32": {
+          "brier": 0.1256,
+          "rated_friendly": 0.7973,
+          "mean_accuracy": 0.851
+        },
+        "intent_single_32": {
+          "brier": 0.1321,
+          "rated_friendly": 0.7973,
+          "mean_accuracy": 0.8442
+        },
+        "planner": {
+          "brier": 0.1697,
+          "rated_friendly": 0.8119,
+          "mean_accuracy": 0.8303
+        },
+        "simulator": {
+          "brier": 0.149,
+          "rated_friendly": 0.7973,
+          "mean_accuracy": 0.851
+        },
+        "gnn": {
+          "brier": 0.2449,
+          "rated_friendly": 0.8046,
+          "mean_accuracy": 0.7551
+        },
+        "lstm": {
+          "brier": 0.3767,
+          "rated_friendly": 0.7962,
+          "mean_accuracy": 0.6233
+        },
+        "codex": {
+          "brier": 0.2609,
+          "rated_friendly": 0.8066,
+          "mean_accuracy": 0.7391
+        },
+        "qwen": {
+          "brier": 0.4359,
+          "rated_friendly": 0.8248,
+          "mean_accuracy": 0.5073
+        },
+        "qwen_binary": {
+          "brier": 0.2541,
+          "rated_friendly": 0.8464,
+          "mean_accuracy": 0.5073
+        }
+      },
+      "brier_reduction": {
+        "video_single_32_minus_video_sim_32": [
+          -0.0063,
+          -0.0207,
+          0.0083
+        ],
+        "video_single_32_minus_video_sim_all": [
+          -0.0701,
+          -0.0891,
+          -0.051
+        ],
+        "video_single_32_minus_video_planner_32": [
+          0.0177,
+          -0.0004,
+          0.036
+        ],
+        "video_single_32_minus_intent_single_32": [
+          -0.1032,
+          -0.1275,
+          -0.0768
+        ],
+        "video_single_32_minus_trajectory_sim_all": [
+          -0.1012,
+          -0.1298,
+          -0.0706
+        ],
+        "video_panel_all_minus_video_sim_all": [
+          -0.0041,
+          -0.0165,
+          0.0079
+        ],
+        "trajectory_single_32_minus_trajectory_sim_32": [
+          -0.0276,
+          -0.0396,
+          -0.0154
+        ],
+        "trajectory_single_32_minus_trajectory_sim_all": [
+          -0.0446,
+          -0.0611,
+          -0.0277
+        ],
+        "trajectory_single_32_minus_trajectory_planner_32": [
+          0.028,
+          0.0142,
+          0.0418
+        ],
+        "trajectory_single_32_minus_intent_single_32": [
+          -0.0466,
+          -0.0641,
+          -0.0273
+        ],
+        "trajectory_panel_all_minus_trajectory_sim_all": [
+          -0.0008,
+          -0.0164,
+          0.0152
+        ],
+        "visual_motion_single_32_minus_visual_motion_sim_32": [
+          -0.0209,
+          -0.0318,
+          -0.0103
+        ],
+        "visual_motion_single_32_minus_visual_motion_sim_all": [
+          -0.0496,
+          -0.0645,
+          -0.0332
+        ],
+        "visual_motion_single_32_minus_visual_motion_planner_32": [
+          0.0249,
+          0.012,
+          0.0379
+        ],
+        "visual_motion_single_32_minus_intent_single_32": [
+          -0.0454,
+          -0.0629,
+          -0.0252
+        ],
+        "visual_motion_single_32_minus_trajectory_sim_all": [
+          -0.0434,
+          -0.0615,
+          -0.0236
+        ],
+        "visual_motion_panel_all_minus_visual_motion_sim_all": [
+          -0.0064,
+          -0.0189,
+          0.0063
+        ],
+        "operator_single_32_minus_operator_sim_32": [
+          -0.0169,
+          -0.0288,
+          -0.0037
+        ],
+        "operator_single_32_minus_operator_sim_all": [
+          -0.0079,
+          -0.0271,
+          0.0125
+        ],
+        "operator_single_32_minus_operator_planner_32": [
+          -0.0054,
+          -0.024,
+          0.0158
+        ],
+        "operator_single_32_minus_intent_single_32": [
+          -0.0184,
+          -0.0294,
+          -0.0059
+        ],
+        "operator_single_32_minus_trajectory_sim_all": [
+          -0.0164,
+          -0.0313,
+          -0.0004
+        ],
+        "operator_panel_all_minus_operator_sim_all": [
+          0.0202,
+          0.0034,
+          0.0387
+        ],
+        "operator_panel_all_minus_intent_panel_all": [
+          0.0017,
+          -0.0072,
+          0.014
+        ],
+        "operator_panel_all_minus_visual_motion_sim_all": [
+          0.0055,
+          -0.007,
+          0.0198
+        ]
+      },
+      "rerank_gain": {
+        "video_single_32_minus_video_sim_32": [
+          0.0114,
+          0.0037,
+          0.0193
+        ],
+        "video_single_32_minus_video_sim_all": [
+          -0.0153,
+          -0.0436,
+          0.011
+        ],
+        "video_single_32_minus_video_planner_32": [
+          0.0045,
+          -0.0044,
+          0.0141
+        ],
+        "video_single_32_minus_intent_single_32": [
+          0.0043,
+          -0.0063,
+          0.016
+        ],
+        "video_single_32_minus_trajectory_sim_all": [
+          -0.0275,
+          -0.0678,
+          0.0132
+        ],
+        "video_panel_all_minus_video_sim_all": [
+          0.0209,
+          0.0042,
+          0.0392
+        ],
+        "trajectory_single_32_minus_trajectory_sim_32": [
+          -0.0046,
+          -0.0154,
+          0.006
+        ],
+        "trajectory_single_32_minus_trajectory_sim_all": [
+          -0.0053,
+          -0.0275,
+          0.0182
+        ],
+        "trajectory_single_32_minus_trajectory_planner_32": [
+          0.0063,
+          -0.0081,
+          0.0213
+        ],
+        "trajectory_single_32_minus_intent_single_32": [
+          0.0264,
+          0.0071,
+          0.0464
+        ],
+        "trajectory_panel_all_minus_trajectory_sim_all": [
+          -0.0067,
+          -0.0263,
+          0.0141
+        ],
+        "visual_motion_single_32_minus_visual_motion_sim_32": [
+          -0.0031,
+          -0.0148,
+          0.007
+        ],
+        "visual_motion_single_32_minus_visual_motion_sim_all": [
+          -0.0035,
+          -0.0265,
+          0.0211
+        ],
+        "visual_motion_single_32_minus_visual_motion_planner_32": [
+          0.0105,
+          -0.0018,
+          0.0242
+        ],
+        "visual_motion_single_32_minus_intent_single_32": [
+          0.0292,
+          0.0092,
+          0.05
+        ],
+        "visual_motion_single_32_minus_trajectory_sim_all": [
+          -0.0025,
+          -0.0254,
+          0.0221
+        ],
+        "visual_motion_panel_all_minus_visual_motion_sim_all": [
+          0.0037,
+          -0.0157,
+          0.0251
+        ],
+        "operator_single_32_minus_operator_sim_32": [
+          -0.0018,
+          -0.0176,
+          0.0149
+        ],
+        "operator_single_32_minus_operator_sim_all": [
+          0.0231,
+          -0.011,
+          0.0576
+        ],
+        "operator_single_32_minus_operator_planner_32": [
+          0.0097,
+          -0.0195,
+          0.042
+        ],
+        "operator_single_32_minus_intent_single_32": [
+          0.0213,
+          0.0105,
+          0.0319
+        ],
+        "operator_single_32_minus_trajectory_sim_all": [
+          -0.0105,
+          -0.0433,
+          0.0209
+        ],
+        "operator_panel_all_minus_operator_sim_all": [
+          0.0316,
+          -0.0046,
+          0.0722
+        ],
+        "operator_panel_all_minus_intent_panel_all": [
+          0.0298,
+          -0.0002,
+          0.0582
+        ],
+        "operator_panel_all_minus_visual_motion_sim_all": [
+          -0.0029,
+          -0.0329,
+          0.0245
+        ]
+      }
+    },
+    "disputed": {
+      "n": 20,
+      "intent_friendly": 10,
+      "metrics": {
+        "trajectory_sim_all": {
+          "brier": 0.1987,
+          "rated_friendly": 0.6827,
+          "mean_accuracy": 0.7573
+        },
+        "trajectory_planner_all": {
+          "brier": 0.1902,
+          "rated_friendly": 0.6885,
+          "mean_accuracy": 0.7106
+        },
+        "trajectory_qwen_all": {
+          "brier": 0.3881,
+          "rated_friendly": 0.6789,
+          "mean_accuracy": 0.5705
+        },
+        "trajectory_panel_all": {
+          "brier": 0.1883,
+          "rated_friendly": 0.7032,
+          "mean_accuracy": 0.733
+        },
+        "trajectory_sim_32": {
+          "brier": 0.217,
+          "rated_friendly": 0.6974,
+          "mean_accuracy": 0.7074
+        },
+        "trajectory_planner_32": {
+          "brier": 0.2358,
+          "rated_friendly": 0.7118,
+          "mean_accuracy": 0.6442
+        },
+        "trajectory_qwen_32": {
+          "brier": 0.3871,
+          "rated_friendly": 0.6935,
+          "mean_accuracy": 0.5705
+        },
+        "trajectory_panel_32": {
+          "brier": 0.2004,
+          "rated_friendly": 0.7041,
+          "mean_accuracy": 0.7006
+        },
+        "trajectory_single_32": {
+          "brier": 0.2316,
+          "rated_friendly": 0.7064,
+          "mean_accuracy": 0.67
+        },
+        "prefix_sim_all": {
+          "brier": 0.3137,
+          "rated_friendly": 0.679,
+          "mean_accuracy": 0.4553
+        },
+        "prefix_planner_all": {
+          "brier": 0.2964,
+          "rated_friendly": 0.735,
+          "mean_accuracy": 0.5318
+        },
+        "prefix_qwen_all": {
+          "brier": 0.3853,
+          "rated_friendly": 0.7061,
+          "mean_accuracy": 0.5705
+        },
+        "prefix_panel_all": {
+          "brier": 0.2721,
+          "rated_friendly": 0.6878,
+          "mean_accuracy": 0.5398
+        },
+        "video_sim_all": {
+          "brier": 0.2132,
+          "rated_friendly": 0.75,
+          "mean_accuracy": 0.696
+        },
+        "video_planner_all": {
+          "brier": 0.2029,
+          "rated_friendly": 0.7702,
+          "mean_accuracy": 0.6653
+        },
+        "video_qwen_all": {
+          "brier": 0.3887,
+          "rated_friendly": 0.7246,
+          "mean_accuracy": 0.5705
+        },
+        "video_panel_all": {
+          "brier": 0.2116,
+          "rated_friendly": 0.7509,
+          "mean_accuracy": 0.6497
+        },
+        "video_sim_32": {
+          "brier": 0.2706,
+          "rated_friendly": 0.7151,
+          "mean_accuracy": 0.5375
+        },
+        "video_planner_32": {
+          "brier": 0.2496,
+          "rated_friendly": 0.7198,
+          "mean_accuracy": 0.5931
+        },
+        "video_qwen_32": {
+          "brier": 0.3875,
+          "rated_friendly": 0.712,
+          "mean_accuracy": 0.5705
+        },
+        "video_panel_32": {
+          "brier": 0.2409,
+          "rated_friendly": 0.7189,
+          "mean_accuracy": 0.5858
+        },
+        "video_single_32": {
+          "brier": 0.2613,
+          "rated_friendly": 0.7167,
+          "mean_accuracy": 0.561
+        },
+        "last_sim_all": {
+          "brier": 0.26,
+          "rated_friendly": 0.7251,
+          "mean_accuracy": 0.6873
+        },
+        "last_planner_all": {
+          "brier": 0.1953,
+          "rated_friendly": 0.7136,
+          "mean_accuracy": 0.6873
+        },
+        "last_qwen_all": {
+          "brier": 0.3862,
+          "rated_friendly": 0.7115,
+          "mean_accuracy": 0.5705
+        },
+        "last_panel_all": {
+          "brier": 0.2099,
+          "rated_friendly": 0.7283,
+          "mean_accuracy": 0.654
+        },
+        "visual_motion_sim_all": {
+          "brier": 0.1962,
+          "rated_friendly": 0.6959,
+          "mean_accuracy": 0.7573
+        },
+        "visual_motion_planner_all": {
+          "brier": 0.1612,
+          "rated_friendly": 0.7786,
+          "mean_accuracy": 0.7754
+        },
+        "visual_motion_qwen_all": {
+          "brier": 0.3897,
+          "rated_friendly": 0.6865,
+          "mean_accuracy": 0.5705
+        },
+        "visual_motion_panel_all": {
+          "brier": 0.1844,
+          "rated_friendly": 0.7201,
+          "mean_accuracy": 0.733
+        },
+        "visual_motion_sim_32": {
+          "brier": 0.2191,
+          "rated_friendly": 0.6985,
+          "mean_accuracy": 0.6853
+        },
+        "visual_motion_planner_32": {
+          "brier": 0.218,
+          "rated_friendly": 0.7151,
+          "mean_accuracy": 0.6508
+        },
+        "visual_motion_qwen_32": {
+          "brier": 0.3873,
+          "rated_friendly": 0.6986,
+          "mean_accuracy": 0.5705
+        },
+        "visual_motion_panel_32": {
+          "brier": 0.2006,
+          "rated_friendly": 0.7051,
+          "mean_accuracy": 0.693
+        },
+        "visual_motion_single_32": {
+          "brier": 0.2227,
+          "rated_friendly": 0.7066,
+          "mean_accuracy": 0.6614
+        },
+        "operator_sim_all": {
+          "brier": 0.2067,
+          "rated_friendly": 0.6852,
+          "mean_accuracy": 0.7818
+        },
+        "operator_planner_all": {
+          "brier": 0.2691,
+          "rated_friendly": 0.7495,
+          "mean_accuracy": 0.7154
+        },
+        "operator_qwen_all": {
+          "brier": 0.3802,
+          "rated_friendly": 0.7488,
+          "mean_accuracy": 0.5705
+        },
+        "operator_panel_all": {
+          "brier": 0.1657,
+          "rated_friendly": 0.7032,
+          "mean_accuracy": 0.7686
+        },
+        "operator_sim_32": {
+          "brier": 0.1859,
+          "rated_friendly": 0.7002,
+          "mean_accuracy": 0.7687
+        },
+        "operator_planner_32": {
+          "brier": 0.2216,
+          "rated_friendly": 0.7539,
+          "mean_accuracy": 0.7166
+        },
+        "operator_qwen_32": {
+          "brier": 0.3837,
+          "rated_friendly": 0.74,
+          "mean_accuracy": 0.5705
+        },
+        "operator_panel_32": {
+          "brier": 0.169,
+          "rated_friendly": 0.7176,
+          "mean_accuracy": 0.7557
+        },
+        "operator_single_32": {
+          "brier": 0.1938,
+          "rated_friendly": 0.7196,
+          "mean_accuracy": 0.7234
+        },
+        "intent_sim_all": {
+          "brier": 0.2181,
+          "rated_friendly": 0.7113,
+          "mean_accuracy": 0.7818
+        },
+        "intent_planner_all": {
+          "brier": 0.1701,
+          "rated_friendly": 0.7113,
+          "mean_accuracy": 0.7818
+        },
+        "intent_qwen_all": {
+          "brier": 0.3846,
+          "rated_friendly": 0.7113,
+          "mean_accuracy": 0.5705
+        },
+        "intent_panel_all": {
+          "brier": 0.1692,
+          "rated_friendly": 0.7113,
+          "mean_accuracy": 0.7818
+        },
+        "intent_sim_32": {
+          "brier": 0.2168,
+          "rated_friendly": 0.7113,
+          "mean_accuracy": 0.7818
+        },
+        "intent_planner_32": {
+          "brier": 0.1811,
+          "rated_friendly": 0.7113,
+          "mean_accuracy": 0.7409
+        },
+        "intent_qwen_32": {
+          "brier": 0.3842,
+          "rated_friendly": 0.7113,
+          "mean_accuracy": 0.5705
+        },
+        "intent_panel_32": {
+          "brier": 0.1703,
+          "rated_friendly": 0.7113,
+          "mean_accuracy": 0.7818
+        },
+        "intent_single_32": {
+          "brier": 0.1776,
+          "rated_friendly": 0.7113,
+          "mean_accuracy": 0.7775
+        },
+        "planner": {
+          "brier": 0.2846,
+          "rated_friendly": 0.7315,
+          "mean_accuracy": 0.7154
+        },
+        "simulator": {
+          "brier": 0.2182,
+          "rated_friendly": 0.7113,
+          "mean_accuracy": 0.7818
+        },
+        "gnn": {
+          "brier": 0.3127,
+          "rated_friendly": 0.7113,
+          "mean_accuracy": 0.6873
+        },
+        "lstm": {
+          "brier": 0.4803,
+          "rated_friendly": 0.6893,
+          "mean_accuracy": 0.5197
+        },
+        "codex": {
+          "brier": 0.5765,
+          "rated_friendly": 0.6911,
+          "mean_accuracy": 0.4235
+        },
+        "qwen": {
+          "brier": 0.3786,
+          "rated_friendly": 0.7488,
+          "mean_accuracy": 0.5705
+        },
+        "qwen_binary": {
+          "brier": 0.2447,
+          "rated_friendly": 0.7604,
+          "mean_accuracy": 0.5705
+        }
+      },
+      "brier_reduction": {
+        "video_single_32_minus_video_sim_32": [
+          0.0093,
+          -0.0147,
+          0.0338
+        ],
+        "video_single_32_minus_video_sim_all": [
+          -0.0481,
+          -0.0785,
+          -0.0138
+        ],
+        "video_single_32_minus_video_planner_32": [
+          -0.0117,
+          -0.0405,
+          0.0158
+        ],
+        "video_single_32_minus_intent_single_32": [
+          -0.0837,
+          -0.137,
+          -0.0232
+        ],
+        "video_single_32_minus_trajectory_sim_all": [
+          -0.0626,
+          -0.1208,
+          0.0006
+        ],
+        "video_panel_all_minus_video_sim_all": [
+          0.0015,
+          -0.0221,
+          0.0279
+        ],
+        "trajectory_single_32_minus_trajectory_sim_32": [
+          -0.0147,
+          -0.0437,
+          0.0146
+        ],
+        "trajectory_single_32_minus_trajectory_sim_all": [
+          -0.033,
+          -0.069,
+          0.0048
+        ],
+        "trajectory_single_32_minus_trajectory_planner_32": [
+          0.0042,
+          -0.018,
+          0.0269
+        ],
+        "trajectory_single_32_minus_intent_single_32": [
+          -0.0541,
+          -0.0995,
+          -0.0025
+        ],
+        "trajectory_panel_all_minus_trajectory_sim_all": [
+          0.0103,
+          -0.0243,
+          0.0434
+        ],
+        "visual_motion_single_32_minus_visual_motion_sim_32": [
+          -0.0037,
+          -0.0248,
+          0.0175
+        ],
+        "visual_motion_single_32_minus_visual_motion_sim_all": [
+          -0.0265,
+          -0.0638,
+          0.0145
+        ],
+        "visual_motion_single_32_minus_visual_motion_planner_32": [
+          -0.0048,
+          -0.0196,
+          0.0115
+        ],
+        "visual_motion_single_32_minus_intent_single_32": [
+          -0.0452,
+          -0.0867,
+          0.0063
+        ],
+        "visual_motion_single_32_minus_trajectory_sim_all": [
+          -0.0241,
+          -0.0615,
+          0.0171
+        ],
+        "visual_motion_panel_all_minus_visual_motion_sim_all": [
+          0.0119,
+          -0.0177,
+          0.0411
+        ],
+        "operator_single_32_minus_operator_sim_32": [
+          -0.0079,
+          -0.0261,
+          0.0133
+        ],
+        "operator_single_32_minus_operator_sim_all": [
+          0.0129,
+          -0.0254,
+          0.0534
+        ],
+        "operator_single_32_minus_operator_planner_32": [
+          0.0278,
+          -0.0172,
+          0.0772
+        ],
+        "operator_single_32_minus_intent_single_32": [
+          -0.0162,
+          -0.0456,
+          0.0184
+        ],
+        "operator_single_32_minus_trajectory_sim_all": [
+          0.0049,
+          -0.0239,
+          0.0388
+        ],
+        "operator_panel_all_minus_operator_sim_all": [
+          0.041,
+          0.0104,
+          0.076
+        ],
+        "operator_panel_all_minus_intent_panel_all": [
+          0.0035,
+          -0.019,
+          0.038
+        ],
+        "operator_panel_all_minus_visual_motion_sim_all": [
+          0.0306,
+          -0.0003,
+          0.0696
+        ]
+      },
+      "rerank_gain": {
+        "video_single_32_minus_video_sim_32": [
+          0.0017,
+          -0.0189,
+          0.0209
+        ],
+        "video_single_32_minus_video_sim_all": [
+          -0.0332,
+          -0.0801,
+          0.0143
+        ],
+        "video_single_32_minus_video_planner_32": [
+          -0.0031,
+          -0.0162,
+          0.0091
+        ],
+        "video_single_32_minus_intent_single_32": [
+          0.0055,
+          -0.0183,
+          0.0297
+        ],
+        "video_single_32_minus_trajectory_sim_all": [
+          0.0341,
+          -0.0386,
+          0.1057
+        ],
+        "video_panel_all_minus_video_sim_all": [
+          0.0009,
+          -0.0125,
+          0.0116
+        ],
+        "trajectory_single_32_minus_trajectory_sim_32": [
+          0.009,
+          -0.0095,
+          0.0273
+        ],
+        "trajectory_single_32_minus_trajectory_sim_all": [
+          0.0237,
+          -0.0148,
+          0.0607
+        ],
+        "trajectory_single_32_minus_trajectory_planner_32": [
+          -0.0054,
+          -0.0279,
+          0.0197
+        ],
+        "trajectory_single_32_minus_intent_single_32": [
+          -0.0048,
+          -0.0453,
+          0.0349
+        ],
+        "trajectory_panel_all_minus_trajectory_sim_all": [
+          0.0205,
+          0.0,
+          0.0554
+        ],
+        "visual_motion_single_32_minus_visual_motion_sim_32": [
+          0.0082,
+          -0.0134,
+          0.033
+        ],
+        "visual_motion_single_32_minus_visual_motion_sim_all": [
+          0.0107,
+          -0.0216,
+          0.049
+        ],
+        "visual_motion_single_32_minus_visual_motion_planner_32": [
+          -0.0085,
+          -0.0307,
+          0.0146
+        ],
+        "visual_motion_single_32_minus_intent_single_32": [
+          -0.0047,
+          -0.0464,
+          0.0365
+        ],
+        "visual_motion_single_32_minus_trajectory_sim_all": [
+          0.0239,
+          -0.0183,
+          0.0678
+        ],
+        "visual_motion_panel_all_minus_visual_motion_sim_all": [
+          0.0242,
+          -0.0279,
+          0.0785
+        ],
+        "operator_single_32_minus_operator_sim_32": [
+          0.0194,
+          -0.0149,
+          0.0603
+        ],
+        "operator_single_32_minus_operator_sim_all": [
+          0.0343,
+          -0.0143,
+          0.087
+        ],
+        "operator_single_32_minus_operator_planner_32": [
+          -0.0343,
+          -0.0779,
+          0.0164
+        ],
+        "operator_single_32_minus_intent_single_32": [
+          0.0083,
+          -0.0136,
+          0.0281
+        ],
+        "operator_single_32_minus_trajectory_sim_all": [
+          0.0369,
+          -0.0146,
+          0.0928
+        ],
+        "operator_panel_all_minus_operator_sim_all": [
+          0.018,
+          -0.0223,
+          0.0569
+        ],
+        "operator_panel_all_minus_intent_panel_all": [
+          -0.0081,
+          -0.079,
+          0.0541
+        ],
+        "operator_panel_all_minus_visual_motion_sim_all": [
+          0.0073,
+          -0.0546,
+          0.0707
+        ]
+      }
+    }
+  },
+  "target_item": {
+    "all": {
+      "n": 37,
+      "metrics": {
+        "human": 0.8214,
+        "uniform": 0.7989,
+        "oracle": 0.9128,
+        "trajectory_sim_all": 0.8292,
+        "trajectory_sim_all_plus_vote": 0.8389,
+        "trajectory_sim_all_plus_planner": 0.8398,
+        "trajectory_sim_all_plus_codex": 0.8393,
+        "visual_motion_sim_all": 0.83,
+        "visual_motion_sim_all_plus_vote": 0.8393,
+        "visual_motion_sim_all_plus_planner": 0.8458,
+        "visual_motion_sim_all_plus_codex": 0.8408,
+        "video_sim_all": 0.8182,
+        "video_sim_all_plus_vote": 0.8281,
+        "video_sim_all_plus_planner": 0.8246,
+        "video_sim_all_plus_codex": 0.8213,
+        "visual_motion_panel_all": 0.8337,
+        "visual_motion_panel_all_plus_vote": 0.8426,
+        "visual_motion_panel_all_plus_planner": 0.8462,
+        "visual_motion_panel_all_plus_codex": 0.8383,
+        "operator_panel_all": 0.8275,
+        "operator_panel_all_plus_vote": 0.8395,
+        "operator_panel_all_plus_planner": 0.8392,
+        "operator_panel_all_plus_codex": 0.8311
+      },
+      "gains": {
+        "trajectory_sim_all_plus_vote_minus_trajectory_sim_all": [
+          0.0097,
+          -0.0027,
+          0.025
+        ],
+        "trajectory_sim_all_plus_vote_minus_trajectory_sim_all_plus_codex": [
+          -0.0004,
+          -0.0229,
+          0.0188
+        ],
+        "trajectory_sim_all_plus_vote_minus_trajectory_sim_all_plus_planner": [
+          -0.0009,
+          -0.0215,
+          0.0199
+        ],
+        "visual_motion_sim_all_plus_vote_minus_visual_motion_sim_all": [
+          0.0093,
+          -0.0024,
+          0.0244
+        ],
+        "visual_motion_sim_all_plus_vote_minus_visual_motion_sim_all_plus_codex": [
+          -0.0015,
+          -0.0226,
+          0.0171
+        ],
+        "visual_motion_sim_all_plus_vote_minus_visual_motion_sim_all_plus_planner": [
+          -0.0065,
+          -0.0258,
+          0.0107
+        ],
+        "video_sim_all_plus_vote_minus_video_sim_all": [
+          0.0099,
+          0.0014,
+          0.0211
+        ],
+        "video_sim_all_plus_vote_minus_video_sim_all_plus_codex": [
+          0.0068,
+          -0.0081,
+          0.0238
+        ],
+        "video_sim_all_plus_vote_minus_video_sim_all_plus_planner": [
+          0.0034,
+          -0.0105,
+          0.0174
+        ],
+        "visual_motion_panel_all_plus_vote_minus_visual_motion_panel_all": [
+          0.009,
+          -0.0001,
+          0.0214
+        ],
+        "visual_motion_panel_all_plus_vote_minus_visual_motion_panel_all_plus_codex": [
+          0.0043,
+          -0.0116,
+          0.0202
+        ],
+        "visual_motion_panel_all_plus_vote_minus_visual_motion_panel_all_plus_planner": [
+          -0.0036,
+          -0.0218,
+          0.0119
+        ],
+        "operator_panel_all_plus_vote_minus_operator_panel_all": [
+          0.012,
+          -0.0,
+          0.0273
+        ],
+        "operator_panel_all_plus_vote_minus_operator_panel_all_plus_codex": [
+          0.0084,
+          -0.0109,
+          0.029
+        ],
+        "operator_panel_all_plus_vote_minus_operator_panel_all_plus_planner": [
+          0.0003,
+          -0.0196,
+          0.0195
+        ]
+      }
+    },
+    "disputed": {
+      "n": 10,
+      "metrics": {
+        "human": 0.7233,
+        "uniform": 0.711,
+        "oracle": 0.8203,
+        "trajectory_sim_all": 0.6812,
+        "trajectory_sim_all_plus_vote": 0.6984,
+        "trajectory_sim_all_plus_planner": 0.6998,
+        "trajectory_sim_all_plus_codex": 0.6757,
+        "visual_motion_sim_all": 0.694,
+        "visual_motion_sim_all_plus_vote": 0.7087,
+        "visual_motion_sim_all_plus_planner": 0.7112,
+        "visual_motion_sim_all_plus_codex": 0.6814,
+        "video_sim_all": 0.7493,
+        "video_sim_all_plus_vote": 0.7492,
+        "video_sim_all_plus_planner": 0.7476,
+        "video_sim_all_plus_codex": 0.7252,
+        "visual_motion_panel_all": 0.7183,
+        "visual_motion_panel_all_plus_vote": 0.7288,
+        "visual_motion_panel_all_plus_planner": 0.731,
+        "visual_motion_panel_all_plus_codex": 0.7141,
+        "operator_panel_all": 0.7022,
+        "operator_panel_all_plus_vote": 0.722,
+        "operator_panel_all_plus_planner": 0.7262,
+        "operator_panel_all_plus_codex": 0.7022
+      },
+      "gains": {
+        "trajectory_sim_all_plus_vote_minus_trajectory_sim_all": [
+          0.0172,
+          -0.0056,
+          0.0447
+        ],
+        "trajectory_sim_all_plus_vote_minus_trajectory_sim_all_plus_codex": [
+          0.0227,
+          -0.0177,
+          0.0668
+        ],
+        "trajectory_sim_all_plus_vote_minus_trajectory_sim_all_plus_planner": [
+          -0.0014,
+          -0.049,
+          0.0497
+        ],
+        "visual_motion_sim_all_plus_vote_minus_visual_motion_sim_all": [
+          0.0146,
+          -0.0082,
+          0.0418
+        ],
+        "visual_motion_sim_all_plus_vote_minus_visual_motion_sim_all_plus_codex": [
+          0.0273,
+          -0.0171,
+          0.0717
+        ],
+        "visual_motion_sim_all_plus_vote_minus_visual_motion_sim_all_plus_planner": [
+          -0.0026,
+          -0.0531,
+          0.0494
+        ],
+        "video_sim_all_plus_vote_minus_video_sim_all": [
+          -0.0002,
+          -0.0168,
+          0.02
+        ],
+        "video_sim_all_plus_vote_minus_video_sim_all_plus_codex": [
+          0.024,
+          -0.0018,
+          0.061
+        ],
+        "video_sim_all_plus_vote_minus_video_sim_all_plus_planner": [
+          0.0016,
+          -0.0323,
+          0.0377
+        ],
+        "visual_motion_panel_all_plus_vote_minus_visual_motion_panel_all": [
+          0.0106,
+          -0.006,
+          0.034
+        ],
+        "visual_motion_panel_all_plus_vote_minus_visual_motion_panel_all_plus_codex": [
+          0.0147,
+          -0.01,
+          0.0485
+        ],
+        "visual_motion_panel_all_plus_vote_minus_visual_motion_panel_all_plus_planner": [
+          -0.0021,
+          -0.0464,
+          0.051
+        ],
+        "operator_panel_all_plus_vote_minus_operator_panel_all": [
+          0.0197,
+          -0.0063,
+          0.0549
+        ],
+        "operator_panel_all_plus_vote_minus_operator_panel_all_plus_codex": [
+          0.0197,
+          -0.0268,
+          0.0726
+        ],
+        "operator_panel_all_plus_vote_minus_operator_panel_all_plus_planner": [
+          -0.0042,
+          -0.0572,
+          0.0472
+        ]
+      }
+    }
+  }
+}

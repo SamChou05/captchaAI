@@ -1,0 +1,186 @@
+{
+  "train_panels": {
+    "1": {
+      "all": {
+        "triples": 466,
+        "accept_panel_fraction": 1.0,
+        "agreement": {
+          "human": 0.579,
+          "social": 0.3571,
+          "body": 0.4047,
+          "motion": 0.3595,
+          "distance": 0.3875,
+          "auto": 0.5406,
+          "human_caption": 0.6366,
+          "vision": 0.5053,
+          "pose": 0.4053,
+          "ensemble": 0.5815,
+          "learned": 0.5842
+        }
+      },
+      "disputed": {
+        "triples": 277,
+        "accept_panel_fraction": 1.0,
+        "agreement": {
+          "human": 0.583,
+          "social": 0.3106,
+          "body": 0.3323,
+          "motion": 0.2959,
+          "distance": 0.341,
+          "auto": 0.5049,
+          "human_caption": 0.6363,
+          "vision": 0.5179,
+          "pose": 0.2774,
+          "ensemble": 0.567,
+          "learned": 0.5658
+        }
+      }
+    },
+    "2": {
+      "all": {
+        "triples": 466,
+        "accept_panel_fraction": 0.579,
+        "agreement": {
+          "human": 0.7121,
+          "social": 0.3678,
+          "body": 0.4353,
+          "motion": 0.3592,
+          "distance": 0.4124,
+          "auto": 0.6425,
+          "human_caption": 0.788,
+          "vision": 0.6017,
+          "pose": 0.4351,
+          "ensemble": 0.7134,
+          "learned": 0.7127
+        }
+      },
+      "disputed": {
+        "triples": 277,
+        "accept_panel_fraction": 0.583,
+        "agreement": {
+          "human": 0.7272,
+          "social": 0.3005,
+          "body": 0.3236,
+          "motion": 0.2638,
+          "distance": 0.3422,
+          "auto": 0.5905,
+          "human_caption": 0.7835,
+          "vision": 0.6305,
+          "pose": 0.244,
+          "ensemble": 0.6951,
+          "learned": 0.6885
+        }
+      }
+    },
+    "3": {
+      "all": {
+        "triples": 233,
+        "accept_panel_fraction": 0.374,
+        "agreement": {
+          "human": 0.7367,
+          "social": 0.3626,
+          "body": 0.4745,
+          "motion": 0.3488,
+          "distance": 0.4464,
+          "auto": 0.7166,
+          "human_caption": 0.8141,
+          "vision": 0.6976,
+          "pose": 0.44,
+          "ensemble": 0.7642,
+          "learned": 0.7774
+        }
+      },
+      "disputed": {
+        "triples": 142,
+        "accept_panel_fraction": 0.3764,
+        "agreement": {
+          "human": 0.7334,
+          "social": 0.2404,
+          "body": 0.348,
+          "motion": 0.217,
+          "distance": 0.3424,
+          "auto": 0.6567,
+          "human_caption": 0.8195,
+          "vision": 0.7035,
+          "pose": 0.2058,
+          "ensemble": 0.7418,
+          "learned": 0.7577
+        }
+      }
+    },
+    "4": {
+      "all": {
+        "triples": 95,
+        "accept_panel_fraction": 0.2653,
+        "agreement": {
+          "human": 0.754,
+          "social": 0.373,
+          "body": 0.5873,
+          "motion": 0.3016,
+          "distance": 0.373,
+          "auto": 0.7778,
+          "human_caption": 0.8413,
+          "vision": 0.627,
+          "pose": 0.4365,
+          "ensemble": 0.7222,
+          "learned": 0.754
+        }
+      },
+      "disputed": {
+        "triples": 57,
+        "accept_panel_fraction": 0.2491,
+        "agreement": {
+          "human": 0.7746,
+          "social": 0.2113,
+          "body": 0.4225,
+          "motion": 0.1127,
+          "distance": 0.2254,
+          "auto": 0.7465,
+          "human_caption": 0.831,
+          "vision": 0.5634,
+          "pose": 0.1408,
+          "ensemble": 0.662,
+          "learned": 0.7042
+        }
+      }
+    }
+  },
+  "new_repeats": {
+    "all": {
+      "triples": 135,
+      "accept_panel_fraction": 1.0,
+      "agreement": {
+        "human": 0.4741,
+        "social": 0.321,
+        "body": 0.3963,
+        "motion": 0.4222,
+        "distance": 0.4296,
+        "auto": 0.4852,
+        "human_caption": 0.5062,
+        "vision": 0.4605,
+        "pose": 0.4173,
+        "ensemble": 0.5111,
+        "learned": 0.5222,
+        "qwen_direct": 0.437
+      }
+    },
+    "disputed": {
+      "triples": 76,
+      "accept_panel_fraction": 1.0,
+      "agreement": {
+        "human": 0.4254,
+        "social": 0.3158,
+        "body": 0.3377,
+        "motion": 0.3947,
+        "distance": 0.3816,
+        "auto": 0.4364,
+        "human_caption": 0.4693,
+        "vision": 0.4605,
+        "pose": 0.3158,
+        "ensemble": 0.4825,
+        "learned": 0.4693,
+        "qwen_direct": 0.375
+      }
+    }
+  }
+}

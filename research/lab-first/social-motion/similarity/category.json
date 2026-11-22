@@ -1,0 +1,116 @@
+{
+  "verification": {
+    "all": {
+      "trials": 180,
+      "scores": {
+        "person": 139,
+        "social": 70,
+        "body": 82,
+        "motion": 83,
+        "distance": 88,
+        "auto": 136,
+        "human_caption": 167,
+        "vision": 128,
+        "pose": 97,
+        "ensemble": 146
+      },
+      "median_s": 4.247999999999999
+    },
+    "auto_error": {
+      "trials": 34,
+      "scores": {
+        "person": 14,
+        "social": 8,
+        "body": 6,
+        "motion": 21,
+        "distance": 7,
+        "auto": 4,
+        "human_caption": 21,
+        "vision": 5,
+        "pose": 10,
+        "ensemble": 0
+      },
+      "median_s": 4.117
+    }
+  },
+  "learning": {
+    "keyed": {
+      "available": 789,
+      "train": {
+        "32": {
+          "people": 0.5114,
+          "key": 0.5028,
+          "auto": 0.5314,
+          "gain": {
+            "human_minus_key": [
+              0.00867,
+              -0.01704,
+              0.03577
+            ],
+            "human_minus_auto": [
+              -0.01997,
+              -0.05026,
+              0.00885
+            ]
+          }
+        },
+        "256": {
+          "people": 0.5307,
+          "key": 0.5265,
+          "auto": 0.538,
+          "gain": {
+            "human_minus_key": [
+              0.00421,
+              -0.03388,
+              0.04341
+            ],
+            "human_minus_auto": [
+              -0.00733,
+              -0.0445,
+              0.03115
+            ]
+          }
+        }
+      }
+    },
+    "keyed_auto_error": {
+      "available": 183,
+      "train": {
+        "32": {
+          "people": 0.4384,
+          "key": 0.2446,
+          "auto": 0.5277,
+          "gain": {
+            "human_minus_key": [
+              0.19381,
+              0.10156,
+              0.28683
+            ],
+            "human_minus_auto": [
+              -0.08932,
+              -0.15694,
+              -0.02262
+            ]
+          }
+        },
+        "183": {
+          "people": 0.5004,
+          "key": 0.2254,
+          "auto": 0.5346,
+          "gain": {
+            "human_minus_key": [
+              0.27495,
+              0.13977,
+              0.40844
+            ],
+            "human_minus_auto": [
+              -0.03424,
+              -0.11247,
+              0.04191
+            ]
+          }
+        }
+      }
+    }
+  }
+}

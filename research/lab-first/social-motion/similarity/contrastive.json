@@ -1,0 +1,236 @@
+{
+  "acc": {
+    "pose_base": 0.4385,
+    "pose_people": 0.4463,
+    "pose_auto": 0.4444,
+    "pose_ensemble": 0.4608,
+    "pose_human": 0.4481,
+    "ensemble_base": 0.546,
+    "ensemble_people": 0.5656,
+    "ensemble_auto": 0.5423,
+    "ensemble_ensemble": 0.5546,
+    "ensemble_human": 0.5455
+  },
+  "gains": {
+    "pose_people_minus_base": [
+      0.00774,
+      -0.08771,
+      0.10759
+    ],
+    "pose_people_minus_auto": [
+      0.00182,
+      -0.06898,
+      0.0768
+    ],
+    "pose_people_minus_ensemble": [
+      -0.01457,
+      -0.08832,
+      0.0568
+    ],
+    "pose_people_minus_human": [
+      -0.00182,
+      -0.07177,
+      0.06862
+    ],
+    "ensemble_people_minus_base": [
+      0.01958,
+      -0.04173,
+      0.08259
+    ],
+    "ensemble_people_minus_auto": [
+      0.02322,
+      -0.03666,
+      0.08593
+    ],
+    "ensemble_people_minus_ensemble": [
+      0.01093,
+      -0.04844,
+      0.0683
+    ],
+    "ensemble_people_minus_human": [
+      0.02004,
+      -0.0365,
+      0.08065
+    ]
+  },
+  "retrieval": {
+    "pose_base": [
+      0.2149,
+      0.1492,
+      0.1701
+    ],
+    "pose_people": [
+      0.2088,
+      0.1547,
+      0.1849
+    ],
+    "pose_auto": [
+      0.1963,
+      0.1574,
+      0.194
+    ],
+    "pose_ensemble": [
+      0.1942,
+      0.1631,
+      0.1777
+    ],
+    "pose_human": [
+      0.1784,
+      0.1453,
+      0.1518
+    ],
+    "ensemble_base": [
+      0.1855,
+      0.1306,
+      0.1681
+    ],
+    "ensemble_people": [
+      0.1787,
+      0.1245,
+      0.1882
+    ],
+    "ensemble_auto": [
+      0.1831,
+      0.124,
+      0.2003
+    ],
+    "ensemble_ensemble": [
+      0.1821,
+      0.1229,
+      0.1971
+    ],
+    "ensemble_human": [
+      0.2077,
+      0.1269,
+      0.1783
+    ]
+  },
+  "error_reduction": {
+    "joint": {
+      "pose_people_minus_base": [
+        0.00615,
+        -0.02529,
+        0.03535
+      ],
+      "pose_people_minus_auto": [
+        -0.01243,
+        -0.03761,
+        0.01222
+      ],
+      "pose_people_minus_ensemble": [
+        -0.01456,
+        -0.04051,
+        0.01072
+      ],
+      "pose_people_minus_human": [
+        -0.03034,
+        -0.05444,
+        -0.00688
+      ],
+      "ensemble_people_minus_base": [
+        0.00678,
+        -0.01829,
+        0.03007
+      ],
+      "ensemble_people_minus_auto": [
+        0.0044,
+        -0.02095,
+        0.02856
+      ],
+      "ensemble_people_minus_ensemble": [
+        0.00345,
+        -0.02549,
+        0.03449
+      ],
+      "ensemble_people_minus_human": [
+        0.02899,
+        0.00345,
+        0.05583
+      ]
+    },
+    "cooperation": {
+      "pose_people_minus_base": [
+        -0.0055,
+        -0.02355,
+        0.01198
+      ],
+      "pose_people_minus_auto": [
+        0.00272,
+        -0.02031,
+        0.02369
+      ],
+      "pose_people_minus_ensemble": [
+        0.00841,
+        -0.01124,
+        0.02913
+      ],
+      "pose_people_minus_human": [
+        -0.00938,
+        -0.02473,
+        0.0052
+      ],
+      "ensemble_people_minus_base": [
+        0.00616,
+        -0.01299,
+        0.02692
+      ],
+      "ensemble_people_minus_auto": [
+        -0.0005,
+        -0.01607,
+        0.01599
+      ],
+      "ensemble_people_minus_ensemble": [
+        -0.00156,
+        -0.01487,
+        0.01321
+      ],
+      "ensemble_people_minus_human": [
+        0.00239,
+        -0.01272,
+        0.01827
+      ]
+    },
+    "communicating": {
+      "pose_people_minus_base": [
+        -0.01487,
+        -0.04763,
+        0.01904
+      ],
+      "pose_people_minus_auto": [
+        0.00912,
+        -0.02755,
+        0.04156
+      ],
+      "pose_people_minus_ensemble": [
+        -0.00721,
+        -0.03987,
+        0.02371
+      ],
+      "pose_people_minus_human": [
+        -0.03317,
+        -0.05501,
+        -0.01222
+      ],
+      "ensemble_people_minus_base": [
+        -0.02003,
+        -0.0463,
+        0.00451
+      ],
+      "ensemble_people_minus_auto": [
+        0.01218,
+        -0.00873,
+        0.03299
+      ],
+      "ensemble_people_minus_ensemble": [
+        0.00896,
+        -0.01202,
+        0.02795
+      ],
+      "ensemble_people_minus_human": [
+        -0.00986,
+        -0.03725,
+        0.01592
+      ]
+    }
+  }
+}
