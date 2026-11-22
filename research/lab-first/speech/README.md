@@ -1,0 +1,51 @@
+# Can a single short listening judgment improve speech selection?
+
+Amphion and ByteDance Seed improved a speech generator with professional listening preferences. Our offline tests ask a narrower question. With hundreds of ratings, can a lab choose better speech for fresh scripts? On TTSDS2, a selector learned which of 20 familiar generators to favor. On Samsung’s complete **0.93–1.99 second** recordings, the tap carried information about the specific rendition, but its incremental value over the strongest automatic score was uncertain.
+
+## What a lab already used
+
+For SpeechJudge at ICLR 2026, CUHK Shenzhen’s Amphion team, ByteDance Seed and DataBaker hired 69 trained annotators through a specialist firm. Workers saw a script, heard two renditions, checked each for reading errors and compared naturalness on a five-level scale including a tie. Expressive scripts targeted 10–20 seconds **each**. Of 99k pairs, 51.5% had full agreement on A/tie/B. After filtering, the team trained on 42k pairs and reserved 1k unanimous pairs each for validation and evaluation. Training on 25k agreements with Gemini 2.5 Flash gave 75.3% evaluation agreement. Reinforcement training on 17k human–Gemini disagreements raised that to 77.2%. The second stage also adds training compute. [SpeechJudge paper, §3–5 and appendices 8–12](https://arxiv.org/html/2511.07931v2) · [Author code](https://github.com/AmphionTeam/SpeechJudge) · [Gated human data](https://huggingface.co/datasets/RMSnow/SpeechJudge-Data)
+
+The closest generator comparison fixed the Qwen2.5-0.5B-TTS checkpoint, candidate pairs and offline preference optimizer. Replacing automatic intelligibility preferences with the human-trained judge’s naturalness preferences raised expert-rated text accuracy **87% → 91%**. Naturalness relative to the base changed from +0.18 ± 0.07 to +0.21 ± 0.12. The paired uncertainty on the 0.03 difference is unknown. Direct training on the human pairs gave 91% accuracy and +0.16 naturalness. Each system had 70 external evaluation samples and at least three expert ratings per sample. The matched experiment changes the reward objective along with the labeler. Previous procurement is documented. Willingness to buy additional casual-listener votes remains open. [Figure 6 and appendix 14](https://arxiv.org/html/2511.07931v2) · [INTP label construction](https://aclanthology.org/2025.acl-long.598/)
+
+There is also direct evidence of reuse of Samsung’s ratings. In the University of Tokyo’s UTMOSv2 ablation, adding the SOMOS corpus raised utterance-level rank correlation on VoiceMOS 2024 from **0.408 to 0.615** with the SaruLab domain setting on the 25% subset. That experiment used the broader corpus. Its training pipeline combines all three SOMOS splits, so we used the earlier UTMOS22 as an independent comparator. [Table 4a](https://arxiv.org/html/2409.09305v1) · [Training code](https://github.com/sarulab-speech/UTMOSv2/blob/cc2700db57bb83ee13dc31ebe1b868c254e15d09/utmosv2/preprocess/_preprocess.py#L195)
+
+## Short clips with individual ratings
+
+Samsung asked crowd workers to rate each full clip from 1 (very unnatural) to 5 (completely natural). Each page had 20 distinct synthetic sentences, a natural reference and a validation item. Playback was required. The archive contains scores, with trial completion time and first-exposure performance unmeasured. We selected every script with ≥2 synthetic renditions shorter than two seconds and chose two by filename hash before examining votes. That yielded 262 scripts, 524 clips, one voice, five model families and 161 synthesis configurations. Median single playback was **1.80 s**. Hearing both would take 3.62 s at the median. Only 24 pairs total under three seconds. The original votes score single clips. [SOMOS protocol](https://www.isca-archive.org/interspeech_2022/maniati22_interspeech.pdf) · [Original audio and ratings](https://zenodo.org/records/7378801)
+
+We used the 4,054 UK/Canadian votes from 168 people as donors. The 5,325 US votes from 612 different people supplied the independent evaluation means. Five folds kept entire source collections together (18 domain/year blocks). A ridge model used four Audiobox scores, SCOREQ, UTMOS22, log duration and model family. For 100 draws, each training script contributed **one vote on one randomly selected rendition**, totaling 207–211 ratings per fit. We selected the predicted better rendition for each held-out script. Values below are changes in its independent-panel mean opinion score (MOS, 1–5). The paired 95% intervals resample source blocks 5,000 times and condition on the fitted predictions and listener panels. Comparisons are exploratory.
+
+| Comparison | Change in selected MOS [95% interval] |
+|---|---:|
+| Human training labels vs UTMOS22 labels on identical training clips | −0.016 [−0.039, +0.006] |
+| Human labels vs a blend of three automatic judges as labels | +0.002 [−0.033, +0.042] |
+| Human labels vs votes shuffled within model family and text domain | +0.015 [+0.004, +0.028] |
+| One new vote on one candidate vs a historically calibrated selector | −0.004 [−0.015, +0.005] |
+
+UTMOS22 was the strongest standalone scorer here. It matched the US panel’s pair ordering on 55.9% of scripts, versus 54.8% for the sparse human-trained selector, with half credit for ties. The shuffle comparison shows some recording-specific signal. The last row asks whether a fresh tap helps an incumbent trained on 3,199–3,278 historical ratings. Both rules use the same historical votes. The update learns to predict the remaining listeners’ mean given one score. We average over revealing either candidate and every observed donor vote, spending exactly one rating per decision. Across 105 pairs from the same model family the change was +0.007 [−0.018, +0.028]. Across the 24 pairs with combined playback under three seconds it was −0.006 [−0.030, +0.012].
+
+Two retrospective examples show how the update works. On `novel_2010_0096`, both renditions last 1.38 s. Four of seven ratings on rendition 095 would switch the selector from 069 to 095 and raise US MOS **3.4 → 3.6**. On `broadcast_2010_0038`, three of nine ratings on the 1.28 s rendition 166 would switch it away from 072 and lower MOS **3.7 → 3.1**. In both cases the switch threshold is a rating of 4 or 5. The US panel means themselves have sampling error. The code prints both examples, including the full rating histograms.
+
+## Broader recordings
+
+On TTSDS2, workers heard five renditions of each script, including a real recording, and rated naturalness on a five-point scale. The full survey took a median 32 minutes. We matched 460 released synthetic clips, 4,730 distinct listener–clip ratings and 195 listeners. Six named files are absent and one repeated rating was averaged. Median playback was **6.85 s**, with 41 clips under three seconds. Five folds grouped filename hashes across renditions. Twenty draws split disjoint donor/evaluation panels within survey forms. The original ridge used Audiobox, SCOREQ, log duration, generator and domain, with one vote per training clip (351–385 votes). Across 109 held-out scripts, agreement rose **62.8% → 67.6%** vs Meta production quality, the strongest standalone score. Selected MOS rose **+0.082 [0.0005, 0.169]** over either the raw score or the matched fit using its pseudo-labels. Removing generator/domain reduced agreement to 60.9%. Training only on the available short clips (31–36 labels) gave −0.023 [−0.108, +0.066] vs Meta. Intervals resample 92 filename families. The two corpora differ in voices, generators, rating context, population and label budget. Their contrast cannot identify a duration effect. [TTSDS2 protocol](https://arxiv.org/html/2506.19441) · [Listening test release](https://huggingface.co/datasets/ttsds/listening_test)
+
+**Decision.** The full-utterance evidence supports human feedback for generator training and selection. In the short-clip study even a genuine recorded rating added little to an incumbent’s held-out choices. A timed, first-exposure study on fresh outputs from the lab’s own generator would be needed to establish incremental value for a three-second interaction.
+
+## Reproduce
+
+With Python 3.12 and NumPy (tested 2.3.5), run the following from this folder. The two JSONL files contain the frozen duration and six model scores per recording. SOMOS stores donor and target histograms. TTSDS2 stores ratings keyed by study-local participant indices. Output triples give estimate, lower bound and upper bound. Only the top-level numerical records are required for the analysis.
+
+```sh
+python3 analyze.py ttsds
+python3 analyze.py somos
+```
+
+To recompute from waveforms, unpack the SOMOS release and its nested `audios.zip`, or use the TTSDS2 snapshot at revision `4d4d98f452b17155d8bf9b44a62754407e21dd96`. Pass the directory containing `audios/` and `raw_scores_with_metadata/` for SOMOS, or `subjective_results.csv` and the domain directories for TTSDS2. Run `python3 prepare.py somos DATA_DIR WEIGHTS_DIR > regenerated.jsonl` (substitute `ttsds` for the other corpus). CPU inference used audiobox-aesthetics 0.0.4, torch 2.15.0, torchaudio 2.11.1, onnxruntime 1.32.0 and soundfile 0.14.0. Place these model artifacts in the weights directory.
+
+- `aesthetics.pt` from [Meta’s checkpoint](https://huggingface.co/facebook/audiobox-aesthetics/resolve/9b1dd8e5df9af7216e836a98974fe3b82c56ded6/checkpoint.pt).
+- `scoreq_hf.onnx` from the [SCOREQ synthetic no-reference release](https://zenodo.org/records/15739280/files/adapt_nr_synthetic.onnx).
+- `utmos22.pt` from the [UTMOS22 strong learner port](https://github.com/tarepan/SpeechMOS/releases/download/v1.0.0/utmos22_strong_step7459_v1.pt), with its [pinned source](https://github.com/tarepan/SpeechMOS/tree/ed25eacbfa42b99156c36ebec67a733b5dbb9b79) unpacked as `SpeechMOS-main/`. [Original model](https://github.com/sarulab-speech/UTMOS22)
+
+The SOMOS counts derive from Maniati et al.’s 2022 Samsung release under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The derived `somos.jsonl` uses those terms. TTSDS2 ratings derive from [Minixhofer et al.’s MIT-licensed release](https://huggingface.co/datasets/ttsds/listening_test). Audio and model weights are sourced separately.

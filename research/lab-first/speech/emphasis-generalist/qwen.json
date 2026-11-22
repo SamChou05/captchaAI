@@ -1,0 +1,50 @@
+{
+  "n_scored": 1440,
+  "mean_digit_mass": 0.9986350432482652,
+  "fraction_top_token_valid": 1.0,
+  "choices": [
+    168,
+    321,
+    186,
+    192,
+    2,
+    554,
+    17,
+    0
+  ],
+  "n_evaluated": 1434,
+  "intended_brier": 0.16134294059711915,
+  "best_of_three": 0.19536618444846293,
+  "lexical_listener_agreement": 0.21716477385933453,
+  "eight_choice_listener_agreement_pooled_nonword": 0.22811898120475524,
+  "lexical_target_recovery": 0.16875871687587168,
+  "raw_target_recovery": 0.16736401673640167,
+  "shuffled_lexical_listener_agreement": 0.200654228218484,
+  "paired_audio_gain": [
+    0.016510545640850485,
+    0.004138014928193502,
+    0.032175356670445965
+  ],
+  "by_generator": {
+    "Parler-TTS-large-v1": {
+      "listener_agreement": 0.25538607804232805,
+      "target_recovery": 0.16666666666666666
+    },
+    "Parler-TTS-mini-v1": {
+      "listener_agreement": 0.25578290343915344,
+      "target_recovery": 0.1527777777777778
+    },
+    "PromptTTS++": {
+      "listener_agreement": 0.2752232142857143,
+      "target_recovery": 0.16319444444444445
+    },
+    "UniAudio": {
+      "listener_agreement": 0.05994596420128334,
+      "target_recovery": 0.16666666666666666
+    },
+    "gpt-4o-mini-tts": {
+      "listener_agreement": 0.23621031746031745,
+      "target_recovery": 0.19444444444444445
+    }
+  }
+}
