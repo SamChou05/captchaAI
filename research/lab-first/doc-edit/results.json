@@ -1,0 +1,548 @@
+{
+  "reserved_geometry_ocr": {
+    "selection": {
+      "n_pairs": 280,
+      "always_alignment": 0.2035714285714286,
+      "always_layout": 0.225,
+      "fixed_version_risk": 0.2035714285714286,
+      "random_choice": 0.2142857142857143,
+      "auto_risk": 0.12857142857142856,
+      "thresholds": [
+        -1
+      ],
+      "query_fraction": 0.0,
+      "switch_fraction": 0.0,
+      "one_flag_risk": 0.12857142857142856,
+      "gain": {
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "always_ask_gain": {
+        "mean": -0.0027777777777777753,
+        "interval": [
+          -0.018650793650793644,
+          0.014682539682539684
+        ]
+      },
+      "unrelated_flag_risk": 0.12857142857142856,
+      "by_source": {
+        "Gemini": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "Google": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "gdcdataset": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "helps": 0,
+      "harms": 0,
+      "gain_bounds_if_weak_negative_counts_unknown": [
+        0.0,
+        0.0
+      ]
+    },
+    "edited": {
+      "n_slides": 560,
+      "report_rate": 0.2142857142857143,
+      "majority_rate": 0.21428571428571427,
+      "auto_brier": 0.12711307923617549,
+      "flag_weights": [
+        0.24943354686459282
+      ],
+      "one_flag_brier": 0.11912030504417384,
+      "gain": {
+        "mean": 0.007992774192001647,
+        "interval": [
+          0.0032113784607577345,
+          0.013031419324290151
+        ]
+      },
+      "peer_alone_brier": 0.1904761904761905
+    },
+    "original": {
+      "n_slides": 280,
+      "report_rate": 0.09285714285714286,
+      "majority_rate": 0.08214285714285714,
+      "auto_brier": 0.07322289334637981,
+      "flag_weights": [
+        0.304643004983561
+      ],
+      "one_flag_brier": 0.06804515424222281,
+      "gain": {
+        "mean": 0.005177739104156995,
+        "interval": [
+          -0.0003811200196697077,
+          0.011228101454948933
+        ]
+      },
+      "peer_alone_brier": 0.10714285714285714
+    }
+  },
+  "matched_raw_qwen": {
+    "selection": {
+      "n_pairs": 240,
+      "always_alignment": 0.2041666666666667,
+      "always_layout": 0.225,
+      "fixed_version_risk": 0.2041666666666667,
+      "random_choice": 0.21458333333333335,
+      "auto_risk": 0.12083333333333332,
+      "thresholds": [
+        -1.0,
+        0.05
+      ],
+      "query_fraction": 0.17916666666666667,
+      "switch_fraction": 0.01111111111111111,
+      "one_flag_risk": 0.12222222222222222,
+      "gain": {
+        "mean": -0.0013888888888888885,
+        "interval": [
+          -0.005092592592592592,
+          0.002314814814814815
+        ]
+      },
+      "always_ask_gain": {
+        "mean": -0.015740740740740736,
+        "interval": [
+          -0.029166666666666664,
+          -0.0027777777777777744
+        ]
+      },
+      "unrelated_flag_risk": 0.12191358024691358,
+      "qwen_flag_thresholds": [
+        -1
+      ],
+      "qwen_flag_risk": 0.12083333333333332,
+      "gain_over_qwen_flag": {
+        "mean": -0.0013888888888888885,
+        "interval": [
+          -0.005092592592592592,
+          0.002314814814814815
+        ]
+      },
+      "by_source": {
+        "Gemini": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "Google": {
+          "mean": -0.004166666666666666,
+          "interval": [
+            -0.015277777777777776,
+            0.006979166666666163
+          ]
+        },
+        "gdcdataset": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "helps": 1,
+      "harms": 5,
+      "gain_bounds_if_weak_negative_counts_unknown": [
+        -0.0013888888888888885,
+        0.000925925925925926
+      ]
+    },
+    "edited": {
+      "n_slides": 480,
+      "report_rate": 0.21458333333333335,
+      "majority_rate": 0.20625,
+      "auto_brier": 0.15834476085143592,
+      "flag_weights": [
+        0.43585299845596703,
+        0.3457822313719861,
+        0.3259064138344959
+      ],
+      "one_flag_brier": 0.13865222512513725,
+      "gain": {
+        "mean": 0.01969253572629865,
+        "interval": [
+          0.010599446070111169,
+          0.02939122544757341
+        ]
+      },
+      "peer_alone_brier": 0.2
+    },
+    "original": {
+      "n_slides": 240,
+      "report_rate": 0.10277777777777779,
+      "majority_rate": 0.1125,
+      "auto_brier": 0.11800373324155182,
+      "flag_weights": [
+        0.5650762547630673,
+        0.47184252479719296,
+        0.515337257056439
+      ],
+      "one_flag_brier": 0.08725598879562639,
+      "gain": {
+        "mean": 0.03074774444592543,
+        "interval": [
+          0.01838483154432545,
+          0.04423590133681076
+        ]
+      },
+      "peer_alone_brier": 0.11388888888888889
+    }
+  },
+  "matched_geometry_ocr": {
+    "selection": {
+      "n_pairs": 240,
+      "always_alignment": 0.2041666666666667,
+      "always_layout": 0.225,
+      "fixed_version_risk": 0.2041666666666667,
+      "random_choice": 0.21458333333333335,
+      "auto_risk": 0.125,
+      "thresholds": [
+        0.2,
+        -1.0,
+        0.1
+      ],
+      "query_fraction": 0.39166666666666666,
+      "switch_fraction": 0.05138888888888889,
+      "one_flag_risk": 0.13055555555555554,
+      "gain": {
+        "mean": -0.005555555555555554,
+        "interval": [
+          -0.014351851851851853,
+          0.002777777777777779
+        ]
+      },
+      "always_ask_gain": {
+        "mean": -0.01157407407407407,
+        "interval": [
+          -0.026851851851851852,
+          0.004166666666666669
+        ]
+      },
+      "unrelated_flag_risk": 0.1304292929292929,
+      "qwen_flag_thresholds": [
+        -1
+      ],
+      "qwen_flag_risk": 0.125,
+      "gain_over_qwen_flag": {
+        "mean": -0.005555555555555554,
+        "interval": [
+          -0.014351851851851853,
+          0.002777777777777779
+        ]
+      },
+      "by_source": {
+        "Gemini": {
+          "mean": -0.005555555555555555,
+          "interval": [
+            -0.015277777777777776,
+            0.0
+          ]
+        },
+        "Google": {
+          "mean": -0.006944444444444442,
+          "interval": [
+            -0.026388888888888885,
+            0.0125
+          ]
+        },
+        "gdcdataset": {
+          "mean": -0.004166666666666667,
+          "interval": [
+            -0.01944444444444444,
+            0.01111111111111111
+          ]
+        }
+      },
+      "helps": 7,
+      "harms": 12,
+      "gain_bounds_if_weak_negative_counts_unknown": [
+        -0.005555555555555554,
+        0.006481481481481482
+      ]
+    },
+    "edited": {
+      "n_slides": 480,
+      "report_rate": 0.21458333333333335,
+      "majority_rate": 0.20625,
+      "auto_brier": 0.13893334148867584,
+      "flag_weights": [
+        0.2623674383502414,
+        0.27380176242548226,
+        0.21625824306237784
+      ],
+      "one_flag_brier": 0.12846128862578488,
+      "gain": {
+        "mean": 0.01047205286289098,
+        "interval": [
+          0.0052902369713461175,
+          0.016100896179797184
+        ]
+      },
+      "peer_alone_brier": 0.2
+    },
+    "original": {
+      "n_slides": 240,
+      "report_rate": 0.10277777777777779,
+      "majority_rate": 0.1125,
+      "auto_brier": 0.08376169422962979,
+      "flag_weights": [
+        0.279515539520866,
+        0.3273370486249011,
+        0.3347040871863645
+      ],
+      "one_flag_brier": 0.0755497960659308,
+      "gain": {
+        "mean": 0.00821189816369897,
+        "interval": [
+          0.0025873592442028494,
+          0.014762019693442097
+        ]
+      },
+      "peer_alone_brier": 0.11388888888888889
+    }
+  },
+  "matched_full": {
+    "selection": {
+      "n_pairs": 240,
+      "always_alignment": 0.2041666666666667,
+      "always_layout": 0.225,
+      "fixed_version_risk": 0.2041666666666667,
+      "random_choice": 0.21458333333333335,
+      "auto_risk": 0.1236111111111111,
+      "thresholds": [
+        0.2,
+        0.1,
+        -1.0
+      ],
+      "query_fraction": 0.37916666666666665,
+      "switch_fraction": 0.05416666666666667,
+      "one_flag_risk": 0.13240740740740742,
+      "gain": {
+        "mean": -0.008796296296296295,
+        "interval": [
+          -0.021296296296296296,
+          0.0041666666666666675
+        ]
+      },
+      "always_ask_gain": {
+        "mean": -0.015740740740740736,
+        "interval": [
+          -0.031018518518518515,
+          1.8619365308816045e-18
+        ]
+      },
+      "unrelated_flag_risk": 0.12651228613872292,
+      "qwen_flag_thresholds": [
+        -1
+      ],
+      "qwen_flag_risk": 0.1236111111111111,
+      "gain_over_qwen_flag": {
+        "mean": -0.008796296296296295,
+        "interval": [
+          -0.021296296296296296,
+          0.0041666666666666675
+        ]
+      },
+      "by_source": {
+        "Gemini": {
+          "mean": -0.00972222222222222,
+          "interval": [
+            -0.023611111111111107,
+            0.0
+          ]
+        },
+        "Google": {
+          "mean": -0.012499999999999999,
+          "interval": [
+            -0.041666666666666664,
+            0.020833333333333336
+          ]
+        },
+        "gdcdataset": {
+          "mean": -0.0041666666666666675,
+          "interval": [
+            -0.01944444444444444,
+            0.00972222222222222
+          ]
+        }
+      },
+      "helps": 6,
+      "harms": 18,
+      "gain_bounds_if_weak_negative_counts_unknown": [
+        -0.008796296296296295,
+        0.005555555555555556
+      ]
+    },
+    "edited": {
+      "n_slides": 480,
+      "report_rate": 0.21458333333333335,
+      "majority_rate": 0.20625,
+      "auto_brier": 0.13338329996231355,
+      "flag_weights": [
+        0.25519258183718774,
+        0.22989603662561636,
+        0.1709772887308848
+      ],
+      "one_flag_brier": 0.12569386225094628,
+      "gain": {
+        "mean": 0.007689437711367245,
+        "interval": [
+          0.003021350959135092,
+          0.012826683992144951
+        ]
+      },
+      "peer_alone_brier": 0.2
+    },
+    "original": {
+      "n_slides": 240,
+      "report_rate": 0.10277777777777779,
+      "majority_rate": 0.1125,
+      "auto_brier": 0.08304074969886056,
+      "flag_weights": [
+        0.2758269068106745,
+        0.2885915892328627,
+        0.31125776233424934
+      ],
+      "one_flag_brier": 0.07499259305253356,
+      "gain": {
+        "mean": 0.008048156646327015,
+        "interval": [
+          0.0026777685961963437,
+          0.014315804717999592
+        ]
+      },
+      "peer_alone_brier": 0.11388888888888889
+    }
+  },
+  "source_disjoint_full": {
+    "selection": {
+      "n_pairs": 240,
+      "always_alignment": 0.2041666666666667,
+      "always_layout": 0.225,
+      "fixed_version_risk": 0.2041666666666667,
+      "random_choice": 0.21458333333333335,
+      "auto_risk": 0.13472222222222222,
+      "thresholds": [
+        -1.0,
+        0.1
+      ],
+      "query_fraction": 0.17916666666666667,
+      "switch_fraction": 0.04583333333333333,
+      "one_flag_risk": 0.1324074074074074,
+      "gain": {
+        "mean": 0.0023148148148148156,
+        "interval": [
+          -0.007407407407407407,
+          0.013888888888888892
+        ]
+      },
+      "always_ask_gain": {
+        "mean": -0.006018518518518516,
+        "interval": [
+          -0.023148148148148143,
+          0.012500000000000002
+        ]
+      },
+      "unrelated_flag_risk": 0.13350970017636682,
+      "qwen_flag_thresholds": [
+        -1
+      ],
+      "qwen_flag_risk": 0.13472222222222222,
+      "gain_over_qwen_flag": {
+        "mean": 0.0023148148148148156,
+        "interval": [
+          -0.007407407407407407,
+          0.013888888888888892
+        ]
+      },
+      "by_source": {
+        "Gemini": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "Google": {
+          "mean": 0.0069444444444444475,
+          "interval": [
+            -0.022222222222222216,
+            0.043055555555555555
+          ]
+        },
+        "gdcdataset": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "helps": 7,
+      "harms": 10,
+      "gain_bounds_if_weak_negative_counts_unknown": [
+        0.0023148148148148156,
+        0.011111111111111112
+      ]
+    },
+    "edited": {
+      "n_slides": 480,
+      "report_rate": 0.21458333333333335,
+      "majority_rate": 0.20625,
+      "auto_brier": 0.13810954345194895,
+      "flag_weights": [
+        0.2204976942121658,
+        0.2707003247218011,
+        0.2548392192584561
+      ],
+      "one_flag_brier": 0.12788298795215697,
+      "gain": {
+        "mean": 0.010226555499791975,
+        "interval": [
+          0.004894644790179364,
+          0.01602983417989379
+        ]
+      },
+      "peer_alone_brier": 0.2
+    },
+    "original": {
+      "n_slides": 240,
+      "report_rate": 0.10277777777777779,
+      "majority_rate": 0.1125,
+      "auto_brier": 0.08745468028162919,
+      "flag_weights": [
+        0.3162466818395929,
+        0.388605770889526,
+        0.273716406516896
+      ],
+      "one_flag_brier": 0.07774746064000668,
+      "gain": {
+        "mean": 0.009707219641622496,
+        "interval": [
+          0.0037895151919979447,
+          0.01644987357034629
+        ]
+      },
+      "peer_alone_brier": 0.11388888888888889
+    }
+  }
+}
