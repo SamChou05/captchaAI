@@ -1,0 +1,1580 @@
+{
+  "two_view": {
+    "all": {
+      "n": 120,
+      "methods": {
+        "reference": {
+          "0.02": {
+            "pass": 106,
+            "useful": 106,
+            "within_2pct": 102,
+            "within_10pct": 106
+          },
+          "0.05": {
+            "pass": 114,
+            "useful": 113,
+            "within_2pct": 105,
+            "within_10pct": 114
+          },
+          "0.1": {
+            "pass": 120,
+            "useful": 113,
+            "within_2pct": 105,
+            "within_10pct": 120
+          }
+        },
+        "spout": {
+          "0.02": {
+            "pass": 46,
+            "useful": 37,
+            "within_2pct": 21,
+            "within_10pct": 37
+          },
+          "0.05": {
+            "pass": 63,
+            "useful": 51,
+            "within_2pct": 23,
+            "within_10pct": 52
+          },
+          "0.1": {
+            "pass": 79,
+            "useful": 56,
+            "within_2pct": 24,
+            "within_10pct": 68
+          }
+        },
+        "roma_spout": {
+          "0.02": {
+            "pass": 107,
+            "useful": 55,
+            "within_2pct": 31,
+            "within_10pct": 70
+          },
+          "0.05": {
+            "pass": 112,
+            "useful": 56,
+            "within_2pct": 31,
+            "within_10pct": 74
+          },
+          "0.1": {
+            "pass": 116,
+            "useful": 56,
+            "within_2pct": 31,
+            "within_10pct": 75
+          }
+        },
+        "lid": {
+          "0.02": {
+            "pass": 33,
+            "useful": 0,
+            "within_2pct": 0,
+            "within_10pct": 0
+          },
+          "0.05": {
+            "pass": 88,
+            "useful": 0,
+            "within_2pct": 0,
+            "within_10pct": 0
+          },
+          "0.1": {
+            "pass": 116,
+            "useful": 0,
+            "within_2pct": 0,
+            "within_10pct": 0
+          }
+        },
+        "roma_lid": {
+          "0.02": {
+            "pass": 119,
+            "useful": 0,
+            "within_2pct": 0,
+            "within_10pct": 1
+          },
+          "0.05": {
+            "pass": 120,
+            "useful": 0,
+            "within_2pct": 0,
+            "within_10pct": 1
+          },
+          "0.1": {
+            "pass": 120,
+            "useful": 0,
+            "within_2pct": 0,
+            "within_10pct": 1
+          }
+        },
+        "roma_unprompted": {
+          "0.02": {
+            "pass": 120,
+            "useful": 0,
+            "within_2pct": 0,
+            "within_10pct": 0
+          },
+          "0.05": {
+            "pass": 120,
+            "useful": 0,
+            "within_2pct": 0,
+            "within_10pct": 0
+          },
+          "0.1": {
+            "pass": 120,
+            "useful": 0,
+            "within_2pct": 0,
+            "within_10pct": 0
+          }
+        },
+        "top": {
+          "0.02": {
+            "pass": 36,
+            "useful": 7,
+            "within_2pct": 6,
+            "within_10pct": 10
+          },
+          "0.05": {
+            "pass": 50,
+            "useful": 10,
+            "within_2pct": 6,
+            "within_10pct": 17
+          },
+          "0.1": {
+            "pass": 83,
+            "useful": 11,
+            "within_2pct": 6,
+            "within_10pct": 22
+          }
+        },
+        "center": {
+          "0.02": {
+            "pass": 0,
+            "useful": 0,
+            "within_2pct": 0,
+            "within_10pct": 0
+          },
+          "0.05": {
+            "pass": 0,
+            "useful": 0,
+            "within_2pct": 0,
+            "within_10pct": 0
+          },
+          "0.1": {
+            "pass": 2,
+            "useful": 0,
+            "within_2pct": 0,
+            "within_10pct": 0
+          }
+        }
+      }
+    },
+    "both_visible": {
+      "n": 75,
+      "methods": {
+        "reference": {
+          "0.02": {
+            "pass": 75,
+            "useful": 75,
+            "within_2pct": 75,
+            "within_10pct": 75
+          },
+          "0.05": {
+            "pass": 75,
+            "useful": 75,
+            "within_2pct": 75,
+            "within_10pct": 75
+          },
+          "0.1": {
+            "pass": 75,
+            "useful": 75,
+            "within_2pct": 75,
+            "within_10pct": 75
+          }
+        },
+        "spout": {
+          "0.02": {
+            "pass": 28,
+            "useful": 25,
+            "within_2pct": 18,
+            "within_10pct": 25
+          },
+          "0.05": {
+            "pass": 37,
+            "useful": 32,
+            "within_2pct": 20,
+            "within_10pct": 32
+          },
+          "0.1": {
+            "pass": 46,
+            "useful": 36,
+            "within_2pct": 21,
+            "within_10pct": 41
+          }
+        },
+        "roma_spout": {
+          "0.02": {
+            "pass": 69,
+            "useful": 36,
+            "within_2pct": 23,
+            "within_10pct": 45
+          },
+          "0.05": {
+            "pass": 71,
+            "useful": 36,
+            "within_2pct": 23,
+            "within_10pct": 46
+          },
+          "0.1": {
+            "pass": 72,
+            "useful": 36,
+            "within_2pct": 23,
+            "within_10pct": 46
+          }
+        },
+        "lid": {
+          "0.02": {
+            "pass": 25,
+            "useful": 0,
+            "within_2pct": 0,
+            "within_10pct": 0
+          },
+          "0.05": {
+            "pass": 66,
+            "useful": 0,
+            "within_2pct": 0,
+            "within_10pct": 0
+          },
+          "0.1": {
+            "pass": 75,
+            "useful": 0,
+            "within_2pct": 0,
+            "within_10pct": 0
+          }
+        },
+        "roma_lid": {
+          "0.02": {
+            "pass": 74,
+            "useful": 0,
+            "within_2pct": 0,
+            "within_10pct": 1
+          },
+          "0.05": {
+            "pass": 75,
+            "useful": 0,
+            "within_2pct": 0,
+            "within_10pct": 1
+          },
+          "0.1": {
+            "pass": 75,
+            "useful": 0,
+            "within_2pct": 0,
+            "within_10pct": 1
+          }
+        },
+        "roma_unprompted": {
+          "0.02": {
+            "pass": 75,
+            "useful": 0,
+            "within_2pct": 0,
+            "within_10pct": 0
+          },
+          "0.05": {
+            "pass": 75,
+            "useful": 0,
+            "within_2pct": 0,
+            "within_10pct": 0
+          },
+          "0.1": {
+            "pass": 75,
+            "useful": 0,
+            "within_2pct": 0,
+            "within_10pct": 0
+          }
+        },
+        "top": {
+          "0.02": {
+            "pass": 24,
+            "useful": 7,
+            "within_2pct": 6,
+            "within_10pct": 7
+          },
+          "0.05": {
+            "pass": 34,
+            "useful": 10,
+            "within_2pct": 6,
+            "within_10pct": 13
+          },
+          "0.1": {
+            "pass": 56,
+            "useful": 11,
+            "within_2pct": 6,
+            "within_10pct": 17
+          }
+        },
+        "center": {
+          "0.02": {
+            "pass": 0,
+            "useful": 0,
+            "within_2pct": 0,
+            "within_10pct": 0
+          },
+          "0.05": {
+            "pass": 0,
+            "useful": 0,
+            "within_2pct": 0,
+            "within_10pct": 0
+          },
+          "0.1": {
+            "pass": 2,
+            "useful": 0,
+            "within_2pct": 0,
+            "within_10pct": 0
+          }
+        }
+      }
+    },
+    "per_object": [
+      {
+        "visible_pairs": 8,
+        "counts": {
+          "reference": [
+            8,
+            8
+          ],
+          "spout": [
+            7,
+            7
+          ],
+          "roma_spout": [
+            8,
+            6
+          ],
+          "lid": [
+            6,
+            0
+          ],
+          "roma_lid": [
+            8,
+            0
+          ],
+          "roma_unprompted": [
+            8,
+            0
+          ],
+          "top": [
+            6,
+            0
+          ],
+          "center": [
+            0,
+            0
+          ]
+        },
+        "distances": {
+          "multiview": 0.0242,
+          "local": 0.01545,
+          "aligned": 0.01545
+        }
+      },
+      {
+        "visible_pairs": 14,
+        "counts": {
+          "reference": [
+            14,
+            14
+          ],
+          "spout": [
+            0,
+            0
+          ],
+          "roma_spout": [
+            11,
+            3
+          ],
+          "lid": [
+            14,
+            0
+          ],
+          "roma_lid": [
+            14,
+            0
+          ],
+          "roma_unprompted": [
+            14,
+            0
+          ],
+          "top": [
+            2,
+            0
+          ],
+          "center": [
+            0,
+            0
+          ]
+        },
+        "distances": {
+          "multiview": 0.66361,
+          "local": 0.65638,
+          "aligned": 0.00813
+        }
+      },
+      {
+        "visible_pairs": 24,
+        "counts": {
+          "reference": [
+            24,
+            24
+          ],
+          "spout": [
+            7,
+            2
+          ],
+          "roma_spout": [
+            23,
+            3
+          ],
+          "lid": [
+            21,
+            0
+          ],
+          "roma_lid": [
+            24,
+            0
+          ],
+          "roma_unprompted": [
+            24,
+            0
+          ],
+          "top": [
+            13,
+            4
+          ],
+          "center": [
+            0,
+            0
+          ]
+        },
+        "distances": {
+          "multiview": 0.0191,
+          "local": 0.01487,
+          "aligned": 0.00468
+        }
+      },
+      {
+        "visible_pairs": 5,
+        "counts": {
+          "reference": [
+            5,
+            5
+          ],
+          "spout": [
+            5,
+            5
+          ],
+          "roma_spout": [
+            5,
+            3
+          ],
+          "lid": [
+            1,
+            0
+          ],
+          "roma_lid": [
+            5,
+            0
+          ],
+          "roma_unprompted": [
+            5,
+            0
+          ],
+          "top": [
+            5,
+            0
+          ],
+          "center": [
+            0,
+            0
+          ]
+        },
+        "distances": {
+          "multiview": 0.01869,
+          "local": 0.01327,
+          "aligned": 0.01438
+        }
+      },
+      {
+        "visible_pairs": 24,
+        "counts": {
+          "reference": [
+            24,
+            24
+          ],
+          "spout": [
+            18,
+            18
+          ],
+          "roma_spout": [
+            24,
+            21
+          ],
+          "lid": [
+            24,
+            0
+          ],
+          "roma_lid": [
+            24,
+            0
+          ],
+          "roma_unprompted": [
+            24,
+            0
+          ],
+          "top": [
+            8,
+            6
+          ],
+          "center": [
+            0,
+            0
+          ]
+        },
+        "distances": {
+          "multiview": 0.00807,
+          "local": 0.00351,
+          "aligned": 0.00375
+        }
+      }
+    ]
+  },
+  "one_view": {
+    "visible": {
+      "n": 93,
+      "2d_ok": 51,
+      "3d_ok": 50
+    },
+    "occluded": {
+      "n": 27,
+      "2d_ok": 12,
+      "3d_ok": 11
+    }
+  },
+  "transfer": {
+    "hard_n": 16,
+    "methods": {
+      "human_accepted_assets": {
+        "n": 114,
+        "all_116_count": 93.0,
+        "pck_05_count": 91.0,
+        "draw_p05_p95": [
+          91.0,
+          91.0
+        ],
+        "pck_10_count": 109.0,
+        "categories": {
+          "kettle": 29.0,
+          "kettle_electric": 32.0,
+          "teapot": 30.0
+        },
+        "hard_correct": 9.0
+      },
+      "human_mesh": {
+        "n": 114,
+        "all_116_count": 97.0,
+        "pck_05_count": 95.0,
+        "draw_p05_p95": [
+          95.0,
+          95.0
+        ],
+        "pck_10_count": 111.0,
+        "categories": {
+          "kettle": 30.0,
+          "kettle_electric": 33.0,
+          "teapot": 32.0
+        },
+        "hard_correct": 10.0
+      },
+      "human_one_view": {
+        "n": 114,
+        "all_116_count": 89.906,
+        "pck_05_count": 88.0,
+        "draw_p05_p95": [
+          76.1,
+          94.0
+        ],
+        "pck_10_count": 107.188,
+        "categories": {
+          "kettle": 28.281,
+          "kettle_electric": 29.812,
+          "teapot": 29.906
+        },
+        "hard_correct": 7.625
+      },
+      "human_replace_0": {
+        "n": 114,
+        "all_116_count": 93.0,
+        "pck_05_count": 91.0,
+        "draw_p05_p95": [
+          91.0,
+          91.0
+        ],
+        "pck_10_count": 109.0,
+        "categories": {
+          "kettle": 30.0,
+          "kettle_electric": 32.0,
+          "teapot": 29.0
+        },
+        "hard_correct": 9.0
+      },
+      "human_replace_1": {
+        "n": 114,
+        "all_116_count": 90.0,
+        "pck_05_count": 88.0,
+        "draw_p05_p95": [
+          88.0,
+          88.0
+        ],
+        "pck_10_count": 110.0,
+        "categories": {
+          "kettle": 30.0,
+          "kettle_electric": 31.0,
+          "teapot": 27.0
+        },
+        "hard_correct": 9.0
+      },
+      "human_replace_2": {
+        "n": 114,
+        "all_116_count": 89.0,
+        "pck_05_count": 87.0,
+        "draw_p05_p95": [
+          87.0,
+          87.0
+        ],
+        "pck_10_count": 108.0,
+        "categories": {
+          "kettle": 29.0,
+          "kettle_electric": 31.0,
+          "teapot": 27.0
+        },
+        "hard_correct": 9.0
+      },
+      "human_replace_3": {
+        "n": 114,
+        "all_116_count": 91.0,
+        "pck_05_count": 89.0,
+        "draw_p05_p95": [
+          89.0,
+          89.0
+        ],
+        "pck_10_count": 108.0,
+        "categories": {
+          "kettle": 29.0,
+          "kettle_electric": 31.0,
+          "teapot": 29.0
+        },
+        "hard_correct": 9.0
+      },
+      "human_replace_4": {
+        "n": 114,
+        "all_116_count": 90.0,
+        "pck_05_count": 88.0,
+        "draw_p05_p95": [
+          88.0,
+          88.0
+        ],
+        "pck_10_count": 109.0,
+        "categories": {
+          "kettle": 29.0,
+          "kettle_electric": 31.0,
+          "teapot": 28.0
+        },
+        "hard_correct": 9.0
+      },
+      "molmo_accepted_pair": {
+        "n": 114,
+        "all_116_count": 81.562,
+        "pck_05_count": 80.281,
+        "draw_p05_p95": [
+          74.55,
+          85.9
+        ],
+        "pck_10_count": 109.031,
+        "categories": {
+          "kettle": 31.125,
+          "kettle_electric": 25.812,
+          "teapot": 23.344
+        },
+        "hard_correct": 8.594
+      },
+      "molmo_aligned": {
+        "n": 114,
+        "all_116_count": 93.0,
+        "pck_05_count": 91.0,
+        "draw_p05_p95": [
+          91.0,
+          91.0
+        ],
+        "pck_10_count": 111.0,
+        "categories": {
+          "kettle": 31.0,
+          "kettle_electric": 31.0,
+          "teapot": 29.0
+        },
+        "hard_correct": 10.0
+      },
+      "molmo_direct": {
+        "n": 114,
+        "all_116_count": 100.0,
+        "pck_05_count": 98.0,
+        "draw_p05_p95": [
+          98.0,
+          98.0
+        ],
+        "pck_10_count": 107.0,
+        "categories": {
+          "kettle": 30.0,
+          "kettle_electric": 32.0,
+          "teapot": 36.0
+        },
+        "hard_correct": 0.0
+      },
+      "molmo_extreme": {
+        "n": 114,
+        "all_116_count": 91.0,
+        "pck_05_count": 89.0,
+        "draw_p05_p95": [
+          89.0,
+          89.0
+        ],
+        "pck_10_count": 109.0,
+        "categories": {
+          "kettle": 30.0,
+          "kettle_electric": 30.0,
+          "teapot": 29.0
+        },
+        "hard_correct": 9.0
+      },
+      "molmo_independent": {
+        "n": 114,
+        "all_116_count": 92.0,
+        "pck_05_count": 90.0,
+        "draw_p05_p95": [
+          90.0,
+          90.0
+        ],
+        "pck_10_count": 111.0,
+        "categories": {
+          "kettle": 30.0,
+          "kettle_electric": 31.0,
+          "teapot": 29.0
+        },
+        "hard_correct": 8.0
+      },
+      "molmo_multi": {
+        "n": 114,
+        "all_116_count": 89.0,
+        "pck_05_count": 87.0,
+        "draw_p05_p95": [
+          87.0,
+          87.0
+        ],
+        "pck_10_count": 108.0,
+        "categories": {
+          "kettle": 29.0,
+          "kettle_electric": 31.0,
+          "teapot": 27.0
+        },
+        "hard_correct": 9.0
+      },
+      "molmo_multi_accepted_assets": {
+        "n": 114,
+        "all_116_count": 90.0,
+        "pck_05_count": 89.0,
+        "draw_p05_p95": [
+          89.0,
+          89.0
+        ],
+        "pck_10_count": 110.0,
+        "categories": {
+          "kettle": 31.0,
+          "kettle_electric": 31.0,
+          "teapot": 27.0
+        },
+        "hard_correct": 10.0
+      },
+      "reference_pair": {
+        "n": 114,
+        "all_116_count": 97.188,
+        "pck_05_count": 95.188,
+        "draw_p05_p95": [
+          94.0,
+          96.0
+        ],
+        "pck_10_count": 111.0,
+        "categories": {
+          "kettle": 30.562,
+          "kettle_electric": 33.875,
+          "teapot": 30.75
+        },
+        "hard_correct": 10.0
+      },
+      "roma_spout_pair": {
+        "n": 114,
+        "all_116_count": 81.719,
+        "pck_05_count": 80.25,
+        "draw_p05_p95": [
+          73.0,
+          87.9
+        ],
+        "pck_10_count": 108.781,
+        "categories": {
+          "kettle": 30.594,
+          "kettle_electric": 25.875,
+          "teapot": 23.781
+        },
+        "hard_correct": 8.094
+      },
+      "spout_pair": {
+        "n": 114,
+        "all_116_count": 79.594,
+        "pck_05_count": 78.438,
+        "draw_p05_p95": [
+          73.1,
+          84.45
+        ],
+        "pck_10_count": 109.312,
+        "categories": {
+          "kettle": 31.062,
+          "kettle_electric": 24.094,
+          "teapot": 23.281
+        },
+        "hard_correct": 7.938
+      }
+    },
+    "human_mesh_minus_method_pp": {
+      "human_accepted_assets": {
+        "all": [
+          3.509,
+          -0.022,
+          7.895
+        ],
+        "hard": [
+          6.25,
+          0.0,
+          18.75
+        ]
+      },
+      "human_mesh": {
+        "all": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hard": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "human_one_view": {
+        "all": [
+          6.14,
+          2.275,
+          10.06
+        ],
+        "hard": [
+          14.844,
+          5.859,
+          25.586
+        ]
+      },
+      "human_replace_0": {
+        "all": [
+          3.509,
+          -0.877,
+          8.772
+        ],
+        "hard": [
+          6.25,
+          0.0,
+          18.75
+        ]
+      },
+      "human_replace_1": {
+        "all": [
+          6.14,
+          0.877,
+          12.281
+        ],
+        "hard": [
+          6.25,
+          0.0,
+          18.75
+        ]
+      },
+      "human_replace_2": {
+        "all": [
+          7.018,
+          1.754,
+          13.158
+        ],
+        "hard": [
+          6.25,
+          0.0,
+          18.75
+        ]
+      },
+      "human_replace_3": {
+        "all": [
+          5.263,
+          0.877,
+          10.526
+        ],
+        "hard": [
+          6.25,
+          0.0,
+          18.75
+        ]
+      },
+      "human_replace_4": {
+        "all": [
+          6.14,
+          0.877,
+          11.404
+        ],
+        "hard": [
+          6.25,
+          0.0,
+          18.75
+        ]
+      },
+      "molmo_accepted_pair": {
+        "all": [
+          12.911,
+          6.223,
+          20.094
+        ],
+        "hard": [
+          8.789,
+          -10.547,
+          28.711
+        ]
+      },
+      "molmo_aligned": {
+        "all": [
+          3.509,
+          -0.877,
+          8.772
+        ],
+        "hard": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "molmo_direct": {
+        "all": [
+          -2.632,
+          -10.526,
+          5.263
+        ],
+        "hard": [
+          62.5,
+          37.5,
+          87.5
+        ]
+      },
+      "molmo_extreme": {
+        "all": [
+          5.263,
+          0.877,
+          10.526
+        ],
+        "hard": [
+          6.25,
+          0.0,
+          18.75
+        ]
+      },
+      "molmo_independent": {
+        "all": [
+          4.386,
+          -1.754,
+          10.526
+        ],
+        "hard": [
+          12.5,
+          0.0,
+          31.25
+        ]
+      },
+      "molmo_multi": {
+        "all": [
+          7.018,
+          1.754,
+          13.158
+        ],
+        "hard": [
+          6.25,
+          0.0,
+          18.75
+        ]
+      },
+      "molmo_multi_accepted_assets": {
+        "all": [
+          5.263,
+          -0.877,
+          11.404
+        ],
+        "hard": [
+          0.0,
+          -18.75,
+          18.75
+        ]
+      },
+      "reference_pair": {
+        "all": [
+          -0.164,
+          -2.878,
+          2.577
+        ],
+        "hard": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "roma_spout_pair": {
+        "all": [
+          12.939,
+          7.263,
+          18.997
+        ],
+        "hard": [
+          11.914,
+          -1.758,
+          28.906
+        ]
+      },
+      "spout_pair": {
+        "all": [
+          14.529,
+          7.976,
+          21.437
+        ],
+        "hard": [
+          12.891,
+          -4.492,
+          33.008
+        ]
+      }
+    }
+  },
+  "fusion": {
+    "hard_n": 16,
+    "methods": {
+      "human_accepted_assets": {
+        "n": 114,
+        "all_116_count": 105.0,
+        "pck_05_count": 103.0,
+        "draw_p05_p95": [
+          103.0,
+          103.0
+        ],
+        "pck_10_count": 111.0,
+        "categories": {
+          "kettle": 32.0,
+          "kettle_electric": 36.0,
+          "teapot": 35.0
+        },
+        "hard_correct": 7.0
+      },
+      "human_mesh": {
+        "n": 114,
+        "all_116_count": 105.0,
+        "pck_05_count": 103.0,
+        "draw_p05_p95": [
+          103.0,
+          103.0
+        ],
+        "pck_10_count": 111.0,
+        "categories": {
+          "kettle": 31.0,
+          "kettle_electric": 36.0,
+          "teapot": 36.0
+        },
+        "hard_correct": 6.0
+      },
+      "human_one_view": {
+        "n": 114,
+        "all_116_count": 101.562,
+        "pck_05_count": 99.562,
+        "draw_p05_p95": [
+          95.0,
+          104.0
+        ],
+        "pck_10_count": 107.0,
+        "categories": {
+          "kettle": 29.875,
+          "kettle_electric": 35.0,
+          "teapot": 34.688
+        },
+        "hard_correct": 5.25
+      },
+      "human_replace_0": {
+        "n": 114,
+        "all_116_count": 103.0,
+        "pck_05_count": 101.0,
+        "draw_p05_p95": [
+          101.0,
+          101.0
+        ],
+        "pck_10_count": 112.0,
+        "categories": {
+          "kettle": 30.0,
+          "kettle_electric": 36.0,
+          "teapot": 35.0
+        },
+        "hard_correct": 6.0
+      },
+      "human_replace_1": {
+        "n": 114,
+        "all_116_count": 103.0,
+        "pck_05_count": 101.0,
+        "draw_p05_p95": [
+          101.0,
+          101.0
+        ],
+        "pck_10_count": 111.0,
+        "categories": {
+          "kettle": 30.0,
+          "kettle_electric": 36.0,
+          "teapot": 35.0
+        },
+        "hard_correct": 5.0
+      },
+      "human_replace_2": {
+        "n": 114,
+        "all_116_count": 102.0,
+        "pck_05_count": 100.0,
+        "draw_p05_p95": [
+          100.0,
+          100.0
+        ],
+        "pck_10_count": 111.0,
+        "categories": {
+          "kettle": 29.0,
+          "kettle_electric": 36.0,
+          "teapot": 35.0
+        },
+        "hard_correct": 6.0
+      },
+      "human_replace_3": {
+        "n": 114,
+        "all_116_count": 102.0,
+        "pck_05_count": 100.0,
+        "draw_p05_p95": [
+          100.0,
+          100.0
+        ],
+        "pck_10_count": 111.0,
+        "categories": {
+          "kettle": 29.0,
+          "kettle_electric": 36.0,
+          "teapot": 35.0
+        },
+        "hard_correct": 6.0
+      },
+      "human_replace_4": {
+        "n": 114,
+        "all_116_count": 103.0,
+        "pck_05_count": 101.0,
+        "draw_p05_p95": [
+          101.0,
+          101.0
+        ],
+        "pck_10_count": 111.0,
+        "categories": {
+          "kettle": 30.0,
+          "kettle_electric": 36.0,
+          "teapot": 35.0
+        },
+        "hard_correct": 6.0
+      },
+      "molmo_accepted_pair": {
+        "n": 114,
+        "all_116_count": 101.406,
+        "pck_05_count": 99.406,
+        "draw_p05_p95": [
+          97.55,
+          101.0
+        ],
+        "pck_10_count": 110.5,
+        "categories": {
+          "kettle": 29.719,
+          "kettle_electric": 34.688,
+          "teapot": 35.0
+        },
+        "hard_correct": 4.531
+      },
+      "molmo_aligned": {
+        "n": 114,
+        "all_116_count": 105.0,
+        "pck_05_count": 103.0,
+        "draw_p05_p95": [
+          103.0,
+          103.0
+        ],
+        "pck_10_count": 111.0,
+        "categories": {
+          "kettle": 31.0,
+          "kettle_electric": 36.0,
+          "teapot": 36.0
+        },
+        "hard_correct": 6.0
+      },
+      "molmo_direct": {
+        "n": 114,
+        "all_116_count": 100.0,
+        "pck_05_count": 98.0,
+        "draw_p05_p95": [
+          98.0,
+          98.0
+        ],
+        "pck_10_count": 107.0,
+        "categories": {
+          "kettle": 30.0,
+          "kettle_electric": 32.0,
+          "teapot": 36.0
+        },
+        "hard_correct": 0.0
+      },
+      "molmo_extreme": {
+        "n": 114,
+        "all_116_count": 103.0,
+        "pck_05_count": 101.0,
+        "draw_p05_p95": [
+          101.0,
+          101.0
+        ],
+        "pck_10_count": 112.0,
+        "categories": {
+          "kettle": 30.0,
+          "kettle_electric": 36.0,
+          "teapot": 35.0
+        },
+        "hard_correct": 6.0
+      },
+      "molmo_independent": {
+        "n": 114,
+        "all_116_count": 104.0,
+        "pck_05_count": 102.0,
+        "draw_p05_p95": [
+          102.0,
+          102.0
+        ],
+        "pck_10_count": 111.0,
+        "categories": {
+          "kettle": 30.0,
+          "kettle_electric": 36.0,
+          "teapot": 36.0
+        },
+        "hard_correct": 5.0
+      },
+      "molmo_multi": {
+        "n": 114,
+        "all_116_count": 102.0,
+        "pck_05_count": 100.0,
+        "draw_p05_p95": [
+          100.0,
+          100.0
+        ],
+        "pck_10_count": 110.0,
+        "categories": {
+          "kettle": 29.0,
+          "kettle_electric": 36.0,
+          "teapot": 35.0
+        },
+        "hard_correct": 6.0
+      },
+      "molmo_multi_accepted_assets": {
+        "n": 114,
+        "all_116_count": 103.0,
+        "pck_05_count": 101.0,
+        "draw_p05_p95": [
+          101.0,
+          101.0
+        ],
+        "pck_10_count": 111.0,
+        "categories": {
+          "kettle": 30.0,
+          "kettle_electric": 36.0,
+          "teapot": 35.0
+        },
+        "hard_correct": 5.0
+      },
+      "reference_pair": {
+        "n": 114,
+        "all_116_count": 105.0,
+        "pck_05_count": 103.0,
+        "draw_p05_p95": [
+          103.0,
+          103.0
+        ],
+        "pck_10_count": 111.0,
+        "categories": {
+          "kettle": 31.0,
+          "kettle_electric": 36.0,
+          "teapot": 36.0
+        },
+        "hard_correct": 6.0
+      },
+      "roma_spout_pair": {
+        "n": 114,
+        "all_116_count": 101.219,
+        "pck_05_count": 99.219,
+        "draw_p05_p95": [
+          97.0,
+          101.45
+        ],
+        "pck_10_count": 109.844,
+        "categories": {
+          "kettle": 29.75,
+          "kettle_electric": 34.438,
+          "teapot": 35.031
+        },
+        "hard_correct": 4.562
+      },
+      "spout_pair": {
+        "n": 114,
+        "all_116_count": 100.906,
+        "pck_05_count": 98.938,
+        "draw_p05_p95": [
+          95.55,
+          101.0
+        ],
+        "pck_10_count": 110.031,
+        "categories": {
+          "kettle": 29.875,
+          "kettle_electric": 34.312,
+          "teapot": 34.75
+        },
+        "hard_correct": 4.125
+      }
+    },
+    "human_mesh_minus_method_pp": {
+      "human_accepted_assets": {
+        "all": [
+          0.0,
+          -2.632,
+          2.632
+        ],
+        "hard": [
+          -6.25,
+          -18.75,
+          0.0
+        ]
+      },
+      "human_mesh": {
+        "all": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hard": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "human_one_view": {
+        "all": [
+          3.015,
+          0.986,
+          5.209
+        ],
+        "hard": [
+          4.688,
+          -2.539,
+          11.914
+        ]
+      },
+      "human_replace_0": {
+        "all": [
+          1.754,
+          0.0,
+          4.386
+        ],
+        "hard": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "human_replace_1": {
+        "all": [
+          1.754,
+          0.0,
+          4.386
+        ],
+        "hard": [
+          6.25,
+          0.0,
+          18.75
+        ]
+      },
+      "human_replace_2": {
+        "all": [
+          2.632,
+          0.0,
+          6.14
+        ],
+        "hard": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "human_replace_3": {
+        "all": [
+          2.632,
+          0.0,
+          6.14
+        ],
+        "hard": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "human_replace_4": {
+        "all": [
+          1.754,
+          0.0,
+          4.386
+        ],
+        "hard": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "molmo_accepted_pair": {
+        "all": [
+          3.152,
+          0.85,
+          6.003
+        ],
+        "hard": [
+          9.18,
+          0.195,
+          23.438
+        ]
+      },
+      "molmo_aligned": {
+        "all": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hard": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "molmo_direct": {
+        "all": [
+          4.386,
+          0.0,
+          8.772
+        ],
+        "hard": [
+          37.5,
+          12.5,
+          62.5
+        ]
+      },
+      "molmo_extreme": {
+        "all": [
+          1.754,
+          0.0,
+          4.386
+        ],
+        "hard": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "molmo_independent": {
+        "all": [
+          0.877,
+          0.0,
+          2.632
+        ],
+        "hard": [
+          6.25,
+          0.0,
+          18.75
+        ]
+      },
+      "molmo_multi": {
+        "all": [
+          2.632,
+          0.0,
+          6.14
+        ],
+        "hard": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "molmo_multi_accepted_assets": {
+        "all": [
+          1.754,
+          0.0,
+          4.386
+        ],
+        "hard": [
+          6.25,
+          0.0,
+          18.75
+        ]
+      },
+      "reference_pair": {
+        "all": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hard": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "roma_spout_pair": {
+        "all": [
+          3.317,
+          1.206,
+          5.866
+        ],
+        "hard": [
+          8.984,
+          -0.195,
+          21.484
+        ]
+      },
+      "spout_pair": {
+        "all": [
+          3.564,
+          0.905,
+          6.716
+        ],
+        "hard": [
+          11.719,
+          0.391,
+          27.349
+        ]
+      }
+    }
+  }
+}
