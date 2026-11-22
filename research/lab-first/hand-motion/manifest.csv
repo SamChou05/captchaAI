@@ -1,0 +1,206 @@
+key,video,arm,start,answer,action,template,agent,crowd,sha256,offset
+100850_16,100850,train,16,5,release,Putting something on the edge of something so it is not supported and falls down,hand-object,5,2f095308484089afcb78c4d8ec10a603a52c3606793d79df793469aa0e9406fc,84891
+101079_6,101079,train,6,3,contact,Taking something out of something,hand-object,3,405ac89ee64aea36df120e4d92bf0bf5da788ae6424881d9e78e2fb284bb095f,128810
+103249_8,103249,train,8,5,release,Rolling something on a flat surface,hand-object,5,c2be283bcd769553f3e4a2979041eb197a24cbe81b3e7aa609c07302a1c07e9b,25070
+105928_4,105928,train,4,6,contact,Moving part of something,hand-object,6,fc38f5c2994a500b6234103945bcdac6327309f667b011e8b4a848cc803e187d,23096
+106290_0,106290,train,0,2,contact,Spinning something so it continues spinning,hand-object,2,ab1df9f412af2d064a6875ee52102f5e0b2ec768145081dd7de9070df7e3f968,26709
+107587_18,107587,train,18,3,release,Poking something so it slightly moves,hand-object,3,2e6c4ee4135bd52e9b5097dd79a57d5e516fda2f9bd463038ffda20e34a1af85,79726
+10905_21,10905,train,21,8,release,Putting something underneath something,hand-object,8,ea623fb1037bed457045e2c7327c45db75918c4b881984d5756e115ed1562a19,154346
+109990_6,109990,train,6,7,release,Letting something roll down a slanted surface,hand-object,7,61da428125d69efee770f24ae9d21194c18097a1b841a538a47f638fb8b7453a,183267
+113335_30,113335,train,30,3,release,Attaching something to something,hand-object,3,a8c538a36f26605488e376987ea8c8fd774c8be68739b63c7a45dea8033880ef,60026
+113943_2,113943,train,2,2,release,Rolling something on a flat surface,hand-object,2,c2a916b0bc84761b6d42d59fb79b0235518ef4017279525db792056b50fcc4ee,172438
+117562_21,117562,train,21,8,release,Putting something onto something else that cannot support it so it falls down,hand-object,8,9f50b5a77025e0df63a7f12dcc830373d66c8b148de2841eae1288cb83828b38,42342
+119866_31,119866,train,31,1,release,Putting something on the edge of something so it is not supported and falls down,hand-object,1,503f32f06ec9d7e4fb3d00ab8a145b69213fc94e01f872128dfa42abf328a6d7,196474
+120443_34,120443,train,34,7,release,"Laying something on the table on its side, not upright",hand-object,7,a310af684966d15e06cb4e65fc378c5194ed6378ea0dca093e90152c3dca0348,127754
+122299_48,122299,train,48,4,release,Trying but failing to attach something to something because it doesn't stick,hand-object,4,fde12c544e13d23610d6c2f76aa1eefb29b8be150ab1030cfcd208adc9fc1d94,208975
+122312_15,122312,train,15,6,contact,Tilting something with something on it slightly so it doesn't fall down,hand-object,6,71b50d60b38e3fc774d9053211b75e22e4e4416d9bec0a6d522082ef22b6a308,33000
+124342_24,124342,train,24,1,release,Letting something roll down a slanted surface,hand-object,1,d7b8dab0c7b8f09fc9546b04bf78df952e21a9465466723aeef57ea05774054c,59206
+12492_1,12492,test,1,6,release,"Putting something, something and something on the table",hand-object,6,93d8030572d0064f513e46aa23db44db45072a0853365ba096991904436dc508,83127
+12492_10,12492,test,10,7,release,"Putting something, something and something on the table",hand-object,7,93d8030572d0064f513e46aa23db44db45072a0853365ba096991904436dc508,83127
+12492_28,12492,test,28,6,release,"Putting something, something and something on the table",hand-object,6,93d8030572d0064f513e46aa23db44db45072a0853365ba096991904436dc508,83127
+125756_10,125756,train,10,5,contact,Pulling two ends of something so that it separates into two pieces,hand-object,5,a2408d6bfeae47cf40a9acf892892db537f471d6cd8199a8fff7f4fd623fecb4,77327
+129070_41,129070,train,41,2,release,Putting something on the edge of something so it is not supported and falls down,hand-object,2,fa3ffac53d05089b64657f4a4f14db4d53f871c8f44fd302cd66f43c21df8b8c,107261
+129448_17,129448,train,17,5,release,Stuffing something into something,hand-object,5,38e1aec327186f012ad118815ffeb38e7266e2e8bf595ce5328457446c437bf3,108454
+130502_12,130502,train,12,1,release,Pushing something off of something,hand-object,,1b8b16c80232026d58ceefeefbd4dec134ba0463c64950429459a0c169ce5d48,213498
+131134_8,131134,train,8,5,release,Letting something roll along a flat surface,hand-object,5,ad8af121c35d296687abe9b09a16c5a1192a4437ec3b42bb5220484d9e9ca6bb,93728
+133226_2,133226,train,2,7,contact,"Lifting something up completely, then letting it drop down",hand-object,7,b5211db87e2d5d19052467b6fc0987162b908ac206f00fd9c8ca82aaa9431794,159211
+136639_8,136639,train,8,2,contact,Tipping something over,hand-object,2,55b5c3fb68958a2c964792d4dc5f63c505d4e80427811ddc02cc6080ef939cf1,39685
+140273_1,140273,train,1,3,contact,Poking something so lightly that it doesn't or almost doesn't move,hand-object,3,4bae6cffc5f607a143701cb39a64c2a8c1fb9b27d633b136f8b36f9eb177549f,194326
+141260_8,141260,train,8,1,contact,Lifting something with something on it,hand-object,1,92530d22aafc910c48005c8f1431999175992fff1512c19706ac06a019fea49d,4516
+141730_3,141730,train,3,3,contact,Spinning something so it continues spinning,hand-object,3,c4bb930fb1eadf52102687f4a9f0e0bb1c19f9e3bb7c206ecd3f9ba6929964da,49936
+141964_4,141964,train,4,6,release,Pushing something off of something,hand-object,,7e0253b3df94e942bdde082ee8ad36c5bbb224374dcafb244ab5e23672dae672,98354
+143211_25,143211,train,25,7,release,Tilting something with something on it slightly so it doesn't fall down,hand-object,7,32a7ed534dc87213b9fe1a6806f4ff1d80ba77195e6e498d9856d1b6d44608eb,55727
+144322_5,144322,train,5,7,release,Letting something roll down a slanted surface,hand-object,7,7ab248ba7f23fde704ca3b45e7c72735106aefc81d3429904daa90ff9ae5fafb,207259
+146113_8,146113,train,8,5,release,Something colliding with something and both are being deflected,hand-object,,f55c22b884204ffc0065da2499b673030df1352b6846eda03911978816a364e1,21993
+14990_22,14990,test,22,3,release,"Putting something, something and something on the table",hand-object,3,b19fe8b8e76b42d390f2c6bed1f5f986db2cdb792d02cc5da1b6dd3ac6bb7e07,85857
+14990_32,14990,test,32,5,release,"Putting something, something and something on the table",hand-object,5,b19fe8b8e76b42d390f2c6bed1f5f986db2cdb792d02cc5da1b6dd3ac6bb7e07,85857
+14990_48,14990,test,48,4,release,"Putting something, something and something on the table",,5,b19fe8b8e76b42d390f2c6bed1f5f986db2cdb792d02cc5da1b6dd3ac6bb7e07,85857
+150858_16,150858,train,16,2,release,Rolling something on a flat surface,hand-object,2,388069dc1924e7df3a087941d58a27d0c6e80d995e0084a4574a73143009e3d5,170238
+152733_22,152733,train,22,2,release,Plugging something into something,hand-object,2,3d578234d8ac5f30d44099b6c48308e7adbb1c6a61c17c8d9cc3676a7e30e599,86476
+153413_10,153413,test,10,7,release,"Putting something, something and something on the table",,,fd50b637c848c4244297bc033a97cc123de193d0e8a7da7c5d263f19e6df42ba,159229
+153413_27,153413,test,27,6,release,"Putting something, something and something on the table",hand-object,6,fd50b637c848c4244297bc033a97cc123de193d0e8a7da7c5d263f19e6df42ba,159229
+153413_54,153413,test,54,7,release,"Putting something, something and something on the table",,8,fd50b637c848c4244297bc033a97cc123de193d0e8a7da7c5d263f19e6df42ba,159229
+153624_24,153624,train,24,6,release,Putting something on a flat surface without letting it roll,hand-object,6,346fe953e09bbad6dd9fd408811c8f2c0f869550223f3a4191995931bea55f53,67550
+154004_21,154004,train,21,5,release,Putting something onto a slanted surface but it doesn't glide down,hand-object,5,63f99005ddaa15e05d023b3e5ed47c8390f66a6002e234898be3353cb677c16c,176529
+156113_43,156113,train,43,1,release,Attaching something to something,hand-object,1,9cff025fe59ab99bc5525420ec062a8d47890883dded06c221d70d49b16090a4,64199
+15668_6,15668,train,6,4,contact,Putting something underneath something,hand-object,4,ad6e00da842a16bcfb15308df690d72cbe4ef4abd2307215a02d4918dc47eeb4,92810
+157714_7,157714,train,7,3,contact,Spinning something that quickly stops spinning,hand-object,3,ffe0c16b26c5fc67a03d6b0195704a2fa8e4195b06d4e33e9e53a7c55f748a34,207536
+158080_2,158080,test,2,4,release,"Putting something, something and something on the table",hand-object,4,41c163f42b8a797adb9871c06b90710190d068735f2500c3c507e541c852eaf3,76361
+158080_21,158080,test,21,6,release,"Putting something, something and something on the table",,5,41c163f42b8a797adb9871c06b90710190d068735f2500c3c507e541c852eaf3,76361
+158080_44,158080,test,44,3,release,"Putting something, something and something on the table",,2,41c163f42b8a797adb9871c06b90710190d068735f2500c3c507e541c852eaf3,76361
+158915_1,158915,test,1,4,release,"Putting something, something and something on the table",hand-object,4,809da138fdc02d3fd948a5ef7a5e9a52f9cda4497cd82da8ec31c82e040173e1,178006
+158915_20,158915,test,20,5,release,"Putting something, something and something on the table",hand-object,5,809da138fdc02d3fd948a5ef7a5e9a52f9cda4497cd82da8ec31c82e040173e1,178006
+158915_31,158915,test,31,3,contact,"Putting something, something and something on the table",hand-object,3,809da138fdc02d3fd948a5ef7a5e9a52f9cda4497cd82da8ec31c82e040173e1,178006
+161611_25,161611,train,25,4,release,Touching (without moving) part of something,hand-object,4,92b5666dc73ba2c127d0d4d88afa6761b4746f05db76728a6a2626013ea084e0,83487
+161691_15,161691,train,15,5,release,"Putting something, something and something on the table",hand-object,5,4018034df8606a501bfbd2e8f2df00eecc29afb8d2986aa54ca0d291ba5204d2,197898
+163090_5,163090,test,5,5,release,"Putting something, something and something on the table",hand-object,5,cfa7c60f9e8a204d61650d4c4b29b987fd8e4f12b26f0ccc821d80205082f1b1,31790
+163090_26,163090,test,26,3,release,"Putting something, something and something on the table",hand-object,3,cfa7c60f9e8a204d61650d4c4b29b987fd8e4f12b26f0ccc821d80205082f1b1,31790
+163090_42,163090,test,42,3,release,"Putting something, something and something on the table",,4,cfa7c60f9e8a204d61650d4c4b29b987fd8e4f12b26f0ccc821d80205082f1b1,31790
+164784_3,164784,test,3,3,contact,Pushing something so that it almost falls off but doesn't,hand-object,3,a8670bb0d009af6d7405d559e751c2cb577cf6c6806a12d61e9b3cb71158cc44,13335
+164784_30,164784,test,30,5,release,Pushing something so that it almost falls off but doesn't,hand-object,5,a8670bb0d009af6d7405d559e751c2cb577cf6c6806a12d61e9b3cb71158cc44,13335
+164784_43,164784,test,43,5,contact,Pushing something so that it almost falls off but doesn't,hand-object,5,a8670bb0d009af6d7405d559e751c2cb577cf6c6806a12d61e9b3cb71158cc44,13335
+166894_15,166894,test,15,4,contact,Poking a stack of something without the stack collapsing,hand-object,4,e34b29fae4a9279b6445050c445c951d2a397e46d911a8183c10fbe47cb4c73a,173839
+166894_38,166894,test,38,3,release,Poking a stack of something without the stack collapsing,hand-object,3,e34b29fae4a9279b6445050c445c951d2a397e46d911a8183c10fbe47cb4c73a,173839
+166894_46,166894,test,46,5,contact,Poking a stack of something without the stack collapsing,hand-object,5,e34b29fae4a9279b6445050c445c951d2a397e46d911a8183c10fbe47cb4c73a,173839
+17127_13,17127,test,13,4,release,"Putting something, something and something on the table",hand-object,4,f4326810c6f3f4b4bb74f02101282ece7a28c6d1f7beb8674b7205a3be6e7488,4688
+17127_36,17127,test,36,3,release,"Putting something, something and something on the table",hand-object,3,f4326810c6f3f4b4bb74f02101282ece7a28c6d1f7beb8674b7205a3be6e7488,4688
+17127_56,17127,test,56,6,release,"Putting something, something and something on the table",hand-object,6,f4326810c6f3f4b4bb74f02101282ece7a28c6d1f7beb8674b7205a3be6e7488,4688
+171507_36,171507,train,36,7,release,Moving part of something,hand-object,7,2ac5c7ac35f44ce4b1cd65258beea5555d15f8d3d774e5bd421b0b3bc67fd62f,50986
+171988_6,171988,train,6,3,release,"Putting something that cannot actually stand upright upright on the table, so it falls on its side",hand-object,3,f726494896f7b8fa146e26b92513ed939a68c5cb83d5fb0a7972da77c0a1d6e4,207607
+175159_6,175159,test,6,3,contact,Stacking number of something,,,f814429bd6adc427752f37e55648b08636f68a226622847501888a1e6492e90e,27808
+175159_20,175159,test,20,6,contact,Stacking number of something,,5,f814429bd6adc427752f37e55648b08636f68a226622847501888a1e6492e90e,27808
+175159_39,175159,test,39,2,contact,Stacking number of something,,1,f814429bd6adc427752f37e55648b08636f68a226622847501888a1e6492e90e,27808
+175167_4,175167,test,4,4,contact,Piling something up,hand-object,4,46bcd2d5006c42a086ed7a0aeb0530ff65bc79400b140e570c2ed0371fafc4d5,159895
+175167_25,175167,test,25,6,release,Piling something up,hand-object,6,46bcd2d5006c42a086ed7a0aeb0530ff65bc79400b140e570c2ed0371fafc4d5,159895
+175167_41,175167,test,41,3,contact,Piling something up,hand-object,3,46bcd2d5006c42a086ed7a0aeb0530ff65bc79400b140e570c2ed0371fafc4d5,159895
+175535_5,175535,train,5,1,release,Poking something so lightly that it doesn't or almost doesn't move,hand-object,1,c4408138693da421a565e233883216219c3d7fa84b24522cddea0c3855e36c68,134848
+176891_7,176891,train,7,3,contact,Putting something on the edge of something so it is not supported and falls down,hand-object,3,747ab1513b6ff860e626252ee3f77cfa84df4a1a5aa8887283f7b6147c00faf3,206293
+179822_1,179822,train,1,3,contact,Dropping something onto something,hand-object,3,0bebf8ce08818b72e379e35a29434ae7e48e12dcba5e7b44a43d95b1215ae224,5395
+181367_0,181367,test,0,2,contact,Piling something up,hand-object,2,f8d8d631d8dace647a59c4d0fdf6197123e41502d6cd6629197129319092be67,135189
+181367_19,181367,test,19,7,release,Piling something up,hand-object,7,f8d8d631d8dace647a59c4d0fdf6197123e41502d6cd6629197129319092be67,135189
+181367_29,181367,test,29,1,contact,Piling something up,,,f8d8d631d8dace647a59c4d0fdf6197123e41502d6cd6629197129319092be67,135189
+181460_8,181460,train,8,3,contact,Moving something and something so they collide with each other,hand-object,3,8ad62fc401baad0789ed3b7eb09a7a879116288d2827560086a06b70e6ee6192,131748
+183315_13,183315,train,13,5,release,Putting something on the edge of something so it is not supported and falls down,hand-object,,4866d1c728a0fa9ed6ca4d5ee5b423d99bcc250184fca75992bf2b3513d395b5,106915
+184052_18,184052,train,18,2,release,Poking something so it slightly moves,hand-object,2,8339ec97ca79c7cb0aa06145379ab088b9f90ee8f4e18385b4857e0f9ee0c8fc,17931
+18552_29,18552,train,29,1,contact,Poking something so it slightly moves,hand-object,1,fc836d2447322f240d7a65452feabfd00994c7e4192ad3014903fcb833ff3a56,106088
+186500_11,186500,test,11,6,contact,Pulling something onto something,,5,0dfcd3afcb8942eda538d9d3bd445e57f31935ea6ae544bfb7ee9230e89455bb,30828
+186500_21,186500,test,21,5,release,Pulling something onto something,,,0dfcd3afcb8942eda538d9d3bd445e57f31935ea6ae544bfb7ee9230e89455bb,30828
+186500_29,186500,test,29,2,contact,Pulling something onto something,,1,0dfcd3afcb8942eda538d9d3bd445e57f31935ea6ae544bfb7ee9230e89455bb,30828
+187656_12,187656,train,12,8,release,Putting something on a flat surface without letting it roll,hand-object,8,6f08c939f9a984120266f77284234a1104350b705bc300b0e5c80e05435f088e,169391
+187962_6,187962,train,6,2,release,Spinning something so it continues spinning,hand-object,2,b76de7d94a5d5960c56d64d9c23d25df8416590c62562f8563e2e6a90f3d68a2,134039
+189845_20,189845,train,20,5,release,Putting something onto something,hand-object,5,e585d0c11ffd1f153eca9b66a194174877bd7614ada29ecd8cddf1e0d47a348d,109665
+196604_20,196604,train,20,2,contact,Pushing something with something,hand-object,2,7042091c23aeff9749857fb749514d8d72bf3f40a1c1ac8ad4da45615d0b2367,132439
+1979_12,1979,test,12,2,release,"Putting something, something and something on the table",hand-object,2,f0970166388ff1d5b7993c5e4a83a325118ff6de43e4e1be00c06806bda23b2e,67249
+199195_30,199195,train,30,3,release,Putting something into something,hand-object,3,25d970f31853c791573ed41be300781e1e4a02b67d4c8c487e05eb40654e240b,58773
+201185_11,201185,train,11,1,contact,Taking something from somewhere,hand-object,1,f3e57039e05503afc91f96d0d2b3ca626f1a554b91d39a31a3871cef616948ac,1207
+201378_3,201378,train,3,6,contact,Moving something across a surface until it falls down,hand-object,6,576971098576746ee0de997543551d6fc9d1b0ef30840ee1079bb3721af36b50,16609
+202643_22,202643,train,22,2,contact,Moving part of something,hand-object,2,940daef30a067282d6ae12c989ff8136bf43e85493ee73e9cb04ae9bbe90b59b,171061
+202674_21,202674,train,21,4,release,Putting something underneath something,hand-object,4,cc2a4fcafe33f5d336f9fa554f3c68acd4dd8f23e8d5d6e164af5720a6306f12,19978
+203990_13,203990,train,13,2,contact,Pushing something onto something,hand-object,2,2753bc778d626e6d6fd6f9491287a9febfa41b2d2273ece06604474f740da4c6,467
+204430_24,204430,train,24,6,release,Pushing something onto something,hand-object,,28bd7bf261f229f8c8031e2716bb703220ddf76836a04eab260e4463e6993d72,86507
+205469_24,205469,train,24,1,release,Tipping something over,hand-object,1,3c5d111845dc0cb6d9dad81d905f312ed1bff74f0fe592cb40abeb55e6c3ac07,194442
+206533_2,206533,train,2,7,contact,Pushing something so that it falls off the table,hand-object,7,75858fc39761cdcb07e1f32a37d8916661f18210ab7681aebe1130950aac846e,183466
+208977_49,208977,train,49,8,release,Pushing something so that it almost falls off but doesn't,hand-object,8,af2476daba09bf644e040fcfd9662e8d8662507763fcfd5621be35949aa5e6b4,75381
+209077_6,209077,train,6,4,release,"Putting something that can't roll onto a slanted surface, so it slides down",hand-object,4,745b8897a1077c087ff0b8165c30acef7487f7ff18d0f4ab674674efbeec0d2f,102785
+209236_13,209236,train,13,3,release,Putting something similar to other things that are already on the table,hand-object,3,4ce6995a268b18ab2f7b34f75772bb9350d7c53c75d999248131430c24f10c08,161064
+212207_2,212207,train,2,3,contact,Tilting something with something on it slightly so it doesn't fall down,hand-object,3,b288d0f2c2fdca513131b6d82728e3f0522ffe40b40d6871266ae866e32fb25c,59981
+213024_6,213024,train,6,4,release,Taking something from somewhere,hand-object,4,3e5a7d9afe444699410f14198a9c02cd0ca6ec936aa6a0675d412952e9039c66,194151
+213556_12,213556,train,12,6,contact,Poking something so that it falls over,hand-object,6,b538585dc102ff27908ef52c945b69cf62357e23f9f3260e28123d960b8b4837,78850
+213818_10,213818,train,10,2,contact,Stacking number of something,hand-object,2,7ba418e0166b42abeb51ff8d75f22e0229275b5397922f25bd920e15b1fec4b7,32729
+214277_8,214277,train,8,5,contact,Lifting up one end of something without letting it drop down,hand-object,5,21f87447f8822124f94e505bc902d6dcdbb92ccf8d161a7794317b698ea6011b,85121
+214816_27,214816,train,27,4,contact,Poking something so that it falls over,hand-object,4,4659f9f3de6d6afc27dd38edac6604f0fa894231ded2dd95eceb6970489e6615,100399
+217743_21,217743,test,21,3,release,"Putting something, something and something on the table",,,110e23b8181a31ef4bd975807bbb9489e2d0ac53d569da30c6f745c37dd5bff2,34567
+217743_41,217743,test,41,5,release,"Putting something, something and something on the table",,6,110e23b8181a31ef4bd975807bbb9489e2d0ac53d569da30c6f745c37dd5bff2,34567
+217743_58,217743,test,58,7,release,"Putting something, something and something on the table",hand-object,7,110e23b8181a31ef4bd975807bbb9489e2d0ac53d569da30c6f745c37dd5bff2,34567
+24594_5,24594,train,5,4,contact,Poking a stack of something so the stack collapses,hand-object,4,7076500e248751285af7a99e9e06e2066fd59131a9d2c7be64ea6122a7d598d9,71375
+26039_1,26039,test,1,8,contact,Pushing something so that it falls off the table,,4,24ef73a8402705a7893f11b8fa9eab1db62e6561923d8f17842241e70f5896e9,126966
+26039_13,26039,test,13,7,contact,Pushing something so that it falls off the table,,6,24ef73a8402705a7893f11b8fa9eab1db62e6561923d8f17842241e70f5896e9,126966
+26039_24,26039,test,24,6,contact,Pushing something so that it falls off the table,,5,24ef73a8402705a7893f11b8fa9eab1db62e6561923d8f17842241e70f5896e9,126966
+26456_8,26456,train,8,8,release,Attaching something to something,hand-object,8,2976dc9d739b227f644ff32c82dd2d78bef826077c6ee0f73432f6323ead6a08,122341
+2648_11,2648,test,11,7,contact,Attaching something to something,hand-object,7,a6f35da46a8093ebf8bbb195bb0448fa9331e14d7d44dca8758f623416a7f838,175313
+2648_30,2648,test,30,6,contact,Attaching something to something,object-object,6,a6f35da46a8093ebf8bbb195bb0448fa9331e14d7d44dca8758f623416a7f838,175313
+2648_46,2648,test,46,6,release,Attaching something to something,hand-object,6,a6f35da46a8093ebf8bbb195bb0448fa9331e14d7d44dca8758f623416a7f838,175313
+27674_34,27674,train,34,7,release,Piling something up,hand-object,7,033cf4cb10af2b58869370b2ff7833253a803e2d95fcd19f7ad930953526dcb9,62827
+28996_3,28996,train,3,4,contact,Tilting something with something on it slightly so it doesn't fall down,hand-object,4,7abd8a04677937011031789e18421144a6ed8cb9905150fdeceb19fa6d057b4d,60236
+30880_12,30880,test,12,5,release,"Putting something, something and something on the table",hand-object,5,ea26c096102914904b905f42c536869caf063b910c6c976bdd7a3733863cbc87,54747
+30880_35,30880,test,35,4,release,"Putting something, something and something on the table",hand-object,4,ea26c096102914904b905f42c536869caf063b910c6c976bdd7a3733863cbc87,54747
+30880_56,30880,test,56,6,release,"Putting something, something and something on the table",hand-object,6,ea26c096102914904b905f42c536869caf063b910c6c976bdd7a3733863cbc87,54747
+39395_2,39395,train,2,3,release,Stuffing something into something,hand-object,3,0d44a7032098b31b2f130f547e68a5f1d27171115c638782ba5bece5d89e8398,91369
+39908_6,39908,train,6,5,release,Putting something next to something,hand-object,5,502cb38c99e419d867ab394a1895a617418327dcf961d2bb473008da29c46d9b,37334
+3996_8,3996,test,8,5,release,Putting number of something onto something,hand-object,5,757fd036a3d024f9ff7dc62aa269604b73d58817b022716717b9ca8813a769ba,70097
+3996_29,3996,test,29,4,release,Putting number of something onto something,hand-object,4,757fd036a3d024f9ff7dc62aa269604b73d58817b022716717b9ca8813a769ba,70097
+3996_47,3996,test,47,3,release,Putting number of something onto something,hand-object,3,757fd036a3d024f9ff7dc62aa269604b73d58817b022716717b9ca8813a769ba,70097
+4042_7,4042,test,7,3,release,Pushing something so it spins,,,e94a96044104996d54014e374ed1c703cc326d84f722c1de8a2077b018a9bbeb,112971
+4042_18,4042,test,18,3,contact,Pushing something so it spins,hand-object,3,e94a96044104996d54014e374ed1c703cc326d84f722c1de8a2077b018a9bbeb,112971
+4042_27,4042,test,27,7,release,Pushing something so it spins,,,e94a96044104996d54014e374ed1c703cc326d84f722c1de8a2077b018a9bbeb,112971
+41434_0,41434,test,0,4,contact,Stacking number of something,hand-object,4,81af6b31a43518c4bbfe37152b6dce995afe6b87f0bff8b9937020fa41fc596a,74162
+41434_17,41434,test,17,2,contact,Stacking number of something,,,81af6b31a43518c4bbfe37152b6dce995afe6b87f0bff8b9937020fa41fc596a,74162
+41434_37,41434,test,37,6,contact,Stacking number of something,,5,81af6b31a43518c4bbfe37152b6dce995afe6b87f0bff8b9937020fa41fc596a,74162
+4144_12,4144,test,12,8,contact,Poking something so that it falls over,hand-object,8,09740e306d3ec0f8a22f27a44b368d88beb821064f94a972f4e7a6d72e459be0,123810
+4144_19,4144,test,19,3,release,Poking something so that it falls over,,,09740e306d3ec0f8a22f27a44b368d88beb821064f94a972f4e7a6d72e459be0,123810
+4144_32,4144,test,32,2,release,Poking something so that it falls over,object-object,2,09740e306d3ec0f8a22f27a44b368d88beb821064f94a972f4e7a6d72e459be0,123810
+44307_15,44307,train,15,1,release,"Putting something that cannot actually stand upright upright on the table, so it falls on its side",hand-object,1,eaf9fc3626cb50f552489fdb06c181c76513f944b2e11404a92c50334d75c1c1,59616
+45489_2,45489,train,2,4,contact,Picking something up,hand-object,4,dda9a97a622fad56b166987ff09f94b6612715947f55a21823ae246f537d85b1,200833
+46786_4,46786,train,4,2,release,Letting something roll along a flat surface,hand-object,2,43b19464a3ed3e8524fcc248c521652432d2aa8543ff7becf05e957561632320,33369
+47179_27,47179,train,27,7,release,Opening something,hand-object,7,2111fe3dd556ed0097004a7998b0cd4c0c344111bdfdcf9a60816a97175442c7,190517
+50183_9,50183,train,9,4,release,Tipping something over,hand-object,4,bc0ab4f589431f2e5b6652129f79bef9cb67145861209db676aa9b69dbb76e4c,140929
+51426_24,51426,train,24,6,release,Putting something upright on the table,hand-object,6,85e70cfd6cf38f32ecc626377d77c1f8e845e3a8fa901218453ddec96e7993df,200089
+52848_16,52848,train,16,8,release,Spinning something that quickly stops spinning,hand-object,8,5465a0d212edc514e32d43437b4ce45b05c91e7f99ab7d1c4375ef86ac598ec5,147260
+54566_4,54566,train,4,3,contact,Putting something underneath something,hand-object,3,d28c24badfc965f64c7ce69c7bc1b8ac01a563e061658612ebaa484198166f41,181121
+57029_0,57029,test,0,1,contact,Taking something out of something,,2,f4e674d6a284470bd767a008a261b35b694c0637d83bf15bb403f397a6d1006f,218137
+57029_14,57029,test,14,3,contact,Taking something out of something,hand-object,3,f4e674d6a284470bd767a008a261b35b694c0637d83bf15bb403f397a6d1006f,218137
+57029_40,57029,test,40,5,contact,Taking something out of something,hand-object,5,f4e674d6a284470bd767a008a261b35b694c0637d83bf15bb403f397a6d1006f,218137
+57397_7,57397,train,7,6,release,"Putting something that can't roll onto a slanted surface, so it slides down",hand-object,6,68a476f1024acb4f4a2de780b6a27498d8fb4f840cbb70cc12c44eb73d29df96,25026
+57986_5,57986,train,5,8,contact,Poking something so that it falls over,hand-object,8,bcec3162147be69875f90886569d8369fd5c61448a7d5b6f0b58ffdee9125376,199587
+58759_8,58759,train,8,1,contact,Lifting something up completely without letting it drop down,hand-object,1,4f3cacefd390a127b69eaf515b1b2178ae9b3fb6988560e590e45d95f7894590,9535
+64384_10,64384,train,10,4,release,Putting something onto a slanted surface but it doesn't glide down,hand-object,4,9e1f3b75e52566e1d2ac8674bd799b5f872c3efb1979364821790ce3181f8071,170792
+66464_12,66464,test,12,2,contact,Moving part of something,hand-object,2,72c9dd427fb54a36cccd8d04b7c1ca652098b24ebceee2e1d6ff16c852cf1d3c,211075
+66464_26,66464,test,26,6,release,Moving part of something,hand-object,6,72c9dd427fb54a36cccd8d04b7c1ca652098b24ebceee2e1d6ff16c852cf1d3c,211075
+66464_36,66464,test,36,4,contact,Moving part of something,hand-object,4,72c9dd427fb54a36cccd8d04b7c1ca652098b24ebceee2e1d6ff16c852cf1d3c,211075
+6741_18,6741,train,18,7,contact,Putting something upright on the table,hand-object,,3325cb70c8174074bf828c542330cc7e524a53cda01be15614c49d1f0183f840,78446
+67618_0,67618,test,0,1,release,"Putting something, something and something on the table",hand-object,1,a5fbdbaea6895a8794d2760e43bcfae02f74649009900de1875108c92b372b2f,88550
+67618_13,67618,test,13,8,release,"Putting something, something and something on the table",,,a5fbdbaea6895a8794d2760e43bcfae02f74649009900de1875108c92b372b2f,88550
+67618_40,67618,test,40,7,release,"Putting something, something and something on the table",,6,a5fbdbaea6895a8794d2760e43bcfae02f74649009900de1875108c92b372b2f,88550
+68474_1,68474,train,1,8,release,"Putting something that cannot actually stand upright upright on the table, so it falls on its side",hand-object,8,5d2018f299079572b438cbd694e4b53371622e7ba1a7625f422e1a68a19e0acf,23487
+68582_1,68582,train,1,6,contact,Lifting something up completely without letting it drop down,hand-object,6,c235c91746da8eea13a65d83db87159bc165ecf3128ec56ff25127ad5f485a2c,109901
+69889_29,69889,train,29,8,release,"Laying something on the table on its side, not upright",hand-object,8,cc7c758a51f465d88894df7bea89cd81a60435bb04594caccf22398a86e8fe3c,134143
+72794_0,72794,train,0,8,release,Putting something and something on the table,hand-object,8,1f865ec17931243bd982ffdeb4c4b2b82a231cb42e945a61668588d99652c79f,41462
+73167_46,73167,train,46,7,contact,Plugging something into something but pulling it right out as you remove your hand,hand-object,7,631cf66bf68cf771b500f87df7c3278c7dead8b1a2f98fe15cde3dcff0c8ab2b,213218
+73232_4,73232,test,4,4,contact,Taking something out of something,hand-object,4,46f1cf5122e082753c847d478a00f6200b99eb8a6bf31bea68b22f3fda7a1c08,184780
+73232_11,73232,test,11,7,contact,Taking something out of something,hand-object,7,46f1cf5122e082753c847d478a00f6200b99eb8a6bf31bea68b22f3fda7a1c08,184780
+73232_20,73232,test,20,3,release,Taking something out of something,,9,46f1cf5122e082753c847d478a00f6200b99eb8a6bf31bea68b22f3fda7a1c08,184780
+73737_28,73737,train,28,2,contact,"Putting something that can't roll onto a slanted surface, so it slides down",hand-object,,a6f7ed3ba38449661b33e4835d45273768db7fa1e2dea07e3cb6bcff567f53ef,47113
+74722_0,74722,test,0,8,contact,Taking something out of something,,9,267456221ec9a545fc1353f0bee582753b7fcf6c11badae163cc6f02ba8a5546,178482
+74722_24,74722,test,24,5,contact,Taking something out of something,,7,267456221ec9a545fc1353f0bee582753b7fcf6c11badae163cc6f02ba8a5546,178482
+74722_52,74722,test,52,4,release,Taking something out of something,,,267456221ec9a545fc1353f0bee582753b7fcf6c11badae163cc6f02ba8a5546,178482
+75975_15,75975,train,15,3,release,Putting something and something on the table,hand-object,3,80ba1255a26327e89f89f0d4b4774ac8074b2b1f8b4ee10719aeeffa34c11b46,58586
+7618_8,7618,train,8,1,contact,Pushing something so that it almost falls off but doesn't,hand-object,,1cd7e9dc84a546b7ba4722a037aab516a723b8ec44f0e766f6fcb3ab9d0e90c7,4620
+77413_23,77413,train,23,7,contact,Putting something onto something,hand-object,7,bf2c3660b20757ff5ce1330a40cbbbfaad7d9b1306f06b2e6462b01ca03ef9ee,132783
+77728_0,77728,train,0,1,release,Stacking number of something,hand-object,1,06eba1d125092493cc9fe0ae2f4165a96e3623ee84a1713c6baf9b0afe49de5f,117944
+79496_17,79496,train,17,2,release,Putting something on a flat surface without letting it roll,hand-object,2,12b12e3fc401e8d53ff454efef7ea8ba36bbd1135a1e087a9e9316f862cc61cf,141895
+84282_1,84282,train,1,2,contact,Moving something across a surface until it falls down,hand-object,2,f4feb84c220f6e307c066985b061ce2b9a394a6c3190b16d92744319726698f8,133158
+84410_6,84410,test,6,4,contact,Attaching something to something,hand-object,4,6d0ea8a30221ad1b22928f0644f39bada87a010f148d881884772905d3cf0921,130217
+84410_18,84410,test,18,7,release,Attaching something to something,,6,6d0ea8a30221ad1b22928f0644f39bada87a010f148d881884772905d3cf0921,130217
+84410_27,84410,test,27,1,contact,Attaching something to something,,,6d0ea8a30221ad1b22928f0644f39bada87a010f148d881884772905d3cf0921,130217
+85043_21,85043,train,21,3,release,Putting something similar to other things that are already on the table,hand-object,3,eec2f3aa80d2d5d6e7e8095917cdbbaec061b91d41f885c0326672ae858f451b,157037
+85923_9,85923,train,9,4,release,Letting something roll down a slanted surface,hand-object,4,8d2acf9af7ab3cbdef5af02d180c302a9fd2fca757a4ff607d9fbb3b5fd1d511,51990
+86837_26,86837,train,26,7,release,Piling something up,hand-object,7,89c01505e4bf332649fa10e544a9939e3500bf7602b24fa30bb500bdf7eb386f,107358
+87327_4,87327,test,4,7,release,"Putting something, something and something on the table",,6,e65b1b8dbfa0d9c28ef4f51d0043ce5ea09a6d9a31f9edee0d3246065dcd27a5,77135
+87327_28,87327,test,28,3,release,"Putting something, something and something on the table",hand-object,3,e65b1b8dbfa0d9c28ef4f51d0043ce5ea09a6d9a31f9edee0d3246065dcd27a5,77135
+87327_42,87327,test,42,8,release,"Putting something, something and something on the table",,9,e65b1b8dbfa0d9c28ef4f51d0043ce5ea09a6d9a31f9edee0d3246065dcd27a5,77135
+9257_8,9257,test,8,6,release,Piling something up,hand-object,6,eecf36867d371a67197050fdd53b2fa3bf56ba609bdf87d273593035b16055a8,126897
+9257_34,9257,test,34,4,release,Piling something up,hand-object,4,eecf36867d371a67197050fdd53b2fa3bf56ba609bdf87d273593035b16055a8,126897
+9257_52,9257,test,52,5,release,Piling something up,hand-object,5,eecf36867d371a67197050fdd53b2fa3bf56ba609bdf87d273593035b16055a8,126897
+92626_2,92626,test,2,5,contact,Poking something so that it spins around,hand-object,5,75b1b5b74de69038d327dfd66be8d63b2ed6d12c8bfa2e7621f64fdf2a75b4a0,132788
+92626_29,92626,test,29,2,release,Poking something so that it spins around,hand-object,2,75b1b5b74de69038d327dfd66be8d63b2ed6d12c8bfa2e7621f64fdf2a75b4a0,132788
+92626_41,92626,test,41,3,contact,Poking something so that it spins around,hand-object,3,75b1b5b74de69038d327dfd66be8d63b2ed6d12c8bfa2e7621f64fdf2a75b4a0,132788
+92831_6,92831,train,6,6,contact,"Removing something, revealing something behind",hand-object,6,92bbc971276201bacddf2aeb2fa27594153743cb806d16ce4bd27f2f06b5d5df,216638
+9299_0,9299,train,0,4,contact,Taking something out of something,hand-object,4,92e0cdd99f133c32b455cadae0b291660ca9dbdf651e7a438ac1f6a3b663463f,85778
+93495_19,93495,train,19,2,release,Putting something and something on the table,hand-object,2,4a549a6f7b743f922dd2606b4096579b0ef15bf418eded6c45bf7ce96a06a151,132977
+95238_3,95238,test,3,4,contact,Attaching something to something,hand-object,4,17a4bbf46c480e0224cf0c57c46ace5c8acf83802ddbe1c089b41d5635993d41,143081
+95238_13,95238,test,13,5,contact,Attaching something to something,hand-object,5,17a4bbf46c480e0224cf0c57c46ace5c8acf83802ddbe1c089b41d5635993d41,143081
+95238_40,95238,test,40,3,contact,Attaching something to something,hand-object,3,17a4bbf46c480e0224cf0c57c46ace5c8acf83802ddbe1c089b41d5635993d41,143081
+96903_2,96903,test,2,5,contact,Rolling something on a flat surface,hand-object,5,ed4b1a2afa4cb2e60da039ea9a586d273c479ff61f80bfd2753de810d44f3edd,116254
+96903_15,96903,test,15,3,contact,Rolling something on a flat surface,hand-object,3,ed4b1a2afa4cb2e60da039ea9a586d273c479ff61f80bfd2753de810d44f3edd,116254
+96903_25,96903,test,25,4,contact,Rolling something on a flat surface,,3,ed4b1a2afa4cb2e60da039ea9a586d273c479ff61f80bfd2753de810d44f3edd,116254
+97889_7,97889,train,7,4,contact,Covering something with something,hand-object,4,012e245ea4979133af6b79f853482b56b5e40a350591cbaf0247de4637c22b98,75164
