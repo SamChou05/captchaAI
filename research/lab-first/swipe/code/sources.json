@@ -1,0 +1,72 @@
+{
+  "ds/LICENSE": {
+    "url": "https://huggingface.co/datasets/futo-org/swipe.futo.org/resolve/d71bf5fd7f45b3e7c2ed2d76a21b0dbd3b4ba566/LICENSE",
+    "bytes": 1060,
+    "sha256": "60968505ce2909b45997d104b678eb42474d47174924338cd0fa652abe0fff60"
+  },
+  "ds/swipe-5/swipe5.jsonl": {
+    "url": "https://huggingface.co/datasets/futo-org/swipe.futo.org/resolve/d71bf5fd7f45b3e7c2ed2d76a21b0dbd3b4ba566/swipe-5/swipe5.jsonl",
+    "bytes": 327143325,
+    "sha256": "08f1a805dbfc4348959f088ef9f829cbcb41f76af33d3235b4932cb65e215555"
+  },
+  "ds/swipe-5/layouts/german.json": {
+    "url": "https://huggingface.co/datasets/futo-org/swipe.futo.org/resolve/d71bf5fd7f45b3e7c2ed2d76a21b0dbd3b4ba566/swipe-5/layouts/german.json",
+    "bytes": 5807,
+    "sha256": "5a6400efc0d18657511d1873faebf7f669ce54965001d82a25e5dd05a111e063"
+  },
+  "ds/swipe-5/layouts/azerty.json": {
+    "url": "https://huggingface.co/datasets/futo-org/swipe.futo.org/resolve/d71bf5fd7f45b3e7c2ed2d76a21b0dbd3b4ba566/swipe-5/layouts/azerty.json",
+    "bytes": 4695,
+    "sha256": "0d136d1a27aa7fde9df22d6f9ed1751f37eae6382a2cc4b8d689bad7d177c42c"
+  },
+  "ds/swipe-5/layouts/spanish.json": {
+    "url": "https://huggingface.co/datasets/futo-org/swipe.futo.org/resolve/d71bf5fd7f45b3e7c2ed2d76a21b0dbd3b4ba566/swipe-5/layouts/spanish.json",
+    "bytes": 4706,
+    "sha256": "8ae5a1ad12e00d0a7b5d484977f00240fe7a52c2b06ecfbe4432cc8e77cc40a0"
+  },
+  "ds/swipe-5/layouts/qwerty.json": {
+    "url": "https://huggingface.co/datasets/futo-org/swipe.futo.org/resolve/d71bf5fd7f45b3e7c2ed2d76a21b0dbd3b4ba566/swipe-5/layouts/qwerty.json",
+    "bytes": 4667,
+    "sha256": "1965ecd59c9e4bff89446bb56ff3a2d0070b16eeae4ce424ce08b06ed6864632"
+  },
+  "ds/swipe-5/layouts/dvorak.json": {
+    "url": "https://huggingface.co/datasets/futo-org/swipe.futo.org/resolve/d71bf5fd7f45b3e7c2ed2d76a21b0dbd3b4ba566/swipe-5/layouts/dvorak.json",
+    "bytes": 4870,
+    "sha256": "bb4639d518bb4f4b83b76b3cc59e43c0af6efa49965edfabcda46c6aa1502852"
+  },
+  "ds/swipe-5/layouts/clearflow.json": {
+    "url": "https://huggingface.co/datasets/futo-org/swipe.futo.org/resolve/d71bf5fd7f45b3e7c2ed2d76a21b0dbd3b4ba566/swipe-5/layouts/clearflow.json",
+    "bytes": 5313,
+    "sha256": "a93f7dfb229e10f5fa3730597eba9da52c25289961ebe2da81f9c9ee2e973bf9"
+  },
+  "ds/swipe-5/layouts/kasroz.json": {
+    "url": "https://huggingface.co/datasets/futo-org/swipe.futo.org/resolve/d71bf5fd7f45b3e7c2ed2d76a21b0dbd3b4ba566/swipe-5/layouts/kasroz.json",
+    "bytes": 5310,
+    "sha256": "245717a87f6ae467e1211826203be056ad3e2ad23eb0680669b7c665b6a1c20d"
+  },
+  "weights/LICENSE.md": {
+    "url": "https://huggingface.co/futo-org/futo-swipe/resolve/0a9a44bbe4d5b8aa8d1ff579ffc40d4861ae2467/LICENSE.md",
+    "bytes": 5826,
+    "sha256": "ef6b4f6437efa0a2929de351b10c16a8c870b32e1c23054ac76af61531f5db21"
+  },
+  "weights/honorable_sturgeon/model_fp32.pte": {
+    "url": "https://huggingface.co/futo-org/futo-swipe/resolve/0a9a44bbe4d5b8aa8d1ff579ffc40d4861ae2467/honorable_sturgeon/model_fp32.pte",
+    "bytes": 2649856,
+    "sha256": "725242bab5d14345e96ff214e8de2bfbc1f962c232d320df9c24cb82ffd1fbaf"
+  },
+  "libpin.zip": {
+    "url": "https://gitlab.futo.org/keyboard/swipe-library/-/archive/e8ade0e03bc18e9609e1f56afbd4394049185a99/swipe-library-e8ade0e03bc18e9609e1f56afbd4394049185a99.zip",
+    "bytes": 209453,
+    "sha256": "bb8df450e0cbb407928c2ed3478a955fa830293bdcf183d3d4a516cbf88eea01"
+  },
+  "valid.jsonl": {
+    "url": "https://drive.usercontent.google.com/download?id=1ybwmFoI2vmkcjidD9u2gBSYSiF4SUoKV&export=download&confirm=t",
+    "bytes": 6332369,
+    "sha256": "d2e233306f42a2021b2f7078863e274e2fda1ef0b61cba072a873a77944b5729"
+  },
+  "gridname_to_grid.json": {
+    "url": "https://drive.usercontent.google.com/download?id=1KRqfYyRY5IESTBu4iWw9UuysQ-JCZeZB&export=download&confirm=t",
+    "bytes": 12481,
+    "sha256": "cc91d85475bf49f12777f21fcc3eb36cee2581bebc366ae2d86ff96c4057995b"
+  }
+}
