@@ -1,0 +1,3 @@
+Which edited face looks more similar to the original face? Ignore changes to hair, clothes and background.
+
+Each row shows the original on the left, then two edited results labeled A and B. Give your first answer on each of 68 items, T01–T68. Answer A or B; choose the closer match even if uncertain. Judge the images only. Inspect sheet_01.png–sheet_23.png in order, using view_image on the whole images, without image analysis, reading additional files or consulting outside sources. Save your answers in answers.csv, 68 headerless rows in order such as T01,A.

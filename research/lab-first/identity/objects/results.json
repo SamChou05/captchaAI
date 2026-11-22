@@ -1,0 +1,151 @@
+{
+  "dataset": {
+    "unique_pairs": 1998,
+    "votes": 10019,
+    "unanimous_with_over_three_votes": 637,
+    "specialist_ap_original_2000": 0.39864876235336894,
+    "qualifying_pairs": 926,
+    "qualifying_yes_share": 0.5088184373821523,
+    "qualifying_80_percent_pass": 0.3412526997840173,
+    "train_pairs": 1662,
+    "test_pairs": 256,
+    "test_item_names": 251
+  },
+  "transfer": {
+    "scores": {
+      "GPT": {
+        "top_quarter_yes": 0.5055555555555556,
+        "ap": 0.2750573556599715
+      },
+      "v2C": {
+        "top_quarter_yes": 0.513671875,
+        "ap": 0.3246068613093913
+      },
+      "v3C": {
+        "top_quarter_yes": 0.6056981646825398,
+        "ap": 0.4021522690902045
+      },
+      "Qwen": {
+        "top_quarter_yes": 0.5991639254385965,
+        "ap": 0.3513810388040448
+      },
+      "Codex": {
+        "top_quarter_yes": 0.6616372590702948,
+        "ap": 0.47654301090721435
+      },
+      "Qwen + ID-Sim": {
+        "top_quarter_yes": 0.6196304563492064,
+        "ap": 0.42882228539323297
+      },
+      "Automatic trio": {
+        "top_quarter_yes": 0.68484623015873,
+        "ap": 0.48324440389206386
+      },
+      "Human 64": {
+        "top_quarter_yes": 0.5920890687003968,
+        "ap": 0.3862583680851862
+      },
+      "Codex + Human 64": {
+        "top_quarter_yes": 0.6653757488916792,
+        "ap": 0.4673927212079231
+      },
+      "Automatic 64": {
+        "top_quarter_yes": 0.6118441142733135,
+        "ap": 0.42522991629865026
+      },
+      "Codex + Automatic 64": {
+        "top_quarter_yes": 0.675952390640501,
+        "ap": 0.47906090603379387
+      },
+      "Human 256": {
+        "top_quarter_yes": 0.6126796177455357,
+        "ap": 0.41499581586302997
+      },
+      "Codex + Human 256": {
+        "top_quarter_yes": 0.6758024669828869,
+        "ap": 0.480139467910934
+      },
+      "Automatic 256": {
+        "top_quarter_yes": 0.6195083860367064,
+        "ap": 0.42402149177460474
+      },
+      "Codex + Automatic 256": {
+        "top_quarter_yes": 0.6720532614087302,
+        "ap": 0.4777990254888881
+      },
+      "Human 1024": {
+        "top_quarter_yes": 0.6284875294518849,
+        "ap": 0.4268261677521522
+      },
+      "Codex + Human 1024": {
+        "top_quarter_yes": 0.6816296774243552,
+        "ap": 0.4834123968278346
+      },
+      "Automatic 1024": {
+        "top_quarter_yes": 0.6202408079117064,
+        "ap": 0.42514474261867774
+      },
+      "Codex + Automatic 1024": {
+        "top_quarter_yes": 0.6691724020337302,
+        "ap": 0.479213090757006
+      }
+    },
+    "top_quarter_delta_95": {
+      "Automatic trio": [
+        -0.03656762549990686,
+        0.04264681628537911
+      ],
+      "Codex + Automatic 1024": [
+        -0.03941185838348952,
+        0.04665446544828879
+      ]
+    }
+  },
+  "direct": {
+    "complete_list": {
+      "automatic_retained_yes": 0.6844649553571429,
+      "with_64_human_taps_retained_yes": 0.7415227678571432,
+      "delta_95_conditional": [
+        0.002747322290687435,
+        0.1149103040124664
+      ],
+      "matching_reference_fraction": 0.78385546875,
+      "model_matches_reference": 0.7833774362501059,
+      "person_matches_reference": 0.8632201370334698,
+      "match_delta_95": [
+        0.033311156022943086,
+        0.12766154227189838
+      ]
+    },
+    "first_three": {
+      "automatic_retained_yes": 0.68475,
+      "with_64_human_taps_retained_yes": 0.732421875,
+      "delta_95_conditional": [
+        -0.011110050764124382,
+        0.11250039793259341
+      ],
+      "matching_reference_fraction": 0.74191015625,
+      "model_matches_reference": 0.7738154784156185,
+      "person_matches_reference": 0.8266246860668987,
+      "match_delta_95": [
+        -0.005439809097485581,
+        0.11199023063864905
+      ]
+    },
+    "mixed_initial": {
+      "automatic_retained_yes": 0.658140625,
+      "with_64_human_taps_retained_yes": 0.686359375,
+      "delta_95_conditional": [
+        -0.025857263929627717,
+        0.08529593904741081
+      ],
+      "matching_reference_fraction": 0.70806640625,
+      "model_matches_reference": 0.7961603177668055,
+      "person_matches_reference": 0.7944170137643781,
+      "match_delta_95": [
+        -0.056721541751189444,
+        0.053379176593419536
+      ]
+    }
+  }
+}
