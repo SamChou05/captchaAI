@@ -1,0 +1,498 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self' file:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'"
+    />
+    <title>Motion Lab</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #292a31;
+        --muted: #60606a;
+        --line: #d8d5d0;
+        --violet: #5549ba;
+        --soft: #eceafe;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      body {
+        margin: 0;
+        background: #f7f6f1;
+        color: var(--ink);
+        font:
+          16px/1.45 "DM Sans",
+          system-ui,
+          sans-serif;
+      }
+      main {
+        max-width: 920px;
+        margin: auto;
+        padding: 0 24px 36px;
+      }
+      header {
+        padding: 22px 0 19px;
+        border-bottom: 1px solid var(--line);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+      }
+      h1,
+      h2 {
+        font-family: "DM Serif Text", Georgia, serif;
+        letter-spacing: -0.055em;
+        margin: 0;
+        line-height: 1.08;
+      }
+      h1 {
+        font-size: 32px;
+      }
+      h2 {
+        font-size: clamp(34px, 4vw, 44px);
+        font-weight: 500;
+      }
+      button,
+      select,
+      input {
+        font: inherit;
+      }
+      button,
+      select {
+        cursor: pointer;
+      }
+      button {
+        min-height: 42px;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        padding: 8px 16px;
+        background: white;
+        color: var(--ink);
+        font-weight: 600;
+        font-size: 14px;
+        touch-action: manipulation;
+      }
+      button:hover:enabled,
+      select:hover:enabled {
+        border-color: var(--violet);
+      }
+      button:focus-visible,
+      select:focus-visible,
+      input:focus-visible {
+        outline: 3px solid #806cdd;
+        outline-offset: 3px;
+      }
+      button:disabled,
+      select:disabled {
+        opacity: 0.57;
+        cursor: default;
+      }
+      nav {
+        display: flex;
+        padding: 3px;
+        background: #eae8e3;
+        border-radius: 99px;
+      }
+      nav button {
+        min-height: 32px;
+        padding: 5px 14px;
+        border: none;
+        border-radius: 99px;
+        background: transparent;
+        font-size: 13px;
+      }
+      nav button[aria-pressed="true"] {
+        background: #fff;
+        box-shadow: 0 1px 4px #23232c18;
+      }
+      .layout {
+        display: grid;
+        grid-template-columns: 190px minmax(0, 1fr);
+        gap: 44px;
+        margin-top: 30px;
+        align-items: start;
+      }
+      aside {
+        padding-top: 5px;
+      }
+      .label,
+      label:not(.consent) {
+        display: block;
+        margin: 0 0 9px;
+        color: var(--muted);
+        font:
+          600 11px/1.4 "DM Sans",
+          system-ui,
+          sans-serif;
+        letter-spacing: 0.11em;
+        text-transform: uppercase;
+      }
+      #games {
+        display: grid;
+        gap: 7px;
+      }
+      #games button {
+        text-align: left;
+        font-size: 15px;
+        background: transparent;
+      }
+      #games [aria-pressed="true"] {
+        border-color: #8c82dc;
+        background: var(--soft);
+        color: #40368f;
+      }
+      select {
+        width: 100%;
+        padding: 6px 9px;
+        border: 1px solid var(--line);
+        border-radius: 9px;
+        min-height: 41px;
+        color: var(--ink);
+        background: white;
+        font-size: 14px;
+      }
+      .field {
+        margin-top: 22px;
+      }
+      p {
+        color: var(--muted);
+        margin: 10px 0 16px;
+      }
+      .note {
+        font-size: 13px;
+      }
+      #game-head {
+        margin-bottom: 15px;
+      }
+      #instruction {
+        margin: 8px 0 0;
+        max-width: 57ch;
+      }
+      .card {
+        background: white;
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        padding: 14px;
+      }
+      #frames {
+        display: flex;
+        gap: 8px;
+        align-items: stretch;
+      }
+      .current {
+        position: relative;
+        flex: 1;
+        min-width: 0;
+        align-self: center;
+      }
+      canvas {
+        display: block;
+        width: 100%;
+        height: auto;
+        border-radius: 9px;
+      }
+      #scene {
+        touch-action: none;
+        cursor: ew-resize;
+      }
+      #cover {
+        position: absolute;
+        inset: 0;
+        background: #eeede8;
+        border-radius: 9px;
+        display: grid;
+        place-content: center;
+        color: var(--muted);
+        font-size: 14px;
+      }
+      #history {
+        display: grid;
+        width: 27%;
+        align-content: space-between;
+        gap: 3px;
+      }
+      figure {
+        margin: 0;
+      }
+      figcaption {
+        color: var(--muted);
+        font-size: 11px;
+        margin: 0 0 3px;
+      }
+      .meter {
+        height: 3px;
+        background: #eeecf1;
+        border-radius: 4px;
+        margin-top: 11px;
+        overflow: hidden;
+      }
+      #fill {
+        height: 100%;
+        width: 0;
+        background: var(--violet);
+      }
+      #input-row {
+        margin: 16px 0 7px;
+        display: flex;
+        gap: 15px;
+        align-items: center;
+      }
+      #input-row label {
+        margin: 0;
+      }
+      input[type="range"] {
+        min-width: 0;
+        flex: 1;
+        height: 28px;
+        accent-color: var(--violet);
+        touch-action: none;
+      }
+      #hint {
+        margin: 0 0 12px;
+        font-size: 13px;
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-wrap: wrap;
+      }
+      .primary {
+        color: white;
+        background: var(--violet);
+        border-color: var(--violet);
+        min-width: 112px;
+      }
+      .text {
+        color: var(--muted);
+        background: transparent;
+        border-color: transparent;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+      #status {
+        color: var(--ink);
+        font-size: 14px;
+        font-weight: 600;
+        margin: 0 0 12px;
+      }
+      #setup,
+      #done {
+        max-width: 510px;
+        margin: 38px auto;
+      }
+      .consent {
+        display: flex;
+        align-items: baseline;
+        gap: 9px;
+        margin: 18px 0;
+      }
+      .consent input {
+        accent-color: var(--violet);
+      }
+      #study-info p {
+        margin: 5px 0;
+      }
+      #discard {
+        padding-left: 0;
+      }
+      @media (min-width: 700px) {
+        #frames:not(.steps) {
+          max-width: min(100%, 66vh);
+          margin: auto;
+        }
+      }
+      @media (max-width: 700px) {
+        main {
+          padding: 0 16px 24px;
+        }
+        .layout {
+          grid-template-columns: 1fr;
+          gap: 18px;
+          margin-top: 18px;
+        }
+        header {
+          padding: 14px 0;
+        }
+        #games {
+          grid-template-columns: repeat(3, 1fr);
+        }
+        #games button {
+          text-align: center;
+          padding: 7px;
+        }
+        #settings {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 12px;
+        }
+        .field {
+          margin-top: 12px;
+        }
+        .label,
+        label:not(.consent) {
+          margin-bottom: 5px;
+        }
+        #study-info {
+          display: flex;
+          align-items: center;
+          gap: 10px;
+        }
+        #discard {
+          margin-left: auto;
+        }
+        .card {
+          padding: 10px;
+        }
+        #game-head {
+          margin-bottom: 10px;
+        }
+        #input-row {
+          margin-top: 9px;
+        }
+      }
+      header h1,
+      nav button {
+        white-space: nowrap;
+      }
+      #cover {
+        pointer-events: none;
+      }
+      @media (max-width: 420px) {
+        header h1 {
+          font-size: 27px;
+        }
+        nav button {
+          padding: 5px 10px;
+        }
+      }
+    </style>
+    <script defer src="handoff.js"></script>
+    <script defer src="ferry.js"></script>
+    <script defer src="signal.js"></script>
+    <script defer src="pilot.js"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Motion Lab</h1>
+        <nav aria-label="Session">
+          <button id="free" aria-pressed="true">Free play</button
+          ><button id="study" aria-pressed="false">Local study</button>
+        </nav>
+      </header>
+      <section id="setup" hidden>
+        <h2>Try a local study</h2>
+        <p>
+          Play 12 rounds across all three games. Choose how you’ll control them
+          for the session.
+        </p>
+        <label for="study-mode">Play mode</label
+        ><select id="study-mode"></select>
+        <p class="note" id="study-hint"></p>
+        <p>
+          After you agree, this tab keeps your position inputs, game settings,
+          timing, outcomes, skips and interruptions in memory. You can skip a
+          round or discard the session. At the end you can save a JSON file to
+          your device. Closing the tab clears the session.
+        </p>
+        <label class="consent"
+          ><input type="checkbox" id="consent" />I agree to record my play in
+          this tab.</label
+        ><button id="begin" class="primary" disabled>Begin study</button>
+      </section>
+      <div id="lab" class="layout">
+        <aside>
+          <div id="practice">
+            <span class="label">Choose a game</span>
+            <div id="games" aria-label="Choose a game"></div>
+            <div id="settings">
+              <div class="field">
+                <label for="mode">Play mode</label
+                ><select id="mode"></select>
+              </div>
+              <div class="field">
+                <label for="level">Level</label
+                ><select id="level">
+                  <option value="0">Level 1</option>
+                  <option value="1">Level 2</option>
+                </select>
+              </div>
+            </div>
+          </div>
+          <div id="study-info" hidden>
+            <span class="label" id="round"></span>
+            <p class="note" id="assigned"></p>
+            <button class="text" id="discard">Discard study</button>
+          </div>
+        </aside>
+        <section>
+          <div id="game-head">
+            <h2 id="title"></h2>
+            <p id="instruction"></p>
+          </div>
+          <div class="card">
+            <div id="frames">
+              <div id="history" hidden>
+                <figure>
+                  <figcaption id="old-label"></figcaption>
+                  <canvas id="old" width="360" height="240"></canvas>
+                </figure>
+                <figure>
+                  <figcaption id="near-label"></figcaption>
+                  <canvas id="near" width="360" height="240"></canvas>
+                </figure>
+              </div>
+              <div class="current">
+                <canvas
+                  id="scene"
+                  width="360"
+                  height="240"
+                  aria-label="Current game scene"
+                ></canvas>
+                <div id="cover" hidden>Drag here to start</div>
+              </div>
+            </div>
+            <div class="meter" aria-hidden="true"><div id="fill"></div></div>
+            <div id="input-row">
+              <label for="position">Position</label
+              ><input
+                id="position"
+                type="range"
+                min="0"
+                max="1"
+                step="0.001"
+                value="0.5"
+                aria-describedby="hint"
+                disabled
+              />
+            </div>
+            <p id="hint"></p>
+            <p id="status" role="status"></p>
+            <div class="actions">
+              <button id="action" class="primary">Start round</button
+              ><button id="repeat" hidden>Repeat</button
+              ><button id="skip" class="text">Skip</button>
+            </div>
+          </div>
+        </section>
+      </div>
+      <section id="done" hidden>
+        <h2>Study complete</h2>
+        <p id="summary"></p>
+        <div class="actions">
+          <button class="primary" id="save">Save JSON</button
+          ><button id="clear">Discard &amp; finish</button>
+        </div>
+      </section>
+      <noscript>Enable JavaScript to play these local games.</noscript>
+    </main>
+  </body>
+</html>

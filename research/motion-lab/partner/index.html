@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Find Your Partner</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #f6efdf;
+      color: #253941;
+      font-family: "DM Sans", system-ui, sans-serif;
+    }
+    .stage {
+      max-width: 510px;
+      margin: 6vh auto;
+      padding: 22px;
+    }
+    h1 {
+      font-size: clamp(31px, 6vw, 44px);
+      margin: 0;
+      letter-spacing: -0.06em;
+      line-height: 1.05;
+    }
+    p {
+      line-height: 1.45;
+      margin: 12px 0 18px;
+    }
+    .bar,
+    .foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .bar {
+      padding: 6px 2px;
+      color: #3e5558;
+      font-weight: 600;
+    }
+    .modes {
+      display: flex;
+      gap: 3px;
+      border: 1px solid #cdbfa3;
+      background: #ede4cf;
+      border-radius: 22px;
+      padding: 3px;
+    }
+    button {
+      font:
+        600 14px "DM Sans",
+        system-ui,
+        sans-serif;
+      cursor: pointer;
+      background: none;
+      color: inherit;
+      border: none;
+      padding: 8px 12px;
+      border-radius: 18px;
+    }
+    .modes button[aria-pressed="true"] {
+      color: #fff7e9;
+      background: #244549;
+    }
+    .foot {
+      min-height: 70px;
+      font-size: 15px;
+      font-weight: 580;
+    }
+    #again {
+      border: 1px solid #b7b39e;
+      white-space: nowrap;
+    }
+    .game {
+      overflow: hidden;
+      border: 3px solid #273f40;
+      border-radius: 17px;
+      background: #273f40;
+      box-shadow: 0 5px 0 #d7c9ad;
+    }
+    canvas {
+      width: 100%;
+      display: block;
+      touch-action: none;
+      cursor: ew-resize;
+    }
+    .meter {
+      height: 7px;
+      background: #273f40;
+      padding: 2px;
+    }
+    #time {
+      height: 100%;
+      background: #fac748;
+      width: 0;
+    }
+    .key {
+      font-size: 12px;
+      color: #53605d;
+    }
+    .phase {
+      font-size: 14px;
+    }
+    button:focus-visible,
+    canvas:focus-visible {
+      outline: 3px solid #708ce0;
+      outline-offset: 2px;
+    }
+  </style>
+  <main class="stage">
+    <h1>Find Your Partner</h1>
+    <p>
+      Slide the glove to spin its wheel. Watch which robot’s wheel turns with
+      yours, then catch that robot’s box.
+    </p>
+    <div class="bar">
+      <div class="modes" aria-label="Control mode">
+        <button aria-pressed="true" id="turn">Three taps</button
+        ><button aria-pressed="false" id="live">Live</button>
+      </div>
+      <span class="phase" id="phase"></span>
+    </div>
+    <div class="game">
+      <canvas
+        tabindex="0"
+        id="screen"
+        aria-label="Choose a horizontal glove position"
+        width="720"
+        height="480"
+      ></canvas>
+      <div class="meter"><div id="time"></div></div>
+    </div>
+    <div class="foot">
+      <span id="hint" aria-live="polite"></span
+      ><button id="again">New pair</button>
+    </div>
+    <div class="key">
+      Keyboard · ← or → moves toward a robot. Space holds center.
+    </div>
+  </main>
+  <script src="handoff.js"></script>
+  <script>
+    const game = MotionGames.handoff;
+    const el = (id) => document.getElementById(id);
+    const screen = el("screen"),
+      ctx = screen.getContext("2d");
+    ctx.scale(2, 2);
+    let s,
+      live = false,
+      x = 0.5,
+      busy = false,
+      stop = 0,
+      start,
+      base,
+      stamp = 0,
+      seed = Date.now() & 0xffff,
+      drag = null;
+    function status() {
+      const terminal = s.t === 72;
+      const catchNow = s.t >= 48;
+      el("phase").textContent = terminal
+        ? "Delivered"
+        : catchNow
+        ? "Catch"
+        : live
+        ? "Find your partner"
+        : s.t < 24
+        ? "First move"
+        : "Second move";
+      const side = s.partner ? "right" : "left";
+      const text = terminal
+        ? game.result(s).success
+          ? "Caught your partner’s box!"
+          : "Your partner was on the " + side + "."
+        : live
+        ? busy
+          ? catchNow
+            ? "Catch your partner’s box."
+            : "Move back and forth to test the wheels."
+          : "Touch and slide to start a 2.4-second round."
+        : busy
+        ? "Watch the wheels."
+        : s.t === 0
+        ? "Tap left or right of center to turn your wheel."
+        : s.t === 24
+        ? "Tap another spot to test their response."
+        : "Tap under the robot that moved with you.";
+      if (el("hint").textContent !== text) el("hint").textContent = text;
+      el("time").style.width = (s.t / 72) * 100 + "%";
+    }
+    function draw() {
+      game.draw(ctx, s);
+      status();
+    }
+    function reset() {
+      stamp++;
+      s = game.create(seed++, 0, 0);
+      x = 0.5;
+      busy = false;
+      drag = null;
+      draw();
+    }
+    function request(u) {
+      if (s.t >= 72 || (busy && !live)) return;
+      x = Math.max(0, Math.min(u, 1));
+      if (busy) return;
+      busy = true;
+      stop = live ? 72 : s.t + 24;
+      base = s.t;
+      start = performance.now();
+      const round = stamp;
+      function tick(now) {
+        if (round !== stamp) return;
+        const target = Math.min(stop, base + Math.floor((now - start) * 0.03));
+        while (s.t < target) game.step(s, x);
+        busy = s.t < stop;
+        draw();
+        if (busy) requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+    }
+    function pointer(e) {
+      const rect = screen.getBoundingClientRect();
+      return (e.clientX - rect.left) / rect.width;
+    }
+    screen.onpointerdown = (e) => {
+      drag = e.pointerId;
+      screen.setPointerCapture(drag);
+      request(pointer(e));
+    };
+    screen.onpointermove = (e) => {
+      if (live && busy && (e.pointerId === drag || e.pointerType === "mouse"))
+        request(pointer(e));
+    };
+    screen.onpointerup = screen.onpointercancel = () => {
+      drag = null;
+    };
+    screen.onkeydown = (e) => {
+      const options = { ArrowLeft: 96 / 360, ArrowRight: 264 / 360, " ": 0.5 };
+      if (e.key in options) {
+        e.preventDefault();
+        request(options[e.key]);
+      }
+    };
+    function mode(v) {
+      live = v;
+      el("live").setAttribute("aria-pressed", v);
+      el("turn").setAttribute("aria-pressed", !v);
+      reset();
+    }
+    el("again").onclick = reset;
+    el("turn").onclick = () => mode(false);
+    el("live").onclick = () => mode(true);
+    reset();
+  </script>
+</html>
