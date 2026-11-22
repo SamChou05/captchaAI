@@ -1,0 +1,26 @@
+{
+  "ds1": {
+    "id": "biglab/uiclip_human_data-paired_hf",
+    "sha": "5e087dedcd48c74fffb0802e8035006995b57e36"
+  },
+  "model0": {
+    "id": "biglab/uiclip_jitteredwebsites-2-224-paraphrased",
+    "sha": "fec2aa208f96d831f430fd8f13cd9d5fa41bdef7"
+  },
+  "model1": {
+    "id": "biglab/uiclip_jitteredwebsites-2-224-paraphrased_webpairs",
+    "sha": "619672e7a6b52f6c0cf5015bb1cb188383457b9b"
+  },
+  "model2": {
+    "id": "biglab/uiclip_jitteredwebsites-2-224-paraphrased_webpairs_humanpairs",
+    "sha": "505d4731b09263c07437a9022d23c800274da56b"
+  },
+  "processor": {
+    "id": "openai/clip-vit-base-patch32",
+    "sha": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268"
+  },
+  "qwen": {
+    "id": "Qwen/Qwen3-VL-2B-Instruct-GGUF",
+    "sha": "52d6c8ffea26cc873ac5ad116f8631268d7eb503"
+  }
+}

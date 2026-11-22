@@ -1,0 +1,1944 @@
+{
+  "composition": {
+    "train": {
+      "cases": 83,
+      "sites": 36,
+      "feasible": 56,
+      "reader_clear": 34,
+      "n_actions_median": 2.0,
+      "n_actions_mean": 2.4939759036144578,
+      "agent_errors": 0
+    },
+    "test": {
+      "cases": 77,
+      "sites": 37,
+      "feasible": 49,
+      "reader_clear": 36,
+      "n_actions_median": 2.0,
+      "n_actions_mean": 2.272727272727273,
+      "agent_errors": 1
+    }
+  },
+  "subsets": {
+    "all": {
+      "n": 77,
+      "feasible": 49,
+      "sites": 37,
+      "models": {
+        "train_prevalence": {
+          "accuracy": 0.6363636363636364,
+          "accuracy_ci": [
+            0.4942528735632184,
+            0.7671232876712328
+          ],
+          "balanced_accuracy": 0.5,
+          "sensitivity": 1.0,
+          "specificity": 0.0,
+          "brier": 0.23287454307921726
+        },
+        "pixel_change": {
+          "accuracy": 0.6883116883116883,
+          "accuracy_ci": [
+            0.5432098765432098,
+            0.8208955223880597
+          ],
+          "balanced_accuracy": 0.5714285714285714,
+          "sensitivity": 1.0,
+          "specificity": 0.14285714285714285,
+          "brier": 0.3116883116883117
+        },
+        "reader": {
+          "accuracy": 0.8181818181818182,
+          "accuracy_ci": [
+            0.7294117647058823,
+            0.8961038961038961
+          ],
+          "balanced_accuracy": 0.7806122448979592,
+          "sensitivity": 0.9183673469387755,
+          "specificity": 0.6428571428571429,
+          "brier": 0.18181818181818182
+        },
+        "agent": {
+          "accuracy": 0.8311688311688312,
+          "accuracy_ci": [
+            0.7419354838709677,
+            0.9130434782608695
+          ],
+          "balanced_accuracy": 0.8061224489795918,
+          "sensitivity": 0.8979591836734694,
+          "specificity": 0.7142857142857143,
+          "brier": 0.16883116883116883
+        },
+        "routed": {
+          "accuracy": 0.8181818181818182,
+          "accuracy_ci": [
+            0.7301480051480052,
+            0.9
+          ],
+          "balanced_accuracy": 0.7959183673469388,
+          "sensitivity": 0.8775510204081632,
+          "specificity": 0.7142857142857143,
+          "brier": 0.18181818181818182
+        },
+        "first_human": {
+          "accuracy": 0.8077272727272727,
+          "accuracy_ci": [
+            0.7196980856586632,
+            0.8873342948717948
+          ],
+          "balanced_accuracy": 0.7617602040816327,
+          "sensitivity": 0.9303061224489796,
+          "specificity": 0.5932142857142857,
+          "brier": 0.1488603709149253
+        },
+        "first_reader": {
+          "accuracy": 0.8181818181818182,
+          "accuracy_ci": [
+            0.7294117647058823,
+            0.8961038961038961
+          ],
+          "balanced_accuracy": 0.7806122448979592,
+          "sensitivity": 0.9183673469387755,
+          "specificity": 0.6428571428571429,
+          "brier": 0.1670424407948748
+        },
+        "first_agent": {
+          "accuracy": 0.6753896103896104,
+          "accuracy_ci": [
+            0.5907135518590998,
+            0.7595836148648648
+          ],
+          "balanced_accuracy": 0.6616454081632653,
+          "sensitivity": 0.7120408163265306,
+          "specificity": 0.6112500000000001,
+          "brier": 0.2071782387924081
+        },
+        "first_routed": {
+          "accuracy": 0.7129220779220778,
+          "accuracy_ci": [
+            0.6329278209109731,
+            0.7895967932217932
+          ],
+          "balanced_accuracy": 0.7145535714285713,
+          "sensitivity": 0.7085714285714285,
+          "specificity": 0.7205357142857142,
+          "brier": 0.18566701430035648
+        },
+        "both_human": {
+          "accuracy": 0.801883116883117,
+          "accuracy_ci": [
+            0.7160381944444445,
+            0.8778777111872146
+          ],
+          "balanced_accuracy": 0.7549107142857143,
+          "sensitivity": 0.9271428571428573,
+          "specificity": 0.5826785714285715,
+          "brier": 0.14343879124748582
+        },
+        "both_reader": {
+          "accuracy": 0.8181818181818182,
+          "accuracy_ci": [
+            0.7294117647058823,
+            0.8961038961038961
+          ],
+          "balanced_accuracy": 0.7806122448979592,
+          "sensitivity": 0.9183673469387755,
+          "specificity": 0.6428571428571429,
+          "brier": 0.16712910818504012
+        },
+        "both_agent": {
+          "accuracy": 0.8311688311688312,
+          "accuracy_ci": [
+            0.7419354838709677,
+            0.9130434782608695
+          ],
+          "balanced_accuracy": 0.8061224489795918,
+          "sensitivity": 0.8979591836734694,
+          "specificity": 0.7142857142857143,
+          "brier": 0.15212329036958566
+        },
+        "both_routed": {
+          "accuracy": 0.8229220779220779,
+          "accuracy_ci": [
+            0.7349981884057971,
+            0.9032347753936399
+          ],
+          "balanced_accuracy": 0.7997193877551021,
+          "sensitivity": 0.8847959183673471,
+          "specificity": 0.714642857142857,
+          "brier": 0.14810958400659052
+        }
+      },
+      "differences": {
+        "agent vs reader": {
+          "accuracy_delta": 0.012987012987012988,
+          "accuracy_ci": [
+            -0.08,
+            0.10588235294117647
+          ],
+          "brier_delta": -0.012987012987012988,
+          "brier_ci": [
+            -0.10588235294117647,
+            0.08
+          ]
+        },
+        "routed vs agent": {
+          "accuracy_delta": -0.012987012987012988,
+          "accuracy_ci": [
+            -0.0410958904109589,
+            0.0
+          ],
+          "brier_delta": 0.012987012987012988,
+          "brier_ci": [
+            0.0,
+            0.0410958904109589
+          ]
+        },
+        "first_human vs first_reader": {
+          "accuracy_delta": -0.010454545454545456,
+          "accuracy_ci": [
+            -0.033750367647058827,
+            0.011167563291139226
+          ],
+          "brier_delta": -0.01818206987994943,
+          "brier_ci": [
+            -0.05153272213063664,
+            0.010492640318838729
+          ]
+        },
+        "first_human vs first_agent": {
+          "accuracy_delta": 0.13233766233766237,
+          "accuracy_ci": [
+            0.03444988040878452,
+            0.2219142423273657
+          ],
+          "brier_delta": -0.05831786787748283,
+          "brier_ci": [
+            -0.10212060451133906,
+            -0.010694454365074964
+          ]
+        },
+        "first_human vs first_routed": {
+          "accuracy_delta": 0.09480519480519481,
+          "accuracy_ci": [
+            0.005417486536868264,
+            0.1816054398148148
+          ],
+          "brier_delta": -0.03680664338543116,
+          "brier_ci": [
+            -0.07882687697019287,
+            0.008633079421073107
+          ]
+        },
+        "first_human vs reader": {
+          "accuracy_delta": -0.010454545454545456,
+          "accuracy_ci": [
+            -0.033750367647058827,
+            0.011167563291139226
+          ],
+          "brier_delta": -0.032957810903256494,
+          "brier_ci": [
+            -0.0758574897690518,
+            0.004610486625120087
+          ]
+        },
+        "first_human vs agent": {
+          "accuracy_delta": -0.023441558441558437,
+          "accuracy_ci": [
+            -0.1195273570984778,
+            0.06960237804878044
+          ],
+          "brier_delta": -0.019970797916243507,
+          "brier_ci": [
+            -0.10466038712518753,
+            0.066694387000843
+          ]
+        },
+        "first_human vs routed": {
+          "accuracy_delta": -0.01045454545454545,
+          "accuracy_ci": [
+            -0.10552765064836005,
+            0.07890702858641484
+          ],
+          "brier_delta": -0.03295781090325648,
+          "brier_ci": [
+            -0.11316544944545467,
+            0.05119031548700294
+          ]
+        },
+        "both_human vs both_reader": {
+          "accuracy_delta": -0.0162987012987013,
+          "accuracy_ci": [
+            -0.04280211538461538,
+            0.004599999999999998
+          ],
+          "brier_delta": -0.023690316937554294,
+          "brier_ci": [
+            -0.05561422339905597,
+            0.005144072046261772
+          ]
+        },
+        "both_human vs both_agent": {
+          "accuracy_delta": -0.029285714285714283,
+          "accuracy_ci": [
+            -0.11580563660477453,
+            0.052099007139669785
+          ],
+          "brier_delta": -0.008684499122099813,
+          "brier_ci": [
+            -0.07631645728301788,
+            0.060527717806811876
+          ]
+        },
+        "both_human vs both_routed": {
+          "accuracy_delta": -0.02103896103896104,
+          "accuracy_ci": [
+            -0.105895550556657,
+            0.05767372916322823
+          ],
+          "brier_delta": -0.004670792759104719,
+          "brier_ci": [
+            -0.06604835463134567,
+            0.05975950627079329
+          ]
+        },
+        "both_human vs reader": {
+          "accuracy_delta": -0.0162987012987013,
+          "accuracy_ci": [
+            -0.04280211538461538,
+            0.004599999999999998
+          ],
+          "brier_delta": -0.03837939057069601,
+          "brier_ci": [
+            -0.0789632096741509,
+            -0.002078755441594685
+          ]
+        },
+        "both_human vs agent": {
+          "accuracy_delta": -0.029285714285714283,
+          "accuracy_ci": [
+            -0.11580563660477453,
+            0.052099007139669785
+          ],
+          "brier_delta": -0.025392377583683033,
+          "brier_ci": [
+            -0.10337257605015311,
+            0.05266925068628666
+          ]
+        },
+        "both_human vs routed": {
+          "accuracy_delta": -0.0162987012987013,
+          "accuracy_ci": [
+            -0.10256944444444444,
+            0.0615960144927536
+          ],
+          "brier_delta": -0.03837939057069602,
+          "brier_ci": [
+            -0.11103512841906824,
+            0.0377643663886511
+          ]
+        }
+      }
+    },
+    "clear": {
+      "n": 36,
+      "feasible": 23,
+      "sites": 24,
+      "models": {
+        "train_prevalence": {
+          "accuracy": 0.6388888888888888,
+          "accuracy_ci": [
+            0.4375,
+            0.8571428571428571
+          ],
+          "balanced_accuracy": 0.5,
+          "sensitivity": 1.0,
+          "specificity": 0.0,
+          "brier": 0.23199222593183982
+        },
+        "pixel_change": {
+          "accuracy": 0.6944444444444444,
+          "accuracy_ci": [
+            0.4883720930232558,
+            0.9090909090909091
+          ],
+          "balanced_accuracy": 0.5769230769230769,
+          "sensitivity": 1.0,
+          "specificity": 0.15384615384615385,
+          "brier": 0.3055555555555556
+        },
+        "reader": {
+          "accuracy": 0.9166666666666666,
+          "accuracy_ci": [
+            0.8333333333333334,
+            1.0
+          ],
+          "balanced_accuracy": 0.9013377926421404,
+          "sensitivity": 0.9565217391304348,
+          "specificity": 0.8461538461538461,
+          "brier": 0.08333333333333333
+        },
+        "agent": {
+          "accuracy": 0.9444444444444444,
+          "accuracy_ci": [
+            0.8666666666666667,
+            1.0
+          ],
+          "balanced_accuracy": 0.9230769230769231,
+          "sensitivity": 1.0,
+          "specificity": 0.8461538461538461,
+          "brier": 0.05555555555555555
+        },
+        "routed": {
+          "accuracy": 0.9166666666666666,
+          "accuracy_ci": [
+            0.8333333333333334,
+            1.0
+          ],
+          "balanced_accuracy": 0.9013377926421404,
+          "sensitivity": 0.9565217391304348,
+          "specificity": 0.8461538461538461,
+          "brier": 0.08333333333333333
+        },
+        "first_human": {
+          "accuracy": 0.9133333333333332,
+          "accuracy_ci": [
+            0.83,
+            0.9957142857142857
+          ],
+          "balanced_accuracy": 0.8967224080267558,
+          "sensitivity": 0.9565217391304348,
+          "specificity": 0.8369230769230769,
+          "brier": 0.08599972570490558
+        },
+        "first_reader": {
+          "accuracy": 0.9166666666666666,
+          "accuracy_ci": [
+            0.8333333333333334,
+            1.0
+          ],
+          "balanced_accuracy": 0.9013377926421404,
+          "sensitivity": 0.9565217391304348,
+          "specificity": 0.8461538461538461,
+          "brier": 0.08061274330685864
+        },
+        "first_agent": {
+          "accuracy": 0.8472222222222222,
+          "accuracy_ci": [
+            0.7480487804878049,
+            0.9462903225806452
+          ],
+          "balanced_accuracy": 0.8051839464882944,
+          "sensitivity": 0.9565217391304348,
+          "specificity": 0.6538461538461539,
+          "brier": 0.12051981956332458
+        },
+        "first_routed": {
+          "accuracy": 0.9144444444444445,
+          "accuracy_ci": [
+            0.8311111111111111,
+            0.9971428571428572
+          ],
+          "balanced_accuracy": 0.8982608695652174,
+          "sensitivity": 0.9565217391304348,
+          "specificity": 0.84,
+          "brier": 0.08626662007005487
+        },
+        "both_human": {
+          "accuracy": 0.9147222222222222,
+          "accuracy_ci": [
+            0.8313888888888888,
+            0.9974999999999999
+          ],
+          "balanced_accuracy": 0.8986454849498328,
+          "sensitivity": 0.9565217391304348,
+          "specificity": 0.8407692307692307,
+          "brier": 0.08006185381530725
+        },
+        "both_reader": {
+          "accuracy": 0.9166666666666666,
+          "accuracy_ci": [
+            0.8333333333333334,
+            1.0
+          ],
+          "balanced_accuracy": 0.9013377926421404,
+          "sensitivity": 0.9565217391304348,
+          "specificity": 0.8461538461538461,
+          "brier": 0.07969933034507239
+        },
+        "both_agent": {
+          "accuracy": 0.9444444444444444,
+          "accuracy_ci": [
+            0.8666666666666667,
+            1.0
+          ],
+          "balanced_accuracy": 0.9230769230769231,
+          "sensitivity": 1.0,
+          "specificity": 0.8461538461538461,
+          "brier": 0.055119574460645714
+        },
+        "both_routed": {
+          "accuracy": 0.9265277777777778,
+          "accuracy_ci": [
+            0.8489772727272729,
+            1.0
+          ],
+          "balanced_accuracy": 0.9090551839464883,
+          "sensitivity": 0.9719565217391305,
+          "specificity": 0.8461538461538461,
+          "brier": 0.06080046198416002
+        }
+      },
+      "differences": {
+        "agent vs reader": {
+          "accuracy_delta": 0.027777777777777776,
+          "accuracy_ci": [
+            0.0,
+            0.08571428571428572
+          ],
+          "brier_delta": -0.027777777777777776,
+          "brier_ci": [
+            -0.08571428571428572,
+            0.0
+          ]
+        },
+        "routed vs agent": {
+          "accuracy_delta": -0.027777777777777776,
+          "accuracy_ci": [
+            -0.08571428571428572,
+            0.0
+          ],
+          "brier_delta": 0.027777777777777776,
+          "brier_ci": [
+            0.0,
+            0.08571428571428572
+          ]
+        },
+        "first_human vs first_reader": {
+          "accuracy_delta": -0.003333333333333333,
+          "accuracy_ci": [
+            -0.01161290322580645,
+            0.0
+          ],
+          "brier_delta": 0.005386982398046903,
+          "brier_ci": [
+            -0.00977476709941307,
+            0.01957408495032602
+          ]
+        },
+        "first_human vs first_agent": {
+          "accuracy_delta": 0.0661111111111111,
+          "accuracy_ci": [
+            0.0,
+            0.16102941176470587
+          ],
+          "brier_delta": -0.03452009385841904,
+          "brier_ci": [
+            -0.07883931252549613,
+            -0.0014712177163765576
+          ]
+        },
+        "first_human vs first_routed": {
+          "accuracy_delta": -0.0011111111111111122,
+          "accuracy_ci": [
+            -0.0038709677419354873,
+            0.0
+          ],
+          "brier_delta": -0.0002668943651493006,
+          "brier_ci": [
+            -0.008482215256252324,
+            0.007281587868100135
+          ]
+        },
+        "first_human vs reader": {
+          "accuracy_delta": -0.003333333333333333,
+          "accuracy_ci": [
+            -0.01161290322580645,
+            0.0
+          ],
+          "brier_delta": 0.00266639237157222,
+          "brier_ci": [
+            -0.01678119455988196,
+            0.0209754938930991
+          ]
+        },
+        "first_human vs agent": {
+          "accuracy_delta": -0.031111111111111114,
+          "accuracy_ci": [
+            -0.08956521739130435,
+            0.0
+          ],
+          "brier_delta": 0.030444170149349994,
+          "brier_ci": [
+            -0.0038125492743417517,
+            0.0781770634139529
+          ]
+        },
+        "first_human vs routed": {
+          "accuracy_delta": -0.003333333333333333,
+          "accuracy_ci": [
+            -0.01161290322580645,
+            0.0
+          ],
+          "brier_delta": 0.00266639237157222,
+          "brier_ci": [
+            -0.01678119455988196,
+            0.0209754938930991
+          ]
+        },
+        "both_human vs both_reader": {
+          "accuracy_delta": -0.001944444444444443,
+          "accuracy_ci": [
+            -0.006774193548387092,
+            0.0
+          ],
+          "brier_delta": 0.00036252347023487584,
+          "brier_ci": [
+            -0.016059590589926374,
+            0.014191637083205023
+          ]
+        },
+        "both_human vs both_agent": {
+          "accuracy_delta": -0.02972222222222222,
+          "accuracy_ci": [
+            -0.0877142857142857,
+            0.0
+          ],
+          "brier_delta": 0.024942279354661544,
+          "brier_ci": [
+            -0.0018681695981301292,
+            0.06494786344503037
+          ]
+        },
+        "both_human vs both_routed": {
+          "accuracy_delta": -0.011805555555555554,
+          "accuracy_ci": [
+            -0.03270058139534882,
+            0.0
+          ],
+          "brier_delta": 0.01926139183114725,
+          "brier_ci": [
+            0.0016462231392855096,
+            0.042379861652876424
+          ]
+        },
+        "both_human vs reader": {
+          "accuracy_delta": -0.001944444444444443,
+          "accuracy_ci": [
+            -0.006774193548387092,
+            0.0
+          ],
+          "brier_delta": -0.003271479518026074,
+          "brier_ci": [
+            -0.024748117910604467,
+            0.014861581944018506
+          ]
+        },
+        "both_human vs agent": {
+          "accuracy_delta": -0.02972222222222222,
+          "accuracy_ci": [
+            -0.0877142857142857,
+            0.0
+          ],
+          "brier_delta": 0.024506298259751702,
+          "brier_ci": [
+            -0.005050657012992878,
+            0.0661240561693206
+          ]
+        },
+        "both_human vs routed": {
+          "accuracy_delta": -0.001944444444444443,
+          "accuracy_ci": [
+            -0.006774193548387092,
+            0.0
+          ],
+          "brier_delta": -0.003271479518026074,
+          "brier_ci": [
+            -0.024748117910604467,
+            0.014861581944018506
+          ]
+        }
+      }
+    },
+    "unclear": {
+      "n": 41,
+      "feasible": 26,
+      "sites": 26,
+      "models": {
+        "train_prevalence": {
+          "accuracy": 0.6341463414634146,
+          "accuracy_ci": [
+            0.46153846153846156,
+            0.7954545454545454
+          ],
+          "balanced_accuracy": 0.5,
+          "sensitivity": 1.0,
+          "specificity": 0.0,
+          "brier": 0.23364926057447538
+        },
+        "pixel_change": {
+          "accuracy": 0.6829268292682927,
+          "accuracy_ci": [
+            0.5128205128205128,
+            0.8421052631578947
+          ],
+          "balanced_accuracy": 0.5666666666666667,
+          "sensitivity": 1.0,
+          "specificity": 0.13333333333333333,
+          "brier": 0.3170731707317073
+        },
+        "reader": {
+          "accuracy": 0.7317073170731707,
+          "accuracy_ci": [
+            0.5833333333333334,
+            0.8604651162790697
+          ],
+          "balanced_accuracy": 0.6756410256410257,
+          "sensitivity": 0.8846153846153846,
+          "specificity": 0.4666666666666667,
+          "brier": 0.2682926829268293
+        },
+        "agent": {
+          "accuracy": 0.7317073170731707,
+          "accuracy_ci": [
+            0.5777272727272728,
+            0.875
+          ],
+          "balanced_accuracy": 0.7038461538461538,
+          "sensitivity": 0.8076923076923077,
+          "specificity": 0.6,
+          "brier": 0.2682926829268293
+        },
+        "routed": {
+          "accuracy": 0.7317073170731707,
+          "accuracy_ci": [
+            0.5777272727272728,
+            0.875
+          ],
+          "balanced_accuracy": 0.7038461538461538,
+          "sensitivity": 0.8076923076923077,
+          "specificity": 0.6,
+          "brier": 0.2682926829268293
+        },
+        "first_human": {
+          "accuracy": 0.715,
+          "accuracy_ci": [
+            0.5712158101045297,
+            0.8447060924369748
+          ],
+          "balanced_accuracy": 0.6445576923076923,
+          "sensitivity": 0.9071153846153847,
+          "specificity": 0.382,
+          "brier": 0.20405508378225973
+        },
+        "first_reader": {
+          "accuracy": 0.7317073170731707,
+          "accuracy_ci": [
+            0.5833333333333334,
+            0.8604651162790697
+          ],
+          "balanced_accuracy": 0.6756410256410257,
+          "sensitivity": 0.8846153846153846,
+          "specificity": 0.4666666666666667,
+          "brier": 0.2429319312721572
+        },
+        "first_agent": {
+          "accuracy": 0.5245121951219512,
+          "accuracy_ci": [
+            0.3823666429587483,
+            0.6747532012195122
+          ],
+          "balanced_accuracy": 0.535051282051282,
+          "sensitivity": 0.49576923076923074,
+          "specificity": 0.5743333333333334,
+          "brier": 0.2832685581155059
+        },
+        "first_routed": {
+          "accuracy": 0.5359756097560975,
+          "accuracy_ci": [
+            0.41341260162601634,
+            0.6635187607820586
+          ],
+          "balanced_accuracy": 0.5531153846153847,
+          "sensitivity": 0.4892307692307692,
+          "specificity": 0.6170000000000001,
+          "brier": 0.27294540923427985
+        },
+        "both_human": {
+          "accuracy": 0.7028048780487806,
+          "accuracy_ci": [
+            0.5639468984962406,
+            0.8283843325791855
+          ],
+          "balanced_accuracy": 0.6300769230769231,
+          "sensitivity": 0.9011538461538462,
+          "specificity": 0.359,
+          "brier": 0.1990868338708621
+        },
+        "both_reader": {
+          "accuracy": 0.7317073170731707,
+          "accuracy_ci": [
+            0.5833333333333334,
+            0.8604651162790697
+          ],
+          "balanced_accuracy": 0.6756410256410257,
+          "sensitivity": 0.8846153846153846,
+          "specificity": 0.4666666666666667,
+          "brier": 0.24389671799574347
+        },
+        "both_agent": {
+          "accuracy": 0.7317073170731707,
+          "accuracy_ci": [
+            0.5777272727272728,
+            0.875
+          ],
+          "balanced_accuracy": 0.7038461538461538,
+          "sensitivity": 0.8076923076923077,
+          "specificity": 0.6,
+          "brier": 0.23729728482621576
+        },
+        "both_routed": {
+          "accuracy": 0.7319512195121951,
+          "accuracy_ci": [
+            0.57775,
+            0.87525
+          ],
+          "balanced_accuracy": 0.7041794871794872,
+          "sensitivity": 0.8076923076923077,
+          "specificity": 0.6006666666666667,
+          "brier": 0.2247712521238466
+        }
+      },
+      "differences": {
+        "agent vs reader": {
+          "accuracy_delta": 0.0,
+          "accuracy_ci": [
+            -0.17073170731707318,
+            0.1628025628856192
+          ],
+          "brier_delta": 0.0,
+          "brier_ci": [
+            -0.16280256288561937,
+            0.17073170731707318
+          ]
+        },
+        "routed vs agent": {
+          "accuracy_delta": 0.0,
+          "accuracy_ci": [
+            0.0,
+            0.0
+          ],
+          "brier_delta": 0.0,
+          "brier_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "first_human vs first_reader": {
+          "accuracy_delta": -0.016707317073170733,
+          "accuracy_ci": [
+            -0.05635194256756758,
+            0.025256578947368418
+          ],
+          "brier_delta": -0.03887684748989743,
+          "brier_ci": [
+            -0.10203436773558602,
+            0.01504548695440733
+          ]
+        },
+        "first_human vs first_agent": {
+          "accuracy_delta": 0.19048780487804878,
+          "accuracy_ci": [
+            0.014305059523809517,
+            0.35460620300751877
+          ],
+          "brier_delta": -0.07921347433324617,
+          "brier_ci": [
+            -0.16150644118496252,
+            0.008453819122276881
+          ]
+        },
+        "first_human vs first_routed": {
+          "accuracy_delta": 0.17902439024390243,
+          "accuracy_ci": [
+            0.014098684210526314,
+            0.3369341984029484
+          ],
+          "brier_delta": -0.0688903254520201,
+          "brier_ci": [
+            -0.14913932493074392,
+            0.015414640055093395
+          ]
+        },
+        "first_human vs reader": {
+          "accuracy_delta": -0.016707317073170733,
+          "accuracy_ci": [
+            -0.05635194256756758,
+            0.025256578947368418
+          ],
+          "brier_delta": -0.06423759914456952,
+          "brier_ci": [
+            -0.1463926537715382,
+            0.00594470393121323
+          ]
+        },
+        "first_human vs agent": {
+          "accuracy_delta": -0.01670731707317073,
+          "accuracy_ci": [
+            -0.1865002906976744,
+            0.15013665871754103
+          ],
+          "brier_delta": -0.06423759914456952,
+          "brier_ci": [
+            -0.2178820999317957,
+            0.08542062226602987
+          ]
+        },
+        "first_human vs routed": {
+          "accuracy_delta": -0.01670731707317073,
+          "accuracy_ci": [
+            -0.1865002906976744,
+            0.15013665871754103
+          ],
+          "brier_delta": -0.06423759914456952,
+          "brier_ci": [
+            -0.2178820999317957,
+            0.08542062226602987
+          ]
+        },
+        "both_human vs both_reader": {
+          "accuracy_delta": -0.028902439024390245,
+          "accuracy_ci": [
+            -0.07439095292115712,
+            0.011522157190635443
+          ],
+          "brier_delta": -0.04480988412488137,
+          "brier_ci": [
+            -0.10549691090053841,
+            0.008728942818431796
+          ]
+        },
+        "both_human vs both_agent": {
+          "accuracy_delta": -0.028902439024390256,
+          "accuracy_ci": [
+            -0.18104941860465115,
+            0.11945947039777982
+          ],
+          "brier_delta": -0.038210450955353706,
+          "brier_ci": [
+            -0.1590753014863425,
+            0.08181941371239855
+          ]
+        },
+        "both_human vs both_routed": {
+          "accuracy_delta": -0.029146341463414643,
+          "accuracy_ci": [
+            -0.18116809593023253,
+            0.11930863095238085
+          ],
+          "brier_delta": -0.02568441825298449,
+          "brier_ci": [
+            -0.13865295667618038,
+            0.08754807957853661
+          ]
+        },
+        "both_human vs reader": {
+          "accuracy_delta": -0.028902439024390245,
+          "accuracy_ci": [
+            -0.07439095292115712,
+            0.011522157190635443
+          ],
+          "brier_delta": -0.06920584905596718,
+          "brier_ci": [
+            -0.14694730003201872,
+            -0.0018214006979974829
+          ]
+        },
+        "both_human vs agent": {
+          "accuracy_delta": -0.028902439024390256,
+          "accuracy_ci": [
+            -0.18104941860465115,
+            0.11945947039777982
+          ],
+          "brier_delta": -0.06920584905596718,
+          "brier_ci": [
+            -0.20984942445044333,
+            0.06629852600713201
+          ]
+        },
+        "both_human vs routed": {
+          "accuracy_delta": -0.028902439024390256,
+          "accuracy_ci": [
+            -0.18104941860465115,
+            0.11945947039777982
+          ],
+          "brier_delta": -0.06920584905596718,
+          "brier_ci": [
+            -0.20984942445044333,
+            0.06629852600713201
+          ]
+        }
+      }
+    },
+    "disagreement": {
+      "n": 11,
+      "feasible": 3,
+      "sites": 10,
+      "models": {
+        "train_prevalence": {
+          "accuracy": 0.2727272727272727,
+          "accuracy_ci": [
+            0.0,
+            0.5
+          ],
+          "balanced_accuracy": 0.5,
+          "sensitivity": 1.0,
+          "specificity": 0.0,
+          "brier": 0.35992821230156113
+        },
+        "pixel_change": {
+          "accuracy": 0.2727272727272727,
+          "accuracy_ci": [
+            0.0,
+            0.5
+          ],
+          "balanced_accuracy": 0.5,
+          "sensitivity": 1.0,
+          "specificity": 0.0,
+          "brier": 0.7272727272727273
+        },
+        "reader": {
+          "accuracy": 0.45454545454545453,
+          "accuracy_ci": [
+            0.1,
+            0.75
+          ],
+          "balanced_accuracy": 0.5208333333333333,
+          "sensitivity": 0.6666666666666666,
+          "specificity": 0.375,
+          "brier": 0.5454545454545454
+        },
+        "agent": {
+          "accuracy": 0.5454545454545454,
+          "accuracy_ci": [
+            0.25,
+            0.9
+          ],
+          "balanced_accuracy": 0.47916666666666663,
+          "sensitivity": 0.3333333333333333,
+          "specificity": 0.625,
+          "brier": 0.45454545454545453
+        },
+        "routed": {
+          "accuracy": 0.45454545454545453,
+          "accuracy_ci": [
+            0.16666666666666666,
+            0.8
+          ],
+          "balanced_accuracy": 0.3125,
+          "sensitivity": 0.0,
+          "specificity": 0.625,
+          "brier": 0.5454545454545454
+        },
+        "first_human": {
+          "accuracy": 0.4163636363636364,
+          "accuracy_ci": [
+            0.0995,
+            0.6900104166666665
+          ],
+          "balanced_accuracy": 0.4945833333333333,
+          "sensitivity": 0.6666666666666666,
+          "specificity": 0.3225,
+          "brier": 0.4336843845191526
+        },
+        "first_reader": {
+          "accuracy": 0.45454545454545453,
+          "accuracy_ci": [
+            0.1,
+            0.75
+          ],
+          "balanced_accuracy": 0.5208333333333333,
+          "sensitivity": 0.6666666666666666,
+          "specificity": 0.375,
+          "brier": 0.5124375590993528
+        },
+        "first_agent": {
+          "accuracy": 0.4913636363636363,
+          "accuracy_ci": [
+            0.23409090909090907,
+            0.7595454545454544
+          ],
+          "balanced_accuracy": 0.33989583333333334,
+          "sensitivity": 0.006666666666666667,
+          "specificity": 0.673125,
+          "brier": 0.338664531900266
+        },
+        "first_routed": {
+          "accuracy": 0.500909090909091,
+          "accuracy_ci": [
+            0.2527159090909091,
+            0.7530045454545453
+          ],
+          "balanced_accuracy": 0.35010416666666666,
+          "sensitivity": 0.018333333333333333,
+          "specificity": 0.681875,
+          "brier": 0.33459108747080835
+        },
+        "both_human": {
+          "accuracy": 0.3431818181818182,
+          "accuracy_ci": [
+            0.0955,
+            0.5829166666666666
+          ],
+          "balanced_accuracy": 0.44375,
+          "sensitivity": 0.665,
+          "specificity": 0.22249999999999998,
+          "brier": 0.4191797229768748
+        },
+        "both_reader": {
+          "accuracy": 0.45454545454545453,
+          "accuracy_ci": [
+            0.1,
+            0.75
+          ],
+          "balanced_accuracy": 0.5208333333333333,
+          "sensitivity": 0.6666666666666666,
+          "specificity": 0.375,
+          "brier": 0.5045142341754789
+        },
+        "both_agent": {
+          "accuracy": 0.5454545454545454,
+          "accuracy_ci": [
+            0.25,
+            0.9
+          ],
+          "balanced_accuracy": 0.47916666666666663,
+          "sensitivity": 0.3333333333333333,
+          "specificity": 0.625,
+          "brier": 0.3831987272282026
+        },
+        "both_routed": {
+          "accuracy": 0.48772727272727273,
+          "accuracy_ci": [
+            0.20040625,
+            0.8019999999999999
+          ],
+          "balanced_accuracy": 0.37229166666666663,
+          "sensitivity": 0.11833333333333333,
+          "specificity": 0.62625,
+          "brier": 0.3614379982729897
+        }
+      },
+      "differences": {
+        "agent vs reader": {
+          "accuracy_delta": 0.09090909090909091,
+          "accuracy_ci": [
+            -0.5,
+            0.8
+          ],
+          "brier_delta": -0.09090909090909091,
+          "brier_ci": [
+            -0.8,
+            0.5
+          ]
+        },
+        "routed vs agent": {
+          "accuracy_delta": -0.09090909090909091,
+          "accuracy_ci": [
+            -0.3,
+            0.0
+          ],
+          "brier_delta": 0.09090909090909091,
+          "brier_ci": [
+            0.0,
+            0.3
+          ]
+        },
+        "first_human vs first_reader": {
+          "accuracy_delta": -0.038181818181818185,
+          "accuracy_ci": [
+            -0.08041666666666668,
+            0.0
+          ],
+          "brier_delta": -0.07875317458020031,
+          "brier_ci": [
+            -0.196728811808688,
+            0.028805658618308746
+          ]
+        },
+        "first_human vs first_agent": {
+          "accuracy_delta": -0.075,
+          "accuracy_ci": [
+            -0.472,
+            0.27545454545454545
+          ],
+          "brier_delta": 0.09501985261888651,
+          "brier_ci": [
+            -0.0743977874179432,
+            0.2917430169323364
+          ]
+        },
+        "first_human vs first_routed": {
+          "accuracy_delta": -0.08454545454545458,
+          "accuracy_ci": [
+            -0.445,
+            0.23834090909090894
+          ],
+          "brier_delta": 0.09909329704834414,
+          "brier_ci": [
+            -0.06517247326991144,
+            0.28642537711908683
+          ]
+        },
+        "first_human vs reader": {
+          "accuracy_delta": -0.038181818181818185,
+          "accuracy_ci": [
+            -0.08041666666666668,
+            0.0
+          ],
+          "brier_delta": -0.11177016093539294,
+          "brier_ci": [
+            -0.25516764314927776,
+            0.01655894924237241
+          ]
+        },
+        "first_human vs agent": {
+          "accuracy_delta": -0.1290909090909091,
+          "accuracy_ci": [
+            -0.8004999999999999,
+            0.44083333333333324
+          ],
+          "brier_delta": -0.02086107002630202,
+          "brier_ci": [
+            -0.5001987593494283,
+            0.5331736780983496
+          ]
+        },
+        "first_human vs routed": {
+          "accuracy_delta": -0.03818181818181818,
+          "accuracy_ci": [
+            -0.625,
+            0.5033333333333333
+          ],
+          "brier_delta": -0.11177016093539294,
+          "brier_ci": [
+            -0.5612525269500233,
+            0.3918885793202028
+          ]
+        },
+        "both_human vs both_reader": {
+          "accuracy_delta": -0.11136363636363637,
+          "accuracy_ci": [
+            -0.23214285714285718,
+            0.0
+          ],
+          "brier_delta": -0.08533451119860404,
+          "brier_ci": [
+            -0.2355221628735267,
+            0.052425240037531975
+          ]
+        },
+        "both_human vs both_agent": {
+          "accuracy_delta": -0.20227272727272727,
+          "accuracy_ci": [
+            -0.8045,
+            0.3377320075757575
+          ],
+          "brier_delta": 0.035980995748672286,
+          "brier_ci": [
+            -0.3606701163202383,
+            0.4895226911193728
+          ]
+        },
+        "both_human vs both_routed": {
+          "accuracy_delta": -0.14454545454545456,
+          "accuracy_ci": [
+            -0.7025125,
+            0.3580937499999997
+          ],
+          "brier_delta": 0.057741724703885125,
+          "brier_ci": [
+            -0.29204248704531455,
+            0.45343777118184664
+          ]
+        },
+        "both_human vs reader": {
+          "accuracy_delta": -0.11136363636363637,
+          "accuracy_ci": [
+            -0.23214285714285718,
+            0.0
+          ],
+          "brier_delta": -0.1262748224776706,
+          "brier_ci": [
+            -0.3075680929906117,
+            0.03902008080639133
+          ]
+        },
+        "both_human vs agent": {
+          "accuracy_delta": -0.20227272727272727,
+          "accuracy_ci": [
+            -0.8045,
+            0.3377320075757575
+          ],
+          "brier_delta": -0.035365731568579695,
+          "brier_ci": [
+            -0.48083898875597014,
+            0.47662776495252535
+          ]
+        },
+        "both_human vs routed": {
+          "accuracy_delta": -0.11136363636363637,
+          "accuracy_ci": [
+            -0.6945454545454546,
+            0.3830833333333333
+          ],
+          "brier_delta": -0.12627482247767058,
+          "brier_ci": [
+            -0.5406491729434941,
+            0.34563249236806565
+          ]
+        }
+      }
+    },
+    "agent_stopped_after_one": {
+      "n": 37,
+      "feasible": 25,
+      "sites": 24,
+      "models": {
+        "train_prevalence": {
+          "accuracy": 0.6756756756756757,
+          "accuracy_ci": [
+            0.5151515151515151,
+            0.8235294117647058
+          ],
+          "balanced_accuracy": 0.5,
+          "sensitivity": 1.0,
+          "specificity": 0.0,
+          "brier": 0.21913901127139626
+        },
+        "pixel_change": {
+          "accuracy": 0.7567567567567568,
+          "accuracy_ci": [
+            0.5945945945945946,
+            0.9047619047619048
+          ],
+          "balanced_accuracy": 0.625,
+          "sensitivity": 1.0,
+          "specificity": 0.25,
+          "brier": 0.24324324324324326
+        },
+        "reader": {
+          "accuracy": 0.8108108108108109,
+          "accuracy_ci": [
+            0.6923076923076923,
+            0.9333333333333333
+          ],
+          "balanced_accuracy": 0.7516666666666667,
+          "sensitivity": 0.92,
+          "specificity": 0.5833333333333334,
+          "brier": 0.1891891891891892
+        },
+        "agent": {
+          "accuracy": 0.7837837837837838,
+          "accuracy_ci": [
+            0.65625,
+            0.9090909090909091
+          ],
+          "balanced_accuracy": 0.7316666666666667,
+          "sensitivity": 0.88,
+          "specificity": 0.5833333333333334,
+          "brier": 0.21621621621621623
+        },
+        "routed": {
+          "accuracy": 0.7567567567567568,
+          "accuracy_ci": [
+            0.6410256410256411,
+            0.8787878787878788
+          ],
+          "balanced_accuracy": 0.7116666666666667,
+          "sensitivity": 0.84,
+          "specificity": 0.5833333333333334,
+          "brier": 0.24324324324324326
+        },
+        "first_human": {
+          "accuracy": 0.7995945945945946,
+          "accuracy_ci": [
+            0.6785861111111111,
+            0.9218185606060606
+          ],
+          "balanced_accuracy": 0.733725,
+          "sensitivity": 0.9212,
+          "specificity": 0.54625,
+          "brier": 0.15010536274622002
+        },
+        "first_reader": {
+          "accuracy": 0.8108108108108109,
+          "accuracy_ci": [
+            0.6923076923076923,
+            0.9333333333333333
+          ],
+          "balanced_accuracy": 0.7516666666666667,
+          "sensitivity": 0.92,
+          "specificity": 0.5833333333333334,
+          "brier": 0.17678718196402868
+        },
+        "first_agent": {
+          "accuracy": 0.7145945945945946,
+          "accuracy_ci": [
+            0.5887774244833069,
+            0.8380568693693693
+          ],
+          "balanced_accuracy": 0.6663833333333333,
+          "sensitivity": 0.8036,
+          "specificity": 0.5291666666666667,
+          "brier": 0.17988655181602767
+        },
+        "first_routed": {
+          "accuracy": 0.7483783783783783,
+          "accuracy_ci": [
+            0.6381066249176005,
+            0.8597045454545453
+          ],
+          "balanced_accuracy": 0.715325,
+          "sensitivity": 0.8094,
+          "specificity": 0.62125,
+          "brier": 0.16378816430804713
+        },
+        "both_human": {
+          "accuracy": 0.807027027027027,
+          "accuracy_ci": [
+            0.6885865683229813,
+            0.9277423526140157
+          ],
+          "balanced_accuracy": 0.7451833333333333,
+          "sensitivity": 0.9212,
+          "specificity": 0.5691666666666667,
+          "brier": 0.15075300492889496
+        },
+        "both_reader": {
+          "accuracy": 0.8108108108108109,
+          "accuracy_ci": [
+            0.6923076923076923,
+            0.9333333333333333
+          ],
+          "balanced_accuracy": 0.7516666666666667,
+          "sensitivity": 0.92,
+          "specificity": 0.5833333333333334,
+          "brier": 0.17787089780714652
+        },
+        "both_agent": {
+          "accuracy": 0.7837837837837838,
+          "accuracy_ci": [
+            0.65625,
+            0.9090909090909091
+          ],
+          "balanced_accuracy": 0.7316666666666667,
+          "sensitivity": 0.88,
+          "specificity": 0.5833333333333334,
+          "brier": 0.19993372836255674
+        },
+        "both_routed": {
+          "accuracy": 0.7663513513513514,
+          "accuracy_ci": [
+            0.6470588235294118,
+            0.88609375
+          ],
+          "balanced_accuracy": 0.7187666666666668,
+          "sensitivity": 0.8542000000000001,
+          "specificity": 0.5833333333333334,
+          "brier": 0.2022801847277859
+        }
+      },
+      "differences": {
+        "agent vs reader": {
+          "accuracy_delta": -0.02702702702702703,
+          "accuracy_ci": [
+            -0.12195121951219512,
+            0.05405405405405406
+          ],
+          "brier_delta": 0.02702702702702703,
+          "brier_ci": [
+            -0.05405405405405406,
+            0.12195121951219512
+          ]
+        },
+        "routed vs agent": {
+          "accuracy_delta": -0.02702702702702703,
+          "accuracy_ci": [
+            -0.075,
+            0.0
+          ],
+          "brier_delta": 0.02702702702702703,
+          "brier_ci": [
+            0.0,
+            0.075
+          ]
+        },
+        "first_human vs first_reader": {
+          "accuracy_delta": -0.011216216216216218,
+          "accuracy_ci": [
+            -0.036875919117647066,
+            0.004999999999999998
+          ],
+          "brier_delta": -0.02668181921780861,
+          "brier_ci": [
+            -0.07113887941786914,
+            0.012031860217814447
+          ]
+        },
+        "first_human vs first_agent": {
+          "accuracy_delta": 0.08499999999999999,
+          "accuracy_ci": [
+            -0.018049484052532795,
+            0.2025642857142857
+          ],
+          "brier_delta": -0.029781189069807677,
+          "brier_ci": [
+            -0.08387656662935095,
+            0.023276095921493472
+          ]
+        },
+        "first_human vs first_routed": {
+          "accuracy_delta": 0.051216216216216214,
+          "accuracy_ci": [
+            -0.042354723707664896,
+            0.1536775075414781
+          ],
+          "brier_delta": -0.013682801561827107,
+          "brier_ci": [
+            -0.06197419838163116,
+            0.035769086933782654
+          ]
+        },
+        "first_human vs reader": {
+          "accuracy_delta": -0.011216216216216218,
+          "accuracy_ci": [
+            -0.036875919117647066,
+            0.004999999999999998
+          ],
+          "brier_delta": -0.03908382644296917,
+          "brier_ci": [
+            -0.09384067420700144,
+            0.009082448397483603
+          ]
+        },
+        "first_human vs agent": {
+          "accuracy_delta": 0.01581081081081081,
+          "accuracy_ci": [
+            -0.06947434210526315,
+            0.1147142857142857
+          ],
+          "brier_delta": -0.06611085346999618,
+          "brier_ci": [
+            -0.16320488534572494,
+            0.02908838874985856
+          ]
+        },
+        "first_human vs routed": {
+          "accuracy_delta": 0.04283783783783784,
+          "accuracy_ci": [
+            -0.021622747747747747,
+            0.12369123754152823
+          ],
+          "brier_delta": -0.0931378804970232,
+          "brier_ci": [
+            -0.1711215655152037,
+            -0.019428225770997447
+          ]
+        },
+        "both_human vs both_reader": {
+          "accuracy_delta": -0.0037837837837837833,
+          "accuracy_ci": [
+            -0.01375,
+            0.003684210526315789
+          ],
+          "brier_delta": -0.02711789287825158,
+          "brier_ci": [
+            -0.06585076249839722,
+            0.007799876026281516
+          ]
+        },
+        "both_human vs both_agent": {
+          "accuracy_delta": 0.023243243243243245,
+          "accuracy_ci": [
+            -0.05942934362934362,
+            0.11921989889705881
+          ],
+          "brier_delta": -0.049180723433661776,
+          "brier_ci": [
+            -0.12991765630568594,
+            0.02762833555846792
+          ]
+        },
+        "both_human vs both_routed": {
+          "accuracy_delta": 0.04067567567567568,
+          "accuracy_ci": [
+            -0.022286263736263735,
+            0.12355676450742234
+          ],
+          "brier_delta": -0.05152717979889089,
+          "brier_ci": [
+            -0.122965028077267,
+            0.013972659710959316
+          ]
+        },
+        "both_human vs reader": {
+          "accuracy_delta": -0.0037837837837837833,
+          "accuracy_ci": [
+            -0.01375,
+            0.003684210526315789
+          ],
+          "brier_delta": -0.03843618426029421,
+          "brier_ci": [
+            -0.08539432900614233,
+            0.0047799875809776135
+          ]
+        },
+        "both_human vs agent": {
+          "accuracy_delta": 0.023243243243243245,
+          "accuracy_ci": [
+            -0.05942934362934362,
+            0.11921989889705881
+          ],
+          "brier_delta": -0.06546321128732124,
+          "brier_ci": [
+            -0.15630972146293112,
+            0.02112603812962747
+          ]
+        },
+        "both_human vs routed": {
+          "accuracy_delta": 0.05027027027027027,
+          "accuracy_ci": [
+            -0.007714610389610387,
+            0.12948717948717947
+          ],
+          "brier_delta": -0.09249023831434829,
+          "brier_ci": [
+            -0.16457424022690048,
+            -0.02487511394967443
+          ]
+        }
+      }
+    },
+    "agent_used_more_actions": {
+      "n": 40,
+      "feasible": 24,
+      "sites": 24,
+      "models": {
+        "train_prevalence": {
+          "accuracy": 0.6,
+          "accuracy_ci": [
+            0.40476190476190477,
+            0.7894736842105263
+          ],
+          "balanced_accuracy": 0.5,
+          "sensitivity": 1.0,
+          "specificity": 0.0,
+          "brier": 0.2455799100014516
+        },
+        "pixel_change": {
+          "accuracy": 0.625,
+          "accuracy_ci": [
+            0.4318181818181818,
+            0.8157894736842105
+          ],
+          "balanced_accuracy": 0.53125,
+          "sensitivity": 1.0,
+          "specificity": 0.0625,
+          "brier": 0.375
+        },
+        "reader": {
+          "accuracy": 0.825,
+          "accuracy_ci": [
+            0.7027027027027027,
+            0.926829268292683
+          ],
+          "balanced_accuracy": 0.8020833333333333,
+          "sensitivity": 0.9166666666666666,
+          "specificity": 0.6875,
+          "brier": 0.175
+        },
+        "agent": {
+          "accuracy": 0.875,
+          "accuracy_ci": [
+            0.7586206896551724,
+            0.9615384615384616
+          ],
+          "balanced_accuracy": 0.8645833333333333,
+          "sensitivity": 0.9166666666666666,
+          "specificity": 0.8125,
+          "brier": 0.125
+        },
+        "routed": {
+          "accuracy": 0.875,
+          "accuracy_ci": [
+            0.7586206896551724,
+            0.9615384615384616
+          ],
+          "balanced_accuracy": 0.8645833333333333,
+          "sensitivity": 0.9166666666666666,
+          "specificity": 0.8125,
+          "brier": 0.125
+        },
+        "first_human": {
+          "accuracy": 0.81525,
+          "accuracy_ci": [
+            0.6917556009957325,
+            0.9188100303951369
+          ],
+          "balanced_accuracy": 0.7841145833333334,
+          "sensitivity": 0.9397916666666667,
+          "specificity": 0.6284375,
+          "brier": 0.14770875347097773
+        },
+        "first_reader": {
+          "accuracy": 0.825,
+          "accuracy_ci": [
+            0.7027027027027027,
+            0.926829268292683
+          ],
+          "balanced_accuracy": 0.8020833333333333,
+          "sensitivity": 0.9166666666666666,
+          "specificity": 0.6875,
+          "brier": 0.1580285552134074
+        },
+        "first_agent": {
+          "accuracy": 0.6391249999999999,
+          "accuracy_ci": [
+            0.49697666768665844,
+            0.7768964238628872
+          ],
+          "balanced_accuracy": 0.6447395833333334,
+          "sensitivity": 0.6166666666666667,
+          "specificity": 0.6728125,
+          "brier": 0.23242304924556006
+        },
+        "first_routed": {
+          "accuracy": 0.680125,
+          "accuracy_ci": [
+            0.5367025129342202,
+            0.8095035714285712
+          ],
+          "balanced_accuracy": 0.6992708333333333,
+          "sensitivity": 0.6035416666666666,
+          "specificity": 0.7949999999999999,
+          "brier": 0.2059049505432426
+        },
+        "both_human": {
+          "accuracy": 0.797125,
+          "accuracy_ci": [
+            0.6761424107142857,
+            0.9016666666666667
+          ],
+          "balanced_accuracy": 0.7630729166666665,
+          "sensitivity": 0.9333333333333332,
+          "specificity": 0.5928125,
+          "brier": 0.13667314359218236
+        },
+        "both_reader": {
+          "accuracy": 0.825,
+          "accuracy_ci": [
+            0.7027027027027027,
+            0.926829268292683
+          ],
+          "balanced_accuracy": 0.8020833333333333,
+          "sensitivity": 0.9166666666666666,
+          "specificity": 0.6875,
+          "brier": 0.15719295278459164
+        },
+        "both_agent": {
+          "accuracy": 0.875,
+          "accuracy_ci": [
+            0.7586206896551724,
+            0.9615384615384616
+          ],
+          "balanced_accuracy": 0.8645833333333333,
+          "sensitivity": 0.9166666666666666,
+          "specificity": 0.8125,
+          "brier": 0.10789863522608736
+        },
+        "both_routed": {
+          "accuracy": 0.87525,
+          "accuracy_ci": [
+            0.7599772727272728,
+            0.9615384615384616
+          ],
+          "balanced_accuracy": 0.8648958333333333,
+          "sensitivity": 0.9166666666666666,
+          "specificity": 0.813125,
+          "brier": 0.09800177833948484
+        }
+      },
+      "differences": {
+        "agent vs reader": {
+          "accuracy_delta": 0.05,
+          "accuracy_ci": [
+            -0.08571428571428572,
+            0.1891891891891892
+          ],
+          "brier_delta": -0.05,
+          "brier_ci": [
+            -0.1891891891891892,
+            0.08571428571428572
+          ]
+        },
+        "routed vs agent": {
+          "accuracy_delta": 0.0,
+          "accuracy_ci": [
+            0.0,
+            0.0
+          ],
+          "brier_delta": 0.0,
+          "brier_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "first_human vs first_reader": {
+          "accuracy_delta": -0.009750000000000002,
+          "accuracy_ci": [
+            -0.048850000000000005,
+            0.028452609890109882
+          ],
+          "brier_delta": -0.010319801742429682,
+          "brier_ci": [
+            -0.05750615509036656,
+            0.030421993171695583
+          ]
+        },
+        "first_human vs first_agent": {
+          "accuracy_delta": 0.176125,
+          "accuracy_ci": [
+            0.01755743243243245,
+            0.31595302795031055
+          ],
+          "brier_delta": -0.08471429577458237,
+          "brier_ci": [
+            -0.15293771977144824,
+            -0.0072745614395136726
+          ]
+        },
+        "first_human vs first_routed": {
+          "accuracy_delta": 0.135125,
+          "accuracy_ci": [
+            0.0009977272727272756,
+            0.26900256410256407
+          ],
+          "brier_delta": -0.05819619707226491,
+          "brier_ci": [
+            -0.1253304683522049,
+            0.01054020099596597
+          ]
+        },
+        "first_human vs reader": {
+          "accuracy_delta": -0.009750000000000002,
+          "accuracy_ci": [
+            -0.048850000000000005,
+            0.028452609890109882
+          ],
+          "brier_delta": -0.02729124652902228,
+          "brier_ci": [
+            -0.09242658855152665,
+            0.02819553059609354
+          ]
+        },
+        "first_human vs agent": {
+          "accuracy_delta": -0.059750000000000004,
+          "accuracy_ci": [
+            -0.2090811403508772,
+            0.08206258549931596
+          ],
+          "brier_delta": 0.022708753470977717,
+          "brier_ci": [
+            -0.10278533672066031,
+            0.14204220384396898
+          ]
+        },
+        "first_human vs routed": {
+          "accuracy_delta": -0.059750000000000004,
+          "accuracy_ci": [
+            -0.2090811403508772,
+            0.08206258549931596
+          ],
+          "brier_delta": 0.022708753470977717,
+          "brier_ci": [
+            -0.10278533672066031,
+            0.14204220384396898
+          ]
+        },
+        "both_human vs both_reader": {
+          "accuracy_delta": -0.027875000000000004,
+          "accuracy_ci": [
+            -0.07802631578947368,
+            0.011914893617021275
+          ],
+          "brier_delta": -0.02051980919240931,
+          "brier_ci": [
+            -0.06847656896495946,
+            0.023425437299819912
+          ]
+        },
+        "both_human vs both_agent": {
+          "accuracy_delta": -0.077875,
+          "accuracy_ci": [
+            -0.21081137387387386,
+            0.04397569444444441
+          ],
+          "brier_delta": 0.028774508366095,
+          "brier_ci": [
+            -0.06780410440920809,
+            0.12465820662629107
+          ]
+        },
+        "both_human vs both_routed": {
+          "accuracy_delta": -0.07812500000000001,
+          "accuracy_ci": [
+            -0.21105291153415456,
+            0.04320535714285714
+          ],
+          "brier_delta": 0.0386713652526975,
+          "brier_ci": [
+            -0.04935474690541524,
+            0.12952599613227378
+          ]
+        },
+        "both_human vs reader": {
+          "accuracy_delta": -0.027875000000000004,
+          "accuracy_ci": [
+            -0.07802631578947368,
+            0.011914893617021275
+          ],
+          "brier_delta": -0.03832685640781766,
+          "brier_ci": [
+            -0.10222213009121005,
+            0.01905848544866878
+          ]
+        },
+        "both_human vs agent": {
+          "accuracy_delta": -0.077875,
+          "accuracy_ci": [
+            -0.21081137387387386,
+            0.04397569444444441
+          ],
+          "brier_delta": 0.011673143592182345,
+          "brier_ci": [
+            -0.10191819233694223,
+            0.11834287605916088
+          ]
+        },
+        "both_human vs routed": {
+          "accuracy_delta": -0.077875,
+          "accuracy_ci": [
+            -0.21081137387387386,
+            0.04397569444444441
+          ],
+          "brier_delta": 0.011673143592182345,
+          "brier_ci": [
+            -0.10191819233694223,
+            0.11834287605916088
+          ]
+        }
+      }
+    }
+  }
+}
