@@ -1,0 +1,268 @@
+{
+  "all": {
+    "n": 106,
+    "groups": 70,
+    "methods": {
+      "uv": {
+        "acc": 0.9056603773584906,
+        "brier": 0.09433962264150944
+      },
+      "auto": {
+        "acc": 0.8962264150943396,
+        "brier": 0.09296238079078861
+      },
+      "aug": {
+        "acc": 0.9339622641509434,
+        "brier": 0.06963123025714245
+      }
+    },
+    "differences": {
+      "aug vs auto": {
+        "acc": [
+          0.03773584905660377,
+          0.009523809523809525,
+          0.07203485264925942
+        ],
+        "brier": [
+          0.023331150533646157,
+          0.006355579131072722,
+          0.04341921774411202
+        ]
+      },
+      "aug vs uv": {
+        "acc": [
+          0.02830188679245283,
+          0.004629629629629629,
+          0.06
+        ],
+        "brier": [
+          0.02470839238436698,
+          -0.003388385957598184,
+          0.0573979435725005
+        ]
+      }
+    }
+  },
+  "matched": {
+    "n": 48,
+    "groups": 35,
+    "methods": {
+      "uv": {
+        "acc": 0.8958333333333334,
+        "brier": 0.10416666666666667
+      },
+      "auto": {
+        "acc": 0.8958333333333334,
+        "brier": 0.11498058204858648
+      },
+      "aug": {
+        "acc": 0.8541666666666666,
+        "brier": 0.08520520706959274
+      }
+    },
+    "differences": {
+      "aug vs auto": {
+        "acc": [
+          -0.041666666666666664,
+          -0.1111111111111111,
+          0.0
+        ],
+        "brier": [
+          0.029775374978993744,
+          -0.0005067439015630341,
+          0.06806129842895597
+        ]
+      },
+      "aug vs uv": {
+        "acc": [
+          -0.041666666666666664,
+          -0.1111111111111111,
+          0.0
+        ],
+        "brier": [
+          0.018961459597073935,
+          -0.025412283720081797,
+          0.07256400624988979
+        ]
+      }
+    }
+  },
+  "screen": {
+    "n": 48,
+    "groups": 35,
+    "methods": {
+      "uv": {
+        "acc": 0.8958333333333334,
+        "brier": 0.10416666666666667
+      },
+      "auto": {
+        "acc": 0.875,
+        "brier": 0.08308834296033234
+      },
+      "screen": {
+        "acc": 0.7708333333333334,
+        "brier": 0.1469
+      },
+      "aug": {
+        "acc": 0.9201388888888888,
+        "brier": 0.06589147848120447
+      }
+    },
+    "differences": {
+      "aug vs auto": {
+        "acc": [
+          0.04513888888888889,
+          -0.011627906976744186,
+          0.11539115646258495
+        ],
+        "brier": [
+          0.017196864479127872,
+          -0.003028039541267897,
+          0.04179607340159655
+        ]
+      },
+      "aug vs uv": {
+        "acc": [
+          0.024305555555555552,
+          -0.02128480430785395,
+          0.08333333333333333
+        ],
+        "brier": [
+          0.0382751881854622,
+          -0.01633218912313932,
+          0.10481267735671339
+        ]
+      }
+    },
+    "uv_errors": [
+      {
+        "task": "Craigslist--4c572a62",
+        "screen": 0.94,
+        "evidence": "P",
+        "uv": 0,
+        "blind": [
+          1,
+          1,
+          1
+        ],
+        "final": 1
+      },
+      {
+        "task": "Fedex--a8b9edd5",
+        "screen": 0.72,
+        "evidence": "U",
+        "uv": 1,
+        "blind": [
+          0,
+          0
+        ],
+        "final": 0
+      },
+      {
+        "task": "Justice--4f903626",
+        "screen": 0.78,
+        "evidence": "U",
+        "uv": 0,
+        "blind": [
+          0,
+          1
+        ],
+        "final": 1
+      },
+      {
+        "task": "Nba--4c186c6e",
+        "screen": 1.0,
+        "evidence": "P",
+        "uv": 0,
+        "blind": [
+          1,
+          1
+        ],
+        "final": 1
+      },
+      {
+        "task": "Usps--ce616721",
+        "screen": 0.83,
+        "evidence": "U",
+        "uv": 0,
+        "blind": [
+          1,
+          1
+        ],
+        "final": 1
+      }
+    ],
+    "overrides": [
+      {
+        "task": "Adoptapet--2e4e21cf",
+        "conclusive": false,
+        "fix": false
+      },
+      {
+        "task": "Apple--d71be72a",
+        "conclusive": true,
+        "fix": false
+      },
+      {
+        "task": "Craigslist--4c572a62",
+        "conclusive": true,
+        "fix": true
+      },
+      {
+        "task": "Craigslist--bd1e3770",
+        "conclusive": true,
+        "fix": false
+      },
+      {
+        "task": "Github--512fd4de",
+        "conclusive": false,
+        "fix": false
+      },
+      {
+        "task": "Google--e2466200",
+        "conclusive": false,
+        "fix": false
+      },
+      {
+        "task": "Gov--0170ca95",
+        "conclusive": false,
+        "fix": false
+      },
+      {
+        "task": "Justice--4f903626",
+        "conclusive": false,
+        "fix": true
+      },
+      {
+        "task": "Nba--4c186c6e",
+        "conclusive": true,
+        "fix": true
+      },
+      {
+        "task": "Ohio--15be0597",
+        "conclusive": false,
+        "fix": false
+      },
+      {
+        "task": "Porsche--c3a33396",
+        "conclusive": false,
+        "fix": false
+      },
+      {
+        "task": "Recreation--73d08420",
+        "conclusive": false,
+        "fix": false
+      },
+      {
+        "task": "Recreation--c09721cc",
+        "conclusive": false,
+        "fix": false
+      },
+      {
+        "task": "Usps--ce616721",
+        "conclusive": false,
+        "fix": true
+      }
+    ]
+  }
+}
