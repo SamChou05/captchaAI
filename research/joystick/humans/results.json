@@ -1,0 +1,161 @@
+{
+  "short_translation": {
+    "demo1": {
+      "recorded": 240,
+      "nonzero_heading": 213,
+      "correct": 195
+    },
+    "demo1_first": {
+      "recorded": 40,
+      "nonzero_heading": 35,
+      "correct": 29,
+      "wilson_95": [
+        0.673177,
+        0.918974
+      ]
+    },
+    "exp1": {
+      "recorded": 5760,
+      "nonzero_heading": 5120,
+      "correct": 4929
+    }
+  },
+  "heading_with_yaw": {
+    "observers": 5,
+    "settings": 87,
+    "responses": 11305,
+    "always_evolving": 0.853385,
+    "opposing": {
+      "settings": 35,
+      "constant": 0.649085,
+      "evolving": 0.828923
+    },
+    "zero_yaw": {
+      "settings": 15,
+      "constant": 0.828865,
+      "evolving": 0.847779
+    },
+    "aligned": {
+      "settings": 37,
+      "constant": 0.881676,
+      "evolving": 0.878798
+    },
+    "ranking": {
+      "0": {
+        "accuracy": 0.853624,
+        "gain": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "1": {
+        "accuracy": 0.852074,
+        "gain": -0.00155,
+        "ci95": [
+          -0.005697,
+          0.0027
+        ]
+      },
+      "3": {
+        "accuracy": 0.849543,
+        "gain": -0.004081,
+        "ci95": [
+          -0.011127,
+          0.002208
+        ]
+      }
+    }
+  },
+  "curved_paths": {
+    "1": {
+      "n": 3600,
+      "correct": 1087,
+      "zero": 1239
+    },
+    "2": {
+      "n": 3600,
+      "correct": 1513,
+      "zero": 762
+    },
+    "3": {
+      "n": 3600,
+      "correct": 1969,
+      "zero": 517,
+      "sheet_correct": 23,
+      "flow_correct": 30,
+      "discovery_easy_n": 1,
+      "validation_accuracy": 0.8,
+      "easy_sheet_correct": 1,
+      "easy_flow_correct": 1,
+      "ranking": {
+        "0": {
+          "accuracy": 0.628889,
+          "gain": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "1": {
+          "accuracy": 0.624558,
+          "gain": -0.004331,
+          "ci95": [
+            -0.010417,
+            0.002197
+          ]
+        },
+        "3": {
+          "accuracy": 0.62245,
+          "gain": -0.006439,
+          "ci95": [
+            -0.014902,
+            0.002901
+          ]
+        }
+      }
+    },
+    "5": {
+      "n": 3600,
+      "correct": 3150,
+      "zero": 85,
+      "sheet_correct": 16,
+      "flow_correct": 30,
+      "discovery_easy_n": 22,
+      "validation_accuracy": 0.95303,
+      "easy_sheet_correct": 13,
+      "easy_flow_correct": 22,
+      "ranking": {
+        "0": {
+          "accuracy": 0.928889,
+          "gain": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "1": {
+          "accuracy": 0.927993,
+          "gain": -0.000896,
+          "ci95": [
+            -0.002916,
+            0.000402
+          ]
+        },
+        "3": {
+          "accuracy": 0.928337,
+          "gain": -0.000552,
+          "ci95": [
+            -0.00291,
+            0.003634
+          ]
+        }
+      }
+    },
+    "8": {
+      "n": 3600,
+      "correct": 3586,
+      "zero": 0
+    }
+  }
+}

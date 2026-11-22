@@ -1,0 +1,259 @@
+{
+  "counts": {
+    "all": 1179,
+    "rotation": 351,
+    "translation": 459,
+    "axis": 586,
+    "short": 14,
+    "reader": 64
+  },
+  "reader": {
+    "n": 64,
+    "correct": 61,
+    "ci": [
+      0.8737201365187713,
+      0.9880546075085325
+    ],
+    "p": 0.2808919808462521
+  },
+  "prefix_all17_flow": {
+    "all": 1065,
+    "rotation": 321,
+    "translation": 419,
+    "axis": 529,
+    "short": 12,
+    "reader": 57,
+    "axis_free": 389,
+    "reader_both_miss": 0
+  },
+  "prefix_all17_pose": {
+    "all": 1075,
+    "rotation": 330,
+    "translation": 413,
+    "axis": 529,
+    "short": 12,
+    "reader": 58,
+    "axis_free": 430,
+    "reader_both_miss": 0
+  },
+  "prefix_all17_ensemble": {
+    "all": 1111,
+    "rotation": 339,
+    "translation": 433,
+    "axis": 552,
+    "short": 13,
+    "reader": 60,
+    "axis_free": 454,
+    "reader_both_miss": 0
+  },
+  "prefix_all17_joint": {
+    "all": 1099,
+    "rotation": 331,
+    "translation": 428,
+    "axis": 543,
+    "short": 14,
+    "reader": 60,
+    "axis_free": 458,
+    "reader_both_miss": 0
+  },
+  "prefix_axis8_flow": {
+    "all": 574,
+    "rotation": 202,
+    "translation": 363,
+    "axis": 547,
+    "short": 11,
+    "reader": 59,
+    "axis_free": 463,
+    "reader_both_miss": 0
+  },
+  "prefix_axis8_pose": {
+    "all": 568,
+    "rotation": 212,
+    "translation": 348,
+    "axis": 552,
+    "short": 13,
+    "reader": 61,
+    "axis_free": 490,
+    "reader_both_miss": 0
+  },
+  "prefix_axis8_ensemble": {
+    "all": 576,
+    "rotation": 214,
+    "translation": 355,
+    "axis": 561,
+    "short": 12,
+    "reader": 61,
+    "axis_free": 498,
+    "reader_both_miss": 0
+  },
+  "prefix_axis8_joint": {
+    "all": 588,
+    "rotation": 212,
+    "translation": 367,
+    "axis": 564,
+    "short": 13,
+    "reader": 61,
+    "axis_free": 508,
+    "reader_both_miss": 0
+  },
+  "prefix_world8_flow": {
+    "all": 550,
+    "rotation": 203,
+    "translation": 339,
+    "axis": 534,
+    "short": 14,
+    "reader": 57,
+    "axis_free": 445,
+    "reader_both_miss": 0
+  },
+  "prefix_world8_pose": {
+    "all": 557,
+    "rotation": 212,
+    "translation": 334,
+    "axis": 541,
+    "short": 14,
+    "reader": 59,
+    "axis_free": 480,
+    "reader_both_miss": 0
+  },
+  "prefix_world8_ensemble": {
+    "all": 569,
+    "rotation": 212,
+    "translation": 349,
+    "axis": 557,
+    "short": 14,
+    "reader": 60,
+    "axis_free": 499,
+    "reader_both_miss": 0
+  },
+  "prefix_world8_joint": {
+    "all": 564,
+    "rotation": 210,
+    "translation": 346,
+    "axis": 550,
+    "short": 14,
+    "reader": 60,
+    "axis_free": 490,
+    "reader_both_miss": 0
+  },
+  "full_all17_flow": {
+    "all": 1063,
+    "rotation": 317,
+    "translation": 416,
+    "axis": 525,
+    "short": 10,
+    "reader": 59,
+    "axis_free": 408,
+    "reader_both_miss": 0
+  },
+  "full_all17_pose": {
+    "all": 1085,
+    "rotation": 329,
+    "translation": 421,
+    "axis": 536,
+    "short": 12,
+    "reader": 57,
+    "axis_free": 452,
+    "reader_both_miss": 1
+  },
+  "full_all17_ensemble": {
+    "all": 1113,
+    "rotation": 338,
+    "translation": 431,
+    "axis": 551,
+    "short": 12,
+    "reader": 61,
+    "axis_free": 464,
+    "reader_both_miss": 0
+  },
+  "full_all17_joint": {
+    "all": 1108,
+    "rotation": 336,
+    "translation": 426,
+    "axis": 544,
+    "short": 13,
+    "reader": 61,
+    "axis_free": 453,
+    "reader_both_miss": 0
+  },
+  "full_axis8_flow": {
+    "all": 580,
+    "rotation": 202,
+    "translation": 370,
+    "axis": 548,
+    "short": 12,
+    "reader": 61,
+    "axis_free": 465,
+    "reader_both_miss": 0
+  },
+  "full_axis8_pose": {
+    "all": 580,
+    "rotation": 213,
+    "translation": 358,
+    "axis": 560,
+    "short": 13,
+    "reader": 61,
+    "axis_free": 505,
+    "reader_both_miss": 0
+  },
+  "full_axis8_ensemble": {
+    "all": 574,
+    "rotation": 212,
+    "translation": 355,
+    "axis": 559,
+    "short": 12,
+    "reader": 61,
+    "axis_free": 512,
+    "reader_both_miss": 0
+  },
+  "full_axis8_joint": {
+    "all": 586,
+    "rotation": 213,
+    "translation": 364,
+    "axis": 563,
+    "short": 13,
+    "reader": 62,
+    "axis_free": 508,
+    "reader_both_miss": 0
+  },
+  "full_world8_flow": {
+    "all": 554,
+    "rotation": 199,
+    "translation": 347,
+    "axis": 535,
+    "short": 14,
+    "reader": 58,
+    "axis_free": 437,
+    "reader_both_miss": 1
+  },
+  "full_world8_pose": {
+    "all": 565,
+    "rotation": 214,
+    "translation": 340,
+    "axis": 549,
+    "short": 14,
+    "reader": 62,
+    "axis_free": 488,
+    "reader_both_miss": 0
+  },
+  "full_world8_ensemble": {
+    "all": 569,
+    "rotation": 213,
+    "translation": 349,
+    "axis": 557,
+    "short": 14,
+    "reader": 62,
+    "axis_free": 502,
+    "reader_both_miss": 0
+  },
+  "full_world8_joint": {
+    "all": 561,
+    "rotation": 208,
+    "translation": 345,
+    "axis": 546,
+    "short": 14,
+    "reader": 60,
+    "axis_free": 491,
+    "reader_both_miss": 0
+  }
+}

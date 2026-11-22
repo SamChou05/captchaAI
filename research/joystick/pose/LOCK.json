@@ -1,0 +1,38 @@
+{
+  "when": "2026-11-20T07:47:37.624148+00:00",
+  "models": [
+    "da3",
+    "large"
+  ],
+  "winner": "large",
+  "dev_per_slot_accuracy": {
+    "da3": 0.5026465028355388,
+    "large": 0.6056710775047259
+  },
+  "sha256": {
+    "PLAN.md": "fad58619b2e33d7a916fcd0c7addc8e60aa56187f064bf89c86417b0587a4480",
+    "infer.py": "0d64c935cb6a11efec2d1588576d63611d27ce07b732c5853ad6ce3492dc49b6",
+    "actions.py": "11049e66d6c69a714cc453c0ed97aab2b614a6eef4af37ef81214aa2fde696c5",
+    "ranking.py": "edae87a2e22c85cdb1df495a7139d5bdb517db6cc1f3c931b70c072b9df66b5f",
+    "judge.py": "394be2662705969fe7843b07c21c3d73ab0f890f7c488f3d056819b9359ca602",
+    "lock.py": "3212d0f43ebbc8228806f174582daa7f363a849ef3ea23f87310ee73ec9c723e",
+    "../ranking/base.npz": "1f131d20a060cdf482cdc960369461dfcb5fd7b0a780c72e5380749af6578065",
+    "../ranking/commands.py": "6523cf27b518310fcbe317d810700db8c0c7c9e0123c7341507f7d383f1fca8d",
+    "../worldreward/manifest.jsonl": "3d0e9c361794a661286f2acd50f339b83df096337226d6433ec89e6686b1163b",
+    "../worldreward/scene_groups.jsonl": "734726cd39d3e097461ede410410ee0c24fc231888ef1fb7da9ec59a271d45a9",
+    "../readers/key.json": "877feeb47338f8122950b6a73a37c43acd17051792f0121a665d4eda144be28c",
+    "../readers/matched/key.json": "7d7bebc5ae1c5cb38d9601774669b3a1ff3e330e39942740e11b0d231190e885",
+    "da3.jsonl": "5661b395d826092c960b1bdc2811c75480c499cd22ed2cc018f8dd5a7f43f5c4",
+    "da3_ranking.npz": "34cabfce519d89b5579e86196ebeb4ccc94a73b57045ff32dd98610b0561fec9",
+    "da3_features.npz": "c500f1f7f146e28ee68698751036d526a1e892b20a75b430ebe6e309d18c138d",
+    "da3_pairs.jsonl": "39b5a2723e9fb843724147e296779206dc83698e5e4eaa896c47826cca104dac",
+    "da3_clip_scores.jsonl": "a0b19db2b2ebf6c1131b13ad4adbe23b0e74055aaeaf164a4adb5520de8f91bc",
+    "da3_command_validation.json": "c27c0a3ff75389254a51cff226a58c0fbeb6852c018f2cf626ca9281876f8d90",
+    "large.jsonl": "57ca03d91d807ec2ea111299b51a0421e70f9921ad3e77eb8584d498ef5c2490",
+    "large_ranking.npz": "b205df6102e3e5cbe7459cc8a1bc5d395dcd3dddec53a0a3ff70177c99489524",
+    "large_features.npz": "30092f441aa63c9a7a5e61980f1d67f67739bcdb76d8da511b4fb4110737115e",
+    "large_pairs.jsonl": "6e0fc4bd5aa1c4944723955eea25f90bfc2f1f0aea7a9bda64af6da2feff5ebe",
+    "large_clip_scores.jsonl": "5dfb759f79a80bd664e8537cc1065071892381f212d45750996464fef1ac87f1",
+    "large_command_validation.json": "2f8af502de9da07778a525b2e94c44f66f447495d2aae894d84e6eb5ab0c1506"
+  }
+}

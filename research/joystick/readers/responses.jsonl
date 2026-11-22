@@ -1,0 +1,452 @@
+{"cohort": "balanced", "reader": 1, "qid": "Q01", "pair_id": "wrb_0215", "side": "right", "block": null, "start": 0, "amount": 2, "weights": {"sl": 91, "f": 5, "yl": 2, "o": 2}}
+{"cohort": "balanced", "reader": 1, "qid": "Q02", "pair_id": "wrb_0581", "side": "left", "block": null, "start": 0, "amount": 3, "weights": {"yl": 76, "sl": 9, "o": 15}}
+{"cohort": "balanced", "reader": 1, "qid": "Q03", "pair_id": "wrb_0003", "side": "left", "block": null, "start": 0, "amount": 3, "weights": {"yr": 53, "sr": 19, "f": 12, "o": 13, "pd": 3}}
+{"cohort": "balanced", "reader": 1, "qid": "Q04", "pair_id": "wrb_0509", "side": "left", "block": null, "start": 0, "amount": 3, "weights": {"yr": 58, "sr": 36, "o": 6}}
+{"cohort": "balanced", "reader": 1, "qid": "Q05", "pair_id": "wrb_0166", "side": "left", "block": null, "start": 0, "amount": 2, "weights": {"sr": 93, "yr": 4, "b": 2, "u": 1}}
+{"cohort": "balanced", "reader": 1, "qid": "Q06", "pair_id": "wrb_0021", "side": "left", "block": null, "start": 0, "amount": 3, "weights": {"yr": 62, "sr": 28, "o": 10}}
+{"cohort": "balanced", "reader": 1, "qid": "Q07", "pair_id": "wrb_0211", "side": "left", "block": null, "start": 0, "amount": 3, "weights": {"pu": 99, "o": 1}}
+{"cohort": "balanced", "reader": 1, "qid": "Q08", "pair_id": "wrb_0210", "side": "right", "block": null, "start": 0, "amount": 3, "weights": {"pu": 98, "o": 2}}
+{"cohort": "balanced", "reader": 1, "qid": "Q09", "pair_id": "wrb_0299", "side": "right", "block": null, "start": 0, "amount": 1, "weights": {"f": 78, "sr": 10, "s": 5, "yr": 2, "u": 5}}
+{"cohort": "balanced", "reader": 1, "qid": "Q10", "pair_id": "wrb_0230", "side": "left", "block": null, "start": 0, "amount": 3, "weights": {"pd": 96, "o": 4}}
+{"cohort": "balanced", "reader": 1, "qid": "Q11", "pair_id": "wrb_0419", "side": "right", "block": null, "start": 0, "amount": 2, "weights": {"sr": 90, "yr": 6, "f": 3, "o": 1}}
+{"cohort": "balanced", "reader": 1, "qid": "Q12", "pair_id": "wrb_0303", "side": "right", "block": null, "start": 0, "amount": 3, "weights": {"yl": 88, "sl": 8, "o": 4}}
+{"cohort": "balanced", "reader": 1, "qid": "Q13", "pair_id": "wrb_0141", "side": "right", "block": null, "start": 0, "amount": 1, "weights": {"b": 89, "sr": 5, "s": 2, "u": 4}}
+{"cohort": "balanced", "reader": 1, "qid": "Q14", "pair_id": "wrb_0729", "side": "right", "block": null, "start": 0, "amount": 4, "weights": {"b": 99, "o": 1}}
+{"cohort": "balanced", "reader": 1, "qid": "Q15", "pair_id": "wrb_0371", "side": "right", "block": null, "start": 0, "amount": 3, "weights": {"yr": 57, "sr": 18, "b": 12, "o": 11, "u": 2}}
+{"cohort": "balanced", "reader": 1, "qid": "Q16", "pair_id": "wrb_0334", "side": "right", "block": null, "start": 0, "amount": 2, "weights": {"b": 97, "sl": 2, "o": 1}}
+{"cohort": "balanced", "reader": 1, "qid": "Q17", "pair_id": "wrb_0588", "side": "left", "block": null, "start": 0, "amount": 1, "weights": {"sl": 86, "yl": 6, "b": 4, "o": 2, "u": 2}}
+{"cohort": "balanced", "reader": 1, "qid": "Q18", "pair_id": "wrb_0354", "side": "left", "block": null, "start": 0, "amount": 2, "weights": {"b": 92, "sl": 4, "yl": 2, "o": 2}}
+{"cohort": "balanced", "reader": 1, "qid": "Q19", "pair_id": "wrb_0305", "side": "right", "block": null, "start": 0, "amount": 3, "weights": {"f": 92, "sl": 5, "o": 3}}
+{"cohort": "balanced", "reader": 1, "qid": "Q20", "pair_id": "wrb_0134", "side": "left", "block": null, "start": 0, "amount": 4, "weights": {"b": 98, "o": 1, "u": 1}}
+{"cohort": "balanced", "reader": 1, "qid": "Q21", "pair_id": "wrb_0388", "side": "right", "block": null, "start": 0, "amount": 1, "weights": {"sl": 80, "f": 9, "yl": 4, "s": 2, "u": 5}}
+{"cohort": "balanced", "reader": 1, "qid": "Q22", "pair_id": "wrb_0077", "side": "left", "block": null, "start": 0, "amount": 3, "weights": {"yl": 78, "sl": 17, "o": 5}}
+{"cohort": "balanced", "reader": 1, "qid": "Q23", "pair_id": "wrb_0740", "side": "left", "block": null, "start": 0, "amount": 2, "weights": {"pd": 73, "o": 16, "f": 7, "sl": 4}}
+{"cohort": "balanced", "reader": 1, "qid": "Q24", "pair_id": "wrb_0375", "side": "right", "block": null, "start": 0, "amount": 1, "weights": {"sl": 64, "yl": 24, "b": 6, "s": 2, "u": 4}}
+{"cohort": "balanced", "reader": 1, "qid": "Q25", "pair_id": "wrb_0332", "side": "right", "block": null, "start": 0, "amount": 1, "weights": {"pu": 96, "o": 2, "b": 2}}
+{"cohort": "balanced", "reader": 1, "qid": "Q26", "pair_id": "wrb_0527", "side": "left", "block": null, "start": 0, "amount": 1, "weights": {"sl": 34, "b": 17, "s": 12, "u": 29, "sr": 4, "f": 4}}
+{"cohort": "balanced", "reader": 1, "qid": "Q27", "pair_id": "wrb_0182", "side": "left", "block": null, "start": 0, "amount": 1, "weights": {"pu": 89, "o": 5, "b": 3, "u": 3}}
+{"cohort": "balanced", "reader": 1, "qid": "Q28", "pair_id": "wrb_0194", "side": "right", "block": null, "start": 0, "amount": 3, "weights": {"yr": 87, "sr": 9, "o": 4}}
+{"cohort": "balanced", "reader": 1, "qid": "Q29", "pair_id": "wrb_0697", "side": "right", "block": null, "start": 0, "amount": 1, "weights": {"s": 48, "sr": 21, "u": 18, "sl": 6, "o": 7}}
+{"cohort": "balanced", "reader": 1, "qid": "Q30", "pair_id": "wrb_0030", "side": "right", "block": null, "start": 0, "amount": 3, "weights": {"sr": 51, "yr": 29, "o": 18, "f": 2}}
+{"cohort": "balanced", "reader": 1, "qid": "Q31", "pair_id": "wrb_0038", "side": "left", "block": null, "start": 0, "amount": 3, "weights": {"yr": 60, "sr": 31, "o": 7, "f": 2}}
+{"cohort": "balanced", "reader": 1, "qid": "Q32", "pair_id": "wrb_0436", "side": "right", "block": null, "start": 0, "amount": 1, "weights": {"sl": 40, "s": 22, "u": 23, "f": 8, "yl": 7}}
+{"cohort": "balanced", "reader": 1, "qid": "Q33", "pair_id": "wrb_0313", "side": "right", "block": null, "start": 0, "amount": 2, "weights": {"yl": 64, "sl": 21, "o": 10, "f": 3, "u": 2}}
+{"cohort": "balanced", "reader": 1, "qid": "Q34", "pair_id": "wrb_0477", "side": "left", "block": null, "start": 0, "amount": 3, "weights": {"sl": 63, "yl": 32, "o": 5}}
+{"cohort": "balanced", "reader": 1, "qid": "Q35", "pair_id": "wrb_0004", "side": "right", "block": null, "start": 0, "amount": 4, "weights": {"pd": 81, "o": 18, "b": 1}}
+{"cohort": "balanced", "reader": 1, "qid": "Q36", "pair_id": "wrb_0129", "side": "left", "block": null, "start": 0, "amount": 3, "weights": {"yl": 85, "sl": 12, "o": 3}}
+{"cohort": "balanced", "reader": 1, "qid": "Q37", "pair_id": "wrb_0520", "side": "right", "block": null, "start": 0, "amount": 2, "weights": {"f": 67, "sr": 21, "o": 10, "yr": 2}}
+{"cohort": "balanced", "reader": 1, "qid": "Q38", "pair_id": "wrb_0584", "side": "right", "block": null, "start": 0, "amount": 4, "weights": {"pu": 98, "o": 2}}
+{"cohort": "balanced", "reader": 1, "qid": "Q39", "pair_id": "wrb_0355", "side": "right", "block": null, "start": 0, "amount": 2, "weights": {"pd": 94, "o": 4, "f": 2}}
+{"cohort": "balanced", "reader": 1, "qid": "Q40", "pair_id": "wrb_0047", "side": "left", "block": null, "start": 0, "amount": 0, "weights": {"s": 59, "u": 23, "sr": 7, "f": 6, "b": 5}}
+{"cohort": "balanced", "reader": 1, "qid": "Q41", "pair_id": "wrb_0458", "side": "right", "block": null, "start": 0, "amount": 3, "weights": {"pd": 99, "o": 1}}
+{"cohort": "balanced", "reader": 1, "qid": "Q42", "pair_id": "wrb_0052", "side": "left", "block": null, "start": 0, "amount": 3, "weights": {"pu": 93, "o": 6, "f": 1}}
+{"cohort": "balanced", "reader": 1, "qid": "Q43", "pair_id": "wrb_0142", "side": "right", "block": null, "start": 0, "amount": 3, "weights": {"yr": 86, "sr": 10, "o": 4}}
+{"cohort": "balanced", "reader": 1, "qid": "Q44", "pair_id": "wrb_0014", "side": "left", "block": null, "start": 0, "amount": 2, "weights": {"sr": 65, "f": 26, "o": 7, "yr": 2}}
+{"cohort": "balanced", "reader": 1, "qid": "Q45", "pair_id": "wrb_0742", "side": "left", "block": null, "start": 0, "amount": 2, "weights": {"yl": 61, "sl": 28, "o": 6, "b": 3, "u": 2}}
+{"cohort": "balanced", "reader": 1, "qid": "Q46", "pair_id": "wrb_0400", "side": "right", "block": null, "start": 0, "amount": 2, "weights": {"o": 51, "f": 25, "pu": 16, "yl": 5, "u": 3}}
+{"cohort": "balanced", "reader": 1, "qid": "Q47", "pair_id": "wrb_0071", "side": "left", "block": null, "start": 0, "amount": 3, "weights": {"yr": 75, "sr": 15, "o": 8, "f": 2}}
+{"cohort": "balanced", "reader": 1, "qid": "Q48", "pair_id": "wrb_0586", "side": "left", "block": null, "start": 0, "amount": 2, "weights": {"pd": 97, "o": 2, "f": 1}}
+{"cohort": "balanced", "reader": 1, "qid": "Q49", "pair_id": "wrb_0751", "side": "left", "block": null, "start": 0, "amount": 4, "weights": {"yr": 50, "sr": 34, "o": 16}}
+{"cohort": "balanced", "reader": 1, "qid": "Q50", "pair_id": "wrb_0383", "side": "left", "block": null, "start": 0, "amount": 2, "weights": {"pd": 96, "o": 3, "b": 1}}
+{"cohort": "balanced", "reader": 1, "qid": "Q51", "pair_id": "wrb_0590", "side": "right", "block": null, "start": 0, "amount": 4, "weights": {"pu": 93, "o": 5, "u": 2}}
+{"cohort": "balanced", "reader": 1, "qid": "Q52", "pair_id": "wrb_0008", "side": "left", "block": null, "start": 0, "amount": 3, "weights": {"o": 46, "yr": 35, "sl": 15, "sr": 3, "u": 1}}
+{"cohort": "balanced", "reader": 1, "qid": "Q53", "pair_id": "wrb_0216", "side": "left", "block": null, "start": 0, "amount": 1, "weights": {"sl": 68, "f": 9, "yl": 8, "o": 7, "s": 4, "u": 4}}
+{"cohort": "balanced", "reader": 1, "qid": "Q54", "pair_id": "wrb_0560", "side": "right", "block": null, "start": 0, "amount": 3, "weights": {"yl": 68, "sl": 12, "o": 17, "pd": 3}}
+{"cohort": "balanced", "reader": 1, "qid": "Q55", "pair_id": "wrb_0405", "side": "left", "block": null, "start": 0, "amount": 1, "weights": {"sr": 78, "f": 15, "yr": 2, "s": 2, "u": 3}}
+{"cohort": "balanced", "reader": 1, "qid": "Q56", "pair_id": "wrb_0501", "side": "left", "block": null, "start": 0, "amount": 1, "weights": {"b": 88, "sr": 4, "sl": 2, "s": 2, "u": 4}}
+{"cohort": "balanced", "reader": 1, "qid": "Q57", "pair_id": "wrb_0128", "side": "right", "block": null, "start": 0, "amount": 4, "weights": {"f": 60, "o": 33, "yr": 6, "sr": 1}}
+{"cohort": "balanced", "reader": 1, "qid": "Q58", "pair_id": "wrb_0420", "side": "right", "block": null, "start": 0, "amount": 1, "weights": {"f": 50, "s": 17, "u": 22, "pd": 6, "sr": 5}}
+{"cohort": "balanced", "reader": 1, "qid": "Q59", "pair_id": "wrb_0123", "side": "left", "block": null, "start": 0, "amount": 4, "weights": {"yr": 54, "o": 28, "sr": 16, "f": 2}}
+{"cohort": "balanced", "reader": 1, "qid": "Q60", "pair_id": "wrb_0661", "side": "right", "block": null, "start": 0, "amount": 4, "weights": {"yr": 62, "sr": 19, "o": 19}}
+{"cohort": "balanced", "reader": 1, "qid": "Q61", "pair_id": "wrb_0108", "side": "left", "block": null, "start": 0, "amount": 2, "weights": {"pu": 86, "o": 11, "b": 3}}
+{"cohort": "balanced", "reader": 1, "qid": "Q62", "pair_id": "wrb_0101", "side": "left", "block": null, "start": 0, "amount": 1, "weights": {"sr": 31, "s": 27, "u": 23, "b": 11, "f": 5, "sl": 3}}
+{"cohort": "balanced", "reader": 1, "qid": "Q63", "pair_id": "wrb_0199", "side": "right", "block": null, "start": 0, "amount": 3, "weights": {"yr": 68, "sr": 28, "o": 4}}
+{"cohort": "balanced", "reader": 1, "qid": "Q64", "pair_id": "wrb_0630", "side": "right", "block": null, "start": 0, "amount": 2, "weights": {"yl": 61, "sl": 30, "o": 8, "b": 1}}
+{"cohort": "balanced", "reader": 2, "qid": "Q01", "pair_id": "wrb_0751", "side": "right", "block": null, "start": 0, "amount": 3, "weights": {"sr": 86, "yr": 14}}
+{"cohort": "balanced", "reader": 2, "qid": "Q02", "pair_id": "wrb_0354", "side": "right", "block": null, "start": 0, "amount": 1, "weights": {"b": 91, "pd": 4, "u": 5}}
+{"cohort": "balanced", "reader": 2, "qid": "Q03", "pair_id": "wrb_0210", "side": "left", "block": null, "start": 0, "amount": 3, "weights": {"pu": 99, "o": 1}}
+{"cohort": "balanced", "reader": 2, "qid": "Q04", "pair_id": "wrb_0141", "side": "left", "block": null, "start": 0, "amount": 1, "weights": {"yr": 55, "sr": 38, "f": 4, "u": 3}}
+{"cohort": "balanced", "reader": 2, "qid": "Q05", "pair_id": "wrb_0071", "side": "right", "block": null, "start": 0, "amount": 2, "weights": {"yr": 29, "sr": 26, "o": 25, "pd": 12, "f": 8}}
+{"cohort": "balanced", "reader": 2, "qid": "Q06", "pair_id": "wrb_0436", "side": "left", "block": null, "start": 0, "amount": 1, "weights": {"sl": 81, "yl": 15, "u": 4}}
+{"cohort": "balanced", "reader": 2, "qid": "Q07", "pair_id": "wrb_0371", "side": "left", "block": null, "start": 0, "amount": 1, "weights": {"b": 68, "sl": 23, "u": 9}}
+{"cohort": "balanced", "reader": 2, "qid": "Q08", "pair_id": "wrb_0630", "side": "left", "block": null, "start": 0, "amount": 3, "weights": {"yl": 64, "sl": 34, "o": 2}}
+{"cohort": "balanced", "reader": 2, "qid": "Q09", "pair_id": "wrb_0077", "side": "right", "block": null, "start": 0, "amount": 3, "weights": {"yl": 85, "sl": 15}}
+{"cohort": "balanced", "reader": 2, "qid": "Q10", "pair_id": "wrb_0134", "side": "right", "block": null, "start": 0, "amount": 0, "weights": {"s": 96, "u": 4}}
+{"cohort": "balanced", "reader": 2, "qid": "Q11", "pair_id": "wrb_0477", "side": "right", "block": null, "start": 0, "amount": 3, "weights": {"yl": 67, "sl": 31, "o": 2}}
+{"cohort": "balanced", "reader": 2, "qid": "Q12", "pair_id": "wrb_0305", "side": "left", "block": null, "start": 0, "amount": 1, "weights": {"f": 97, "u": 3}}
+{"cohort": "balanced", "reader": 2, "qid": "Q13", "pair_id": "wrb_0047", "side": "right", "block": null, "start": 0, "amount": 2, "weights": {"f": 91, "sr": 8, "u": 1}}
+{"cohort": "balanced", "reader": 2, "qid": "Q14", "pair_id": "wrb_0355", "side": "left", "block": null, "start": 0, "amount": 3, "weights": {"pd": 99, "o": 1}}
+{"cohort": "balanced", "reader": 2, "qid": "Q15", "pair_id": "wrb_0030", "side": "left", "block": null, "start": 0, "amount": 3, "weights": {"o": 45, "yl": 1, "yr": 33, "sl": 20, "sr": 1}}
+{"cohort": "balanced", "reader": 2, "qid": "Q16", "pair_id": "wrb_0400", "side": "left", "block": null, "start": 0, "amount": 2, "weights": {"o": 39, "yr": 32, "pu": 22, "sr": 7}}
+{"cohort": "balanced", "reader": 2, "qid": "Q17", "pair_id": "wrb_0375", "side": "left", "block": null, "start": 0, "amount": 2, "weights": {"yl": 66, "sl": 31, "u": 3}}
+{"cohort": "balanced", "reader": 2, "qid": "Q18", "pair_id": "wrb_0581", "side": "right", "block": null, "start": 0, "amount": 3, "weights": {"yl": 94, "sl": 6}}
+{"cohort": "balanced", "reader": 2, "qid": "Q19", "pair_id": "wrb_0419", "side": "left", "block": null, "start": 0, "amount": 1, "weights": {"sr": 73, "f": 18, "yr": 7, "u": 2}}
+{"cohort": "balanced", "reader": 2, "qid": "Q20", "pair_id": "wrb_0021", "side": "right", "block": null, "start": 0, "amount": 2, "weights": {"sr": 98, "yr": 2}}
+{"cohort": "balanced", "reader": 2, "qid": "Q21", "pair_id": "wrb_0003", "side": "right", "block": null, "start": 0, "amount": 1, "weights": {"f": 86, "sr": 7, "s": 4, "u": 3}}
+{"cohort": "balanced", "reader": 2, "qid": "Q22", "pair_id": "wrb_0194", "side": "left", "block": null, "start": 0, "amount": 3, "weights": {"yr": 92, "sr": 8}}
+{"cohort": "balanced", "reader": 2, "qid": "Q23", "pair_id": "wrb_0101", "side": "right", "block": null, "start": 0, "amount": 1, "weights": {"sr": 94, "yr": 3, "s": 3}}
+{"cohort": "balanced", "reader": 2, "qid": "Q24", "pair_id": "wrb_0129", "side": "right", "block": null, "start": 0, "amount": 2, "weights": {"yl": 56, "sl": 42, "u": 2}}
+{"cohort": "balanced", "reader": 2, "qid": "Q25", "pair_id": "wrb_0458", "side": "left", "block": null, "start": 0, "amount": 4, "weights": {"pd": 84, "o": 13, "yl": 3}}
+{"cohort": "balanced", "reader": 2, "qid": "Q26", "pair_id": "wrb_0303", "side": "left", "block": null, "start": 0, "amount": 3, "weights": {"yl": 89, "o": 9, "sl": 2}}
+{"cohort": "balanced", "reader": 2, "qid": "Q27", "pair_id": "wrb_0584", "side": "left", "block": null, "start": 0, "amount": 2, "weights": {"pd": 98, "o": 2}}
+{"cohort": "balanced", "reader": 2, "qid": "Q28", "pair_id": "wrb_0166", "side": "right", "block": null, "start": 0, "amount": 1, "weights": {"f": 64, "pd": 14, "sr": 12, "yr": 6, "u": 4}}
+{"cohort": "balanced", "reader": 2, "qid": "Q29", "pair_id": "wrb_0520", "side": "left", "block": null, "start": 0, "amount": 1, "weights": {"f": 76, "pu": 19, "o": 5}}
+{"cohort": "balanced", "reader": 2, "qid": "Q30", "pair_id": "wrb_0388", "side": "left", "block": null, "start": 0, "amount": 2, "weights": {"sl": 96, "yl": 4}}
+{"cohort": "balanced", "reader": 2, "qid": "Q31", "pair_id": "wrb_0405", "side": "right", "block": null, "start": 0, "amount": 1, "weights": {"f": 68, "sr": 17, "pu": 7, "s": 4, "u": 4}}
+{"cohort": "balanced", "reader": 2, "qid": "Q32", "pair_id": "wrb_0560", "side": "left", "block": null, "start": 0, "amount": 2, "weights": {"yl": 53, "sl": 44, "u": 3}}
+{"cohort": "balanced", "reader": 2, "qid": "Q33", "pair_id": "wrb_0182", "side": "right", "block": null, "start": 0, "amount": 2, "weights": {"pd": 99, "o": 1}}
+{"cohort": "balanced", "reader": 2, "qid": "Q34", "pair_id": "wrb_0334", "side": "left", "block": null, "start": 0, "amount": 3, "weights": {"b": 100}}
+{"cohort": "balanced", "reader": 2, "qid": "Q35", "pair_id": "wrb_0211", "side": "right", "block": null, "start": 0, "amount": 2, "weights": {"pu": 100}}
+{"cohort": "balanced", "reader": 2, "qid": "Q36", "pair_id": "wrb_0742", "side": "right", "block": null, "start": 0, "amount": 3, "weights": {"yl": 78, "sl": 22}}
+{"cohort": "balanced", "reader": 2, "qid": "Q37", "pair_id": "wrb_0230", "side": "right", "block": null, "start": 0, "amount": 3, "weights": {"pd": 96, "o": 4}}
+{"cohort": "balanced", "reader": 2, "qid": "Q38", "pair_id": "wrb_0313", "side": "left", "block": null, "start": 0, "amount": 2, "weights": {"yl": 60, "sl": 32, "o": 8}}
+{"cohort": "balanced", "reader": 2, "qid": "Q39", "pair_id": "wrb_0108", "side": "right", "block": null, "start": 0, "amount": 1, "weights": {"pd": 74, "b": 12, "o": 9, "u": 5}}
+{"cohort": "balanced", "reader": 2, "qid": "Q40", "pair_id": "wrb_0729", "side": "left", "block": null, "start": 0, "amount": 3, "weights": {"b": 97, "o": 3}}
+{"cohort": "balanced", "reader": 2, "qid": "Q41", "pair_id": "wrb_0586", "side": "right", "block": null, "start": 0, "amount": 3, "weights": {"pd": 99, "o": 1}}
+{"cohort": "balanced", "reader": 2, "qid": "Q42", "pair_id": "wrb_0590", "side": "left", "block": null, "start": 0, "amount": 3, "weights": {"o": 47, "pu": 35, "yr": 18}}
+{"cohort": "balanced", "reader": 2, "qid": "Q43", "pair_id": "wrb_0215", "side": "left", "block": null, "start": 0, "amount": 1, "weights": {"sl": 75, "f": 20, "yl": 3, "u": 2}}
+{"cohort": "balanced", "reader": 2, "qid": "Q44", "pair_id": "wrb_0299", "side": "left", "block": null, "start": 0, "amount": 2, "weights": {"f": 99, "o": 1}}
+{"cohort": "balanced", "reader": 2, "qid": "Q45", "pair_id": "wrb_0697", "side": "left", "block": null, "start": 0, "amount": 3, "weights": {"sr": 95, "yr": 2, "s": 3}}
+{"cohort": "balanced", "reader": 2, "qid": "Q46", "pair_id": "wrb_0527", "side": "right", "block": null, "start": 0, "amount": 1, "weights": {"sl": 37, "b": 35, "u": 19, "s": 9}}
+{"cohort": "balanced", "reader": 2, "qid": "Q47", "pair_id": "wrb_0332", "side": "left", "block": null, "start": 0, "amount": 3, "weights": {"pd": 99, "o": 1}}
+{"cohort": "balanced", "reader": 2, "qid": "Q48", "pair_id": "wrb_0008", "side": "right", "block": null, "start": 0, "amount": 2, "weights": {"sl": 98, "yl": 2}}
+{"cohort": "balanced", "reader": 2, "qid": "Q49", "pair_id": "wrb_0588", "side": "right", "block": null, "start": 0, "amount": 3, "weights": {"sl": 64, "yl": 36}}
+{"cohort": "balanced", "reader": 2, "qid": "Q50", "pair_id": "wrb_0199", "side": "left", "block": null, "start": 0, "amount": 3, "weights": {"yr": 72, "sr": 27, "o": 1}}
+{"cohort": "balanced", "reader": 2, "qid": "Q51", "pair_id": "wrb_0216", "side": "right", "block": null, "start": 0, "amount": 3, "weights": {"sl": 79, "yl": 21}}
+{"cohort": "balanced", "reader": 2, "qid": "Q52", "pair_id": "wrb_0038", "side": "right", "block": null, "start": 0, "amount": 3, "weights": {"yr": 93, "sr": 4, "o": 3}}
+{"cohort": "balanced", "reader": 2, "qid": "Q53", "pair_id": "wrb_0509", "side": "right", "block": null, "start": 0, "amount": 1, "weights": {"sr": 87, "yr": 5, "f": 4, "u": 4}}
+{"cohort": "balanced", "reader": 2, "qid": "Q54", "pair_id": "wrb_0142", "side": "left", "block": null, "start": 0, "amount": 3, "weights": {"yr": 91, "sr": 9}}
+{"cohort": "balanced", "reader": 2, "qid": "Q55", "pair_id": "wrb_0123", "side": "right", "block": null, "start": 0, "amount": 3, "weights": {"yr": 83, "sr": 16, "o": 1}}
+{"cohort": "balanced", "reader": 2, "qid": "Q56", "pair_id": "wrb_0501", "side": "right", "block": null, "start": 0, "amount": 2, "weights": {"b": 98, "o": 2}}
+{"cohort": "balanced", "reader": 2, "qid": "Q57", "pair_id": "wrb_0420", "side": "left", "block": null, "start": 0, "amount": 1, "weights": {"yr": 40, "sr": 37, "u": 17, "s": 6}}
+{"cohort": "balanced", "reader": 2, "qid": "Q58", "pair_id": "wrb_0014", "side": "right", "block": null, "start": 0, "amount": 3, "weights": {"o": 48, "f": 37, "pd": 14, "yr": 1}}
+{"cohort": "balanced", "reader": 2, "qid": "Q59", "pair_id": "wrb_0052", "side": "right", "block": null, "start": 0, "amount": 2, "weights": {"pu": 97, "o": 3}}
+{"cohort": "balanced", "reader": 2, "qid": "Q60", "pair_id": "wrb_0383", "side": "right", "block": null, "start": 0, "amount": 2, "weights": {"pu": 100}}
+{"cohort": "balanced", "reader": 2, "qid": "Q61", "pair_id": "wrb_0740", "side": "right", "block": null, "start": 0, "amount": 3, "weights": {"pd": 98, "o": 2}}
+{"cohort": "balanced", "reader": 2, "qid": "Q62", "pair_id": "wrb_0661", "side": "left", "block": null, "start": 0, "amount": 3, "weights": {"sr": 87, "yr": 12, "o": 1}}
+{"cohort": "balanced", "reader": 2, "qid": "Q63", "pair_id": "wrb_0128", "side": "left", "block": null, "start": 0, "amount": 1, "weights": {"f": 98, "u": 2}}
+{"cohort": "balanced", "reader": 2, "qid": "Q64", "pair_id": "wrb_0004", "side": "left", "block": null, "start": 0, "amount": 2, "weights": {"pd": 98, "o": 2}}
+{"cohort": "matched", "reader": 1, "qid": "Q01", "pair_id": "wrb_0384", "side": "right", "block": 3, "start": 0, "amount": 2, "weights": {"f": 93, "o": 5, "u": 2}}
+{"cohort": "matched", "reader": 1, "qid": "Q02", "pair_id": "wrb_0209", "side": "left", "block": 14, "start": 0, "amount": 1, "weights": {"sr": 78, "yr": 8, "s": 7, "u": 7}}
+{"cohort": "matched", "reader": 1, "qid": "Q03", "pair_id": "wrb_0326", "side": "right", "block": 15, "start": 0, "amount": 3, "weights": {"yl": 91, "sl": 7, "o": 2}}
+{"cohort": "matched", "reader": 1, "qid": "Q04", "pair_id": "wrb_0224", "side": "left", "block": 15, "start": 0, "amount": 3, "weights": {"yl": 76, "sl": 21, "o": 3}}
+{"cohort": "matched", "reader": 1, "qid": "Q05", "pair_id": "wrb_0244", "side": "left", "block": 11, "start": 0, "amount": 3, "weights": {"yl": 92, "sl": 6, "o": 2}}
+{"cohort": "matched", "reader": 1, "qid": "Q06", "pair_id": "wrb_0464", "side": "right", "block": 0, "start": 0, "amount": 3, "weights": {"yl": 85, "sl": 11, "o": 4}}
+{"cohort": "matched", "reader": 1, "qid": "Q07", "pair_id": "wrb_0359", "side": "right", "block": 19, "start": 0, "amount": 2, "weights": {"sl": 87, "yl": 9, "o": 4}}
+{"cohort": "matched", "reader": 1, "qid": "Q08", "pair_id": "wrb_0094", "side": "right", "block": 7, "start": 0, "amount": 2, "weights": {"sr": 90, "yr": 6, "o": 4}}
+{"cohort": "matched", "reader": 1, "qid": "Q09", "pair_id": "wrb_0730", "side": "right", "block": 21, "start": 0, "amount": 4, "weights": {"yr": 61, "sr": 35, "o": 4}}
+{"cohort": "matched", "reader": 1, "qid": "Q10", "pair_id": "wrb_0402", "side": "right", "block": 23, "start": 0, "amount": 3, "weights": {"f": 95, "o": 3, "s": 2}}
+{"cohort": "matched", "reader": 1, "qid": "Q11", "pair_id": "wrb_0276", "side": "right", "block": 4, "start": 0, "amount": 3, "weights": {"f": 82, "s": 8, "sr": 5, "o": 5}}
+{"cohort": "matched", "reader": 1, "qid": "Q12", "pair_id": "wrb_0612", "side": "right", "block": 17, "start": 0, "amount": 3, "weights": {"sl": 61, "yl": 27, "o": 8, "u": 4}}
+{"cohort": "matched", "reader": 1, "qid": "Q13", "pair_id": "wrb_0390", "side": "left", "block": 22, "start": 0, "amount": 4, "weights": {"yl": 96, "sl": 3, "o": 1}}
+{"cohort": "matched", "reader": 1, "qid": "Q14", "pair_id": "wrb_0654", "side": "left", "block": 19, "start": 0, "amount": 2, "weights": {"sl": 96, "yl": 2, "o": 2}}
+{"cohort": "matched", "reader": 1, "qid": "Q15", "pair_id": "wrb_0366", "side": "left", "block": 14, "start": 0, "amount": 2, "weights": {"f": 92, "o": 5, "pu": 3}}
+{"cohort": "matched", "reader": 1, "qid": "Q16", "pair_id": "wrb_0203", "side": "left", "block": 13, "start": 0, "amount": 4, "weights": {"yl": 89, "sl": 7, "o": 4}}
+{"cohort": "matched", "reader": 1, "qid": "Q17", "pair_id": "wrb_0499", "side": "right", "block": 20, "start": 0, "amount": 4, "weights": {"yl": 84, "sl": 13, "o": 3}}
+{"cohort": "matched", "reader": 1, "qid": "Q18", "pair_id": "wrb_0652", "side": "right", "block": 22, "start": 0, "amount": 3, "weights": {"yl": 46, "sl": 34, "o": 16, "f": 4}}
+{"cohort": "matched", "reader": 1, "qid": "Q19", "pair_id": "wrb_0145", "side": "left", "block": 11, "start": 0, "amount": 3, "weights": {"sl": 64, "yl": 31, "o": 5}}
+{"cohort": "matched", "reader": 1, "qid": "Q20", "pair_id": "wrb_0085", "side": "right", "block": 5, "start": 0, "amount": 3, "weights": {"yr": 78, "sr": 18, "o": 4}}
+{"cohort": "matched", "reader": 1, "qid": "Q21", "pair_id": "wrb_0403", "side": "right", "block": 24, "start": 0, "amount": 2, "weights": {"sl": 84, "yl": 12, "o": 4}}
+{"cohort": "matched", "reader": 1, "qid": "Q22", "pair_id": "wrb_0198", "side": "right", "block": 10, "start": 0, "amount": 1, "weights": {"sr": 72, "yr": 9, "s": 9, "b": 5, "u": 5}}
+{"cohort": "matched", "reader": 1, "qid": "Q23", "pair_id": "wrb_0106", "side": "right", "block": 8, "start": 0, "amount": 3, "weights": {"pu": 96, "o": 4}}
+{"cohort": "matched", "reader": 1, "qid": "Q24", "pair_id": "wrb_0007", "side": "left", "block": 0, "start": 0, "amount": 3, "weights": {"yl": 86, "sl": 8, "o": 6}}
+{"cohort": "matched", "reader": 1, "qid": "Q25", "pair_id": "wrb_0547", "side": "right", "block": 18, "start": 0, "amount": 4, "weights": {"sl": 95, "yl": 3, "o": 2}}
+{"cohort": "matched", "reader": 1, "qid": "Q26", "pair_id": "wrb_0380", "side": "right", "block": 20, "start": 0, "amount": 4, "weights": {"yl": 68, "sl": 9, "o": 23}}
+{"cohort": "matched", "reader": 1, "qid": "Q27", "pair_id": "wrb_0317", "side": "left", "block": 8, "start": 0, "amount": 3, "weights": {"pu": 98, "o": 2}}
+{"cohort": "matched", "reader": 1, "qid": "Q28", "pair_id": "wrb_0377", "side": "left", "block": 1, "start": 0, "amount": 3, "weights": {"pd": 96, "o": 4}}
+{"cohort": "matched", "reader": 1, "qid": "Q29", "pair_id": "wrb_0033", "side": "left", "block": 1, "start": 0, "amount": 3, "weights": {"pd": 98, "o": 2}}
+{"cohort": "matched", "reader": 1, "qid": "Q30", "pair_id": "wrb_0613", "side": "left", "block": 16, "start": 0, "amount": 4, "weights": {"sr": 56, "yr": 37, "o": 7}}
+{"cohort": "matched", "reader": 1, "qid": "Q31", "pair_id": "wrb_0265", "side": "right", "block": 17, "start": 0, "amount": 2, "weights": {"sl": 57, "yl": 18, "b": 17, "o": 8}}
+{"cohort": "matched", "reader": 1, "qid": "Q32", "pair_id": "wrb_0648", "side": "right", "block": 23, "start": 0, "amount": 2, "weights": {"f": 93, "sr": 4, "o": 3}}
+{"cohort": "matched", "reader": 1, "qid": "Q33", "pair_id": "wrb_0685", "side": "left", "block": 25, "start": 0, "amount": 1, "weights": {"sl": 35, "o": 21, "sr": 14, "yl": 10, "u": 15, "s": 5}}
+{"cohort": "matched", "reader": 1, "qid": "Q34", "pair_id": "wrb_0246", "side": "left", "block": 16, "start": 0, "amount": 4, "weights": {"yr": 95, "sr": 3, "o": 2}}
+{"cohort": "matched", "reader": 1, "qid": "Q35", "pair_id": "wrb_0397", "side": "left", "block": 6, "start": 0, "amount": 2, "weights": {"sr": 93, "yr": 4, "o": 3}}
+{"cohort": "matched", "reader": 1, "qid": "Q36", "pair_id": "wrb_0042", "side": "right", "block": 2, "start": 0, "amount": 3, "weights": {"yr": 84, "sr": 11, "o": 5}}
+{"cohort": "matched", "reader": 1, "qid": "Q37", "pair_id": "wrb_0468", "side": "right", "block": 25, "start": 0, "amount": 3, "weights": {"yl": 67, "sl": 29, "o": 4}}
+{"cohort": "matched", "reader": 1, "qid": "Q38", "pair_id": "wrb_0576", "side": "right", "block": 9, "start": 0, "amount": 2, "weights": {"sl": 53, "yl": 31, "u": 11, "o": 5}}
+{"cohort": "matched", "reader": 1, "qid": "Q39", "pair_id": "wrb_0083", "side": "left", "block": 4, "start": 0, "amount": 2, "weights": {"f": 90, "sr": 7, "o": 3}}
+{"cohort": "matched", "reader": 1, "qid": "Q40", "pair_id": "wrb_0513", "side": "right", "block": 5, "start": 0, "amount": 3, "weights": {"yr": 87, "sr": 9, "o": 4}}
+{"cohort": "matched", "reader": 1, "qid": "Q41", "pair_id": "wrb_0445", "side": "left", "block": 12, "start": 0, "amount": 3, "weights": {"yr": 80, "sr": 14, "o": 4, "u": 2}}
+{"cohort": "matched", "reader": 1, "qid": "Q42", "pair_id": "wrb_0193", "side": "left", "block": 2, "start": 0, "amount": 3, "weights": {"yr": 81, "sr": 16, "o": 3}}
+{"cohort": "matched", "reader": 1, "qid": "Q43", "pair_id": "wrb_0272", "side": "right", "block": 18, "start": 0, "amount": 1, "weights": {"sl": 75, "yl": 10, "f": 8, "u": 7}}
+{"cohort": "matched", "reader": 1, "qid": "Q44", "pair_id": "wrb_0140", "side": "left", "block": 10, "start": 0, "amount": 2, "weights": {"yr": 55, "sr": 40, "u": 5}}
+{"cohort": "matched", "reader": 1, "qid": "Q45", "pair_id": "wrb_0553", "side": "left", "block": 24, "start": 0, "amount": 1, "weights": {"sl": 55, "f": 26, "u": 11, "s": 8}}
+{"cohort": "matched", "reader": 1, "qid": "Q46", "pair_id": "wrb_0691", "side": "right", "block": 26, "start": 0, "amount": 4, "weights": {"yl": 51, "sl": 23, "o": 22, "pu": 4}}
+{"cohort": "matched", "reader": 1, "qid": "Q47", "pair_id": "wrb_0191", "side": "right", "block": 7, "start": 0, "amount": 3, "weights": {"sr": 94, "yr": 3, "o": 3}}
+{"cohort": "matched", "reader": 1, "qid": "Q48", "pair_id": "wrb_0701", "side": "left", "block": 26, "start": 0, "amount": 3, "weights": {"yl": 58, "o": 22, "sr": 9, "sl": 7, "f": 4}}
+{"cohort": "matched", "reader": 1, "qid": "Q49", "pair_id": "wrb_0072", "side": "left", "block": 3, "start": 0, "amount": 2, "weights": {"f": 99, "o": 1}}
+{"cohort": "matched", "reader": 1, "qid": "Q50", "pair_id": "wrb_0090", "side": "left", "block": 6, "start": 0, "amount": 1, "weights": {"f": 77, "sr": 9, "s": 8, "u": 6}}
+{"cohort": "matched", "reader": 1, "qid": "Q51", "pair_id": "wrb_0387", "side": "right", "block": 21, "start": 0, "amount": 4, "weights": {"yr": 94, "sr": 4, "o": 2}}
+{"cohort": "matched", "reader": 1, "qid": "Q52", "pair_id": "wrb_0608", "side": "right", "block": 13, "start": 0, "amount": 4, "weights": {"yl": 50, "sl": 35, "o": 15}}
+{"cohort": "matched", "reader": 1, "qid": "Q53", "pair_id": "wrb_0195", "side": "left", "block": 12, "start": 0, "amount": 4, "weights": {"yr": 77, "sr": 19, "o": 4}}
+{"cohort": "matched", "reader": 1, "qid": "Q54", "pair_id": "wrb_0131", "side": "right", "block": 9, "start": 0, "amount": 3, "weights": {"sl": 76, "yl": 19, "o": 5}}
+{"cohort": "matched", "reader": 2, "qid": "Q01", "pair_id": "wrb_0090", "side": "right", "block": 6, "start": 0, "amount": 1, "weights": {"sr": 89, "yr": 7, "f": 2, "u": 2}}
+{"cohort": "matched", "reader": 2, "qid": "Q02", "pair_id": "wrb_0701", "side": "right", "block": 26, "start": 0, "amount": 3, "weights": {"yl": 78, "sl": 21, "o": 1}}
+{"cohort": "matched", "reader": 2, "qid": "Q03", "pair_id": "wrb_0499", "side": "left", "block": 20, "start": 0, "amount": 3, "weights": {"yl": 56, "sl": 42, "o": 2}}
+{"cohort": "matched", "reader": 2, "qid": "Q04", "pair_id": "wrb_0445", "side": "right", "block": 12, "start": 0, "amount": 3, "weights": {"yr": 58, "sr": 36, "u": 6}}
+{"cohort": "matched", "reader": 2, "qid": "Q05", "pair_id": "wrb_0576", "side": "left", "block": 9, "start": 0, "amount": 2, "weights": {"b": 78, "o": 10, "u": 8, "s": 4}}
+{"cohort": "matched", "reader": 2, "qid": "Q06", "pair_id": "wrb_0106", "side": "left", "block": 8, "start": 0, "amount": 2, "weights": {"pu": 89, "b": 5, "o": 4, "u": 2}}
+{"cohort": "matched", "reader": 2, "qid": "Q07", "pair_id": "wrb_0198", "side": "left", "block": 10, "start": 0, "amount": 2, "weights": {"sr": 83, "yr": 14, "o": 3}}
+{"cohort": "matched", "reader": 2, "qid": "Q08", "pair_id": "wrb_0193", "side": "right", "block": 2, "start": 0, "amount": 1, "weights": {"sl": 48, "yl": 25, "b": 18, "o": 5, "u": 4}}
+{"cohort": "matched", "reader": 2, "qid": "Q09", "pair_id": "wrb_0244", "side": "right", "block": 11, "start": 0, "amount": 4, "weights": {"yl": 97, "sl": 2, "o": 1}}
+{"cohort": "matched", "reader": 2, "qid": "Q10", "pair_id": "wrb_0033", "side": "right", "block": 1, "start": 0, "amount": 4, "weights": {"pd": 99, "o": 1}}
+{"cohort": "matched", "reader": 2, "qid": "Q11", "pair_id": "wrb_0608", "side": "left", "block": 13, "start": 0, "amount": 3, "weights": {"yl": 81, "sl": 17, "o": 2}}
+{"cohort": "matched", "reader": 2, "qid": "Q12", "pair_id": "wrb_0730", "side": "left", "block": 21, "start": 0, "amount": 3, "weights": {"yr": 84, "sr": 14, "o": 2}}
+{"cohort": "matched", "reader": 2, "qid": "Q13", "pair_id": "wrb_0246", "side": "right", "block": 16, "start": 0, "amount": 3, "weights": {"yr": 92, "sr": 7, "o": 1}}
+{"cohort": "matched", "reader": 2, "qid": "Q14", "pair_id": "wrb_0464", "side": "left", "block": 0, "start": 0, "amount": 3, "weights": {"yl": 82, "sl": 17, "o": 1}}
+{"cohort": "matched", "reader": 2, "qid": "Q15", "pair_id": "wrb_0387", "side": "left", "block": 21, "start": 0, "amount": 3, "weights": {"yr": 86, "sr": 11, "o": 3}}
+{"cohort": "matched", "reader": 2, "qid": "Q16", "pair_id": "wrb_0209", "side": "right", "block": 14, "start": 0, "amount": 4, "weights": {"f": 75, "o": 18, "sr": 7}}
+{"cohort": "matched", "reader": 2, "qid": "Q17", "pair_id": "wrb_0042", "side": "left", "block": 2, "start": 0, "amount": 2, "weights": {"o": 42, "sl": 28, "yr": 19, "sr": 6, "u": 5}}
+{"cohort": "matched", "reader": 2, "qid": "Q18", "pair_id": "wrb_0083", "side": "right", "block": 4, "start": 0, "amount": 2, "weights": {"f": 90, "pu": 5, "o": 4, "u": 1}}
+{"cohort": "matched", "reader": 2, "qid": "Q19", "pair_id": "wrb_0195", "side": "right", "block": 12, "start": 0, "amount": 3, "weights": {"yr": 53, "sr": 43, "o": 4}}
+{"cohort": "matched", "reader": 2, "qid": "Q20", "pair_id": "wrb_0140", "side": "right", "block": 10, "start": 0, "amount": 3, "weights": {"sr": 85, "yr": 13, "o": 2}}
+{"cohort": "matched", "reader": 2, "qid": "Q21", "pair_id": "wrb_0402", "side": "left", "block": 23, "start": 0, "amount": 1, "weights": {"sr": 38, "f": 26, "s": 19, "u": 12, "o": 5}}
+{"cohort": "matched", "reader": 2, "qid": "Q22", "pair_id": "wrb_0191", "side": "left", "block": 7, "start": 0, "amount": 2, "weights": {"sr": 97, "yr": 2, "o": 1}}
+{"cohort": "matched", "reader": 2, "qid": "Q23", "pair_id": "wrb_0691", "side": "left", "block": 26, "start": 0, "amount": 3, "weights": {"yl": 84, "sl": 14, "o": 2}}
+{"cohort": "matched", "reader": 2, "qid": "Q24", "pair_id": "wrb_0094", "side": "left", "block": 7, "start": 0, "amount": 1, "weights": {"sr": 88, "yr": 7, "b": 3, "u": 2}}
+{"cohort": "matched", "reader": 2, "qid": "Q25", "pair_id": "wrb_0384", "side": "left", "block": 3, "start": 0, "amount": 2, "weights": {"f": 96, "o": 3, "pd": 1}}
+{"cohort": "matched", "reader": 2, "qid": "Q26", "pair_id": "wrb_0359", "side": "left", "block": 19, "start": 0, "amount": 2, "weights": {"sl": 96, "yl": 2, "f": 2}}
+{"cohort": "matched", "reader": 2, "qid": "Q27", "pair_id": "wrb_0131", "side": "left", "block": 9, "start": 0, "amount": 3, "weights": {"sl": 86, "yl": 6, "o": 5, "u": 3}}
+{"cohort": "matched", "reader": 2, "qid": "Q28", "pair_id": "wrb_0397", "side": "right", "block": 6, "start": 0, "amount": 3, "weights": {"sr": 86, "yr": 6, "o": 8}}
+{"cohort": "matched", "reader": 2, "qid": "Q29", "pair_id": "wrb_0553", "side": "right", "block": 24, "start": 0, "amount": 1, "weights": {"sl": 92, "yl": 3, "b": 3, "u": 2}}
+{"cohort": "matched", "reader": 2, "qid": "Q30", "pair_id": "wrb_0007", "side": "right", "block": 0, "start": 0, "amount": 3, "weights": {"yl": 77, "o": 15, "sl": 6, "sr": 2}}
+{"cohort": "matched", "reader": 2, "qid": "Q31", "pair_id": "wrb_0377", "side": "right", "block": 1, "start": 0, "amount": 4, "weights": {"pd": 95, "o": 4, "f": 1}}
+{"cohort": "matched", "reader": 2, "qid": "Q32", "pair_id": "wrb_0326", "side": "left", "block": 15, "start": 0, "amount": 4, "weights": {"yl": 98, "sl": 1, "o": 1}}
+{"cohort": "matched", "reader": 2, "qid": "Q33", "pair_id": "wrb_0317", "side": "right", "block": 8, "start": 0, "amount": 2, "weights": {"pu": 97, "b": 2, "o": 1}}
+{"cohort": "matched", "reader": 2, "qid": "Q34", "pair_id": "wrb_0547", "side": "left", "block": 18, "start": 0, "amount": 2, "weights": {"sl": 98, "yl": 1, "o": 1}}
+{"cohort": "matched", "reader": 2, "qid": "Q35", "pair_id": "wrb_0685", "side": "right", "block": 25, "start": 0, "amount": 1, "weights": {"s": 34, "sl": 30, "u": 20, "o": 13, "yl": 3}}
+{"cohort": "matched", "reader": 2, "qid": "Q36", "pair_id": "wrb_0265", "side": "left", "block": 17, "start": 0, "amount": 3, "weights": {"sl": 89, "yl": 10, "o": 1}}
+{"cohort": "matched", "reader": 2, "qid": "Q37", "pair_id": "wrb_0203", "side": "right", "block": 13, "start": 0, "amount": 2, "weights": {"yl": 72, "sl": 26, "o": 2}}
+{"cohort": "matched", "reader": 2, "qid": "Q38", "pair_id": "wrb_0654", "side": "right", "block": 19, "start": 0, "amount": 2, "weights": {"sl": 96, "b": 2, "o": 2}}
+{"cohort": "matched", "reader": 2, "qid": "Q39", "pair_id": "wrb_0403", "side": "left", "block": 24, "start": 0, "amount": 1, "weights": {"sl": 79, "yl": 19, "o": 2}}
+{"cohort": "matched", "reader": 2, "qid": "Q40", "pair_id": "wrb_0648", "side": "left", "block": 23, "start": 0, "amount": 1, "weights": {"sr": 83, "f": 8, "s": 6, "u": 3}}
+{"cohort": "matched", "reader": 2, "qid": "Q41", "pair_id": "wrb_0366", "side": "right", "block": 14, "start": 0, "amount": 3, "weights": {"o": 47, "sr": 27, "yr": 16, "f": 9, "pd": 1}}
+{"cohort": "matched", "reader": 2, "qid": "Q42", "pair_id": "wrb_0380", "side": "left", "block": 20, "start": 0, "amount": 3, "weights": {"yl": 59, "sl": 38, "o": 3}}
+{"cohort": "matched", "reader": 2, "qid": "Q43", "pair_id": "wrb_0276", "side": "left", "block": 4, "start": 0, "amount": 1, "weights": {"s": 46, "f": 30, "sr": 8, "u": 12, "o": 4}}
+{"cohort": "matched", "reader": 2, "qid": "Q44", "pair_id": "wrb_0145", "side": "right", "block": 11, "start": 0, "amount": 3, "weights": {"o": 38, "sl": 30, "yl": 23, "f": 9}}
+{"cohort": "matched", "reader": 2, "qid": "Q45", "pair_id": "wrb_0272", "side": "left", "block": 18, "start": 0, "amount": 2, "weights": {"sl": 91, "yl": 5, "f": 2, "o": 2}}
+{"cohort": "matched", "reader": 2, "qid": "Q46", "pair_id": "wrb_0652", "side": "left", "block": 22, "start": 0, "amount": 3, "weights": {"yl": 76, "sl": 22, "o": 2}}
+{"cohort": "matched", "reader": 2, "qid": "Q47", "pair_id": "wrb_0613", "side": "right", "block": 16, "start": 0, "amount": 3, "weights": {"sr": 68, "yr": 30, "o": 2}}
+{"cohort": "matched", "reader": 2, "qid": "Q48", "pair_id": "wrb_0085", "side": "left", "block": 5, "start": 0, "amount": 4, "weights": {"sr": 60, "yr": 32, "o": 8}}
+{"cohort": "matched", "reader": 2, "qid": "Q49", "pair_id": "wrb_0468", "side": "left", "block": 25, "start": 0, "amount": 4, "weights": {"yl": 93, "sl": 4, "o": 3}}
+{"cohort": "matched", "reader": 2, "qid": "Q50", "pair_id": "wrb_0612", "side": "left", "block": 17, "start": 0, "amount": 3, "weights": {"yl": 66, "sl": 30, "o": 4}}
+{"cohort": "matched", "reader": 2, "qid": "Q51", "pair_id": "wrb_0072", "side": "right", "block": 3, "start": 0, "amount": 1, "weights": {"f": 90, "sr": 5, "o": 4, "u": 1}}
+{"cohort": "matched", "reader": 2, "qid": "Q52", "pair_id": "wrb_0390", "side": "right", "block": 22, "start": 0, "amount": 3, "weights": {"yl": 97, "sl": 2, "o": 1}}
+{"cohort": "matched", "reader": 2, "qid": "Q53", "pair_id": "wrb_0224", "side": "right", "block": 15, "start": 0, "amount": 3, "weights": {"o": 83, "sl": 8, "yr": 6, "f": 3}}
+{"cohort": "matched", "reader": 2, "qid": "Q54", "pair_id": "wrb_0513", "side": "left", "block": 5, "start": 0, "amount": 4, "weights": {"yr": 98, "sr": 1, "o": 1}}
+{"cohort": "middle", "reader": 1, "qid": "Q01", "pair_id": "wrb_0691", "side": "left", "block": 26, "start": 72, "amount": 3, "weights": {"sl": 70, "yl": 14, "o": 12, "b": 4}}
+{"cohort": "middle", "reader": 1, "qid": "Q02", "pair_id": "wrb_0359", "side": "left", "block": 19, "start": 64, "amount": 1, "weights": {"sl": 52, "yl": 18, "b": 14, "s": 9, "u": 7}}
+{"cohort": "middle", "reader": 1, "qid": "Q03", "pair_id": "wrb_0730", "side": "right", "block": 21, "start": 88, "amount": 3, "weights": {"yl": 53, "sl": 42, "o": 5}}
+{"cohort": "middle", "reader": 1, "qid": "Q04", "pair_id": "wrb_0140", "side": "right", "block": 10, "start": 88, "amount": 2, "weights": {"sl": 84, "yl": 11, "o": 5}}
+{"cohort": "middle", "reader": 1, "qid": "Q05", "pair_id": "wrb_0403", "side": "right", "block": 24, "start": 88, "amount": 2, "weights": {"sr": 87, "yr": 9, "o": 4}}
+{"cohort": "middle", "reader": 1, "qid": "Q06", "pair_id": "wrb_0468", "side": "left", "block": 25, "start": 80, "amount": 2, "weights": {"f": 64, "sr": 18, "pu": 5, "o": 13}}
+{"cohort": "middle", "reader": 1, "qid": "Q07", "pair_id": "wrb_0272", "side": "right", "block": 18, "start": 96, "amount": 1, "weights": {"b": 43, "sl": 20, "s": 19, "o": 8, "u": 10}}
+{"cohort": "middle", "reader": 1, "qid": "Q08", "pair_id": "wrb_0193", "side": "right", "block": 2, "start": 64, "amount": 1, "weights": {"sl": 26, "pu": 23, "o": 21, "yr": 10, "f": 9, "u": 11}}
+{"cohort": "middle", "reader": 1, "qid": "Q09", "pair_id": "wrb_0499", "side": "right", "block": 20, "start": 88, "amount": 4, "weights": {"yr": 63, "sr": 32, "o": 5}}
+{"cohort": "middle", "reader": 1, "qid": "Q10", "pair_id": "wrb_0033", "side": "right", "block": 1, "start": 104, "amount": 4, "weights": {"pu": 98, "o": 2}}
+{"cohort": "middle", "reader": 1, "qid": "Q11", "pair_id": "wrb_0652", "side": "left", "block": 22, "start": 80, "amount": 2, "weights": {"yl": 64, "sl": 34, "o": 2}}
+{"cohort": "middle", "reader": 1, "qid": "Q12", "pair_id": "wrb_0553", "side": "left", "block": 24, "start": 88, "amount": 1, "weights": {"b": 64, "pd": 13, "sr": 7, "s": 7, "o": 5, "u": 4}}
+{"cohort": "middle", "reader": 1, "qid": "Q13", "pair_id": "wrb_0547", "side": "right", "block": 18, "start": 88, "amount": 3, "weights": {"yl": 92, "sl": 6, "o": 2}}
+{"cohort": "middle", "reader": 1, "qid": "Q14", "pair_id": "wrb_0145", "side": "right", "block": 11, "start": 64, "amount": 3, "weights": {"b": 76, "o": 19, "pd": 5}}
+{"cohort": "middle", "reader": 1, "qid": "Q15", "pair_id": "wrb_0402", "side": "left", "block": 23, "start": 56, "amount": 1, "weights": {"sl": 42, "f": 24, "yl": 14, "s": 12, "u": 8}}
+{"cohort": "middle", "reader": 1, "qid": "Q16", "pair_id": "wrb_0072", "side": "left", "block": 3, "start": 72, "amount": 2, "weights": {"b": 94, "o": 5, "pu": 1}}
+{"cohort": "middle", "reader": 1, "qid": "Q17", "pair_id": "wrb_0007", "side": "left", "block": 0, "start": 96, "amount": 2, "weights": {"yl": 78, "sl": 11, "o": 11}}
+{"cohort": "middle", "reader": 1, "qid": "Q18", "pair_id": "wrb_0390", "side": "right", "block": 22, "start": 88, "amount": 1, "weights": {"sr": 44, "yr": 14, "s": 24, "u": 13, "f": 5}}
+{"cohort": "middle", "reader": 1, "qid": "Q19", "pair_id": "wrb_0191", "side": "right", "block": 7, "start": 96, "amount": 2, "weights": {"f": 97, "o": 3}}
+{"cohort": "middle", "reader": 1, "qid": "Q20", "pair_id": "wrb_0198", "side": "left", "block": 10, "start": 96, "amount": 2, "weights": {"yr": 69, "sr": 27, "o": 4}}
+{"cohort": "middle", "reader": 1, "qid": "Q21", "pair_id": "wrb_0612", "side": "right", "block": 17, "start": 56, "amount": 2, "weights": {"f": 96, "o": 4}}
+{"cohort": "middle", "reader": 1, "qid": "Q22", "pair_id": "wrb_0042", "side": "left", "block": 2, "start": 64, "amount": 1, "weights": {"sr": 64, "s": 21, "yr": 9, "u": 6}}
+{"cohort": "middle", "reader": 1, "qid": "Q23", "pair_id": "wrb_0613", "side": "left", "block": 16, "start": 88, "amount": 3, "weights": {"yl": 83, "sl": 9, "o": 8}}
+{"cohort": "middle", "reader": 1, "qid": "Q24", "pair_id": "wrb_0265", "side": "right", "block": 17, "start": 64, "amount": 1, "weights": {"f": 61, "pu": 15, "o": 17, "sl": 4, "u": 3}}
+{"cohort": "middle", "reader": 1, "qid": "Q25", "pair_id": "wrb_0317", "side": "left", "block": 8, "start": 72, "amount": 2, "weights": {"yl": 60, "sl": 37, "o": 3}}
+{"cohort": "middle", "reader": 1, "qid": "Q26", "pair_id": "wrb_0701", "side": "right", "block": 26, "start": 72, "amount": 2, "weights": {"yl": 63, "sl": 34, "o": 3}}
+{"cohort": "middle", "reader": 1, "qid": "Q27", "pair_id": "wrb_0276", "side": "right", "block": 4, "start": 88, "amount": 1, "weights": {"sr": 76, "yr": 8, "s": 10, "u": 6}}
+{"cohort": "middle", "reader": 1, "qid": "Q28", "pair_id": "wrb_0244", "side": "right", "block": 11, "start": 88, "amount": 2, "weights": {"f": 50, "sr": 27, "o": 18, "yr": 5}}
+{"cohort": "middle", "reader": 1, "qid": "Q29", "pair_id": "wrb_0685", "side": "right", "block": 25, "start": 88, "amount": 1, "weights": {"sr": 42, "f": 29, "s": 16, "u": 8, "o": 5}}
+{"cohort": "middle", "reader": 1, "qid": "Q30", "pair_id": "wrb_0195", "side": "left", "block": 12, "start": 80, "amount": 2, "weights": {"sr": 51, "yr": 42, "o": 7}}
+{"cohort": "middle", "reader": 1, "qid": "Q31", "pair_id": "wrb_0366", "side": "left", "block": 14, "start": 104, "amount": 2, "weights": {"sl": 90, "yl": 5, "o": 5}}
+{"cohort": "middle", "reader": 1, "qid": "Q32", "pair_id": "wrb_0094", "side": "right", "block": 7, "start": 64, "amount": 2, "weights": {"sr": 83, "yr": 12, "o": 5}}
+{"cohort": "middle", "reader": 1, "qid": "Q33", "pair_id": "wrb_0397", "side": "left", "block": 6, "start": 64, "amount": 2, "weights": {"f": 93, "o": 7}}
+{"cohort": "middle", "reader": 1, "qid": "Q34", "pair_id": "wrb_0246", "side": "left", "block": 16, "start": 64, "amount": 1, "weights": {"sr": 66, "yr": 15, "f": 9, "s": 5, "u": 5}}
+{"cohort": "middle", "reader": 1, "qid": "Q35", "pair_id": "wrb_0085", "side": "left", "block": 5, "start": 64, "amount": 4, "weights": {"yr": 83, "sr": 12, "o": 5}}
+{"cohort": "middle", "reader": 1, "qid": "Q36", "pair_id": "wrb_0464", "side": "right", "block": 0, "start": 104, "amount": 3, "weights": {"sr": 54, "yr": 43, "o": 3}}
+{"cohort": "middle", "reader": 1, "qid": "Q37", "pair_id": "wrb_0445", "side": "left", "block": 12, "start": 80, "amount": 2, "weights": {"sr": 47, "yr": 33, "f": 9, "o": 7, "u": 4}}
+{"cohort": "middle", "reader": 1, "qid": "Q38", "pair_id": "wrb_0384", "side": "right", "block": 3, "start": 64, "amount": 1, "weights": {"b": 81, "sl": 7, "pu": 4, "o": 5, "u": 3}}
+{"cohort": "middle", "reader": 1, "qid": "Q39", "pair_id": "wrb_0387", "side": "right", "block": 21, "start": 64, "amount": 1, "weights": {"b": 57, "sl": 28, "yl": 9, "o": 6}}
+{"cohort": "middle", "reader": 1, "qid": "Q40", "pair_id": "wrb_0224", "side": "left", "block": 15, "start": 80, "amount": 2, "weights": {"yl": 59, "sl": 39, "o": 2}}
+{"cohort": "middle", "reader": 1, "qid": "Q41", "pair_id": "wrb_0203", "side": "right", "block": 13, "start": 64, "amount": 2, "weights": {"yl": 82, "sl": 16, "o": 2}}
+{"cohort": "middle", "reader": 1, "qid": "Q42", "pair_id": "wrb_0106", "side": "right", "block": 8, "start": 48, "amount": 2, "weights": {"pd": 96, "o": 3, "b": 1}}
+{"cohort": "middle", "reader": 1, "qid": "Q43", "pair_id": "wrb_0576", "side": "right", "block": 9, "start": 72, "amount": 3, "weights": {"yr": 51, "sr": 38, "o": 7, "u": 4}}
+{"cohort": "middle", "reader": 1, "qid": "Q44", "pair_id": "wrb_0654", "side": "right", "block": 19, "start": 64, "amount": 2, "weights": {"sr": 82, "f": 10, "yr": 4, "o": 4}}
+{"cohort": "middle", "reader": 1, "qid": "Q45", "pair_id": "wrb_0380", "side": "right", "block": 20, "start": 88, "amount": 1, "weights": {"f": 58, "sr": 25, "yr": 4, "o": 10, "u": 3}}
+{"cohort": "middle", "reader": 1, "qid": "Q46", "pair_id": "wrb_0513", "side": "left", "block": 5, "start": 72, "amount": 4, "weights": {"yr": 97, "o": 3}}
+{"cohort": "middle", "reader": 1, "qid": "Q47", "pair_id": "wrb_0209", "side": "left", "block": 14, "start": 72, "amount": 1, "weights": {"sr": 68, "b": 12, "yr": 10, "o": 7, "u": 3}}
+{"cohort": "middle", "reader": 1, "qid": "Q48", "pair_id": "wrb_0083", "side": "left", "block": 4, "start": 88, "amount": 1, "weights": {"sr": 93, "yr": 4, "o": 3}}
+{"cohort": "middle", "reader": 1, "qid": "Q49", "pair_id": "wrb_0131", "side": "right", "block": 9, "start": 72, "amount": 3, "weights": {"sr": 57, "yr": 30, "o": 8, "u": 5}}
+{"cohort": "middle", "reader": 1, "qid": "Q50", "pair_id": "wrb_0326", "side": "right", "block": 15, "start": 80, "amount": 2, "weights": {"yl": 90, "sl": 9, "o": 1}}
+{"cohort": "middle", "reader": 1, "qid": "Q51", "pair_id": "wrb_0377", "side": "right", "block": 1, "start": 72, "amount": 4, "weights": {"pd": 90, "o": 7, "b": 3}}
+{"cohort": "middle", "reader": 1, "qid": "Q52", "pair_id": "wrb_0090", "side": "left", "block": 6, "start": 88, "amount": 1, "weights": {"f": 45, "sr": 17, "s": 24, "yr": 5, "u": 9}}
+{"cohort": "middle", "reader": 1, "qid": "Q53", "pair_id": "wrb_0648", "side": "left", "block": 23, "start": 104, "amount": 0, "weights": {"s": 66, "b": 14, "sr": 7, "u": 13}}
+{"cohort": "middle", "reader": 1, "qid": "Q54", "pair_id": "wrb_0608", "side": "left", "block": 13, "start": 72, "amount": 2, "weights": {"yr": 66, "sr": 30, "o": 4}}
+{"cohort": "middle", "reader": 2, "qid": "Q01", "pair_id": "wrb_0265", "side": "left", "block": 17, "start": 64, "amount": 3, "weights": {"f": 88, "o": 7, "sl": 3, "u": 2}}
+{"cohort": "middle", "reader": 2, "qid": "Q02", "pair_id": "wrb_0445", "side": "right", "block": 12, "start": 80, "amount": 2, "weights": {"sr": 60, "yr": 15, "s": 10, "f": 5, "u": 10}}
+{"cohort": "middle", "reader": 2, "qid": "Q03", "pair_id": "wrb_0145", "side": "left", "block": 11, "start": 64, "amount": 2, "weights": {"b": 93, "o": 4, "u": 3}}
+{"cohort": "middle", "reader": 2, "qid": "Q04", "pair_id": "wrb_0652", "side": "right", "block": 22, "start": 80, "amount": 3, "weights": {"yl": 50, "sl": 35, "o": 13, "u": 2}}
+{"cohort": "middle", "reader": 2, "qid": "Q05", "pair_id": "wrb_0007", "side": "right", "block": 0, "start": 96, "amount": 3, "weights": {"yl": 77, "sl": 17, "o": 6}}
+{"cohort": "middle", "reader": 2, "qid": "Q06", "pair_id": "wrb_0276", "side": "left", "block": 4, "start": 88, "amount": 1, "weights": {"sr": 65, "s": 20, "yr": 8, "u": 7}}
+{"cohort": "middle", "reader": 2, "qid": "Q07", "pair_id": "wrb_0608", "side": "right", "block": 13, "start": 72, "amount": 1, "weights": {"o": 22, "sl": 17, "b": 25, "pd": 10, "yr": 13, "s": 6, "u": 7}}
+{"cohort": "middle", "reader": 2, "qid": "Q08", "pair_id": "wrb_0246", "side": "right", "block": 16, "start": 64, "amount": 1, "weights": {"sr": 78, "yr": 8, "s": 9, "u": 5}}
+{"cohort": "middle", "reader": 2, "qid": "Q09", "pair_id": "wrb_0106", "side": "left", "block": 8, "start": 48, "amount": 1, "weights": {"pd": 66, "o": 17, "s": 5, "sr": 6, "u": 6}}
+{"cohort": "middle", "reader": 2, "qid": "Q10", "pair_id": "wrb_0402", "side": "right", "block": 23, "start": 56, "amount": 3, "weights": {"sl": 91, "s": 4, "yl": 3, "o": 2}}
+{"cohort": "middle", "reader": 2, "qid": "Q11", "pair_id": "wrb_0244", "side": "left", "block": 11, "start": 88, "amount": 1, "weights": {"f": 78, "s": 12, "u": 7, "pd": 3}}
+{"cohort": "middle", "reader": 2, "qid": "Q12", "pair_id": "wrb_0224", "side": "right", "block": 15, "start": 80, "amount": 3, "weights": {"sr": 74, "o": 20, "yr": 6}}
+{"cohort": "middle", "reader": 2, "qid": "Q13", "pair_id": "wrb_0468", "side": "right", "block": 25, "start": 80, "amount": 4, "weights": {"f": 97, "o": 3}}
+{"cohort": "middle", "reader": 2, "qid": "Q14", "pair_id": "wrb_0513", "side": "right", "block": 5, "start": 72, "amount": 3, "weights": {"yr": 77, "sr": 15, "o": 8}}
+{"cohort": "middle", "reader": 2, "qid": "Q15", "pair_id": "wrb_0359", "side": "right", "block": 19, "start": 64, "amount": 1, "weights": {"b": 87, "sr": 8, "u": 5}}
+{"cohort": "middle", "reader": 2, "qid": "Q16", "pair_id": "wrb_0701", "side": "left", "block": 26, "start": 72, "amount": 3, "weights": {"yl": 61, "o": 22, "sl": 12, "f": 5}}
+{"cohort": "middle", "reader": 2, "qid": "Q17", "pair_id": "wrb_0042", "side": "right", "block": 2, "start": 64, "amount": 3, "weights": {"b": 93, "sl": 4, "o": 3}}
+{"cohort": "middle", "reader": 2, "qid": "Q18", "pair_id": "wrb_0380", "side": "left", "block": 20, "start": 88, "amount": 3, "weights": {"f": 97, "o": 3}}
+{"cohort": "middle", "reader": 2, "qid": "Q19", "pair_id": "wrb_0272", "side": "left", "block": 18, "start": 96, "amount": 1, "weights": {"b": 89, "s": 4, "u": 4, "sl": 3}}
+{"cohort": "middle", "reader": 2, "qid": "Q20", "pair_id": "wrb_0397", "side": "right", "block": 6, "start": 64, "amount": 2, "weights": {"f": 74, "sr": 15, "o": 5, "u": 6}}
+{"cohort": "middle", "reader": 2, "qid": "Q21", "pair_id": "wrb_0648", "side": "right", "block": 23, "start": 104, "amount": 2, "weights": {"sl": 94, "yl": 4, "o": 2}}
+{"cohort": "middle", "reader": 2, "qid": "Q22", "pair_id": "wrb_0193", "side": "left", "block": 2, "start": 64, "amount": 2, "weights": {"b": 88, "o": 6, "pd": 4, "u": 2}}
+{"cohort": "middle", "reader": 2, "qid": "Q23", "pair_id": "wrb_0613", "side": "right", "block": 16, "start": 88, "amount": 3, "weights": {"sl": 65, "yl": 32, "o": 3}}
+{"cohort": "middle", "reader": 2, "qid": "Q24", "pair_id": "wrb_0317", "side": "right", "block": 8, "start": 72, "amount": 2, "weights": {"yl": 76, "sl": 17, "o": 7}}
+{"cohort": "middle", "reader": 2, "qid": "Q25", "pair_id": "wrb_0730", "side": "left", "block": 21, "start": 88, "amount": 3, "weights": {"yl": 49, "o": 43, "pu": 5, "sl": 3}}
+{"cohort": "middle", "reader": 2, "qid": "Q26", "pair_id": "wrb_0403", "side": "left", "block": 24, "start": 88, "amount": 1, "weights": {"sr": 92, "yr": 4, "s": 2, "u": 2}}
+{"cohort": "middle", "reader": 2, "qid": "Q27", "pair_id": "wrb_0576", "side": "left", "block": 9, "start": 72, "amount": 2, "weights": {"f": 85, "o": 6, "sr": 5, "u": 4}}
+{"cohort": "middle", "reader": 2, "qid": "Q28", "pair_id": "wrb_0209", "side": "right", "block": 14, "start": 72, "amount": 4, "weights": {"o": 53, "b": 32, "yr": 12, "sr": 3}}
+{"cohort": "middle", "reader": 2, "qid": "Q29", "pair_id": "wrb_0612", "side": "left", "block": 17, "start": 56, "amount": 2, "weights": {"f": 78, "sl": 7, "yl": 4, "u": 11}}
+{"cohort": "middle", "reader": 2, "qid": "Q30", "pair_id": "wrb_0072", "side": "right", "block": 3, "start": 72, "amount": 1, "weights": {"b": 92, "s": 3, "u": 5}}
+{"cohort": "middle", "reader": 2, "qid": "Q31", "pair_id": "wrb_0654", "side": "left", "block": 19, "start": 64, "amount": 2, "weights": {"sr": 93, "yr": 3, "o": 4}}
+{"cohort": "middle", "reader": 2, "qid": "Q32", "pair_id": "wrb_0085", "side": "right", "block": 5, "start": 64, "amount": 2, "weights": {"yr": 62, "sr": 23, "o": 10, "u": 5}}
+{"cohort": "middle", "reader": 2, "qid": "Q33", "pair_id": "wrb_0140", "side": "left", "block": 10, "start": 88, "amount": 2, "weights": {"sl": 87, "yl": 9, "o": 2, "u": 2}}
+{"cohort": "middle", "reader": 2, "qid": "Q34", "pair_id": "wrb_0464", "side": "left", "block": 0, "start": 104, "amount": 3, "weights": {"sr": 70, "yr": 22, "o": 8}}
+{"cohort": "middle", "reader": 2, "qid": "Q35", "pair_id": "wrb_0083", "side": "right", "block": 4, "start": 88, "amount": 2, "weights": {"sr": 96, "yr": 2, "o": 2}}
+{"cohort": "middle", "reader": 2, "qid": "Q36", "pair_id": "wrb_0203", "side": "left", "block": 13, "start": 64, "amount": 3, "weights": {"yl": 82, "o": 14, "sl": 4}}
+{"cohort": "middle", "reader": 2, "qid": "Q37", "pair_id": "wrb_0499", "side": "left", "block": 20, "start": 88, "amount": 2, "weights": {"b": 71, "o": 21, "yr": 5, "sl": 3}}
+{"cohort": "middle", "reader": 2, "qid": "Q38", "pair_id": "wrb_0094", "side": "left", "block": 7, "start": 64, "amount": 2, "weights": {"sr": 96, "yr": 2, "o": 2}}
+{"cohort": "middle", "reader": 2, "qid": "Q39", "pair_id": "wrb_0691", "side": "right", "block": 26, "start": 72, "amount": 3, "weights": {"yr": 58, "sr": 34, "o": 8}}
+{"cohort": "middle", "reader": 2, "qid": "Q40", "pair_id": "wrb_0195", "side": "right", "block": 12, "start": 80, "amount": 2, "weights": {"yr": 62, "sr": 31, "o": 7}}
+{"cohort": "middle", "reader": 2, "qid": "Q41", "pair_id": "wrb_0131", "side": "left", "block": 9, "start": 72, "amount": 3, "weights": {"sr": 49, "o": 36, "f": 13, "u": 2}}
+{"cohort": "middle", "reader": 2, "qid": "Q42", "pair_id": "wrb_0384", "side": "left", "block": 3, "start": 64, "amount": 2, "weights": {"b": 94, "pu": 2, "o": 4}}
+{"cohort": "middle", "reader": 2, "qid": "Q43", "pair_id": "wrb_0377", "side": "left", "block": 1, "start": 72, "amount": 3, "weights": {"pd": 91, "o": 9}}
+{"cohort": "middle", "reader": 2, "qid": "Q44", "pair_id": "wrb_0191", "side": "left", "block": 7, "start": 96, "amount": 1, "weights": {"f": 91, "o": 4, "s": 2, "u": 3}}
+{"cohort": "middle", "reader": 2, "qid": "Q45", "pair_id": "wrb_0390", "side": "left", "block": 22, "start": 88, "amount": 2, "weights": {"f": 88, "o": 7, "sr": 3, "u": 2}}
+{"cohort": "middle", "reader": 2, "qid": "Q46", "pair_id": "wrb_0387", "side": "left", "block": 21, "start": 64, "amount": 1, "weights": {"b": 65, "sl": 22, "o": 8, "u": 5}}
+{"cohort": "middle", "reader": 2, "qid": "Q47", "pair_id": "wrb_0685", "side": "left", "block": 25, "start": 88, "amount": 3, "weights": {"f": 58, "o": 33, "yr": 7, "u": 2}}
+{"cohort": "middle", "reader": 2, "qid": "Q48", "pair_id": "wrb_0090", "side": "right", "block": 6, "start": 88, "amount": 1, "weights": {"sl": 95, "yl": 3, "u": 2}}
+{"cohort": "middle", "reader": 2, "qid": "Q49", "pair_id": "wrb_0198", "side": "right", "block": 10, "start": 96, "amount": 3, "weights": {"yr": 67, "sr": 27, "o": 6}}
+{"cohort": "middle", "reader": 2, "qid": "Q50", "pair_id": "wrb_0033", "side": "left", "block": 1, "start": 104, "amount": 2, "weights": {"pu": 97, "o": 3}}
+{"cohort": "middle", "reader": 2, "qid": "Q51", "pair_id": "wrb_0553", "side": "right", "block": 24, "start": 88, "amount": 1, "weights": {"sr": 71, "s": 13, "u": 10, "f": 6}}
+{"cohort": "middle", "reader": 2, "qid": "Q52", "pair_id": "wrb_0326", "side": "left", "block": 15, "start": 80, "amount": 4, "weights": {"yl": 94, "sl": 3, "o": 3}}
+{"cohort": "middle", "reader": 2, "qid": "Q53", "pair_id": "wrb_0366", "side": "right", "block": 14, "start": 104, "amount": 2, "weights": {"pd": 76, "o": 11, "f": 7, "b": 3, "u": 3}}
+{"cohort": "middle", "reader": 2, "qid": "Q54", "pair_id": "wrb_0547", "side": "left", "block": 18, "start": 88, "amount": 2, "weights": {"yl": 84, "sl": 12, "o": 4}}
+{"cohort": "late", "reader": 1, "qid": "Q01", "pair_id": "wrb_0390", "side": "left", "block": 22, "start": 152, "amount": 2, "weights": {"sl": 65, "b": 20, "yl": 10, "o": 5}}
+{"cohort": "late", "reader": 1, "qid": "Q02", "pair_id": "wrb_0198", "side": "left", "block": 10, "start": 144, "amount": 1, "weights": {"yl": 53, "sl": 25, "pu": 12, "o": 10}}
+{"cohort": "late", "reader": 1, "qid": "Q03", "pair_id": "wrb_0499", "side": "left", "block": 20, "start": 136, "amount": 3, "weights": {"sr": 70, "yr": 28, "f": 2}}
+{"cohort": "late", "reader": 1, "qid": "Q04", "pair_id": "wrb_0402", "side": "left", "block": 23, "start": 144, "amount": 1, "weights": {"sr": 54, "s": 27, "yr": 12, "u": 7}}
+{"cohort": "late", "reader": 1, "qid": "Q05", "pair_id": "wrb_0246", "side": "right", "block": 16, "start": 144, "amount": 1, "weights": {"sr": 55, "yr": 32, "s": 10, "u": 3}}
+{"cohort": "late", "reader": 1, "qid": "Q06", "pair_id": "wrb_0317", "side": "left", "block": 8, "start": 152, "amount": 1, "weights": {"sr": 39, "yr": 36, "s": 16, "u": 9}}
+{"cohort": "late", "reader": 1, "qid": "Q07", "pair_id": "wrb_0553", "side": "left", "block": 24, "start": 136, "amount": 2, "weights": {"b": 44, "yr": 29, "sr": 16, "o": 11}}
+{"cohort": "late", "reader": 1, "qid": "Q08", "pair_id": "wrb_0403", "side": "right", "block": 24, "start": 136, "amount": 4, "weights": {"yr": 92, "sr": 6, "o": 2}}
+{"cohort": "late", "reader": 1, "qid": "Q09", "pair_id": "wrb_0366", "side": "right", "block": 14, "start": 144, "amount": 3, "weights": {"sr": 36, "pd": 25, "yr": 18, "o": 16, "b": 5}}
+{"cohort": "late", "reader": 1, "qid": "Q10", "pair_id": "wrb_0513", "side": "left", "block": 5, "start": 144, "amount": 4, "weights": {"yr": 98, "o": 2}}
+{"cohort": "late", "reader": 1, "qid": "Q11", "pair_id": "wrb_0547", "side": "right", "block": 18, "start": 144, "amount": 3, "weights": {"sl": 94, "yl": 5, "o": 1}}
+{"cohort": "late", "reader": 1, "qid": "Q12", "pair_id": "wrb_0701", "side": "right", "block": 26, "start": 144, "amount": 2, "weights": {"yl": 57, "sl": 35, "f": 5, "o": 3}}
+{"cohort": "late", "reader": 1, "qid": "Q13", "pair_id": "wrb_0464", "side": "left", "block": 0, "start": 144, "amount": 3, "weights": {"yl": 76, "sl": 22, "o": 2}}
+{"cohort": "late", "reader": 1, "qid": "Q14", "pair_id": "wrb_0094", "side": "right", "block": 7, "start": 152, "amount": 1, "weights": {"sl": 69, "yl": 25, "o": 6}}
+{"cohort": "late", "reader": 1, "qid": "Q15", "pair_id": "wrb_0613", "side": "right", "block": 16, "start": 136, "amount": 1, "weights": {"sl": 74, "yl": 23, "o": 3}}
+{"cohort": "late", "reader": 1, "qid": "Q16", "pair_id": "wrb_0648", "side": "left", "block": 23, "start": 144, "amount": 0, "weights": {"s": 89, "u": 5, "sr": 4, "yr": 2}}
+{"cohort": "late", "reader": 1, "qid": "Q17", "pair_id": "wrb_0377", "side": "right", "block": 1, "start": 152, "amount": 4, "weights": {"pd": 92, "b": 5, "o": 3}}
+{"cohort": "late", "reader": 1, "qid": "Q18", "pair_id": "wrb_0090", "side": "left", "block": 6, "start": 136, "amount": 1, "weights": {"b": 61, "s": 17, "sl": 9, "pd": 8, "u": 5}}
+{"cohort": "late", "reader": 1, "qid": "Q19", "pair_id": "wrb_0083", "side": "left", "block": 4, "start": 128, "amount": 1, "weights": {"b": 86, "sl": 9, "s": 3, "u": 2}}
+{"cohort": "late", "reader": 1, "qid": "Q20", "pair_id": "wrb_0244", "side": "left", "block": 11, "start": 152, "amount": 1, "weights": {"b": 63, "s": 17, "pu": 9, "u": 9, "sl": 2}}
+{"cohort": "late", "reader": 1, "qid": "Q21", "pair_id": "wrb_0203", "side": "left", "block": 13, "start": 152, "amount": 3, "weights": {"yr": 83, "sr": 15, "o": 2}}
+{"cohort": "late", "reader": 1, "qid": "Q22", "pair_id": "wrb_0445", "side": "left", "block": 12, "start": 152, "amount": 2, "weights": {"yr": 61, "sr": 30, "o": 6, "u": 3}}
+{"cohort": "late", "reader": 1, "qid": "Q23", "pair_id": "wrb_0691", "side": "left", "block": 26, "start": 144, "amount": 2, "weights": {"yl": 52, "sl": 39, "b": 5, "o": 4}}
+{"cohort": "late", "reader": 1, "qid": "Q24", "pair_id": "wrb_0652", "side": "right", "block": 22, "start": 120, "amount": 2, "weights": {"yr": 38, "sr": 34, "b": 16, "o": 9, "s": 3}}
+{"cohort": "late", "reader": 1, "qid": "Q25", "pair_id": "wrb_0145", "side": "left", "block": 11, "start": 152, "amount": 1, "weights": {"sr": 69, "yr": 22, "b": 3, "u": 6}}
+{"cohort": "late", "reader": 1, "qid": "Q26", "pair_id": "wrb_0224", "side": "left", "block": 15, "start": 120, "amount": 3, "weights": {"yr": 83, "sr": 15, "o": 2}}
+{"cohort": "late", "reader": 1, "qid": "Q27", "pair_id": "wrb_0387", "side": "right", "block": 21, "start": 152, "amount": 1, "weights": {"sr": 81, "yr": 13, "b": 3, "u": 3}}
+{"cohort": "late", "reader": 1, "qid": "Q28", "pair_id": "wrb_0265", "side": "left", "block": 17, "start": 120, "amount": 3, "weights": {"sr": 66, "yr": 20, "f": 7, "o": 5, "u": 2}}
+{"cohort": "late", "reader": 1, "qid": "Q29", "pair_id": "wrb_0612", "side": "left", "block": 17, "start": 120, "amount": 0, "weights": {"u": 87, "s": 13}}
+{"cohort": "late", "reader": 1, "qid": "Q30", "pair_id": "wrb_0033", "side": "right", "block": 1, "start": 144, "amount": 4, "weights": {"pd": 99, "o": 1}}
+{"cohort": "late", "reader": 1, "qid": "Q31", "pair_id": "wrb_0193", "side": "left", "block": 2, "start": 152, "amount": 2, "weights": {"sr": 92, "yr": 5, "o": 3}}
+{"cohort": "late", "reader": 1, "qid": "Q32", "pair_id": "wrb_0608", "side": "right", "block": 13, "start": 144, "amount": 2, "weights": {"sl": 52, "yl": 36, "b": 7, "o": 5}}
+{"cohort": "late", "reader": 1, "qid": "Q33", "pair_id": "wrb_0468", "side": "left", "block": 25, "start": 152, "amount": 4, "weights": {"pd": 99, "o": 1}}
+{"cohort": "late", "reader": 1, "qid": "Q34", "pair_id": "wrb_0384", "side": "right", "block": 3, "start": 144, "amount": 1, "weights": {"sr": 75, "yr": 16, "b": 7, "u": 2}}
+{"cohort": "late", "reader": 1, "qid": "Q35", "pair_id": "wrb_0276", "side": "right", "block": 4, "start": 128, "amount": 3, "weights": {"b": 86, "s": 8, "o": 6}}
+{"cohort": "late", "reader": 1, "qid": "Q36", "pair_id": "wrb_0730", "side": "right", "block": 21, "start": 136, "amount": 1, "weights": {"sl": 62, "yl": 34, "o": 4}}
+{"cohort": "late", "reader": 1, "qid": "Q37", "pair_id": "wrb_0042", "side": "right", "block": 2, "start": 152, "amount": 2, "weights": {"sr": 83, "yr": 12, "s": 3, "o": 2}}
+{"cohort": "late", "reader": 1, "qid": "Q38", "pair_id": "wrb_0085", "side": "left", "block": 5, "start": 144, "amount": 4, "weights": {"yr": 98, "o": 2}}
+{"cohort": "late", "reader": 1, "qid": "Q39", "pair_id": "wrb_0106", "side": "right", "block": 8, "start": 136, "amount": 2, "weights": {"pd": 93, "o": 5, "b": 2}}
+{"cohort": "late", "reader": 1, "qid": "Q40", "pair_id": "wrb_0397", "side": "left", "block": 6, "start": 120, "amount": 2, "weights": {"sl": 83, "yl": 11, "o": 4, "s": 2}}
+{"cohort": "late", "reader": 1, "qid": "Q41", "pair_id": "wrb_0131", "side": "left", "block": 9, "start": 152, "amount": 2, "weights": {"f": 91, "sl": 5, "o": 4}}
+{"cohort": "late", "reader": 1, "qid": "Q42", "pair_id": "wrb_0576", "side": "left", "block": 9, "start": 152, "amount": 1, "weights": {"s": 37, "sl": 26, "u": 19, "f": 11, "yl": 7}}
+{"cohort": "late", "reader": 1, "qid": "Q43", "pair_id": "wrb_0007", "side": "right", "block": 0, "start": 136, "amount": 3, "weights": {"yr": 54, "sr": 42, "o": 4}}
+{"cohort": "late", "reader": 1, "qid": "Q44", "pair_id": "wrb_0191", "side": "right", "block": 7, "start": 136, "amount": 3, "weights": {"sl": 96, "yl": 2, "o": 2}}
+{"cohort": "late", "reader": 1, "qid": "Q45", "pair_id": "wrb_0072", "side": "left", "block": 3, "start": 152, "amount": 2, "weights": {"f": 97, "o": 3}}
+{"cohort": "late", "reader": 1, "qid": "Q46", "pair_id": "wrb_0380", "side": "left", "block": 20, "start": 152, "amount": 3, "weights": {"b": 97, "o": 3}}
+{"cohort": "late", "reader": 1, "qid": "Q47", "pair_id": "wrb_0195", "side": "left", "block": 12, "start": 152, "amount": 3, "weights": {"yr": 87, "sr": 11, "o": 2}}
+{"cohort": "late", "reader": 1, "qid": "Q48", "pair_id": "wrb_0209", "side": "right", "block": 14, "start": 152, "amount": 3, "weights": {"b": 42, "sr": 23, "yr": 15, "o": 14, "pd": 6}}
+{"cohort": "late", "reader": 1, "qid": "Q49", "pair_id": "wrb_0359", "side": "right", "block": 19, "start": 120, "amount": 1, "weights": {"sr": 71, "yr": 20, "f": 5, "s": 4}}
+{"cohort": "late", "reader": 1, "qid": "Q50", "pair_id": "wrb_0140", "side": "right", "block": 10, "start": 136, "amount": 2, "weights": {"sr": 91, "yr": 6, "o": 3}}
+{"cohort": "late", "reader": 1, "qid": "Q51", "pair_id": "wrb_0685", "side": "right", "block": 25, "start": 152, "amount": 0, "weights": {"s": 71, "pd": 16, "u": 9, "b": 4}}
+{"cohort": "late", "reader": 1, "qid": "Q52", "pair_id": "wrb_0326", "side": "right", "block": 15, "start": 120, "amount": 2, "weights": {"yr": 69, "sr": 26, "o": 5}}
+{"cohort": "late", "reader": 1, "qid": "Q53", "pair_id": "wrb_0654", "side": "left", "block": 19, "start": 144, "amount": 2, "weights": {"sl": 90, "b": 7, "yl": 2, "o": 1}}
+{"cohort": "late", "reader": 1, "qid": "Q54", "pair_id": "wrb_0272", "side": "right", "block": 18, "start": 144, "amount": 1, "weights": {"sr": 77, "yr": 18, "s": 3, "u": 2}}
+{"cohort": "late", "reader": 2, "qid": "Q01", "pair_id": "wrb_0648", "side": "right", "block": 23, "start": 144, "amount": 2, "weights": {"b": 88, "sl": 6, "o": 6}}
+{"cohort": "late", "reader": 2, "qid": "Q02", "pair_id": "wrb_0007", "side": "left", "block": 0, "start": 136, "amount": 2, "weights": {"sr": 81, "yr": 12, "o": 7}}
+{"cohort": "late", "reader": 2, "qid": "Q03", "pair_id": "wrb_0072", "side": "right", "block": 3, "start": 152, "amount": 1, "weights": {"f": 90, "pd": 5, "o": 5}}
+{"cohort": "late", "reader": 2, "qid": "Q04", "pair_id": "wrb_0613", "side": "left", "block": 16, "start": 136, "amount": 2, "weights": {"sl": 53, "b": 39, "o": 8}}
+{"cohort": "late", "reader": 2, "qid": "Q05", "pair_id": "wrb_0730", "side": "left", "block": 21, "start": 136, "amount": 2, "weights": {"yl": 63, "sl": 32, "o": 5}}
+{"cohort": "late", "reader": 2, "qid": "Q06", "pair_id": "wrb_0317", "side": "right", "block": 8, "start": 152, "amount": 2, "weights": {"sr": 75, "yr": 20, "o": 5}}
+{"cohort": "late", "reader": 2, "qid": "Q07", "pair_id": "wrb_0326", "side": "left", "block": 15, "start": 120, "amount": 4, "weights": {"yr": 97, "sr": 3}}
+{"cohort": "late", "reader": 2, "qid": "Q08", "pair_id": "wrb_0193", "side": "right", "block": 2, "start": 152, "amount": 0, "weights": {"s": 83, "u": 10, "sr": 7}}
+{"cohort": "late", "reader": 2, "qid": "Q09", "pair_id": "wrb_0094", "side": "left", "block": 7, "start": 152, "amount": 1, "weights": {"sl": 86, "yl": 6, "f": 5, "o": 3}}
+{"cohort": "late", "reader": 2, "qid": "Q10", "pair_id": "wrb_0553", "side": "right", "block": 24, "start": 136, "amount": 2, "weights": {"yr": 63, "sr": 30, "o": 7}}
+{"cohort": "late", "reader": 2, "qid": "Q11", "pair_id": "wrb_0083", "side": "right", "block": 4, "start": 128, "amount": 2, "weights": {"b": 92, "pd": 4, "o": 4}}
+{"cohort": "late", "reader": 2, "qid": "Q12", "pair_id": "wrb_0612", "side": "right", "block": 17, "start": 120, "amount": 2, "weights": {"sr": 88, "yr": 6, "o": 6}}
+{"cohort": "late", "reader": 2, "qid": "Q13", "pair_id": "wrb_0209", "side": "left", "block": 14, "start": 152, "amount": 1, "weights": {"b": 85, "pd": 7, "sr": 5, "o": 3}}
+{"cohort": "late", "reader": 2, "qid": "Q14", "pair_id": "wrb_0445", "side": "right", "block": 12, "start": 152, "amount": 3, "weights": {"yr": 56, "sr": 28, "f": 8, "u": 8}}
+{"cohort": "late", "reader": 2, "qid": "Q15", "pair_id": "wrb_0246", "side": "left", "block": 16, "start": 144, "amount": 1, "weights": {"sr": 45, "yr": 35, "s": 12, "u": 8}}
+{"cohort": "late", "reader": 2, "qid": "Q16", "pair_id": "wrb_0191", "side": "left", "block": 7, "start": 136, "amount": 1, "weights": {"sl": 88, "yl": 7, "b": 5}}
+{"cohort": "late", "reader": 2, "qid": "Q17", "pair_id": "wrb_0464", "side": "right", "block": 0, "start": 144, "amount": 2, "weights": {"yl": 72, "sl": 24, "o": 4}}
+{"cohort": "late", "reader": 2, "qid": "Q18", "pair_id": "wrb_0384", "side": "left", "block": 3, "start": 144, "amount": 2, "weights": {"yr": 56, "sr": 39, "o": 5}}
+{"cohort": "late", "reader": 2, "qid": "Q19", "pair_id": "wrb_0701", "side": "left", "block": 26, "start": 144, "amount": 2, "weights": {"o": 50, "yl": 31, "sr": 16, "u": 3}}
+{"cohort": "late", "reader": 2, "qid": "Q20", "pair_id": "wrb_0397", "side": "right", "block": 6, "start": 120, "amount": 4, "weights": {"sl": 78, "yl": 14, "o": 8}}
+{"cohort": "late", "reader": 2, "qid": "Q21", "pair_id": "wrb_0468", "side": "right", "block": 25, "start": 152, "amount": 2, "weights": {"pd": 88, "o": 8, "sr": 4}}
+{"cohort": "late", "reader": 2, "qid": "Q22", "pair_id": "wrb_0195", "side": "right", "block": 12, "start": 152, "amount": 2, "weights": {"yr": 64, "sr": 30, "o": 6}}
+{"cohort": "late", "reader": 2, "qid": "Q23", "pair_id": "wrb_0085", "side": "right", "block": 5, "start": 144, "amount": 2, "weights": {"yr": 53, "sr": 39, "o": 8}}
+{"cohort": "late", "reader": 2, "qid": "Q24", "pair_id": "wrb_0390", "side": "right", "block": 22, "start": 152, "amount": 0, "weights": {"s": 85, "u": 8, "sr": 7}}
+{"cohort": "late", "reader": 2, "qid": "Q25", "pair_id": "wrb_0145", "side": "right", "block": 11, "start": 152, "amount": 3, "weights": {"sr": 65, "yr": 23, "o": 12}}
+{"cohort": "late", "reader": 2, "qid": "Q26", "pair_id": "wrb_0359", "side": "left", "block": 19, "start": 120, "amount": 1, "weights": {"sr": 84, "yr": 10, "o": 6}}
+{"cohort": "late", "reader": 2, "qid": "Q27", "pair_id": "wrb_0576", "side": "right", "block": 9, "start": 152, "amount": 4, "weights": {"f": 94, "o": 4, "u": 2}}
+{"cohort": "late", "reader": 2, "qid": "Q28", "pair_id": "wrb_0387", "side": "left", "block": 21, "start": 152, "amount": 2, "weights": {"sr": 97, "yr": 3}}
+{"cohort": "late", "reader": 2, "qid": "Q29", "pair_id": "wrb_0276", "side": "left", "block": 4, "start": 128, "amount": 1, "weights": {"sl": 65, "b": 18, "yl": 9, "s": 8}}
+{"cohort": "late", "reader": 2, "qid": "Q30", "pair_id": "wrb_0106", "side": "left", "block": 8, "start": 136, "amount": 1, "weights": {"pd": 59, "o": 17, "sr": 14, "b": 10}}
+{"cohort": "late", "reader": 2, "qid": "Q31", "pair_id": "wrb_0140", "side": "left", "block": 10, "start": 136, "amount": 2, "weights": {"sr": 59, "yr": 38, "o": 3}}
+{"cohort": "late", "reader": 2, "qid": "Q32", "pair_id": "wrb_0131", "side": "right", "block": 9, "start": 152, "amount": 4, "weights": {"f": 95, "o": 4, "u": 1}}
+{"cohort": "late", "reader": 2, "qid": "Q33", "pair_id": "wrb_0513", "side": "right", "block": 5, "start": 144, "amount": 3, "weights": {"yr": 63, "sr": 24, "o": 13}}
+{"cohort": "late", "reader": 2, "qid": "Q34", "pair_id": "wrb_0272", "side": "left", "block": 18, "start": 144, "amount": 1, "weights": {"sr": 82, "yr": 15, "o": 3}}
+{"cohort": "late", "reader": 2, "qid": "Q35", "pair_id": "wrb_0691", "side": "right", "block": 26, "start": 144, "amount": 3, "weights": {"yr": 54, "sr": 38, "o": 8}}
+{"cohort": "late", "reader": 2, "qid": "Q36", "pair_id": "wrb_0033", "side": "left", "block": 1, "start": 144, "amount": 3, "weights": {"pd": 97, "o": 3}}
+{"cohort": "late", "reader": 2, "qid": "Q37", "pair_id": "wrb_0244", "side": "right", "block": 11, "start": 152, "amount": 2, "weights": {"b": 58, "sl": 34, "o": 8}}
+{"cohort": "late", "reader": 2, "qid": "Q38", "pair_id": "wrb_0685", "side": "left", "block": 25, "start": 152, "amount": 2, "weights": {"sl": 59, "yl": 34, "o": 7}}
+{"cohort": "late", "reader": 2, "qid": "Q39", "pair_id": "wrb_0090", "side": "right", "block": 6, "start": 136, "amount": 1, "weights": {"b": 83, "o": 9, "s": 5, "pd": 3}}
+{"cohort": "late", "reader": 2, "qid": "Q40", "pair_id": "wrb_0652", "side": "left", "block": 22, "start": 120, "amount": 2, "weights": {"yr": 69, "sr": 25, "o": 6}}
+{"cohort": "late", "reader": 2, "qid": "Q41", "pair_id": "wrb_0380", "side": "right", "block": 20, "start": 152, "amount": 2, "weights": {"b": 64, "sl": 24, "o": 12}}
+{"cohort": "late", "reader": 2, "qid": "Q42", "pair_id": "wrb_0403", "side": "left", "block": 24, "start": 136, "amount": 2, "weights": {"yr": 77, "sr": 18, "o": 5}}
+{"cohort": "late", "reader": 2, "qid": "Q43", "pair_id": "wrb_0366", "side": "left", "block": 14, "start": 144, "amount": 2, "weights": {"b": 92, "pd": 4, "o": 4}}
+{"cohort": "late", "reader": 2, "qid": "Q44", "pair_id": "wrb_0499", "side": "right", "block": 20, "start": 136, "amount": 2, "weights": {"sr": 81, "yr": 14, "b": 5}}
+{"cohort": "late", "reader": 2, "qid": "Q45", "pair_id": "wrb_0654", "side": "right", "block": 19, "start": 144, "amount": 1, "weights": {"sl": 89, "b": 6, "yl": 5}}
+{"cohort": "late", "reader": 2, "qid": "Q46", "pair_id": "wrb_0203", "side": "right", "block": 13, "start": 152, "amount": 1, "weights": {"sr": 85, "yr": 6, "s": 6, "u": 3}}
+{"cohort": "late", "reader": 2, "qid": "Q47", "pair_id": "wrb_0265", "side": "right", "block": 17, "start": 120, "amount": 2, "weights": {"sr": 81, "yr": 12, "o": 7}}
+{"cohort": "late", "reader": 2, "qid": "Q48", "pair_id": "wrb_0042", "side": "left", "block": 2, "start": 152, "amount": 1, "weights": {"sr": 72, "yr": 15, "s": 8, "u": 5}}
+{"cohort": "late", "reader": 2, "qid": "Q49", "pair_id": "wrb_0547", "side": "left", "block": 18, "start": 144, "amount": 1, "weights": {"b": 53, "s": 22, "pd": 14, "sr": 7, "u": 4}}
+{"cohort": "late", "reader": 2, "qid": "Q50", "pair_id": "wrb_0198", "side": "right", "block": 10, "start": 144, "amount": 1, "weights": {"o": 42, "pu": 34, "pd": 15, "s": 9}}
+{"cohort": "late", "reader": 2, "qid": "Q51", "pair_id": "wrb_0402", "side": "right", "block": 23, "start": 144, "amount": 3, "weights": {"f": 98, "o": 2}}
+{"cohort": "late", "reader": 2, "qid": "Q52", "pair_id": "wrb_0608", "side": "left", "block": 13, "start": 144, "amount": 2, "weights": {"yl": 68, "sl": 28, "o": 4}}
+{"cohort": "late", "reader": 2, "qid": "Q53", "pair_id": "wrb_0224", "side": "right", "block": 15, "start": 120, "amount": 2, "weights": {"sl": 42, "yl": 23, "sr": 12, "b": 9, "u": 14}}
+{"cohort": "late", "reader": 2, "qid": "Q54", "pair_id": "wrb_0377", "side": "left", "block": 1, "start": 152, "amount": 3, "weights": {"pd": 97, "o": 3}}

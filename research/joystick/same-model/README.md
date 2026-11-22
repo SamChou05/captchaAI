@@ -1,0 +1,74 @@
+# Choosing between two samples from one checkpoint
+
+Can a short blind motion judgment select the output that an independent observer considers more faithful to a requested camera direction? Holding the source image, prompt and generator fixed makes selecting the same generator every time uninformative. A blind reader selects one of two excerpts and reports its apparent motion. Another reader sees the commanded direction and chooses the more faithful output across the full clip. Each pair tests reranking within one checkpoint. The two arms change both the viewing window and the availability of the command.
+
+## Sources and selection
+
+The VBench team generated five samples per image and prompt for Wan2.2-I2V-A14B without prompt expansion. Its metadata includes 109 image names, each with seven camera prompts. We retained pan left, pan right, tilt up and tilt down, confirming five candidate files for every image and direction. We excluded the 16 images previously inspected during a feasibility check. With Python's `random.Random(57031)` we drew 64 distinct image names from the sorted 93, shuffled 16 copies of each direction across the draw, then sampled two different indices from 0–4 per pair. Selection preceded viewing the clips or calculating motion. The bank covers 23 scenery, 22 architecture, 16 indoor and three abstract images. Sample indices identify distinct outputs. Numeric generator seeds are unavailable. The prompts specify direction only. They provide no ground-truth camera pose or amount of motion. [Metadata](https://github.com/Vchitect/VBench/blob/fd18b3d055cb0fc6f066ca90fe2c3c8cbb698490/vbench2_beta_i2v/vbench2_i2v_full_info.json) · [Sampling protocol and checkpoint](https://github.com/Vchitect/VBench/blob/fd18b3d055cb0fc6f066ca90fe2c3c8cbb698490/vbench2_beta_i2v/README.md#4-video-data) · [Generated videos](https://huggingface.co/datasets/Vchitect/VBench-I2V_sampled_video/tree/d1977eff951fad22ac7ac11059f6939f570a78eb)
+
+Each pair shares one input filename and one complete prompt. The 128 unique SHA-256-verified videos total 123,256,090 bytes and contain 81 frames at 16 fps. The complete manifest has SHA-256 `9c458e30339cb006a10e50a5a2c5aecf8e78312c8b60da2ec02bdf2467fbfbb8`. Its fields include the original prompt and filename, requested direction, model setting and each sample's index, URL, path, size and hash. The public VBench arena CSV contains 13 camera judgments comparing different models. Fresh human labels are needed for these within-checkpoint pairs. [Public human feedback](https://huggingface.co/datasets/Vchitect/VBench-I2V_human_annotation/blob/6b048e6bcd2a552965878866d170ee4cc06bddda/i2v_arena_feedback.csv)
+
+The VBench++ authors credit Pexels and Pixabay for conditioning images. The prompt metadata identifies the inputs by descriptive filename, without individual creator credits or stock asset identifiers. The sampled-video release lists no explicit dataset license. The VBench code has an Apache 2.0 license. Wan licenses its model under Apache 2.0 and disclaims rights over generated outputs. These statements leave public redistribution rights for the specific inputs and video collection unverified. The repository contains the scripts, protocols and anonymous model decisions. Media and panels are kept in the local study cache. [VBench++ image provenance](https://arxiv.org/html/2411.13503v1#S3.SS3) · [VBench code license](https://github.com/Vchitect/VBench/blob/fd18b3d055cb0fc6f066ca90fe2c3c8cbb698490/LICENSE) · [Video release](https://huggingface.co/datasets/Vchitect/VBench-I2V_sampled_video) · [Wan terms](https://huggingface.co/Wan-AI/Wan2.2-I2V-A14B#license-agreement)
+
+## Reproduce
+
+Use Python 3.10+ with `requests`, `numpy` and `opencv-python-headless` with FFmpeg support, tested with OpenCV 5.0.0. From this directory run
+
+```sh
+python prepare.py /tmp/joystick/same-model
+python packets.py /tmp/joystick/same-model /tmp/joystick/observers
+```
+
+`prepare.py` verifies the pinned input metadata, the selected manifest and each candidate against the upload's SHA-256. Rerunning reuses verified files. `packets.py` creates fresh `blind` and `informed` folders. Give each to a separate reader context with instructions to use only the JPEGs and `instructions.md` inside its own folder and save an `answers.txt`. The two arms shuffle scenes and A/B order separately, with exactly 32 A/B swaps each. Only the informed panels include the command. The blinding key stays outside the reader folders.
+
+The [blind protocol](blind.md) shows six frames per candidate spanning frames 0–33 of a 2.125-second prefix, asking for a clearer clip and perceived direction or unsure. The [informed protocol](informed.md) adds six frames through frame 80 of each 5.0625-second clip. The reader chooses A, B, equally faithful, neither, or unsure. Both readers also mark slight or substantial preference for A/B. Their differing criteria permit the clearer excerpt to convey an unintended direction. They view static panels without a deadline, so live gesture time and human ease are open questions. The short panels include no sidestep commands.
+
+```sh
+cp blind.txt /tmp/joystick/observers/blind/answers.txt
+cp informed.txt /tmp/joystick/observers/informed/answers.txt
+python evaluate.py /tmp/joystick/same-model /tmp/joystick/observers
+```
+
+The two copy commands above reproduce the archived observations from [anonymous blind answers](blind.txt) and [anonymous informed answers](informed.txt), keyed by each packet’s opaque two-digit position. To score a new reader pair, run only the evaluation command with their answers in the respective packet folders. The evaluation writes `observations64.jsonl`, `flow64.json` and `results64.json` in the observer cache. `--flow-only` computes motion without reading the judgments. The motion baseline uses the exact reader JPEGs. It accumulates the median Farnebäck flow from each sampled frame to the next. In the blind task it selects the direction with the highest signed displacement, choosing the candidate with the largest gap between first and second direction scores. The command-aware selector chooses the larger displacement along the requested axis. A combined selector accepts the blind model's clip only when its direction matches the request, falling back to the command-aware short flow choice otherwise.
+
+Reranking agreement is measured on the subset where the informed reader distinguishes A from B. An abstention by a selector receives expected credit of 0.5 on that subset, corresponding to a random selection. Direction recovery counts abstentions as misses across all 64. The script reports paired percentile intervals from 10,000 bootstrap draws over distinct input images (seed 7731), conditional on the two observers. A model-based result measures agreement between model judgments, and the direction test measures a match to the instruction even when the video fails to convey it. Independent people would supply the target for a test of human preferences.
+
+## Preliminary model observations
+
+Two independent Codex image-reader contexts each completed one arm on all 64 pairs. The exact model snapshot was unavailable. The informed context preferred one video in 56 pairs, rated one pair equally faithful and seven pairs as neither faithful. It described 33 of its 56 preferences as slight. Both readers gave a slight preference on 21 pairs. Neither expressed a substantial preference on 33 of the 64 pairs. The blind reader reported the requested direction on 41 pairs, another direction on 13 and unsure on 10. Blind flow recovered the requested direction on 49 pairs, an advantage of 12.5 percentage points (paired 95% interval 3.1–21.9).
+
+| Selection rule | Agreed with the informed reader on its 56 decisive pairs |
+| --- | --- |
+| Blind model, short clip | 34 matches, 17 disagreements, 5 abstentions (65.2% with random fallback) |
+| Blind flow, short clip | 42/56 (75.0%) |
+| Command-aware flow, short clip | 46/56 (82.1%) |
+| Command-aware flow, full clip | 47/56 (83.9%) |
+| Command-aware short flow with blind model override when its perceived direction matched the request | 45/56 (80.4%) |
+
+Adding the blind model choice to the short command-aware flow rule changed agreement by −1.8 points (paired 95% interval −8.9 to +3.6). The blind model both recovered the command and chose the informed reader's preferred output on 30/56 decisive pairs. Blind flow did both on 38/56. Among the 15 pairs on which blind flow missed the direction, the blind model reported the requested direction once. The informed reader distinguished a winner on nine of those 15, and command-aware short flow already selected that winner on eight of the nine. The candidate preferred for legibility can visibly move in a different direction from the one the generator was asked to produce.
+
+The next test is whether blind judgments from people improve selection over command-aware flow on new scenes when judged by independent people. The current measurements cover direct choices by two model contexts. Human response time, first-attempt recovery, skips, and the effect of training on human legibility judgments remain open. The baseline can distinguish samples within a checkpoint using signed motion alone, so it is a relevant comparator for that test.
+
+All 131 packet files reproduced byte-for-byte on the same environment. SHA-256 of the original blind and informed answer files is `317768cd3541636efabc97cd561e33afff241a9f7fe8a060849c2b1318365d74` and `ec73273b6065f320e0cdf9620a70291f870c1606ccdd9e318a5dfcdaae06c2b2`, respectively. The two responses per pair and the baseline choices are available in [observations64.jsonl](observations64.jsonl), SHA-256 `0cfa00dc74c1b4cb1000db729991414476a87a3ce609153ccad328fe8bf3b62c`. [flow64.json](flow64.json) contains the baseline’s four signed motion components (left, right, up, down) for each candidate and viewing window. Both derived files use bank order after undoing the arm-specific A/B swaps. Regenerating them with the archived responses produced byte-identical results. Repeating the model calls may change the responses.
+
+## First study with people
+
+[Open the prepared study on this Mac](/Users/samchou/.cache/captcha-research/joystick-wan64/index.html) · [Study setup and rebuilding](../pilot/duet/BANK.md)
+
+Use the assignment links in the local bank’s `session-links.txt`. Each participant gets one unique link, one arm and eight distinct scenes balanced across four directions. Start from the consent screen, before the person sees the four-round demo. One person per arm per packet gives initial coverage of all 64 pairs with 16 people. Three people per arm per packet would give three readings per pair with 48 people. Assign the links in random order. These sizes describe coverage. Estimating a small improvement may need more participants. A person who has seen the demo can give qualitative feedback separately.
+
+The blind arm sees synchronized 2.125-second openings, chooses the clearer clip and reports its apparent direction. The informed arm sees the requested move and both complete 5.0625-second videos and judges fidelity. Use different people in the two arms. Both can express uncertainty or skip. The local app keeps the first submitted answer, replay count and timing. A completed export covers eight trials. A discarded session leaves no export, so account separately for consented starts without a completed export when estimating completion rates. The source command can disagree with a clip's apparent motion. First-trial agreement with that command measures communication of intent. For a test of objectively correct responses, the [calibration pilot](../pilot/index.html) includes accurately rendered controls.
+
+From the project root, put consented exports in a separate local directory and run the following with NumPy installed.
+
+```sh
+python3 -B research/joystick/same-model/human.py /path/to/consented-exports/*.json
+```
+
+The scorer rejects duplicate participant tokens, mixed catalog versions, missing consent, incomplete packets and mismatched commands. It reports the first assigned trial per session and all trials separately, including unsure, tie, neither, skip, interruptions, replays, and median prompt and play-to-answer times. The first trial gives the closest estimate of cold play. Each person's other seven trials include experience. Use one token per person. The script cannot identify a repeat participant with a different token.
+
+**Choosing between two existing outputs.** Where an informed person preferred A or B, score expected agreement with an independent informed choice, averaging within each scene and then across scenes. The single blind response policy uses the selected clip and falls back to short command-aware flow for undecided responses. The matched-direction policy uses that same fallback whenever the reported movement differs from the request. Show coverage and response counts alongside agreement. Compare against both short and full command-aware flow and the saved blind and informed model choices. A tied or abstaining automated judge receives half credit. Report the 15 pairs where blind flow missed the requested direction separately. That subset could include videos with a poorly executed request.
+
+**Learning to rank new scenes.** Hold out one entire packet, including its participants and eight scenes. On the other packets sample 16 distinct scenes with a decisive blind choice and one such vote per scene. Include choices even when the movement report differed from the command. Fit a ridge model on six optical-flow differences between the two candidates, including motion along and perpendicular to the command and overall magnitude for the short and full clips. Compare against identical students trained from model or flow labels on the same 16 scenes, and the direct full-clip flow rule. Test on independent informed A/B choices in the held-out packet. Repeat 100 training draws and rotate the held-out packet. The report gives the number of scoreable pairs and packets. If insufficient training data are available, the fit has zero scored pairs. Paired intervals resample the available packets 5,000 times conditional on the fits and collected participants. With at most eight packets, treat intervals as descriptive. Better ranking would support a reward for selecting outputs. Improving the generator itself needs a further training experiment.
+
+We verified the scorer with eight scripted sessions using the actual persistent viewer in offline Chromium, including both arms, ties, neither, unsure, skips, consent and JSON download. Re-encoding the frozen model observations as a separate temporary fixture reproduced the 41 command matches and the 45/46/47 selector results on 56 decisive pairs. The worktree contains the model observations and flow measurements. Fresh participant outcomes await the consented study.

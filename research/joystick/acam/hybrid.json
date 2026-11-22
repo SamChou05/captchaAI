@@ -1,0 +1,22 @@
+{
+  "fresh_reader": {
+    "n": 67,
+    "correct": 57
+  },
+  "all17": {
+    "accepted_correct": 501,
+    "accepted_n": 520,
+    "reader_correct": 56,
+    "reader_n": 66,
+    "total_correct": 557,
+    "total_n": 586
+  },
+  "axis8": {
+    "accepted_correct": 533,
+    "accepted_n": 542,
+    "reader_correct": 36,
+    "reader_n": 44,
+    "total_correct": 569,
+    "total_n": 586
+  }
+}

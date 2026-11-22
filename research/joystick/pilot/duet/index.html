@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; media-src 'self' file:; font-src 'self' file:; connect-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Joystick Lab · Duet</title>
+    <link rel="stylesheet" href="../pilot.css" />
+    <link rel="stylesheet" href="duet.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="logo">
+          <span class="stick" aria-hidden="true"><i></i></span>Joystick Lab
+          <span class="duet">Duet</span>
+        </div>
+        <nav id="nav" aria-label="Activity">
+          <button id="practice" aria-pressed="true">Free play</button
+          ><button id="study" aria-pressed="false">Local study</button>
+        </nav>
+      </header>
+      <div class="headline">
+        <h1 id="question">Which move came through?</h1>
+        <p id="instruction">
+          Watch both clips. Drag the clearer view onto the move you saw.
+        </p>
+      </div>
+      <section id="game">
+        <p id="command" hidden></p>
+        <div class="player">
+          <div class="screens">
+            <video
+              id="clip"
+              preload="auto"
+              muted
+              playsinline
+              aria-hidden="true"
+              disablepictureinpicture
+            ></video>
+            <button
+              id="view-a"
+              class="view"
+              aria-label="Select clip A"
+              aria-pressed="false"
+              disabled
+            >
+              <canvas width="360" height="216"></canvas><span>A</span>
+            </button>
+            <button
+              id="view-b"
+              class="view"
+              aria-label="Select clip B"
+              aria-pressed="false"
+              disabled
+            >
+              <canvas width="360" height="216"></canvas><span>B</span>
+            </button>
+            <button id="play">Play both</button>
+          </div>
+          <div class="player-foot">
+            <span class="mono" id="counter"></span
+            ><span class="meter" aria-hidden="true"><b id="fill"></b></span
+            ><span class="mono" id="clock"></span>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="kicker">
+            <span class="mono" id="phase"></span
+            ><button class="plain" id="replay" hidden>Replay both</button>
+          </div>
+          <h2 id="panel-title" tabindex="-1"></h2>
+          <p id="status" role="status"></p>
+          <div id="choices" aria-label="Camera moves" hidden>
+            <button class="option" data-action="left">
+              <span aria-hidden="true" class="glyph">←</span
+              ><span class="action-name">Step left</span>
+            </button>
+            <button class="option" data-action="right">
+              <span aria-hidden="true" class="glyph">→</span
+              ><span class="action-name">Step right</span>
+            </button>
+            <button class="option" data-action="turn_left">
+              <span aria-hidden="true" class="glyph">↶</span
+              ><span class="action-name">Turn left</span>
+            </button>
+            <button class="option" data-action="turn_right">
+              <span aria-hidden="true" class="glyph">↷</span
+              ><span class="action-name">Turn right</span>
+            </button>
+            <button class="option" data-action="tilt_up">
+              <span aria-hidden="true" class="glyph">↑</span
+              ><span class="action-name">Tilt up</span>
+            </button>
+            <button class="option" data-action="tilt_down">
+              <span aria-hidden="true" class="glyph">↓</span
+              ><span class="action-name">Tilt down</span>
+            </button>
+          </div>
+          <div id="informed" hidden>
+            <button class="option" data-vote="a">Clip A</button
+            ><button class="option" data-vote="b">Clip B</button
+            ><button class="option" data-vote="tie">Equally faithful</button
+            ><button class="option" data-vote="neither">Neither</button>
+          </div>
+          <div class="extras">
+            <button class="plain" id="tie" aria-pressed="false" hidden>
+              Equally clear</button
+            ><button class="plain" id="unsure" hidden>I’m unsure</button>
+            <button class="btn" id="next" hidden>Next pair</button
+            ><button class="plain" id="skip">Skip pair</button>
+          </div>
+        </div>
+        <button class="plain" id="discard" hidden>Discard study</button>
+      </section>
+      <section id="setup" class="setup" hidden>
+        <span class="mono">Local study</span>
+        <h2 id="bank-intro">Compare eight pairs</h2>
+        <p id="study-size">
+          Each pair starts with the same scene and requested move. Pick the view
+          that makes the motion clearest and name the move you saw. You can
+          replay, report a tie, choose “I’m unsure,” or skip.
+        </p>
+        <p id="consent-copy">
+          With your consent, this tab records the clip pair, requested move,
+          display order, choices, replays, and timing in memory. You can discard
+          your responses or save a JSON file at the end. Closing the tab clears
+          your session.
+        </p>
+        <label
+          ><input type="checkbox" id="consent" />I agree to record my responses
+          in this tab.</label
+        >
+        <button class="btn" id="begin" disabled>Begin study</button>
+      </section>
+      <section id="done" class="setup" hidden>
+        <span class="mono">Local study</span>
+        <h2>Session complete</h2>
+        <p id="summary"></p>
+        <div class="row">
+          <button id="save" class="btn">Save JSON</button
+          ><button class="plain" id="clear">Discard &amp; finish</button>
+        </div>
+      </section>
+      <a class="switch" id="single-link" href="../index.html"
+        >Try a single clip →</a
+      >
+      <details id="notes">
+        <summary>Controls &amp; credits</summary>
+        <p>
+          To name a move, drag from the clearer clip onto the move, or select a
+          clip and then a move. For a tie, choose “Equally clear” and then a
+          move. You can select a clip and choose “I’m unsure” if the direction
+          is unclear. On a keyboard, use Tab and Enter or Space.
+        </p>
+        <p id="credits">
+          Generated footage from WorldReward-Bench by Wang et al., released
+          under Apache 2.0. Each view shows the first 32 frames.
+        </p>
+      </details>
+      <div id="drag-token" aria-hidden="true" hidden></div>
+      <noscript>Enable JavaScript to play the local clips.</noscript>
+    </main>
+    <script src="catalog.js"></script>
+    <script src="duet.js"></script>
+  </body>
+</html>

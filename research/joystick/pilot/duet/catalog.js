@@ -1,0 +1,147 @@
+globalThis.DuetClips = [
+  {
+    "id": "wrb_0359",
+    "scene": "f9586b7cb135cc832e14653cfe7f016331afc92aba9e75cf3a2a5dc4c06efead",
+    "family": "f9586b7cb135cc832e14653cfe7f016331afc92aba9e75cf3a2a5dc4c06efead",
+    "action": "left",
+    "cohort": "matched",
+    "block": 19,
+    "path": "media/wrb_0359.mp4",
+    "source_left_sha256": "0192770ac7cd4dc3a630df8b3f8f8deef5cd89eadc65d28b3b14992b354dd447",
+    "source_right_sha256": "6ed79e53aa5e4982f8a20bc15fe30a805a79f7826762d39f942b460ec45f2a8d",
+    "sha256": "ddb1e31221bac2a23cc8e5b14db9f8123d4c3bda30c83777dce0b29118ffe031"
+  },
+  {
+    "id": "wrb_0654",
+    "scene": "c38c8f20c095834bf7347b2dedbe75e6147318d679882f962ddcd3a24b0f90da",
+    "family": "1263b3cfdc83eb8f4c39b51daabe4e122be5384f2d3c09ea8137efeda1963735",
+    "action": "left",
+    "cohort": "matched",
+    "block": 19,
+    "path": "media/wrb_0654.mp4",
+    "source_left_sha256": "7eb4b7c392386c5314ff9b8f3af6713c592b709d4bc759e065a313eb2f2e82a9",
+    "source_right_sha256": "bb3c34bc99a938b7f9500ae2de6606dec194fc7ac28fbefa86d32db0fef2550f",
+    "sha256": "5f43a4facbac13e1c320a1680800bbeaacb46b1bba8110756858bff1213b30f2"
+  },
+  {
+    "id": "wrb_0536",
+    "scene": "2c6b2ad4f3af72bb820f1a6f105458e75409505cedcad9231529ba08492d4d9c",
+    "family": "2c6b2ad4f3af72bb820f1a6f105458e75409505cedcad9231529ba08492d4d9c",
+    "action": "left",
+    "cohort": "new",
+    "block": null,
+    "path": "media/wrb_0536.mp4",
+    "source_left_sha256": "f7ba228a733977357bb0c214e75b29f2c4ed594f9d1ee210e54840963abf0fb4",
+    "source_right_sha256": "4748f2e7e28e8f0c1dd40868e5414b46467938315e80d202016f8b5cdbf37233",
+    "sha256": "daae383a5c65be830f33829f02e855f881c2b29fd4a529106b6682b888e55df8"
+  },
+  {
+    "id": "wrb_0094",
+    "scene": "bb14ca4ef15336b65b5f296739e1d27ba291b032d790b56fc7562983a6692961",
+    "family": "bb14ca4ef15336b65b5f296739e1d27ba291b032d790b56fc7562983a6692961",
+    "action": "right",
+    "cohort": "matched",
+    "block": 7,
+    "path": "media/wrb_0094.mp4",
+    "source_left_sha256": "59e1e3759b4da831de0c92c7358e0f4ed17e27139d1975ae70986642a50d1f47",
+    "source_right_sha256": "49e20c36cfe7fea8e675394a01242605123d0c36757c41104cd9bc0d2dd96f23",
+    "sha256": "d5b1cac96a3a2e05512a6e3a60e3399658f88d5640fa679c8dc34b0e7a0ea72c"
+  },
+  {
+    "id": "wrb_0191",
+    "scene": "9794ef68f7e9b1d90121147092738b504a4a1b632081cedcdfabe9f79f10218e",
+    "family": "9794ef68f7e9b1d90121147092738b504a4a1b632081cedcdfabe9f79f10218e",
+    "action": "right",
+    "cohort": "matched",
+    "block": 7,
+    "path": "media/wrb_0191.mp4",
+    "source_left_sha256": "70e551fab712693bb0f3d7b0a1dd795a5fb833155d63aeebbae736798ccbe438",
+    "source_right_sha256": "b1ca9c6aa1464bd765d77a3f90803409376027fbc9e0073f87527fc4011a2883",
+    "sha256": "c1d48becb7e9ec1dc31876c7bfb37bbaaf46aa7b301e8ad10f541c2eba446562"
+  },
+  {
+    "id": "wrb_0541",
+    "scene": "74571512b7b0ff82648032940bf1a0c6884a8869897522250d410a2295d32205",
+    "family": "74571512b7b0ff82648032940bf1a0c6884a8869897522250d410a2295d32205",
+    "action": "right",
+    "cohort": "new",
+    "block": null,
+    "path": "media/wrb_0541.mp4",
+    "source_left_sha256": "9d5dbac14ed6deffc736307848ba3bcb4b3b7b06c8a70a2506b222287c189b76",
+    "source_right_sha256": "a499fae44b8d333eb6165619e6b606b2b209cd8a4ebb9fe6ddf5f6c65c849df4",
+    "sha256": "6712dc1b6d4a64323faddb1d51204b0451a59e5ab179cdd8f9b08979404caf77"
+  },
+  {
+    "id": "wrb_0390",
+    "scene": "2a2e9d8eff12231f73161687526df9f5623ed7b8a81d3d4553e0362beb5f2fcd",
+    "family": "2a2e9d8eff12231f73161687526df9f5623ed7b8a81d3d4553e0362beb5f2fcd",
+    "action": "turn_left",
+    "cohort": "matched",
+    "block": 22,
+    "path": "media/wrb_0390.mp4",
+    "source_left_sha256": "d4d05f9772f82bd90375577be1840da08c07cc8b86047a70d89a1cdc35ccc872",
+    "source_right_sha256": "946369527b266b8760ab3c84322f6d2d4d4e7f168f90f968164f3de0738ab7b7",
+    "sha256": "65b9d7a2aee616660071a5582f4487507da49c710d29300054799f692b5832c4"
+  },
+  {
+    "id": "wrb_0652",
+    "scene": "eca31de85c32ade14a0c7e50b8472ba0bdbe4d18462c2552b485472d71b5667e",
+    "family": "eca31de85c32ade14a0c7e50b8472ba0bdbe4d18462c2552b485472d71b5667e",
+    "action": "turn_left",
+    "cohort": "matched",
+    "block": 22,
+    "path": "media/wrb_0652.mp4",
+    "source_left_sha256": "649f173e7202f34d3ca4f0005b6a6c43f982b31b776dccb35252047ce0b72cc4",
+    "source_right_sha256": "b49388c5514c89e6b2dbf7f384f0d5afa7245a9b9a754203d57591dfcc08f70a",
+    "sha256": "6919251c18d47f85d90a5638234cc0dffbf7a36ad3b1dee1208503f955de6631"
+  },
+  {
+    "id": "wrb_0079",
+    "scene": "b6b046fe139bde4229bd1ba5a4b0922941784d5c99497f1602edbc430f5f8189",
+    "family": "b6b046fe139bde4229bd1ba5a4b0922941784d5c99497f1602edbc430f5f8189",
+    "action": "turn_left",
+    "cohort": "new",
+    "block": null,
+    "path": "media/wrb_0079.mp4",
+    "source_left_sha256": "ab0b61780d68857835e168fd138a5cf1630433d41713312aa1be9392e6952a08",
+    "source_right_sha256": "0700633c176e77872141e937b4edcf6d2a4e29b22f76d5718c9dd4af7ed8a34e",
+    "sha256": "2541cefd03a123941154154ec1126848e4d4bbe18c91ee617e73a38f3dca6bdd"
+  },
+  {
+    "id": "wrb_0246",
+    "scene": "2cb37b17f5b3e11acf724f4b5932093ca789749075e03927ac3bf009847a66c0",
+    "family": "2cb37b17f5b3e11acf724f4b5932093ca789749075e03927ac3bf009847a66c0",
+    "action": "turn_right",
+    "cohort": "matched",
+    "block": 16,
+    "path": "media/wrb_0246.mp4",
+    "source_left_sha256": "c56a534e654768d715f49e0ae71e4b270f81cc419ec6359acbd3c41e181ec2da",
+    "source_right_sha256": "e33e7dfaddf6a599ed92f9b2e20521b3dab020790560f1533fa0dc3141282708",
+    "sha256": "8286cd02efa3fd3a92ee7292e6713637369f465c0081bfbac87f44cf883d5baa"
+  },
+  {
+    "id": "wrb_0613",
+    "scene": "58f2cdc399b924b8bbc7ecc8bb3d0c56c6c763a1f191be3b2c1e4f73cfe4320e",
+    "family": "58f2cdc399b924b8bbc7ecc8bb3d0c56c6c763a1f191be3b2c1e4f73cfe4320e",
+    "action": "turn_right",
+    "cohort": "matched",
+    "block": 16,
+    "path": "media/wrb_0613.mp4",
+    "source_left_sha256": "220bdcdfc193b7c1cd2b642404581a4b942c7c89d8a4c9d7f9ee8c8471c23e05",
+    "source_right_sha256": "8a3523913682d52a01971a6927962513a4914e03b52e46edac73cae84af2e0e6",
+    "sha256": "df4453120da1d409b00679863be261d1ff340de9f3345bb131e9b4c5f5c5c393"
+  },
+  {
+    "id": "wrb_0336",
+    "scene": "8e87d1ba38abb97c9ee8f5ee44d2b72f7c19754384efd3fff760201793df4373",
+    "family": "8e87d1ba38abb97c9ee8f5ee44d2b72f7c19754384efd3fff760201793df4373",
+    "action": "turn_right",
+    "cohort": "new",
+    "block": null,
+    "path": "media/wrb_0336.mp4",
+    "source_left_sha256": "0e6f18826f07672f5ed80996a65957568416ea67e05b27467a73f11cd4715df9",
+    "source_right_sha256": "2b45f94e19fcd679d718bd3a36db3b5f20aad103116710f0ce4a69bf2701ccac",
+    "sha256": "d8f2b95fc6ee9886cc5d4c96159db4ab32446337b19bda170864a62212b0def2"
+  }
+];
+globalThis.DuetVersion = "6bac09730fba5ba9db52ef106c7e7e055bd7581a75b122142354fa4e62534e1c";

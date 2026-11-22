@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self' file: 'unsafe-inline'; style-src 'self' file: 'unsafe-inline'; media-src 'self' file: data: blob:; font-src 'self' file: data:; connect-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Joystick Lab</title>
+    <link rel="stylesheet" href="pilot.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="logo">
+          <span class="stick" aria-hidden="true"><i></i></span>Joystick Lab
+        </div>
+        <nav aria-label="Activity">
+          <button id="practice" aria-pressed="true">Free play</button
+          ><button id="study" aria-pressed="false">Local study</button>
+        </nav>
+      </header>
+      <div class="headline">
+        <h1>What did the joystick do?</h1>
+        <p>Watch the view, then pick the move you felt the camera make.</p>
+      </div>
+      <section id="game">
+        <div class="stage">
+          <div class="player">
+            <div class="screen">
+              <video
+                id="clip"
+                muted
+                playsinline
+                preload="auto"
+                aria-label="Camera motion clip"
+                disablepictureinpicture
+              ></video
+              ><button id="play">Play clip</button>
+            </div>
+            <div class="player-foot">
+              <span class="mono" id="counter"></span
+              ><span class="meter" aria-hidden="true"><b id="fill"></b></span
+              ><span class="mono" id="clock"></span>
+            </div>
+          </div>
+          <div class="panel">
+            <span class="mono" id="phase"></span>
+            <h2 id="panel-title" tabindex="-1"></h2>
+            <div id="formats">
+              <button class="format" data-mode="opposites">
+                <span class="glyph" aria-hidden="true">↔</span
+                ><span
+                  ><strong>Opposites</strong><small>Two directions</small></span
+                >
+              </button>
+              <button class="format" data-mode="subtle">
+                <span class="glyph" aria-hidden="true">↶</span
+                ><span
+                  ><strong>Step or turn</strong
+                  ><small>Same direction, different move</small></span
+                >
+              </button>
+              <button class="format" data-mode="eight">
+                <span class="glyph" aria-hidden="true">✥</span
+                ><span
+                  ><strong>All eight</strong
+                  ><small>Every camera move</small></span
+                >
+              </button>
+            </div>
+            <div id="choices" hidden></div>
+            <button id="unsure" class="btn" hidden>I’m unsure</button>
+            <p id="status" role="status"></p>
+            <button id="next" class="btn" hidden>Next clip</button>
+            <div><button id="skip" class="plain">Skip clip</button></div>
+          </div>
+        </div>
+        <button id="discard" class="plain" hidden>Discard study</button>
+      </section>
+      <section id="setup" class="setup" hidden>
+        <span class="mono">Local study</span>
+        <h2>Record your first impressions</h2>
+        <p id="study-size"></p>
+        <p>
+          A requested move can look like something else. Give your own reading,
+          choose “I’m unsure,” or skip. Results describe agreement with the
+          request.
+        </p>
+        <p>
+          This tab keeps clip IDs, sources, requested moves, your answers, and
+          playback and response timing in memory. Save a JSON file at the end if
+          you like. Discarding or closing the tab clears the study.
+        </p>
+        <label
+          ><input id="consent" type="checkbox" />I agree to record my responses
+          in this tab.</label
+        ><button id="begin" class="btn" disabled>Begin study</button>
+      </section>
+      <section id="done" class="setup" hidden>
+        <span class="mono">Local study</span>
+        <h2>Session complete</h2>
+        <p id="summary"></p>
+        <div class="row">
+          <button id="save" class="btn">Save JSON</button
+          ><button id="clear" class="plain">Discard &amp; finish</button>
+        </div>
+      </section>
+      <!-- DUET LINK -->
+      <a class="switch" href="duet/index.html">Try two clips together →</a>
+      <!-- END DUET LINK -->
+      <details id="notes">
+        <summary>Camera moves &amp; study notes</summary>
+        <p>
+          A step moves the camera sideways. Forward and backward move it through
+          the scene. A turn rotates the view left or right from one spot. A tilt
+          rotates it up or down. Report the camera’s motion, even when an object
+          in the scene moves independently.
+        </p>
+        <p>
+          In free play, a still preview appears before playback and the
+          requested move appears after your choice. The local study conceals
+          both. This tab remembers which scenes you’ve seen to help select fresh
+          ones. Playback starts on request.
+        </p>
+        <p id="credits"></p>
+      </details>
+      <noscript>Enable JavaScript to use the local viewer.</noscript>
+    </main>
+    <script src="catalog.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
