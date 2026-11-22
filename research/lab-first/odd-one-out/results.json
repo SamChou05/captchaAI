@@ -1,0 +1,1458 @@
+{
+  "weights": {
+    "aligned": {
+      "aligned": 1.0,
+      "aligned_dot": 0.0,
+      "head": 0.0,
+      "middle": 0.0,
+      "dino": 0.0,
+      "patch": 0.0,
+      "color": 0.0,
+      "spatial": 0.0
+    },
+    "aligned_dot": {
+      "aligned": 0.0,
+      "aligned_dot": 1.0,
+      "head": 0.0,
+      "middle": 0.0,
+      "dino": 0.0,
+      "patch": 0.0,
+      "color": 0.0,
+      "spatial": 0.0
+    },
+    "head": {
+      "aligned": 0.0,
+      "aligned_dot": 0.0,
+      "head": 1.0,
+      "middle": 0.0,
+      "dino": 0.0,
+      "patch": 0.0,
+      "color": 0.0,
+      "spatial": 0.0
+    },
+    "middle": {
+      "aligned": 0.0,
+      "aligned_dot": 0.0,
+      "head": 0.0,
+      "middle": 1.0,
+      "dino": 0.0,
+      "patch": 0.0,
+      "color": 0.0,
+      "spatial": 0.0
+    },
+    "dino": {
+      "aligned": 0.0,
+      "aligned_dot": 0.0,
+      "head": 0.0,
+      "middle": 0.0,
+      "dino": 1.0,
+      "patch": 0.0,
+      "color": 0.0,
+      "spatial": 0.0
+    },
+    "patch": {
+      "aligned": 0.0,
+      "aligned_dot": 0.0,
+      "head": 0.0,
+      "middle": 0.0,
+      "dino": 0.0,
+      "patch": 1.0,
+      "color": 0.0,
+      "spatial": 0.0
+    },
+    "color": {
+      "aligned": 0.0,
+      "aligned_dot": 0.0,
+      "head": 0.0,
+      "middle": 0.0,
+      "dino": 0.0,
+      "patch": 0.0,
+      "color": 1.0,
+      "spatial": 0.0
+    },
+    "spatial": {
+      "aligned": 0.0,
+      "aligned_dot": 0.0,
+      "head": 0.0,
+      "middle": 0.0,
+      "dino": 0.0,
+      "patch": 0.0,
+      "color": 0.0,
+      "spatial": 1.0
+    },
+    "ensemble": {
+      "aligned": 0.5,
+      "aligned_dot": 0.0,
+      "head": 0.0,
+      "middle": 0.0,
+      "dino": 0.5,
+      "patch": 0.0,
+      "color": 0.0,
+      "spatial": 0.0
+    },
+    "human": {
+      "aligned": 0.10302514616802727,
+      "aligned_dot": 0.07590709396105509,
+      "head": 0.32858896638635804,
+      "middle": 0.0062468437097123195,
+      "dino": 0.6131013598708338,
+      "patch": 0.002762780745480184,
+      "color": 0.1298473554146642,
+      "spatial": 0.12016715134766139
+    },
+    "random": {
+      "aligned": 0.0062459638221833294,
+      "aligned_dot": 0.007844096292958375,
+      "head": 0.00946960690947048,
+      "middle": 0.024054113096089767,
+      "dino": 0.013443652225428135,
+      "patch": 0.011747820418312325,
+      "color": 0.035447544804671355,
+      "spatial": 0.021975526481705067
+    },
+    "auto_aligned": {
+      "aligned": 2.10950579662124,
+      "aligned_dot": 0.8302322912432423,
+      "head": 1.554906063745496,
+      "middle": 0.0005862081900107895,
+      "dino": 0.2624397987291769,
+      "patch": 0.10512973121602244,
+      "color": 0.012129718510803578,
+      "spatial": 0.0336510169759969
+    },
+    "auto_aligned_dot": {
+      "aligned": 1.2304561899693525,
+      "aligned_dot": 2.193710072627742,
+      "head": 0.6003341272402677,
+      "middle": 0.2861335851773067,
+      "dino": 0.025252474137524586,
+      "patch": 0.11461424804648651,
+      "color": 0.015160093810640598,
+      "spatial": 0.039868996278305036
+    },
+    "auto_head": {
+      "aligned": 1.9562119079065905,
+      "aligned_dot": 0.8681021992759722,
+      "head": 1.6841621006728655,
+      "middle": 0.027343133553770313,
+      "dino": 0.2601774335060307,
+      "patch": 0.08271856026554238,
+      "color": 0.06255162078647779,
+      "spatial": 0.04105541709388674
+    },
+    "auto_dino": {
+      "aligned": 0.32916550426633845,
+      "aligned_dot": 0.023143760213121353,
+      "head": 0.060010324464084726,
+      "middle": 0.0,
+      "dino": 2.923560983761304,
+      "patch": 0.3124457781631239,
+      "color": 0.0043677245269721525,
+      "spatial": 0.01739131611843907
+    },
+    "auto_ensemble": {
+      "aligned": 1.1860187978697843,
+      "aligned_dot": 0.6047405434268304,
+      "head": 0.6833371798550069,
+      "middle": 0.0,
+      "dino": 2.3521713921606895,
+      "patch": 0.06714287396989858,
+      "color": 0.06451786683708267,
+      "spatial": 0.04794095108600528
+    },
+    "auto_qwen": {
+      "aligned": 0.315954959340602,
+      "aligned_dot": 0.14916275718792898,
+      "head": 0.03987587561431511,
+      "middle": 0.13140401728511567,
+      "dino": 0.2551196463403166,
+      "patch": 0.11105868988404867,
+      "color": 0.2296406485120353,
+      "spatial": 0.009101308058783387
+    },
+    "auto_codex": {
+      "aligned": 0.20040285078998882,
+      "aligned_dot": 0.23611385000975516,
+      "head": 0.30515440344334466,
+      "middle": 0.015495353890217074,
+      "dino": 0.5850902754805468,
+      "patch": 0.00040706350014441795,
+      "color": 0.10200920184393308,
+      "spatial": 0.11103210085643905
+    }
+  },
+  "rendition": {
+    "aligned": {
+      "accuracy": 0.39895833333333336,
+      "first_draw": 0.39895833333333336,
+      "draw_sd": 0.0,
+      "human_minus_ci": [
+        0.007142708333333326,
+        0.053985546874999964
+      ]
+    },
+    "aligned_dot": {
+      "accuracy": 0.4013020833333334,
+      "first_draw": 0.4013020833333334,
+      "draw_sd": 0.0,
+      "human_minus_ci": [
+        0.0038790364583333424,
+        0.05358763020833327
+      ]
+    },
+    "head": {
+      "accuracy": 0.3739583333333333,
+      "first_draw": 0.3739583333333333,
+      "draw_sd": 0.0,
+      "human_minus_ci": [
+        0.02999641927083332,
+        0.08144915364583333
+      ]
+    },
+    "middle": {
+      "accuracy": 0.06119791666666667,
+      "first_draw": 0.06119791666666667,
+      "draw_sd": 0.0,
+      "human_minus_ci": [
+        0.30133138020833333,
+        0.43262421875
+      ]
+    },
+    "dino": {
+      "accuracy": 0.4552083333333334,
+      "first_draw": 0.4552083333333334,
+      "draw_sd": 0.0,
+      "human_minus_ci": [
+        -0.06141341145833335,
+        0.0075901041666666365
+      ]
+    },
+    "patch": {
+      "accuracy": 0.2192708333333333,
+      "first_draw": 0.2192708333333333,
+      "draw_sd": 0.0,
+      "human_minus_ci": [
+        0.16442662760416668,
+        0.25656321614583333
+      ]
+    },
+    "color": {
+      "accuracy": 0.03671875,
+      "first_draw": 0.03671875,
+      "draw_sd": 0.0,
+      "human_minus_ci": [
+        0.3209494140625,
+        0.4617386067708333
+      ]
+    },
+    "spatial": {
+      "accuracy": 0.03020833333333333,
+      "first_draw": 0.03020833333333333,
+      "draw_sd": 0.0,
+      "human_minus_ci": [
+        0.32671041666666667,
+        0.4713558593749999
+      ]
+    },
+    "ensemble": {
+      "accuracy": 0.47109375,
+      "first_draw": 0.47109375,
+      "draw_sd": 0.0,
+      "human_minus_ci": [
+        -0.05358938802083334,
+        -0.03098645833333332
+      ]
+    },
+    "human": {
+      "accuracy": 0.4292473958333333,
+      "first_draw": 0.42734375,
+      "draw_sd": 0.021310094733073152,
+      "human_minus_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "random": {
+      "accuracy": 0.17044010416666666,
+      "first_draw": 0.04114583333333333,
+      "draw_sd": 0.1381276144279893,
+      "human_minus_ci": [
+        0.21233990885416668,
+        0.3048236328125
+      ]
+    },
+    "auto_aligned": {
+      "accuracy": 0.4021302083333333,
+      "first_draw": 0.4044270833333333,
+      "draw_sd": 0.0033222022808359723,
+      "human_minus_ci": [
+        0.003714322916666659,
+        0.050529361979166645
+      ]
+    },
+    "auto_aligned_dot": {
+      "accuracy": 0.3949479166666666,
+      "first_draw": 0.3947916666666667,
+      "draw_sd": 0.0018980069956550617,
+      "human_minus_ci": [
+        0.010903255208333316,
+        0.05892037760416664
+      ]
+    },
+    "auto_head": {
+      "accuracy": 0.40101041666666665,
+      "first_draw": 0.4033854166666667,
+      "draw_sd": 0.003613187170321765,
+      "human_minus_ci": [
+        0.005179296874999982,
+        0.051799414062499986
+      ]
+    },
+    "auto_dino": {
+      "accuracy": 0.47591666666666665,
+      "first_draw": 0.4807291666666666,
+      "draw_sd": 0.005131659587455861,
+      "human_minus_ci": [
+        -0.07250625,
+        -0.02231705729166666
+      ]
+    },
+    "auto_ensemble": {
+      "accuracy": 0.46756770833333333,
+      "first_draw": 0.4705729166666667,
+      "draw_sd": 0.0033258827866844373,
+      "human_minus_ci": [
+        -0.04996647135416671,
+        -0.027534375000000024
+      ]
+    },
+    "auto_qwen": {
+      "accuracy": 0.3829140625,
+      "first_draw": 0.38359375,
+      "draw_sd": 0.02225479131537487,
+      "human_minus_ci": [
+        0.03478541666666667,
+        0.0590474609375
+      ]
+    },
+    "auto_codex": {
+      "accuracy": 0.43607291666666664,
+      "first_draw": 0.43515625,
+      "draw_sd": 0.014877633111953285,
+      "human_minus_ci": [
+        -0.014461588541666664,
+        0.0007556640624999833
+      ]
+    }
+  },
+  "real": {
+    "aligned": {
+      "accuracy": 0.9013257575757574,
+      "first_draw": 0.9013257575757574,
+      "draw_sd": 0.0,
+      "human_minus_ci": [
+        -0.07836174242424235,
+        -0.041518087121212084
+      ]
+    },
+    "aligned_dot": {
+      "accuracy": 0.8971590909090909,
+      "first_draw": 0.8971590909090909,
+      "draw_sd": 0.0,
+      "human_minus_ci": [
+        -0.07420544507575755,
+        -0.03673991477272723
+      ]
+    },
+    "head": {
+      "accuracy": 0.8714015151515152,
+      "first_draw": 0.8714015151515152,
+      "draw_sd": 0.0,
+      "human_minus_ci": [
+        -0.045469081439393925,
+        -0.013615340909090846
+      ]
+    },
+    "middle": {
+      "accuracy": 0.20606060606060606,
+      "first_draw": 0.20606060606060606,
+      "draw_sd": 0.0,
+      "human_minus_ci": [
+        0.5883349431818182,
+        0.6785288825757575
+      ]
+    },
+    "dino": {
+      "accuracy": 0.6933712121212121,
+      "first_draw": 0.6933712121212121,
+      "draw_sd": 0.0,
+      "human_minus_ci": [
+        0.11577959280303037,
+        0.1815839962121212
+      ]
+    },
+    "patch": {
+      "accuracy": 0.49526515151515155,
+      "first_draw": 0.49526515151515155,
+      "draw_sd": 0.0,
+      "human_minus_ci": [
+        0.29960028409090916,
+        0.3928300662878789
+      ]
+    },
+    "color": {
+      "accuracy": 0.0625,
+      "first_draw": 0.0625,
+      "draw_sd": 0.0,
+      "human_minus_ci": [
+        0.7293900568181819,
+        0.824736884469697
+      ]
+    },
+    "spatial": {
+      "accuracy": 0.05227272727272727,
+      "first_draw": 0.05227272727272727,
+      "draw_sd": 0.0,
+      "human_minus_ci": [
+        0.738317234848485,
+        0.8388980587121213
+      ]
+    },
+    "ensemble": {
+      "accuracy": 0.884090909090909,
+      "first_draw": 0.884090909090909,
+      "draw_sd": 0.0,
+      "human_minus_ci": [
+        -0.051025094696969676,
+        -0.03314308712121209
+      ]
+    },
+    "human": {
+      "accuracy": 0.8420511363636364,
+      "first_draw": 0.8484848484848484,
+      "draw_sd": 0.019005423817910268,
+      "human_minus_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "random": {
+      "accuracy": 0.41716477272727276,
+      "first_draw": 0.07897727272727273,
+      "draw_sd": 0.2976808406702977,
+      "human_minus_ci": [
+        0.39602547348484846,
+        0.4527195549242424
+      ]
+    },
+    "auto_aligned": {
+      "accuracy": 0.8924223484848485,
+      "first_draw": 0.8931818181818182,
+      "draw_sd": 0.001059419994283822,
+      "human_minus_ci": [
+        -0.06707547348484841,
+        -0.0347744791666666
+      ]
+    },
+    "auto_aligned_dot": {
+      "accuracy": 0.8911818181818181,
+      "first_draw": 0.8899621212121211,
+      "draw_sd": 0.0012027096740888366,
+      "human_minus_ci": [
+        -0.06657045454545457,
+        -0.03251889204545454
+      ]
+    },
+    "auto_head": {
+      "accuracy": 0.8914545454545455,
+      "first_draw": 0.8929924242424242,
+      "draw_sd": 0.0013443714928336394,
+      "human_minus_ci": [
+        -0.06580497159090903,
+        -0.033879876893939315
+      ]
+    },
+    "auto_dino": {
+      "accuracy": 0.7639431818181819,
+      "first_draw": 0.7628787878787879,
+      "draw_sd": 0.016627122077811543,
+      "human_minus_ci": [
+        0.057354924242424256,
+        0.0983926609848485
+      ]
+    },
+    "auto_ensemble": {
+      "accuracy": 0.8752651515151515,
+      "first_draw": 0.8765151515151516,
+      "draw_sd": 0.0027183144118196204,
+      "human_minus_ci": [
+        -0.041384753787878814,
+        -0.025387500000000025
+      ]
+    },
+    "auto_qwen": {
+      "accuracy": 0.8376401515151515,
+      "first_draw": 0.7965909090909091,
+      "draw_sd": 0.023315334274417395,
+      "human_minus_ci": [
+        -0.006132954545454487,
+        0.01436226325757581
+      ]
+    },
+    "auto_codex": {
+      "accuracy": 0.868066287878788,
+      "first_draw": 0.8619318181818182,
+      "draw_sd": 0.009674449131355206,
+      "human_minus_ci": [
+        -0.03262324810606059,
+        -0.02005999053030301
+      ]
+    }
+  },
+  "ratings": {
+    "aligned": {
+      "spearman": 0.657921650000659,
+      "first_draw": 0.657921650000659,
+      "draw_sd": 0.0,
+      "human_minus_ci": [
+        0.024167592115052136,
+        0.10462796643963017
+      ]
+    },
+    "aligned_dot": {
+      "spearman": 0.6290734443337009,
+      "first_draw": 0.6290734443337009,
+      "draw_sd": 0.0,
+      "human_minus_ci": [
+        0.04293191438260231,
+        0.1488014538112409
+      ]
+    },
+    "head": {
+      "spearman": 0.6492068847350883,
+      "first_draw": 0.6492068847350883,
+      "draw_sd": 0.0,
+      "human_minus_ci": [
+        0.03039461278978283,
+        0.1155722092892454
+      ]
+    },
+    "middle": {
+      "spearman": 0.4237450541730715,
+      "first_draw": 0.4237450541730715,
+      "draw_sd": 0.0,
+      "human_minus_ci": [
+        0.17983733633996438,
+        0.41309647974229385
+      ]
+    },
+    "dino": {
+      "spearman": 0.6789551436182168,
+      "first_draw": 0.6789551436182168,
+      "draw_sd": 0.0,
+      "human_minus_ci": [
+        -0.016759483063874064,
+        0.09744836842146427
+      ]
+    },
+    "patch": {
+      "spearman": 0.5805110730552215,
+      "first_draw": 0.5805110730552215,
+      "draw_sd": 0.0,
+      "human_minus_ci": [
+        0.053932433769837314,
+        0.23124807047813487
+      ]
+    },
+    "color": {
+      "spearman": 0.22648714118410423,
+      "first_draw": 0.22648714118410423,
+      "draw_sd": 0.0,
+      "human_minus_ci": [
+        0.35676506014111437,
+        0.6398863690968971
+      ]
+    },
+    "spatial": {
+      "spearman": 0.1428444457610329,
+      "first_draw": 0.1428444457610329,
+      "draw_sd": 0.0,
+      "human_minus_ci": [
+        0.43957807762545853,
+        0.715405555866015
+      ]
+    },
+    "ensemble": {
+      "spearman": 0.7194207861728956,
+      "first_draw": 0.7194207861728956,
+      "draw_sd": 0.0,
+      "human_minus_ci": [
+        -0.016692433307918107,
+        0.019510142131897047
+      ]
+    },
+    "human": {
+      "spearman": 0.7207452144804906,
+      "first_draw": 0.7116983295781529,
+      "draw_sd": 0.008402568110955461,
+      "human_minus_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "random": {
+      "spearman": 0.4515143060462583,
+      "first_draw": 0.26042514778850656,
+      "draw_sd": 0.20057921164764728,
+      "human_minus_ci": [
+        0.21224199356660065,
+        0.3286771583444265
+      ]
+    },
+    "auto_aligned": {
+      "spearman": 0.6647842482557769,
+      "first_draw": 0.666439903647366,
+      "draw_sd": 0.0027822740720619297,
+      "human_minus_ci": [
+        0.019898796396954688,
+        0.09492189483766245
+      ]
+    },
+    "auto_aligned_dot": {
+      "spearman": 0.659680849014325,
+      "first_draw": 0.6604380487842023,
+      "draw_sd": 0.004267410100906257,
+      "human_minus_ci": [
+        0.02229999397675944,
+        0.10390628835162281
+      ]
+    },
+    "auto_head": {
+      "spearman": 0.6651185280202627,
+      "first_draw": 0.6653283379253954,
+      "draw_sd": 0.0031461080738068303,
+      "human_minus_ci": [
+        0.01935028734424873,
+        0.09485593571086275
+      ]
+    },
+    "auto_dino": {
+      "spearman": 0.713385711845612,
+      "first_draw": 0.7110165392669037,
+      "draw_sd": 0.005882029253507585,
+      "human_minus_ci": [
+        -0.03250807261310206,
+        0.04654817430736266
+      ]
+    },
+    "auto_ensemble": {
+      "spearman": 0.7204380113169246,
+      "first_draw": 0.7200298221825044,
+      "draw_sd": 0.0032153081633574166,
+      "human_minus_ci": [
+        -0.013635250441372428,
+        0.015889752631925234
+      ]
+    },
+    "auto_qwen": {
+      "spearman": 0.7219538659427122,
+      "first_draw": 0.7300931671836373,
+      "draw_sd": 0.009191310737443063,
+      "human_minus_ci": [
+        -0.020897871078397138,
+        0.020332329565369935
+      ]
+    },
+    "auto_codex": {
+      "spearman": 0.7152439992179349,
+      "first_draw": 0.7158423245942712,
+      "draw_sd": 0.008287739903999338,
+      "human_minus_ci": [
+        -0.005123215974563788,
+        0.01665974534309522
+      ]
+    }
+  },
+  "levels": {
+    "within_class": {
+      "summary": {
+        "n": 160,
+        "median_ms": 2928.5,
+        "human_pair_agreement": 0.6375,
+        "unanimous_three": 82,
+        "replicated_key_accuracy": 0.7804878048780488,
+        "key_heldout_median_ms": 2701.0,
+        "unanimous_five": 52
+      },
+      "models": {
+        "aligned": {
+          "vote_agreement": 0.5825,
+          "human_minus_ci": [
+            -0.0695625,
+            0.03994406249999997
+          ],
+          "consensus_key_agreement": 0.7073170731707317,
+          "people_minus_model_key_ci": [
+            -0.02976190476190476,
+            0.17857142857142858
+          ]
+        },
+        "aligned_dot": {
+          "vote_agreement": 0.5625,
+          "human_minus_ci": [
+            -0.04780125,
+            0.054465624999999976
+          ],
+          "consensus_key_agreement": 0.6707317073170732,
+          "people_minus_model_key_ci": [
+            0.012978793358540195,
+            0.2025359219979473
+          ]
+        },
+        "head": {
+          "vote_agreement": 0.5900000000000001,
+          "human_minus_ci": [
+            -0.075725625,
+            0.029721249999999887
+          ],
+          "consensus_key_agreement": 0.7073170731707317,
+          "people_minus_model_key_ci": [
+            -0.025007911392405064,
+            0.18183155080213897
+          ]
+        },
+        "middle": {
+          "vote_agreement": 0.45625,
+          "human_minus_ci": [
+            0.041637499999999994,
+            0.1725015625
+          ],
+          "consensus_key_agreement": 0.5365853658536586,
+          "people_minus_model_key_ci": [
+            0.12496141975308642,
+            0.37209625322997414
+          ]
+        },
+        "dino": {
+          "vote_agreement": 0.54875,
+          "human_minus_ci": [
+            -0.011102187500000006,
+            0.04636906249999997
+          ],
+          "consensus_key_agreement": 0.6341463414634146,
+          "people_minus_model_key_ci": [
+            0.01806165839829908,
+            0.27011494252873564
+          ]
+        },
+        "patch": {
+          "vote_agreement": 0.53,
+          "human_minus_ci": [
+            -0.006740937500000005,
+            0.0752275
+          ],
+          "consensus_key_agreement": 0.6585365853658537,
+          "people_minus_model_key_ci": [
+            -0.006103349799320778,
+            0.24375
+          ]
+        },
+        "color": {
+          "vote_agreement": 0.36500000000000005,
+          "human_minus_ci": [
+            0.13668624999999998,
+            0.26616718749999996
+          ],
+          "consensus_key_agreement": 0.34146341463414637,
+          "people_minus_model_key_ci": [
+            0.32141754850088183,
+            0.554879723934602
+          ]
+        },
+        "spatial": {
+          "vote_agreement": 0.32375000000000004,
+          "human_minus_ci": [
+            0.17225749999999998,
+            0.31317875
+          ],
+          "consensus_key_agreement": 0.32926829268292684,
+          "people_minus_model_key_ci": [
+            0.32098765432098764,
+            0.5632202095154953
+          ]
+        },
+        "ensemble": {
+          "vote_agreement": 0.5737500000000001,
+          "human_minus_ci": [
+            -0.028962500000000002,
+            0.011937812499999994
+          ],
+          "consensus_key_agreement": 0.6829268292682927,
+          "people_minus_model_key_ci": [
+            -0.018077799000881575,
+            0.20667857142857135
+          ]
+        },
+        "human": {
+          "vote_agreement": 0.5654125000000001,
+          "human_minus_ci": [
+            0.0,
+            0.0
+          ],
+          "consensus_key_agreement": 0.6929268292682926,
+          "people_minus_model_key_ci": [
+            -0.034415954298865674,
+            0.20067039473684206
+          ]
+        },
+        "random": {
+          "vote_agreement": 0.46355,
+          "human_minus_ci": [
+            0.071035,
+            0.1324275
+          ],
+          "consensus_key_agreement": 0.5312195121951219,
+          "people_minus_model_key_ci": [
+            0.16823063127690102,
+            0.32445928876797514
+          ]
+        },
+        "auto_aligned": {
+          "vote_agreement": 0.603625,
+          "human_minus_ci": [
+            -0.0840559375,
+            0.007297187499999883
+          ],
+          "consensus_key_agreement": 0.7418292682926829,
+          "people_minus_model_key_ci": [
+            -0.04494431384072877,
+            0.1279569594166138
+          ]
+        },
+        "auto_aligned_dot": {
+          "vote_agreement": 0.588675,
+          "human_minus_ci": [
+            -0.0698171875,
+            0.02545999999999995
+          ],
+          "consensus_key_agreement": 0.7135365853658536,
+          "people_minus_model_key_ci": [
+            -0.021292207792207793,
+            0.15986927926525527
+          ]
+        },
+        "auto_head": {
+          "vote_agreement": 0.5983125,
+          "human_minus_ci": [
+            -0.07894281249999999,
+            0.012704062499999978
+          ],
+          "consensus_key_agreement": 0.7341463414634146,
+          "people_minus_model_key_ci": [
+            -0.04148552163198248,
+            0.1407079721362229
+          ]
+        },
+        "auto_dino": {
+          "vote_agreement": 0.5638875,
+          "human_minus_ci": [
+            -0.025813125000000006,
+            0.029425624999999993
+          ],
+          "consensus_key_agreement": 0.6675609756097561,
+          "people_minus_model_key_ci": [
+            -0.017626506024096378,
+            0.23636031250000003
+          ]
+        },
+        "auto_ensemble": {
+          "vote_agreement": 0.5747625,
+          "human_minus_ci": [
+            -0.03323812500000001,
+            0.012552812499999982
+          ],
+          "consensus_key_agreement": 0.6859756097560976,
+          "people_minus_model_key_ci": [
+            -0.030491041854862993,
+            0.21271229562896224
+          ]
+        },
+        "auto_qwen": {
+          "vote_agreement": 0.5556125,
+          "human_minus_ci": [
+            -0.010441874999999996,
+            0.03169156249999997
+          ],
+          "consensus_key_agreement": 0.6829268292682927,
+          "people_minus_model_key_ci": [
+            -1.7441860465118806e-05,
+            0.19204062499999977
+          ]
+        },
+        "auto_codex": {
+          "vote_agreement": 0.5664875,
+          "human_minus_ci": [
+            -0.015950625000000003,
+            0.01290156249999999
+          ],
+          "consensus_key_agreement": 0.6925609756097562,
+          "people_minus_model_key_ci": [
+            -0.02422481787615579,
+            0.194481971975393
+          ]
+        },
+        "qwen": {
+          "vote_agreement": 0.5525,
+          "human_minus_ci": [
+            -0.0362259375,
+            0.06250656249999996
+          ],
+          "consensus_key_agreement": 0.7317073170731707,
+          "people_minus_model_key_ci": [
+            -0.07058823529411765,
+            0.17088607594936708
+          ]
+        },
+        "codex": {
+          "vote_agreement": 0.6,
+          "human_minus_ci": [
+            -0.08778937499999999,
+            0.02160406249999998
+          ],
+          "consensus_key_agreement": 0.7195121951219512,
+          "people_minus_model_key_ci": [
+            -0.038494318181818185,
+            0.16456068503350704
+          ]
+        }
+      }
+    },
+    "between_class": {
+      "summary": {
+        "n": 80,
+        "median_ms": 3336.5,
+        "human_pair_agreement": 0.5650000000000001,
+        "unanimous_three": 27,
+        "replicated_key_accuracy": 0.8333333333333334,
+        "key_heldout_median_ms": 3217.5,
+        "unanimous_five": 19
+      },
+      "models": {
+        "aligned": {
+          "vote_agreement": 0.61,
+          "human_minus_ci": [
+            -0.034850625,
+            0.021180624999999974
+          ],
+          "consensus_key_agreement": 0.8518518518518519,
+          "people_minus_model_key_ci": [
+            -0.12962962962962962,
+            0.1111111111111111
+          ]
+        },
+        "aligned_dot": {
+          "vote_agreement": 0.6075,
+          "human_minus_ci": [
+            -0.034925625,
+            0.027800624999999995
+          ],
+          "consensus_key_agreement": 0.8888888888888888,
+          "people_minus_model_key_ci": [
+            -0.18518518518518517,
+            0.07407407407407407
+          ]
+        },
+        "head": {
+          "vote_agreement": 0.595,
+          "human_minus_ci": [
+            -0.020406250000000008,
+            0.04195312499999999
+          ],
+          "consensus_key_agreement": 0.8518518518518519,
+          "people_minus_model_key_ci": [
+            -0.12962962962962962,
+            0.1111111111111111
+          ]
+        },
+        "middle": {
+          "vote_agreement": 0.45999999999999996,
+          "human_minus_ci": [
+            0.06604562500000001,
+            0.22327750000000002
+          ],
+          "consensus_key_agreement": 0.5925925925925926,
+          "people_minus_model_key_ci": [
+            0.05555555555555555,
+            0.4444444444444444
+          ]
+        },
+        "dino": {
+          "vote_agreement": 0.3875,
+          "human_minus_ci": [
+            0.13694625,
+            0.2944
+          ],
+          "consensus_key_agreement": 0.4444444444444444,
+          "people_minus_model_key_ci": [
+            0.18518518518518517,
+            0.5925925925925926
+          ]
+        },
+        "patch": {
+          "vote_agreement": 0.47750000000000004,
+          "human_minus_ci": [
+            0.062299375000000004,
+            0.20353374999999996
+          ],
+          "consensus_key_agreement": 0.6666666666666666,
+          "people_minus_model_key_ci": [
+            0.0,
+            0.35185185185185186
+          ]
+        },
+        "color": {
+          "vote_agreement": 0.4000000000000001,
+          "human_minus_ci": [
+            0.120374375,
+            0.2922849999999999
+          ],
+          "consensus_key_agreement": 0.4444444444444444,
+          "people_minus_model_key_ci": [
+            0.2037037037037037,
+            0.5740740740740741
+          ]
+        },
+        "spatial": {
+          "vote_agreement": 0.4225,
+          "human_minus_ci": [
+            0.09809875000000001,
+            0.27327874999999996
+          ],
+          "consensus_key_agreement": 0.4444444444444444,
+          "people_minus_model_key_ci": [
+            0.18518518518518517,
+            0.5925925925925926
+          ]
+        },
+        "ensemble": {
+          "vote_agreement": 0.6050000000000001,
+          "human_minus_ci": [
+            -0.024200625000000007,
+            0.023226249999999993
+          ],
+          "consensus_key_agreement": 0.8518518518518519,
+          "people_minus_model_key_ci": [
+            -0.12962962962962962,
+            0.1111111111111111
+          ]
+        },
+        "human": {
+          "vote_agreement": 0.604325,
+          "human_minus_ci": [
+            0.0,
+            0.0
+          ],
+          "consensus_key_agreement": 0.8477777777777779,
+          "people_minus_model_key_ci": [
+            -0.12002777777777779,
+            0.09518518518518519
+          ]
+        },
+        "random": {
+          "vote_agreement": 0.488325,
+          "human_minus_ci": [
+            0.07424250000000002,
+            0.160753125
+          ],
+          "consensus_key_agreement": 0.6222222222222222,
+          "people_minus_model_key_ci": [
+            0.09775925925925924,
+            0.3229722222222221
+          ]
+        },
+        "auto_aligned": {
+          "vote_agreement": 0.5977,
+          "human_minus_ci": [
+            -0.018700625000000005,
+            0.032886874999999934
+          ],
+          "consensus_key_agreement": 0.8518518518518519,
+          "people_minus_model_key_ci": [
+            -0.12962962962962962,
+            0.1111111111111111
+          ]
+        },
+        "auto_aligned_dot": {
+          "vote_agreement": 0.6023,
+          "human_minus_ci": [
+            -0.021605625,
+            0.025025
+          ],
+          "consensus_key_agreement": 0.8518518518518519,
+          "people_minus_model_key_ci": [
+            -0.12962962962962962,
+            0.1111111111111111
+          ]
+        },
+        "auto_head": {
+          "vote_agreement": 0.59805,
+          "human_minus_ci": [
+            -0.018975000000000002,
+            0.032530624999999966
+          ],
+          "consensus_key_agreement": 0.8518518518518519,
+          "people_minus_model_key_ci": [
+            -0.12962962962962962,
+            0.1111111111111111
+          ]
+        },
+        "auto_dino": {
+          "vote_agreement": 0.5172,
+          "human_minus_ci": [
+            0.03722062499999999,
+            0.14088687499999997
+          ],
+          "consensus_key_agreement": 0.6955555555555556,
+          "people_minus_model_key_ci": [
+            -0.04112037037037036,
+            0.3137222222222221
+          ]
+        },
+        "auto_ensemble": {
+          "vote_agreement": 0.6050000000000001,
+          "human_minus_ci": [
+            -0.024200625000000007,
+            0.023226249999999993
+          ],
+          "consensus_key_agreement": 0.8518518518518519,
+          "people_minus_model_key_ci": [
+            -0.12962962962962962,
+            0.1111111111111111
+          ]
+        },
+        "auto_qwen": {
+          "vote_agreement": 0.6234,
+          "human_minus_ci": [
+            -0.044808749999999994,
+            0.0017006250000000003
+          ],
+          "consensus_key_agreement": 0.9077777777777777,
+          "people_minus_model_key_ci": [
+            -0.16742592592592592,
+            0.011490740740740689
+          ]
+        },
+        "auto_codex": {
+          "vote_agreement": 0.6071500000000001,
+          "human_minus_ci": [
+            -0.020175625,
+            0.013926249999999994
+          ],
+          "consensus_key_agreement": 0.864074074074074,
+          "people_minus_model_key_ci": [
+            -0.1392685185185185,
+            0.08519444444444439
+          ]
+        },
+        "qwen": {
+          "vote_agreement": 0.44750000000000006,
+          "human_minus_ci": [
+            0.081511875,
+            0.24205125
+          ],
+          "consensus_key_agreement": 0.5555555555555556,
+          "people_minus_model_key_ci": [
+            0.07407407407407407,
+            0.5
+          ]
+        },
+        "codex": {
+          "vote_agreement": 0.6050000000000001,
+          "human_minus_ci": [
+            -0.04381000000000001,
+            0.04171499999999992
+          ],
+          "consensus_key_agreement": 0.8888888888888888,
+          "people_minus_model_key_ci": [
+            -0.16666666666666666,
+            0.05555555555555555
+          ]
+        }
+      }
+    },
+    "class_border": {
+      "summary": {
+        "n": 80,
+        "median_ms": 2057.5,
+        "human_pair_agreement": 0.8337499999999999,
+        "unanimous_three": 59,
+        "replicated_key_accuracy": 0.9322033898305084,
+        "key_heldout_median_ms": 1922.5,
+        "unanimous_five": 52,
+        "known_class_human": 0.8675
+      },
+      "models": {
+        "aligned": {
+          "vote_agreement": 0.8775000000000001,
+          "human_minus_ci": [
+            -0.01105,
+            0.00915374999999998
+          ],
+          "consensus_key_agreement": 0.9661016949152542,
+          "people_minus_model_key_ci": [
+            -0.07627118644067797,
+            0.0
+          ],
+          "known_class_accuracy": 0.975
+        },
+        "aligned_dot": {
+          "vote_agreement": 0.8775000000000001,
+          "human_minus_ci": [
+            -0.01105,
+            0.00915374999999998
+          ],
+          "consensus_key_agreement": 0.9661016949152542,
+          "people_minus_model_key_ci": [
+            -0.07627118644067797,
+            0.0
+          ],
+          "known_class_accuracy": 0.975
+        },
+        "head": {
+          "vote_agreement": 0.8574999999999999,
+          "human_minus_ci": [
+            0.0008737499999999994,
+            0.04285249999999999
+          ],
+          "consensus_key_agreement": 0.9491525423728814,
+          "people_minus_model_key_ci": [
+            -0.06779661016949153,
+            0.03389830508474576
+          ],
+          "known_class_accuracy": 0.9625
+        },
+        "middle": {
+          "vote_agreement": 0.635,
+          "human_minus_ci": [
+            0.144869375,
+            0.34324624999999986
+          ],
+          "consensus_key_agreement": 0.711864406779661,
+          "people_minus_model_key_ci": [
+            0.09322033898305085,
+            0.3559322033898305
+          ],
+          "known_class_accuracy": 0.6
+        },
+        "dino": {
+          "vote_agreement": 0.8399999999999999,
+          "human_minus_ci": [
+            -0.011075625000000004,
+            0.08932937499999996
+          ],
+          "consensus_key_agreement": 0.9152542372881356,
+          "people_minus_model_key_ci": [
+            -0.05084745762711865,
+            0.09322033898305085
+          ],
+          "known_class_accuracy": 0.8875
+        },
+        "patch": {
+          "vote_agreement": 0.7975,
+          "human_minus_ci": [
+            0.017373749999999993,
+            0.14737999999999996
+          ],
+          "consensus_key_agreement": 0.8983050847457628,
+          "people_minus_model_key_ci": [
+            -0.0423728813559322,
+            0.11864406779661017
+          ],
+          "known_class_accuracy": 0.8125
+        },
+        "color": {
+          "vote_agreement": 0.44000000000000006,
+          "human_minus_ci": [
+            0.33594,
+            0.545429375
+          ],
+          "consensus_key_agreement": 0.4745762711864407,
+          "people_minus_model_key_ci": [
+            0.3135593220338983,
+            0.6016949152542372
+          ],
+          "known_class_accuracy": 0.425
+        },
+        "spatial": {
+          "vote_agreement": 0.425,
+          "human_minus_ci": [
+            0.34912750000000004,
+            0.5579556250000001
+          ],
+          "consensus_key_agreement": 0.4406779661016949,
+          "people_minus_model_key_ci": [
+            0.3472457627118644,
+            0.635593220338983
+          ],
+          "known_class_accuracy": 0.4375
+        },
+        "ensemble": {
+          "vote_agreement": 0.8775000000000001,
+          "human_minus_ci": [
+            -0.01105,
+            0.00915374999999998
+          ],
+          "consensus_key_agreement": 0.9661016949152542,
+          "people_minus_model_key_ci": [
+            -0.07627118644067797,
+            0.0
+          ],
+          "known_class_accuracy": 0.975
+        },
+        "human": {
+          "vote_agreement": 0.8764,
+          "human_minus_ci": [
+            0.0,
+            0.0
+          ],
+          "consensus_key_agreement": 0.9613559322033899,
+          "people_minus_model_key_ci": [
+            -0.06983898305084746,
+            0.010169491525423728
+          ],
+          "known_class_accuracy": 0.97075
+        },
+        "random": {
+          "vote_agreement": 0.689125,
+          "human_minus_ci": [
+            0.15067250000000004,
+            0.227550625
+          ],
+          "consensus_key_agreement": 0.7610169491525423,
+          "people_minus_model_key_ci": [
+            0.11186016949152543,
+            0.23152542372881355
+          ],
+          "known_class_accuracy": 0.715
+        },
+        "auto_aligned": {
+          "vote_agreement": 0.8775000000000001,
+          "human_minus_ci": [
+            -0.01105,
+            0.00915374999999998
+          ],
+          "consensus_key_agreement": 0.9661016949152542,
+          "people_minus_model_key_ci": [
+            -0.07627118644067797,
+            0.0
+          ],
+          "known_class_accuracy": 0.975
+        },
+        "auto_aligned_dot": {
+          "vote_agreement": 0.87745,
+          "human_minus_ci": [
+            -0.0109025,
+            0.00925187499999999
+          ],
+          "consensus_key_agreement": 0.9661016949152542,
+          "people_minus_model_key_ci": [
+            -0.07627118644067797,
+            0.0
+          ],
+          "known_class_accuracy": 0.974875
+        },
+        "auto_head": {
+          "vote_agreement": 0.8775000000000001,
+          "human_minus_ci": [
+            -0.01105,
+            0.00915374999999998
+          ],
+          "consensus_key_agreement": 0.9661016949152542,
+          "people_minus_model_key_ci": [
+            -0.07627118644067797,
+            0.0
+          ],
+          "known_class_accuracy": 0.975
+        },
+        "auto_dino": {
+          "vote_agreement": 0.87015,
+          "human_minus_ci": [
+            -0.017225625,
+            0.033776874999999984
+          ],
+          "consensus_key_agreement": 0.9599999999999999,
+          "people_minus_model_key_ci": [
+            -0.07560169491525424,
+            0.02288135593220339
+          ],
+          "known_class_accuracy": 0.953
+        },
+        "auto_ensemble": {
+          "vote_agreement": 0.8775000000000001,
+          "human_minus_ci": [
+            -0.01105,
+            0.00915374999999998
+          ],
+          "consensus_key_agreement": 0.9661016949152542,
+          "people_minus_model_key_ci": [
+            -0.07627118644067797,
+            0.0
+          ],
+          "known_class_accuracy": 0.975
+        },
+        "auto_qwen": {
+          "vote_agreement": 0.871075,
+          "human_minus_ci": [
+            -0.008226250000000001,
+            0.02365312499999998
+          ],
+          "consensus_key_agreement": 0.9623728813559322,
+          "people_minus_model_key_ci": [
+            -0.07561016949152542,
+            0.01491525423728813
+          ],
+          "known_class_accuracy": 0.968875
+        },
+        "auto_codex": {
+          "vote_agreement": 0.8768499999999999,
+          "human_minus_ci": [
+            -0.009075,
+            0.009203124999999982
+          ],
+          "consensus_key_agreement": 0.9652542372881356,
+          "people_minus_model_key_ci": [
+            -0.07508898305084746,
+            0.0028813559322033925
+          ],
+          "known_class_accuracy": 0.9755
+        },
+        "qwen": {
+          "vote_agreement": 0.79,
+          "human_minus_ci": [
+            0.03664625,
+            0.14355
+          ],
+          "consensus_key_agreement": 0.8813559322033898,
+          "people_minus_model_key_ci": [
+            -0.025423728813559324,
+            0.1271186440677966
+          ],
+          "known_class_accuracy": 0.85
+        },
+        "codex": {
+          "vote_agreement": 0.85,
+          "human_minus_ci": [
+            -0.017180625,
+            0.07175187499999999
+          ],
+          "consensus_key_agreement": 0.9661016949152542,
+          "people_minus_model_key_ci": [
+            -0.0847457627118644,
+            0.01694915254237288
+          ],
+          "known_class_accuracy": 0.85
+        }
+      }
+    }
+  }
+}
