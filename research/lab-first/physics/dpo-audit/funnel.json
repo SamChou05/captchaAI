@@ -1,0 +1,457 @@
+{
+  "source": {
+    "floating_point_admitted_occurrences": 3331,
+    "clips": 2000,
+    "rater_histogram": {
+      "3": 584,
+      "2": 1187,
+      "1": 171,
+      "5": 9,
+      "4": 40,
+      "6": 4,
+      "7": 1,
+      "12": 2,
+      "8": 2
+    },
+    "annotations": 4576,
+    "incomplete_triples": 3,
+    "law_mismatch_prompt_ids": [
+      158
+    ],
+    "n_raters": 352,
+    "prompts": 250,
+    "screens_complete": {
+      "2": 37,
+      "3": 1498,
+      "1": 5
+    },
+    "screens_raw": {
+      "2": 34,
+      "3": 1501,
+      "1": 5
+    },
+    "retained_pair_multiplicity": {
+      "2": 505,
+      "8": 1,
+      "3": 51,
+      "1": 2106,
+      "4": 7,
+      "5": 2,
+      "12": 1,
+      "6": 1
+    }
+  },
+  "pools": {
+    "display": {
+      "candidates": 4531,
+      "ties": 203,
+      "low": 731,
+      "raters": 264,
+      "accepted": 3333,
+      "unique_pairs": 2674,
+      "videos": 1816,
+      "prompts": 250,
+      "at_boundary": 288,
+      "margin_and_raters": {
+        "1": {
+          "1": 3597,
+          "2": 2653,
+          "3": 1767,
+          "4": 1122,
+          "6": 359
+        },
+        "2": {
+          "1": 3333,
+          "2": 2458,
+          "3": 1632,
+          "4": 1036,
+          "6": 323
+        },
+        "3": {
+          "1": 959,
+          "2": 697,
+          "3": 395,
+          "4": 230,
+          "6": 56
+        },
+        "4": {
+          "1": 127,
+          "2": 100,
+          "3": 33,
+          "4": 30,
+          "6": 3
+        }
+      }
+    },
+    "raw_display": {
+      "candidates": 4537,
+      "ties": 203,
+      "low": 732,
+      "raters": 267,
+      "accepted": 3335,
+      "unique_pairs": 2676,
+      "videos": 1816,
+      "prompts": 250,
+      "at_boundary": 288,
+      "margin_and_raters": {
+        "1": {
+          "1": 3602,
+          "2": 2658,
+          "3": 1771,
+          "4": 1126,
+          "6": 360
+        },
+        "2": {
+          "1": 3335,
+          "2": 2460,
+          "3": 1634,
+          "4": 1038,
+          "6": 324
+        },
+        "3": {
+          "1": 959,
+          "2": 697,
+          "3": 395,
+          "4": 230,
+          "6": 56
+        },
+        "4": {
+          "1": 127,
+          "2": 100,
+          "3": 33,
+          "4": 30,
+          "6": 3
+        }
+      }
+    },
+    "unique": {
+      "candidates": 3672,
+      "ties": 167,
+      "low": 567,
+      "raters": 264,
+      "accepted": 2674,
+      "unique_pairs": 2674,
+      "videos": 1816,
+      "prompts": 250,
+      "at_boundary": 240,
+      "margin_and_raters": {
+        "1": {
+          "1": 2938,
+          "2": 2163,
+          "3": 1471,
+          "4": 940,
+          "6": 302
+        },
+        "2": {
+          "1": 2674,
+          "2": 1968,
+          "3": 1336,
+          "4": 854,
+          "6": 266
+        },
+        "3": {
+          "1": 620,
+          "2": 436,
+          "3": 261,
+          "4": 150,
+          "6": 35
+        },
+        "4": {
+          "1": 42,
+          "2": 28,
+          "3": 13,
+          "4": 11,
+          "6": 1
+        }
+      }
+    },
+    "never": {
+      "candidates": 3324,
+      "ties": 153,
+      "low": 418,
+      "raters": 695,
+      "accepted": 2058,
+      "unique_pairs": 2058,
+      "videos": 1743,
+      "prompts": 250,
+      "at_boundary": 177,
+      "margin_and_raters": {
+        "1": {
+          "1": 2753,
+          "2": 2057,
+          "3": 1450,
+          "4": 967,
+          "6": 352
+        },
+        "2": {
+          "1": 2058,
+          "2": 1510,
+          "3": 1046,
+          "4": 693,
+          "6": 237
+        },
+        "3": {
+          "1": 216,
+          "2": 149,
+          "3": 87,
+          "4": 56,
+          "6": 16
+        },
+        "4": {
+          "1": 7,
+          "2": 6,
+          "3": 1,
+          "4": 0,
+          "6": 0
+        }
+      }
+    },
+    "all": {
+      "candidates": 7000,
+      "ties": 320,
+      "low": 985,
+      "raters": 961,
+      "accepted": 4734,
+      "unique_pairs": 4734,
+      "videos": 1829,
+      "prompts": 250,
+      "at_boundary": 417,
+      "margin_and_raters": {
+        "1": {
+          "1": 5695,
+          "2": 4224,
+          "3": 2924,
+          "4": 1910,
+          "6": 655
+        },
+        "2": {
+          "1": 4734,
+          "2": 3480,
+          "3": 2384,
+          "4": 1549,
+          "6": 504
+        },
+        "3": {
+          "1": 836,
+          "2": 585,
+          "3": 348,
+          "4": 206,
+          "6": 51
+        },
+        "4": {
+          "1": 49,
+          "2": 34,
+          "3": 14,
+          "4": 11,
+          "6": 1
+        }
+      }
+    }
+  },
+  "drop": {
+    "display": {
+      "scaled": {
+        "axes": {
+          "SA": {
+            "admitted": 3338,
+            "added": 372,
+            "lost": 367,
+            "same": 2942,
+            "admitted_reversed": 24,
+            "sign_reversed": 90,
+            "tied": 78
+          },
+          "PTV": {
+            "admitted": 3269,
+            "added": 290,
+            "lost": 354,
+            "same": 2968,
+            "admitted_reversed": 11,
+            "sign_reversed": 46,
+            "tied": 74
+          },
+          "persistence": {
+            "admitted": 3298,
+            "added": 342,
+            "lost": 377,
+            "same": 2940,
+            "admitted_reversed": 16,
+            "sign_reversed": 62,
+            "tied": 81
+          }
+        },
+        "any_retained_reversal": 51,
+        "any_change_among_original": 955
+      },
+      "unscaled": {
+        "axes": {
+          "SA": {
+            "admitted": 3035,
+            "added": 223,
+            "lost": 521,
+            "same": 2797,
+            "admitted_reversed": 15,
+            "sign_reversed": 90,
+            "tied": 78
+          },
+          "PTV": {
+            "admitted": 2956,
+            "added": 158,
+            "lost": 535,
+            "same": 2794,
+            "admitted_reversed": 4,
+            "sign_reversed": 46,
+            "tied": 74
+          },
+          "persistence": {
+            "admitted": 3016,
+            "added": 217,
+            "lost": 534,
+            "same": 2786,
+            "admitted_reversed": 13,
+            "sign_reversed": 62,
+            "tied": 81
+          }
+        },
+        "any_retained_reversal": 32,
+        "any_change_among_original": 1219
+      }
+    },
+    "unique": {
+      "scaled": {
+        "axes": {
+          "SA": {
+            "admitted": 2636,
+            "added": 273,
+            "lost": 311,
+            "same": 2344,
+            "admitted_reversed": 19,
+            "sign_reversed": 77,
+            "tied": 69
+          },
+          "PTV": {
+            "admitted": 2613,
+            "added": 224,
+            "lost": 285,
+            "same": 2378,
+            "admitted_reversed": 11,
+            "sign_reversed": 41,
+            "tied": 57
+          },
+          "persistence": {
+            "admitted": 2633,
+            "added": 274,
+            "lost": 315,
+            "same": 2345,
+            "admitted_reversed": 14,
+            "sign_reversed": 51,
+            "tied": 65
+          }
+        },
+        "any_retained_reversal": 44,
+        "any_change_among_original": 792
+      },
+      "unscaled": {
+        "axes": {
+          "SA": {
+            "admitted": 2416,
+            "added": 172,
+            "lost": 430,
+            "same": 2232,
+            "admitted_reversed": 12,
+            "sign_reversed": 77,
+            "tied": 69
+          },
+          "PTV": {
+            "admitted": 2381,
+            "added": 130,
+            "lost": 423,
+            "same": 2247,
+            "admitted_reversed": 4,
+            "sign_reversed": 41,
+            "tied": 57
+          },
+          "persistence": {
+            "admitted": 2424,
+            "added": 181,
+            "lost": 431,
+            "same": 2232,
+            "admitted_reversed": 11,
+            "sign_reversed": 51,
+            "tied": 65
+          }
+        },
+        "any_retained_reversal": 27,
+        "any_change_among_original": 986
+      }
+    },
+    "all": {
+      "scaled": {
+        "axes": {
+          "SA": {
+            "admitted": 4648,
+            "added": 481,
+            "lost": 567,
+            "same": 4138,
+            "admitted_reversed": 29,
+            "sign_reversed": 124,
+            "tied": 126
+          },
+          "PTV": {
+            "admitted": 4546,
+            "added": 378,
+            "lost": 566,
+            "same": 4151,
+            "admitted_reversed": 17,
+            "sign_reversed": 81,
+            "tied": 113
+          },
+          "persistence": {
+            "admitted": 4597,
+            "added": 458,
+            "lost": 595,
+            "same": 4110,
+            "admitted_reversed": 29,
+            "sign_reversed": 112,
+            "tied": 131
+          }
+        },
+        "any_retained_reversal": 75,
+        "any_change_among_original": 1467
+      },
+      "unscaled": {
+        "axes": {
+          "SA": {
+            "admitted": 4302,
+            "added": 331,
+            "lost": 763,
+            "same": 3951,
+            "admitted_reversed": 20,
+            "sign_reversed": 124,
+            "tied": 126
+          },
+          "PTV": {
+            "admitted": 4175,
+            "added": 231,
+            "lost": 790,
+            "same": 3935,
+            "admitted_reversed": 9,
+            "sign_reversed": 81,
+            "tied": 113
+          },
+          "persistence": {
+            "admitted": 4282,
+            "added": 319,
+            "lost": 771,
+            "same": 3940,
+            "admitted_reversed": 23,
+            "sign_reversed": 112,
+            "tied": 131
+          }
+        },
+        "any_retained_reversal": 52,
+        "any_change_among_original": 1764
+      }
+    }
+  }
+}

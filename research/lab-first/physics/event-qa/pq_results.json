@@ -1,0 +1,1100 @@
+{
+  "agreement": {
+    "primary": {
+      "count": 21,
+      "negative": 13,
+      "methods": {
+        "gpt5": {
+          "correct": 17,
+          "negative_caught": 9
+        },
+        "gpt54": {
+          "correct": 12,
+          "negative_caught": 5
+        },
+        "gpt55": {
+          "correct": 14,
+          "negative_caught": 6
+        },
+        "gemini": {
+          "correct": 13,
+          "negative_caught": 5
+        },
+        "gemini_pro": {
+          "correct": 13,
+          "negative_caught": 5
+        },
+        "majority": {
+          "correct": 15,
+          "negative_caught": 7
+        },
+        "yes": {
+          "correct": 8,
+          "negative_caught": 0
+        }
+      }
+    },
+    "action": {
+      "count": 126,
+      "negative": 67,
+      "methods": {
+        "gpt5": {
+          "correct": 94,
+          "negative_caught": 35
+        },
+        "gpt54": {
+          "correct": 81,
+          "negative_caught": 24
+        },
+        "gpt55": {
+          "correct": 87,
+          "negative_caught": 30
+        },
+        "gemini": {
+          "correct": 82,
+          "negative_caught": 25
+        },
+        "gemini_pro": {
+          "correct": 79,
+          "negative_caught": 20
+        },
+        "majority": {
+          "correct": 85,
+          "negative_caught": 26
+        },
+        "yes": {
+          "correct": 59,
+          "negative_caught": 0
+        }
+      }
+    },
+    "physics": {
+      "count": 129,
+      "negative": 67,
+      "methods": {
+        "gpt5": {
+          "correct": 99,
+          "negative_caught": 37
+        },
+        "gpt54": {
+          "correct": 86,
+          "negative_caught": 25
+        },
+        "gpt55": {
+          "correct": 86,
+          "negative_caught": 34
+        },
+        "gemini": {
+          "correct": 80,
+          "negative_caught": 18
+        },
+        "gemini_pro": {
+          "correct": 82,
+          "negative_caught": 24
+        },
+        "majority": {
+          "correct": 91,
+          "negative_caught": 30
+        },
+        "yes": {
+          "correct": 62,
+          "negative_caught": 0
+        }
+      }
+    }
+  },
+  "static": {
+    "primary": {
+      "count": 3,
+      "negative": 1,
+      "methods": {
+        "gpt5": {
+          "correct": 2,
+          "negative_caught": 0
+        },
+        "gpt54": {
+          "correct": 2,
+          "negative_caught": 0
+        },
+        "gpt55": {
+          "correct": 2,
+          "negative_caught": 0
+        },
+        "gemini": {
+          "correct": 2,
+          "negative_caught": 0
+        },
+        "gemini_pro": {
+          "correct": 2,
+          "negative_caught": 0
+        },
+        "majority": {
+          "correct": 2,
+          "negative_caught": 0
+        },
+        "yes": {
+          "correct": 2,
+          "negative_caught": 0
+        }
+      }
+    },
+    "action": {
+      "count": 0,
+      "negative": 0,
+      "methods": {
+        "gpt5": {
+          "correct": 0,
+          "negative_caught": 0
+        },
+        "gpt54": {
+          "correct": 0,
+          "negative_caught": 0
+        },
+        "gpt55": {
+          "correct": 0,
+          "negative_caught": 0
+        },
+        "gemini": {
+          "correct": 0,
+          "negative_caught": 0
+        },
+        "gemini_pro": {
+          "correct": 0,
+          "negative_caught": 0
+        },
+        "majority": {
+          "correct": 0,
+          "negative_caught": 0
+        },
+        "yes": {
+          "correct": 0,
+          "negative_caught": 0
+        }
+      }
+    },
+    "physics": {
+      "count": 15,
+      "negative": 5,
+      "methods": {
+        "gpt5": {
+          "correct": 10,
+          "negative_caught": 0
+        },
+        "gpt54": {
+          "correct": 10,
+          "negative_caught": 0
+        },
+        "gpt55": {
+          "correct": 10,
+          "negative_caught": 0
+        },
+        "gemini": {
+          "correct": 10,
+          "negative_caught": 0
+        },
+        "gemini_pro": {
+          "correct": 10,
+          "negative_caught": 0
+        },
+        "majority": {
+          "correct": 10,
+          "negative_caught": 0
+        },
+        "yes": {
+          "correct": 10,
+          "negative_caught": 0
+        }
+      }
+    }
+  },
+  "selection": {
+    "columns": [
+      "action",
+      "physics"
+    ],
+    "disputed": [
+      6,
+      7,
+      9,
+      32
+    ],
+    "prompts": {
+      "6": {
+        "diff": true,
+        "answer_varies": true,
+        "oracle": [
+          5.0,
+          4.33
+        ],
+        "methods": {
+          "ensemble_graph": [
+            5.0,
+            4.33
+          ],
+          "gpt5_event": [
+            4.0,
+            2.7767
+          ],
+          "gpt5_graph": [
+            5.0,
+            4.33
+          ],
+          "gpt54_event": [
+            3.5,
+            2.665
+          ],
+          "gpt54_graph": [
+            5.0,
+            4.33
+          ],
+          "gpt55_event": [
+            4.0,
+            2.7767
+          ],
+          "gpt55_graph": [
+            5.0,
+            4.33
+          ],
+          "gemini_event": [
+            4.0,
+            2.7767
+          ],
+          "gemini_graph": [
+            5.0,
+            4.33
+          ],
+          "gemini_pro_event": [
+            4.0,
+            2.7767
+          ],
+          "gemini_pro_graph": [
+            5.0,
+            3.665
+          ],
+          "majority_event": [
+            4.0,
+            2.7767
+          ],
+          "majority_gate3": [
+            5.0,
+            4.33
+          ],
+          "majority_gate1": [
+            5.0,
+            4.33
+          ],
+          "human_event": [
+            5.0,
+            3.665
+          ],
+          "human_graph": [
+            5.0,
+            4.33
+          ],
+          "human_gate3": [
+            5.0,
+            4.33
+          ],
+          "human_gate1": [
+            5.0,
+            4.33
+          ],
+          "always_sora": [
+            5.0,
+            4.33
+          ],
+          "always_wan": [
+            2.0,
+            1.0
+          ],
+          "always_veo": [
+            5.0,
+            3.0
+          ],
+          "random": [
+            4.0,
+            2.7767
+          ]
+        }
+      },
+      "7": {
+        "diff": true,
+        "answer_varies": false,
+        "oracle": [
+          4.67,
+          4.33
+        ],
+        "methods": {
+          "ensemble_graph": [
+            4.0,
+            1.0
+          ],
+          "gpt5_event": [
+            4.0,
+            1.0
+          ],
+          "gpt5_graph": [
+            4.0,
+            1.0
+          ],
+          "gpt54_event": [
+            4.0,
+            1.0
+          ],
+          "gpt54_graph": [
+            4.0,
+            1.0
+          ],
+          "gpt55_event": [
+            4.0,
+            1.0
+          ],
+          "gpt55_graph": [
+            4.0,
+            1.0
+          ],
+          "gemini_event": [
+            3.0,
+            2.0
+          ],
+          "gemini_graph": [
+            2.0,
+            3.0
+          ],
+          "gemini_pro_event": [
+            3.0,
+            2.0
+          ],
+          "gemini_pro_graph": [
+            2.0,
+            3.0
+          ],
+          "majority_event": [
+            4.0,
+            1.0
+          ],
+          "majority_gate3": [
+            4.0,
+            1.0
+          ],
+          "majority_gate1": [
+            4.0,
+            1.0
+          ],
+          "human_event": [
+            3.5567,
+            2.7767
+          ],
+          "human_graph": [
+            4.67,
+            4.33
+          ],
+          "human_gate3": [
+            4.0,
+            1.0
+          ],
+          "human_gate1": [
+            2.0,
+            3.0
+          ],
+          "always_sora": [
+            2.0,
+            3.0
+          ],
+          "always_wan": [
+            4.0,
+            1.0
+          ],
+          "always_veo": [
+            4.67,
+            4.33
+          ],
+          "random": [
+            3.5567,
+            2.7767
+          ]
+        }
+      },
+      "9": {
+        "diff": true,
+        "answer_varies": true,
+        "oracle": [
+          4.67,
+          2.67
+        ],
+        "methods": {
+          "ensemble_graph": [
+            4.67,
+            2.67
+          ],
+          "gpt5_event": [
+            4.335,
+            1.835
+          ],
+          "gpt5_graph": [
+            4.335,
+            1.835
+          ],
+          "gpt54_event": [
+            4.2233,
+            1.89
+          ],
+          "gpt54_graph": [
+            4.2233,
+            1.89
+          ],
+          "gpt55_event": [
+            4.2233,
+            1.89
+          ],
+          "gpt55_graph": [
+            4.2233,
+            1.89
+          ],
+          "gemini_event": [
+            4.2233,
+            1.89
+          ],
+          "gemini_graph": [
+            4.67,
+            2.67
+          ],
+          "gemini_pro_event": [
+            4.2233,
+            1.89
+          ],
+          "gemini_pro_graph": [
+            4.335,
+            1.835
+          ],
+          "majority_event": [
+            4.2233,
+            1.89
+          ],
+          "majority_gate3": [
+            4.67,
+            2.67
+          ],
+          "majority_gate1": [
+            4.67,
+            2.67
+          ],
+          "human_event": [
+            4.67,
+            2.67
+          ],
+          "human_graph": [
+            4.67,
+            2.67
+          ],
+          "human_gate3": [
+            4.67,
+            2.67
+          ],
+          "human_gate1": [
+            4.67,
+            2.67
+          ],
+          "always_sora": [
+            4.0,
+            2.0
+          ],
+          "always_wan": [
+            4.0,
+            1.0
+          ],
+          "always_veo": [
+            4.67,
+            2.67
+          ],
+          "random": [
+            4.2233,
+            1.89
+          ]
+        }
+      },
+      "20": {
+        "diff": false,
+        "answer_varies": true,
+        "oracle": [
+          5.0,
+          4.0
+        ],
+        "methods": {
+          "ensemble_graph": [
+            5.0,
+            4.0
+          ],
+          "gpt5_event": [
+            5.0,
+            4.0
+          ],
+          "gpt5_graph": [
+            5.0,
+            4.0
+          ],
+          "gpt54_event": [
+            4.0,
+            3.0
+          ],
+          "gpt54_graph": [
+            4.0,
+            3.0
+          ],
+          "gpt55_event": [
+            5.0,
+            4.0
+          ],
+          "gpt55_graph": [
+            5.0,
+            4.0
+          ],
+          "gemini_event": [
+            4.0,
+            3.0
+          ],
+          "gemini_graph": [
+            5.0,
+            4.0
+          ],
+          "gemini_pro_event": [
+            5.0,
+            4.0
+          ],
+          "gemini_pro_graph": [
+            5.0,
+            4.0
+          ],
+          "majority_event": [
+            5.0,
+            4.0
+          ],
+          "majority_gate3": [
+            5.0,
+            4.0
+          ],
+          "majority_gate1": [
+            5.0,
+            4.0
+          ],
+          "human_event": [
+            5.0,
+            4.0
+          ],
+          "human_graph": [
+            5.0,
+            4.0
+          ],
+          "human_gate3": [
+            5.0,
+            4.0
+          ],
+          "human_gate1": [
+            5.0,
+            4.0
+          ],
+          "always_sora": [
+            5.0,
+            4.0
+          ],
+          "always_wan": [
+            2.0,
+            1.0
+          ],
+          "always_veo": [
+            5.0,
+            4.0
+          ],
+          "random": [
+            4.0,
+            3.0
+          ]
+        }
+      },
+      "28": {
+        "diff": false,
+        "answer_varies": true,
+        "oracle": [
+          5.0,
+          5.0
+        ],
+        "methods": {
+          "ensemble_graph": [
+            5.0,
+            5.0
+          ],
+          "gpt5_event": [
+            5.0,
+            5.0
+          ],
+          "gpt5_graph": [
+            5.0,
+            5.0
+          ],
+          "gpt54_event": [
+            5.0,
+            5.0
+          ],
+          "gpt54_graph": [
+            5.0,
+            5.0
+          ],
+          "gpt55_event": [
+            5.0,
+            5.0
+          ],
+          "gpt55_graph": [
+            5.0,
+            5.0
+          ],
+          "gemini_event": [
+            5.0,
+            5.0
+          ],
+          "gemini_graph": [
+            4.3333,
+            4.6667
+          ],
+          "gemini_pro_event": [
+            5.0,
+            5.0
+          ],
+          "gemini_pro_graph": [
+            5.0,
+            5.0
+          ],
+          "majority_event": [
+            5.0,
+            5.0
+          ],
+          "majority_gate3": [
+            5.0,
+            5.0
+          ],
+          "majority_gate1": [
+            5.0,
+            5.0
+          ],
+          "human_event": [
+            5.0,
+            5.0
+          ],
+          "human_graph": [
+            5.0,
+            5.0
+          ],
+          "human_gate3": [
+            5.0,
+            5.0
+          ],
+          "human_gate1": [
+            5.0,
+            5.0
+          ],
+          "always_sora": [
+            5.0,
+            5.0
+          ],
+          "always_wan": [
+            3.0,
+            4.0
+          ],
+          "always_veo": [
+            5.0,
+            5.0
+          ],
+          "random": [
+            4.3333,
+            4.6667
+          ]
+        }
+      },
+      "32": {
+        "diff": true,
+        "answer_varies": true,
+        "oracle": [
+          4.0,
+          5.0
+        ],
+        "methods": {
+          "ensemble_graph": [
+            4.0,
+            3.0
+          ],
+          "gpt5_event": [
+            4.0,
+            4.0
+          ],
+          "gpt5_graph": [
+            4.0,
+            3.0
+          ],
+          "gpt54_event": [
+            3.6667,
+            3.3333
+          ],
+          "gpt54_graph": [
+            4.0,
+            3.0
+          ],
+          "gpt55_event": [
+            3.6667,
+            3.3333
+          ],
+          "gpt55_graph": [
+            4.0,
+            5.0
+          ],
+          "gemini_event": [
+            3.5,
+            3.5
+          ],
+          "gemini_graph": [
+            4.0,
+            3.0
+          ],
+          "gemini_pro_event": [
+            3.6667,
+            3.3333
+          ],
+          "gemini_pro_graph": [
+            4.0,
+            4.0
+          ],
+          "majority_event": [
+            3.6667,
+            3.3333
+          ],
+          "majority_gate3": [
+            4.0,
+            3.0
+          ],
+          "majority_gate1": [
+            4.0,
+            3.0
+          ],
+          "human_event": [
+            4.0,
+            5.0
+          ],
+          "human_graph": [
+            4.0,
+            3.0
+          ],
+          "human_gate3": [
+            4.0,
+            5.0
+          ],
+          "human_gate1": [
+            4.0,
+            5.0
+          ],
+          "always_sora": [
+            4.0,
+            5.0
+          ],
+          "always_wan": [
+            3.0,
+            2.0
+          ],
+          "always_veo": [
+            4.0,
+            3.0
+          ],
+          "random": [
+            3.6667,
+            3.3333
+          ]
+        }
+      },
+      "34": {
+        "diff": false,
+        "answer_varies": false,
+        "oracle": [
+          3.0,
+          4.0
+        ],
+        "methods": {
+          "ensemble_graph": [
+            2.0,
+            4.0
+          ],
+          "gpt5_event": [
+            2.0,
+            3.0
+          ],
+          "gpt5_graph": [
+            2.0,
+            4.0
+          ],
+          "gpt54_event": [
+            3.0,
+            3.0
+          ],
+          "gpt54_graph": [
+            3.0,
+            3.0
+          ],
+          "gpt55_event": [
+            3.0,
+            3.0
+          ],
+          "gpt55_graph": [
+            2.0,
+            4.0
+          ],
+          "gemini_event": [
+            2.0,
+            4.0
+          ],
+          "gemini_graph": [
+            2.0,
+            4.0
+          ],
+          "gemini_pro_event": [
+            2.0,
+            4.0
+          ],
+          "gemini_pro_graph": [
+            2.0,
+            4.0
+          ],
+          "majority_event": [
+            2.0,
+            3.0
+          ],
+          "majority_gate3": [
+            2.0,
+            4.0
+          ],
+          "majority_gate1": [
+            3.0,
+            3.0
+          ],
+          "human_event": [
+            2.0,
+            3.0
+          ],
+          "human_graph": [
+            3.0,
+            3.0
+          ],
+          "human_gate3": [
+            2.0,
+            4.0
+          ],
+          "human_gate1": [
+            3.0,
+            3.0
+          ],
+          "always_sora": [
+            3.0,
+            3.0
+          ],
+          "always_wan": [
+            1.0,
+            2.0
+          ],
+          "always_veo": [
+            2.0,
+            4.0
+          ],
+          "random": [
+            2.0,
+            3.0
+          ]
+        }
+      }
+    },
+    "summary": {
+      "all": {
+        "ensemble_graph": [
+          4.239,
+          3.429
+        ],
+        "gpt5_event": [
+          4.048,
+          3.087
+        ],
+        "gpt5_graph": [
+          4.191,
+          3.309
+        ],
+        "gpt54_event": [
+          3.913,
+          2.841
+        ],
+        "gpt54_graph": [
+          4.175,
+          3.031
+        ],
+        "gpt55_event": [
+          4.127,
+          3.0
+        ],
+        "gpt55_graph": [
+          4.175,
+          3.603
+        ],
+        "gemini_event": [
+          3.675,
+          3.167
+        ],
+        "gemini_graph": [
+          3.858,
+          3.667
+        ],
+        "gemini_pro_event": [
+          3.841,
+          3.286
+        ],
+        "gemini_pro_graph": [
+          3.905,
+          3.643
+        ],
+        "majority_event": [
+          3.984,
+          3.0
+        ],
+        "majority_gate3": [
+          4.239,
+          3.429
+        ],
+        "majority_gate1": [
+          4.381,
+          3.286
+        ],
+        "human_event": [
+          4.175,
+          3.73
+        ],
+        "human_graph": [
+          4.477,
+          3.761
+        ],
+        "human_gate3": [
+          4.239,
+          3.714
+        ],
+        "human_gate1": [
+          4.096,
+          3.857
+        ],
+        "always_sora": [
+          4.0,
+          3.761
+        ],
+        "always_wan": [
+          2.714,
+          1.714
+        ],
+        "always_veo": [
+          4.334,
+          3.714
+        ],
+        "random": [
+          3.683,
+          3.063
+        ],
+        "oracle": [
+          4.477,
+          4.19
+        ]
+      },
+      "disputed": {
+        "ensemble_graph": [
+          4.418,
+          2.75
+        ],
+        "gpt5_event": [
+          4.084,
+          2.403
+        ],
+        "gpt5_graph": [
+          4.334,
+          2.541
+        ],
+        "gpt54_event": [
+          3.848,
+          2.222
+        ],
+        "gpt54_graph": [
+          4.306,
+          2.555
+        ],
+        "gpt55_event": [
+          3.972,
+          2.25
+        ],
+        "gpt55_graph": [
+          4.306,
+          3.055
+        ],
+        "gemini_event": [
+          3.681,
+          2.542
+        ],
+        "gemini_graph": [
+          3.918,
+          3.25
+        ],
+        "gemini_pro_event": [
+          3.722,
+          2.5
+        ],
+        "gemini_pro_graph": [
+          3.834,
+          3.125
+        ],
+        "majority_event": [
+          3.972,
+          2.25
+        ],
+        "majority_gate3": [
+          4.418,
+          2.75
+        ],
+        "majority_gate1": [
+          4.418,
+          2.75
+        ],
+        "human_event": [
+          4.307,
+          3.528
+        ],
+        "human_graph": [
+          4.585,
+          3.582
+        ],
+        "human_gate3": [
+          4.418,
+          3.25
+        ],
+        "human_gate1": [
+          3.918,
+          3.75
+        ],
+        "always_sora": [
+          3.75,
+          3.582
+        ],
+        "always_wan": [
+          3.25,
+          1.25
+        ],
+        "always_veo": [
+          4.585,
+          3.25
+        ],
+        "random": [
+          3.862,
+          2.694
+        ],
+        "oracle": [
+          4.585,
+          4.082
+        ]
+      }
+    }
+  }
+}

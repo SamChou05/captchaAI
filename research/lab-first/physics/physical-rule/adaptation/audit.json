@@ -1,0 +1,35 @@
+{
+  "selected_clips": 448,
+  "unique_video_digests": 448,
+  "prompts": 224,
+  "vp2": {
+    "train": 3343,
+    "train_generators": {
+      "cogvideoX5b": 1150,
+      "cosmos": 1088,
+      "hunyuan": 1105
+    },
+    "normalized_prompt_overlap": 0,
+    "url_overlap": 0
+  },
+  "vf2": {
+    "training_paths": 26634,
+    "distinct_prompts": 2933,
+    "wan14B": 280,
+    "wan1.3B": 1460,
+    "prompt_overlap": 0
+  },
+  "travl": {
+    "unique_files": 3482,
+    "luma_named_videos": 39,
+    "shared_sha256": 0
+  },
+  "clip_durations": {
+    "wan": [
+      3.8125
+    ],
+    "ray2": [
+      5.208333333333333
+    ]
+  }
+}

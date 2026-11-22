@@ -1,0 +1,1452 @@
+{
+  "all": {
+    "n": 116,
+    "valid_prompt_counts_train": [
+      46,
+      42,
+      43,
+      61,
+      45
+    ],
+    "test_permutations": 1760,
+    "metrics": {
+      "preference_agreement": {
+        "mean": {
+          "veo": 0.51258,
+          "wan": 0.48742,
+          "random": 0.5,
+          "phyjudge": 0.50005,
+          "qwen": 0.50631,
+          "codex": 0.54506,
+          "phyprobe": 0.50917,
+          "human_full": 0.60607,
+          "human_PTV": 0.56965,
+          "human_persistence": 0.56236,
+          "human_SA": 0.56763,
+          "answers": 0.56237,
+          "replicate": 0.55615,
+          "external_PTV_only1": 0.49043,
+          "external_persistence_only1": 0.49858,
+          "external_SA_only1": 0.48999,
+          "external": 0.48347,
+          "external_full": 0.49851,
+          "external_PTV": 0.48212,
+          "external_PTV_winner": 0.48676,
+          "external_PTV_bit": 0.48573,
+          "external_persistence": 0.48554,
+          "external_persistence_winner": 0.49711,
+          "external_persistence_bit": 0.47266,
+          "external_SA": 0.48482,
+          "external_SA_winner": 0.49791,
+          "external_SA_bit": 0.50309,
+          "all_model_PTV_only1": 0.42267,
+          "all_model_persistence_only1": 0.43125,
+          "all_model_SA_only1": 0.44399,
+          "all_model": 0.43023,
+          "all_model_full": 0.44814,
+          "all_model_PTV": 0.43572,
+          "all_model_PTV_winner": 0.42823,
+          "all_model_PTV_bit": 0.46202,
+          "all_model_persistence": 0.4403,
+          "all_model_persistence_winner": 0.44495,
+          "all_model_persistence_bit": 0.43623,
+          "all_model_SA": 0.45632,
+          "all_model_SA_winner": 0.44927,
+          "all_model_SA_bit": 0.44553,
+          "rich_PTV_only1": 0.47636,
+          "rich_persistence_only1": 0.47868,
+          "rich_SA_only1": 0.47426,
+          "rich": 0.4691,
+          "rich_full": 0.48892,
+          "rich_PTV": 0.47899,
+          "rich_PTV_winner": 0.48324,
+          "rich_PTV_bit": 0.4761,
+          "rich_persistence": 0.47985,
+          "rich_persistence_winner": 0.48128,
+          "rich_persistence_bit": 0.4741,
+          "rich_SA": 0.47178,
+          "rich_SA_winner": 0.4657,
+          "rich_SA_bit": 0.48727
+        },
+        "differences": {
+          "external_full_minus_external": [
+            0.01504,
+            -0.02088,
+            0.05723
+          ],
+          "external_PTV_minus_external": [
+            -0.00136,
+            -0.0245,
+            0.02384
+          ],
+          "external_PTV_bit_minus_external": [
+            0.00225,
+            -0.01975,
+            0.02676
+          ],
+          "external_PTV_only1_minus_external": [
+            0.00696,
+            -0.01175,
+            0.02928
+          ],
+          "external_PTV_winner_minus_external": [
+            0.00328,
+            -0.0212,
+            0.03007
+          ],
+          "external_persistence_minus_external": [
+            0.00207,
+            -0.02268,
+            0.03168
+          ],
+          "external_persistence_bit_minus_external": [
+            -0.01081,
+            -0.03527,
+            0.01541
+          ],
+          "external_persistence_only1_minus_external": [
+            0.0151,
+            0.00193,
+            0.03384
+          ],
+          "external_persistence_winner_minus_external": [
+            0.01363,
+            -0.00975,
+            0.04227
+          ],
+          "external_SA_minus_external": [
+            0.00135,
+            -0.03187,
+            0.03803
+          ],
+          "external_SA_bit_minus_external": [
+            0.01961,
+            -0.01749,
+            0.06178
+          ],
+          "external_SA_only1_minus_external": [
+            0.00651,
+            -0.01658,
+            0.03248
+          ],
+          "external_SA_winner_minus_external": [
+            0.01444,
+            -0.0322,
+            0.0651
+          ],
+          "all_model_full_minus_all_model": [
+            0.01792,
+            -0.01522,
+            0.05455
+          ],
+          "all_model_PTV_minus_all_model": [
+            0.0055,
+            -0.03026,
+            0.0431
+          ],
+          "all_model_PTV_bit_minus_all_model": [
+            0.0318,
+            -0.00891,
+            0.07376
+          ],
+          "all_model_PTV_only1_minus_all_model": [
+            -0.00756,
+            -0.02591,
+            0.0106
+          ],
+          "all_model_PTV_winner_minus_all_model": [
+            -0.002,
+            -0.0388,
+            0.03751
+          ],
+          "all_model_persistence_minus_all_model": [
+            0.01007,
+            -0.01358,
+            0.03707
+          ],
+          "all_model_persistence_bit_minus_all_model": [
+            0.006,
+            -0.01232,
+            0.02945
+          ],
+          "all_model_persistence_only1_minus_all_model": [
+            0.00103,
+            -0.01401,
+            0.01827
+          ],
+          "all_model_persistence_winner_minus_all_model": [
+            0.01472,
+            -0.01278,
+            0.04731
+          ],
+          "all_model_SA_minus_all_model": [
+            0.0261,
+            -0.01436,
+            0.06991
+          ],
+          "all_model_SA_bit_minus_all_model": [
+            0.01531,
+            -0.02014,
+            0.05637
+          ],
+          "all_model_SA_only1_minus_all_model": [
+            0.01377,
+            -0.00381,
+            0.03309
+          ],
+          "all_model_SA_winner_minus_all_model": [
+            0.01904,
+            -0.02341,
+            0.06644
+          ],
+          "rich_full_minus_rich": [
+            0.01982,
+            -0.02161,
+            0.06561
+          ],
+          "rich_PTV_minus_rich": [
+            0.00988,
+            -0.01647,
+            0.0416
+          ],
+          "rich_PTV_bit_minus_rich": [
+            0.00699,
+            -0.02097,
+            0.03757
+          ],
+          "rich_PTV_only1_minus_rich": [
+            0.00725,
+            -0.01048,
+            0.02822
+          ],
+          "rich_PTV_winner_minus_rich": [
+            0.01414,
+            -0.01136,
+            0.04562
+          ],
+          "rich_persistence_minus_rich": [
+            0.01074,
+            -0.01365,
+            0.03988
+          ],
+          "rich_persistence_bit_minus_rich": [
+            0.005,
+            -0.01724,
+            0.03154
+          ],
+          "rich_persistence_only1_minus_rich": [
+            0.00957,
+            -0.00551,
+            0.0262
+          ],
+          "rich_persistence_winner_minus_rich": [
+            0.01218,
+            -0.01042,
+            0.04056
+          ],
+          "rich_SA_minus_rich": [
+            0.00268,
+            -0.03876,
+            0.04705
+          ],
+          "rich_SA_bit_minus_rich": [
+            0.01817,
+            -0.0249,
+            0.06272
+          ],
+          "rich_SA_only1_minus_rich": [
+            0.00515,
+            -0.02206,
+            0.03394
+          ],
+          "rich_SA_winner_minus_rich": [
+            -0.0034,
+            -0.04977,
+            0.0443
+          ],
+          "human_full_minus_phyjudge": [
+            0.10601,
+            0.0234,
+            0.19483
+          ],
+          "human_PTV_minus_phyjudge": [
+            0.06959,
+            -0.00529,
+            0.14997
+          ],
+          "human_persistence_minus_phyjudge": [
+            0.06231,
+            -0.01018,
+            0.13742
+          ],
+          "human_SA_minus_phyjudge": [
+            0.06757,
+            -0.01295,
+            0.15127
+          ],
+          "human_full_minus_qwen": [
+            0.09975,
+            0.01528,
+            0.19093
+          ],
+          "human_PTV_minus_qwen": [
+            0.06333,
+            -0.0135,
+            0.14342
+          ],
+          "human_persistence_minus_qwen": [
+            0.05605,
+            -0.02065,
+            0.13404
+          ],
+          "human_SA_minus_qwen": [
+            0.06131,
+            -0.01797,
+            0.14535
+          ],
+          "human_full_minus_codex": [
+            0.061,
+            -0.00685,
+            0.13652
+          ],
+          "human_PTV_minus_codex": [
+            0.02458,
+            -0.04052,
+            0.09682
+          ],
+          "human_persistence_minus_codex": [
+            0.0173,
+            -0.05046,
+            0.08806
+          ],
+          "human_SA_minus_codex": [
+            0.02256,
+            -0.04727,
+            0.09652
+          ],
+          "human_full_minus_veo": [
+            0.09348,
+            0.01311,
+            0.17687
+          ],
+          "human_PTV_minus_veo": [
+            0.05706,
+            -0.01827,
+            0.13501
+          ],
+          "human_persistence_minus_veo": [
+            0.04978,
+            -0.02725,
+            0.13085
+          ],
+          "human_SA_minus_veo": [
+            0.05504,
+            -0.01866,
+            0.13381
+          ],
+          "human_full_minus_phyprobe": [
+            0.09689,
+            0.01872,
+            0.17765
+          ],
+          "human_PTV_minus_phyprobe": [
+            0.06047,
+            -0.00881,
+            0.13263
+          ],
+          "human_persistence_minus_phyprobe": [
+            0.05319,
+            -0.01806,
+            0.12842
+          ],
+          "human_SA_minus_phyprobe": [
+            0.05845,
+            -0.02283,
+            0.14228
+          ]
+        }
+      },
+      "selected_composite": {
+        "mean": {
+          "veo": 3.33699,
+          "wan": 3.38301,
+          "random": 3.36,
+          "phyjudge": 3.34438,
+          "qwen": 3.35459,
+          "codex": 3.42042,
+          "phyprobe": 3.40244,
+          "human_full": 3.48429,
+          "human_PTV": 3.46649,
+          "human_persistence": 3.4349,
+          "human_SA": 3.45291,
+          "answers": 3.44541,
+          "replicate": 3.44389,
+          "external_PTV_only1": 3.36981,
+          "external_persistence_only1": 3.37828,
+          "external_SA_only1": 3.36727,
+          "external": 3.3561,
+          "external_full": 3.38689,
+          "external_PTV": 3.36057,
+          "external_PTV_winner": 3.37257,
+          "external_PTV_bit": 3.35888,
+          "external_persistence": 3.36,
+          "external_persistence_winner": 3.37436,
+          "external_persistence_bit": 3.35742,
+          "external_SA": 3.3707,
+          "external_SA_winner": 3.39548,
+          "external_SA_bit": 3.38675,
+          "all_model_PTV_only1": 3.27745,
+          "all_model_persistence_only1": 3.28449,
+          "all_model_SA_only1": 3.30455,
+          "all_model": 3.27568,
+          "all_model_full": 3.30625,
+          "all_model_PTV": 3.30744,
+          "all_model_PTV_winner": 3.2856,
+          "all_model_PTV_bit": 3.34372,
+          "all_model_persistence": 3.29825,
+          "all_model_persistence_winner": 3.30576,
+          "all_model_persistence_bit": 3.29225,
+          "all_model_SA": 3.3317,
+          "all_model_SA_winner": 3.31496,
+          "all_model_SA_bit": 3.30929,
+          "rich_PTV_only1": 3.35596,
+          "rich_persistence_only1": 3.36204,
+          "rich_SA_only1": 3.35112,
+          "rich": 3.34628,
+          "rich_full": 3.38148,
+          "rich_PTV": 3.35695,
+          "rich_PTV_winner": 3.36211,
+          "rich_PTV_bit": 3.35329,
+          "rich_persistence": 3.36244,
+          "rich_persistence_winner": 3.36173,
+          "rich_persistence_bit": 3.35631,
+          "rich_SA": 3.35276,
+          "rich_SA_winner": 3.34931,
+          "rich_SA_bit": 3.37185
+        },
+        "differences": {
+          "external_full_minus_external": [
+            0.03079,
+            -0.02097,
+            0.09548
+          ],
+          "external_PTV_minus_external": [
+            0.00447,
+            -0.0241,
+            0.04034
+          ],
+          "external_PTV_bit_minus_external": [
+            0.00278,
+            -0.02956,
+            0.04152
+          ],
+          "external_PTV_only1_minus_external": [
+            0.01371,
+            -0.00963,
+            0.04448
+          ],
+          "external_PTV_winner_minus_external": [
+            0.01648,
+            -0.01253,
+            0.05399
+          ],
+          "external_persistence_minus_external": [
+            0.0039,
+            -0.02845,
+            0.04699
+          ],
+          "external_persistence_bit_minus_external": [
+            0.00132,
+            -0.02754,
+            0.04251
+          ],
+          "external_persistence_only1_minus_external": [
+            0.02218,
+            0.00111,
+            0.0545
+          ],
+          "external_persistence_winner_minus_external": [
+            0.01826,
+            -0.01498,
+            0.06115
+          ],
+          "external_SA_minus_external": [
+            0.0146,
+            -0.02306,
+            0.05791
+          ],
+          "external_SA_bit_minus_external": [
+            0.03066,
+            -0.01191,
+            0.08042
+          ],
+          "external_SA_only1_minus_external": [
+            0.01117,
+            -0.01683,
+            0.04244
+          ],
+          "external_SA_winner_minus_external": [
+            0.03939,
+            -0.02083,
+            0.11003
+          ],
+          "all_model_full_minus_all_model": [
+            0.03057,
+            -0.01765,
+            0.08746
+          ],
+          "all_model_PTV_minus_all_model": [
+            0.03176,
+            -0.02105,
+            0.09514
+          ],
+          "all_model_PTV_bit_minus_all_model": [
+            0.06804,
+            0.00469,
+            0.14064
+          ],
+          "all_model_PTV_only1_minus_all_model": [
+            0.00177,
+            -0.0163,
+            0.02157
+          ],
+          "all_model_PTV_winner_minus_all_model": [
+            0.00992,
+            -0.03855,
+            0.06823
+          ],
+          "all_model_persistence_minus_all_model": [
+            0.02257,
+            -0.01693,
+            0.07465
+          ],
+          "all_model_persistence_bit_minus_all_model": [
+            0.01657,
+            -0.01605,
+            0.06387
+          ],
+          "all_model_persistence_only1_minus_all_model": [
+            0.00881,
+            -0.01425,
+            0.03934
+          ],
+          "all_model_persistence_winner_minus_all_model": [
+            0.03008,
+            -0.01193,
+            0.08324
+          ],
+          "all_model_SA_minus_all_model": [
+            0.05602,
+            0.00467,
+            0.11886
+          ],
+          "all_model_SA_bit_minus_all_model": [
+            0.03361,
+            -0.01451,
+            0.09238
+          ],
+          "all_model_SA_only1_minus_all_model": [
+            0.02887,
+            0.00482,
+            0.05576
+          ],
+          "all_model_SA_winner_minus_all_model": [
+            0.03928,
+            -0.01463,
+            0.10465
+          ],
+          "rich_full_minus_rich": [
+            0.03519,
+            -0.01676,
+            0.0989
+          ],
+          "rich_PTV_minus_rich": [
+            0.01067,
+            -0.02003,
+            0.04778
+          ],
+          "rich_PTV_bit_minus_rich": [
+            0.007,
+            -0.02768,
+            0.04993
+          ],
+          "rich_PTV_only1_minus_rich": [
+            0.00968,
+            -0.01031,
+            0.03182
+          ],
+          "rich_PTV_winner_minus_rich": [
+            0.01583,
+            -0.01396,
+            0.05285
+          ],
+          "rich_persistence_minus_rich": [
+            0.01616,
+            -0.01616,
+            0.05819
+          ],
+          "rich_persistence_bit_minus_rich": [
+            0.01003,
+            -0.01628,
+            0.046
+          ],
+          "rich_persistence_only1_minus_rich": [
+            0.01576,
+            -0.00294,
+            0.03887
+          ],
+          "rich_persistence_winner_minus_rich": [
+            0.01545,
+            -0.01712,
+            0.05843
+          ],
+          "rich_SA_minus_rich": [
+            0.00648,
+            -0.03549,
+            0.05318
+          ],
+          "rich_SA_bit_minus_rich": [
+            0.02557,
+            -0.01835,
+            0.07341
+          ],
+          "rich_SA_only1_minus_rich": [
+            0.00483,
+            -0.02561,
+            0.03613
+          ],
+          "rich_SA_winner_minus_rich": [
+            0.00303,
+            -0.04698,
+            0.0557
+          ],
+          "human_full_minus_phyjudge": [
+            0.13991,
+            0.01731,
+            0.277
+          ],
+          "human_PTV_minus_phyjudge": [
+            0.12211,
+            0.00634,
+            0.25077
+          ],
+          "human_persistence_minus_phyjudge": [
+            0.09052,
+            -0.01635,
+            0.21201
+          ],
+          "human_SA_minus_phyjudge": [
+            0.10853,
+            -0.01117,
+            0.24039
+          ],
+          "human_full_minus_qwen": [
+            0.1297,
+            0.00462,
+            0.26856
+          ],
+          "human_PTV_minus_qwen": [
+            0.1119,
+            -0.00308,
+            0.24032
+          ],
+          "human_persistence_minus_qwen": [
+            0.08031,
+            -0.02941,
+            0.20774
+          ],
+          "human_SA_minus_qwen": [
+            0.09832,
+            -0.02247,
+            0.23341
+          ],
+          "human_full_minus_codex": [
+            0.06387,
+            -0.03914,
+            0.17669
+          ],
+          "human_PTV_minus_codex": [
+            0.04607,
+            -0.05251,
+            0.15442
+          ],
+          "human_persistence_minus_codex": [
+            0.01448,
+            -0.08262,
+            0.11726
+          ],
+          "human_SA_minus_codex": [
+            0.03249,
+            -0.07053,
+            0.14504
+          ],
+          "human_full_minus_veo": [
+            0.14731,
+            0.02235,
+            0.28141
+          ],
+          "human_PTV_minus_veo": [
+            0.12951,
+            0.01233,
+            0.25422
+          ],
+          "human_persistence_minus_veo": [
+            0.09791,
+            -0.01826,
+            0.2221
+          ],
+          "human_SA_minus_veo": [
+            0.11593,
+            -0.00657,
+            0.24943
+          ],
+          "human_full_minus_phyprobe": [
+            0.08185,
+            -0.02699,
+            0.19542
+          ],
+          "human_PTV_minus_phyprobe": [
+            0.06405,
+            -0.03781,
+            0.17366
+          ],
+          "human_persistence_minus_phyprobe": [
+            0.03246,
+            -0.07011,
+            0.14132
+          ],
+          "human_SA_minus_phyprobe": [
+            0.05048,
+            -0.06224,
+            0.16386
+          ]
+        }
+      }
+    }
+  },
+  "same_source": {
+    "n": 64,
+    "valid_prompt_counts_train": [
+      41,
+      41,
+      41,
+      41,
+      38
+    ],
+    "test_permutations": 264,
+    "metrics": {
+      "preference_agreement": {
+        "mean": {
+          "veo": 0.57242,
+          "wan": 0.42758,
+          "random": 0.5,
+          "phyjudge": 0.47607,
+          "qwen": 0.50732,
+          "codex": 0.61148,
+          "phyprobe": 0.57406,
+          "human_full": 0.59314,
+          "human_PTV": 0.56319,
+          "human_persistence": 0.54225,
+          "human_SA": 0.5612,
+          "answers": 0.6193,
+          "replicate": 0.59977,
+          "external_PTV_only1": 0.51773,
+          "external_persistence_only1": 0.50937,
+          "external_SA_only1": 0.53727,
+          "external": 0.51578,
+          "external_full": 0.54312,
+          "external_PTV": 0.54234,
+          "external_PTV_winner": 0.51109,
+          "external_PTV_bit": 0.51109,
+          "external_persistence": 0.51969,
+          "external_persistence_winner": 0.50406,
+          "external_persistence_bit": 0.49625,
+          "external_SA": 0.54703,
+          "external_SA_winner": 0.53922,
+          "external_SA_bit": 0.51578,
+          "all_model_PTV_only1": 0.535,
+          "all_model_persistence_only1": 0.51562,
+          "all_model_SA_only1": 0.54867,
+          "all_model": 0.53695,
+          "all_model_full": 0.55766,
+          "all_model_PTV": 0.53391,
+          "all_model_PTV_winner": 0.53977,
+          "all_model_PTV_bit": 0.54641,
+          "all_model_persistence": 0.53227,
+          "all_model_persistence_winner": 0.51664,
+          "all_model_persistence_bit": 0.52445,
+          "all_model_SA": 0.54477,
+          "all_model_SA_winner": 0.55648,
+          "all_model_SA_bit": 0.52328,
+          "rich_PTV_only1": 0.50645,
+          "rich_persistence_only1": 0.50156,
+          "rich_SA_only1": 0.52375,
+          "rich": 0.50602,
+          "rich_full": 0.55094,
+          "rich_PTV": 0.53453,
+          "rich_PTV_winner": 0.55016,
+          "rich_PTV_bit": 0.55211,
+          "rich_persistence": 0.51187,
+          "rich_persistence_winner": 0.49625,
+          "rich_persistence_bit": 0.48062,
+          "rich_SA": 0.52359,
+          "rich_SA_winner": 0.51578,
+          "rich_SA_bit": 0.50016
+        },
+        "differences": {
+          "external_full_minus_external": [
+            0.02734,
+            -0.01953,
+            0.08594
+          ],
+          "external_PTV_minus_external": [
+            0.02656,
+            -0.0125,
+            0.07422
+          ],
+          "external_PTV_bit_minus_external": [
+            -0.00469,
+            -0.05705,
+            0.04922
+          ],
+          "external_PTV_only1_minus_external": [
+            0.00195,
+            -0.02148,
+            0.02539
+          ],
+          "external_PTV_winner_minus_external": [
+            -0.00469,
+            -0.03516,
+            0.02734
+          ],
+          "external_persistence_minus_external": [
+            0.00391,
+            -0.02734,
+            0.04297
+          ],
+          "external_persistence_bit_minus_external": [
+            -0.01953,
+            -0.04297,
+            0.0
+          ],
+          "external_persistence_only1_minus_external": [
+            -0.00641,
+            -0.02734,
+            0.01117
+          ],
+          "external_persistence_winner_minus_external": [
+            -0.01172,
+            -0.03125,
+            0.0
+          ],
+          "external_SA_minus_external": [
+            0.03125,
+            -0.03125,
+            0.10156
+          ],
+          "external_SA_bit_minus_external": [
+            0.0,
+            -0.07031,
+            0.07812
+          ],
+          "external_SA_only1_minus_external": [
+            0.02148,
+            -0.00977,
+            0.05469
+          ],
+          "external_SA_winner_minus_external": [
+            0.02344,
+            -0.03906,
+            0.09375
+          ],
+          "all_model_full_minus_all_model": [
+            0.0207,
+            -0.05664,
+            0.10156
+          ],
+          "all_model_PTV_minus_all_model": [
+            -0.00305,
+            -0.08204,
+            0.07984
+          ],
+          "all_model_PTV_bit_minus_all_model": [
+            0.00945,
+            -0.0768,
+            0.10125
+          ],
+          "all_model_PTV_only1_minus_all_model": [
+            -0.00195,
+            -0.05469,
+            0.04692
+          ],
+          "all_model_PTV_winner_minus_all_model": [
+            0.00281,
+            -0.07531,
+            0.08484
+          ],
+          "all_model_persistence_minus_all_model": [
+            -0.00469,
+            -0.07422,
+            0.06484
+          ],
+          "all_model_persistence_bit_minus_all_model": [
+            -0.0125,
+            -0.08594,
+            0.05859
+          ],
+          "all_model_persistence_only1_minus_all_model": [
+            -0.02133,
+            -0.07016,
+            0.02164
+          ],
+          "all_model_persistence_winner_minus_all_model": [
+            -0.02031,
+            -0.09375,
+            0.05312
+          ],
+          "all_model_SA_minus_all_model": [
+            0.00781,
+            -0.0625,
+            0.07812
+          ],
+          "all_model_SA_bit_minus_all_model": [
+            -0.01367,
+            -0.08594,
+            0.0625
+          ],
+          "all_model_SA_only1_minus_all_model": [
+            0.01172,
+            -0.03125,
+            0.05859
+          ],
+          "all_model_SA_winner_minus_all_model": [
+            0.01953,
+            -0.06641,
+            0.10547
+          ],
+          "rich_full_minus_rich": [
+            0.04492,
+            -0.01758,
+            0.11914
+          ],
+          "rich_PTV_minus_rich": [
+            0.02852,
+            -0.02617,
+            0.09414
+          ],
+          "rich_PTV_bit_minus_rich": [
+            0.04609,
+            -0.00859,
+            0.11055
+          ],
+          "rich_PTV_only1_minus_rich": [
+            0.00043,
+            -0.02747,
+            0.03059
+          ],
+          "rich_PTV_winner_minus_rich": [
+            0.04414,
+            -0.01016,
+            0.10938
+          ],
+          "rich_persistence_minus_rich": [
+            0.00586,
+            -0.03906,
+            0.05864
+          ],
+          "rich_persistence_bit_minus_rich": [
+            -0.02539,
+            -0.07617,
+            0.02539
+          ],
+          "rich_persistence_only1_minus_rich": [
+            -0.00445,
+            -0.03431,
+            0.02626
+          ],
+          "rich_persistence_winner_minus_rich": [
+            -0.00977,
+            -0.06836,
+            0.05078
+          ],
+          "rich_SA_minus_rich": [
+            0.01758,
+            -0.03516,
+            0.07812
+          ],
+          "rich_SA_bit_minus_rich": [
+            -0.00586,
+            -0.08008,
+            0.07231
+          ],
+          "rich_SA_only1_minus_rich": [
+            0.01773,
+            -0.01156,
+            0.05859
+          ],
+          "rich_SA_winner_minus_rich": [
+            0.00977,
+            -0.07031,
+            0.09375
+          ],
+          "human_full_minus_phyjudge": [
+            0.11707,
+            -0.01111,
+            0.2516
+          ],
+          "human_PTV_minus_phyjudge": [
+            0.08712,
+            -0.02746,
+            0.20627
+          ],
+          "human_persistence_minus_phyjudge": [
+            0.06618,
+            -0.05732,
+            0.19142
+          ],
+          "human_SA_minus_phyjudge": [
+            0.08513,
+            -0.03156,
+            0.20623
+          ],
+          "human_full_minus_qwen": [
+            0.08582,
+            -0.04517,
+            0.22254
+          ],
+          "human_PTV_minus_qwen": [
+            0.05587,
+            -0.06424,
+            0.18316
+          ],
+          "human_persistence_minus_qwen": [
+            0.03493,
+            -0.09039,
+            0.16179
+          ],
+          "human_SA_minus_qwen": [
+            0.05388,
+            -0.05795,
+            0.17449
+          ],
+          "human_full_minus_codex": [
+            -0.01835,
+            -0.12674,
+            0.08854
+          ],
+          "human_PTV_minus_codex": [
+            -0.04829,
+            -0.14999,
+            0.05098
+          ],
+          "human_persistence_minus_codex": [
+            -0.06923,
+            -0.17698,
+            0.04232
+          ],
+          "human_SA_minus_codex": [
+            -0.05029,
+            -0.16097,
+            0.05829
+          ],
+          "human_full_minus_veo": [
+            0.02072,
+            -0.10982,
+            0.15418
+          ],
+          "human_PTV_minus_veo": [
+            -0.00923,
+            -0.13131,
+            0.11761
+          ],
+          "human_persistence_minus_veo": [
+            -0.03017,
+            -0.15595,
+            0.09777
+          ],
+          "human_SA_minus_veo": [
+            -0.01122,
+            -0.12661,
+            0.10874
+          ],
+          "human_full_minus_phyprobe": [
+            0.01908,
+            -0.10352,
+            0.14212
+          ],
+          "human_PTV_minus_phyprobe": [
+            -0.01087,
+            -0.1196,
+            0.10111
+          ],
+          "human_persistence_minus_phyprobe": [
+            -0.03181,
+            -0.14193,
+            0.07887
+          ],
+          "human_SA_minus_phyprobe": [
+            -0.01286,
+            -0.14323,
+            0.11491
+          ]
+        }
+      },
+      "selected_composite": {
+        "mean": {
+          "veo": 3.44543,
+          "wan": 3.3849,
+          "random": 3.41516,
+          "phyjudge": 3.36167,
+          "qwen": 3.38641,
+          "codex": 3.57174,
+          "phyprobe": 3.56372,
+          "human_full": 3.52883,
+          "human_PTV": 3.51602,
+          "human_persistence": 3.49431,
+          "human_SA": 3.50089,
+          "answers": 3.57369,
+          "replicate": 3.55872,
+          "external_PTV_only1": 3.3953,
+          "external_persistence_only1": 3.38512,
+          "external_SA_only1": 3.422,
+          "external": 3.39465,
+          "external_full": 3.4233,
+          "external_PTV": 3.41747,
+          "external_PTV_winner": 3.38101,
+          "external_PTV_bit": 3.38101,
+          "external_persistence": 3.40247,
+          "external_persistence_winner": 3.37642,
+          "external_persistence_bit": 3.3595,
+          "external_SA": 3.422,
+          "external_SA_winner": 3.41288,
+          "external_SA_bit": 3.38944,
+          "all_model_PTV_only1": 3.40161,
+          "all_model_persistence_only1": 3.38025,
+          "all_model_SA_only1": 3.41918,
+          "all_model": 3.41398,
+          "all_model_full": 3.43944,
+          "all_model_PTV": 3.39887,
+          "all_model_PTV_winner": 3.40538,
+          "all_model_PTV_bit": 3.41247,
+          "all_model_persistence": 3.4147,
+          "all_model_persistence_winner": 3.38476,
+          "all_model_persistence_bit": 3.40429,
+          "all_model_SA": 3.45043,
+          "all_model_SA_winner": 3.4309,
+          "all_model_SA_bit": 3.39705,
+          "rich_PTV_only1": 3.36819,
+          "rich_persistence_only1": 3.36689,
+          "rich_SA_only1": 3.39736,
+          "rich": 3.38163,
+          "rich_full": 3.43111,
+          "rich_PTV": 3.40575,
+          "rich_PTV_winner": 3.42398,
+          "rich_PTV_bit": 3.42918,
+          "rich_persistence": 3.38944,
+          "rich_persistence_winner": 3.36731,
+          "rich_persistence_bit": 3.34517,
+          "rich_SA": 3.40767,
+          "rich_SA_winner": 3.3647,
+          "rich_SA_bit": 3.37252
+        },
+        "differences": {
+          "external_full_minus_external": [
+            0.02865,
+            -0.02604,
+            0.08724
+          ],
+          "external_PTV_minus_external": [
+            0.02281,
+            -0.01365,
+            0.0651
+          ],
+          "external_PTV_bit_minus_external": [
+            -0.01365,
+            -0.07552,
+            0.04297
+          ],
+          "external_PTV_only1_minus_external": [
+            0.00065,
+            -0.01693,
+            0.01823
+          ],
+          "external_PTV_winner_minus_external": [
+            -0.01365,
+            -0.05599,
+            0.02486
+          ],
+          "external_persistence_minus_external": [
+            0.00781,
+            -0.04297,
+            0.07552
+          ],
+          "external_persistence_bit_minus_external": [
+            -0.03516,
+            -0.08073,
+            0.0
+          ],
+          "external_persistence_only1_minus_external": [
+            -0.00953,
+            -0.04688,
+            0.01521
+          ],
+          "external_persistence_winner_minus_external": [
+            -0.01823,
+            -0.05208,
+            0.00391
+          ],
+          "external_SA_minus_external": [
+            0.02734,
+            -0.08337,
+            0.1237
+          ],
+          "external_SA_bit_minus_external": [
+            -0.00521,
+            -0.10938,
+            0.08594
+          ],
+          "external_SA_only1_minus_external": [
+            0.02734,
+            -0.00133,
+            0.0625
+          ],
+          "external_SA_winner_minus_external": [
+            0.01823,
+            -0.08073,
+            0.10156
+          ],
+          "all_model_full_minus_all_model": [
+            0.02547,
+            -0.05917,
+            0.11604
+          ],
+          "all_model_PTV_minus_all_model": [
+            -0.0151,
+            -0.10417,
+            0.06953
+          ],
+          "all_model_PTV_bit_minus_all_model": [
+            -0.00151,
+            -0.09786,
+            0.09615
+          ],
+          "all_model_PTV_only1_minus_all_model": [
+            -0.01237,
+            -0.07358,
+            0.04102
+          ],
+          "all_model_PTV_winner_minus_all_model": [
+            -0.00859,
+            -0.09505,
+            0.07448
+          ],
+          "all_model_persistence_minus_all_model": [
+            0.00073,
+            -0.09099,
+            0.09449
+          ],
+          "all_model_persistence_bit_minus_all_model": [
+            -0.00969,
+            -0.09954,
+            0.07886
+          ],
+          "all_model_persistence_only1_minus_all_model": [
+            -0.03372,
+            -0.08972,
+            0.01433
+          ],
+          "all_model_persistence_winner_minus_all_model": [
+            -0.02922,
+            -0.10939,
+            0.0463
+          ],
+          "all_model_SA_minus_all_model": [
+            0.03646,
+            -0.01563,
+            0.09635
+          ],
+          "all_model_SA_bit_minus_all_model": [
+            -0.01693,
+            -0.11719,
+            0.0651
+          ],
+          "all_model_SA_only1_minus_all_model": [
+            0.00521,
+            -0.04297,
+            0.05339
+          ],
+          "all_model_SA_winner_minus_all_model": [
+            0.01693,
+            -0.09375,
+            0.12109
+          ],
+          "rich_full_minus_rich": [
+            0.04948,
+            -0.02214,
+            0.12891
+          ],
+          "rich_PTV_minus_rich": [
+            0.02411,
+            -0.0338,
+            0.09382
+          ],
+          "rich_PTV_bit_minus_rich": [
+            0.04755,
+            -0.00911,
+            0.11656
+          ],
+          "rich_PTV_only1_minus_rich": [
+            -0.01344,
+            -0.05404,
+            0.02018
+          ],
+          "rich_PTV_winner_minus_rich": [
+            0.04234,
+            -0.01495,
+            0.11266
+          ],
+          "rich_persistence_minus_rich": [
+            0.00781,
+            -0.05339,
+            0.08333
+          ],
+          "rich_persistence_bit_minus_rich": [
+            -0.03646,
+            -0.09115,
+            0.01823
+          ],
+          "rich_persistence_only1_minus_rich": [
+            -0.01474,
+            -0.0586,
+            0.02474
+          ],
+          "rich_persistence_winner_minus_rich": [
+            -0.01432,
+            -0.08073,
+            0.05732
+          ],
+          "rich_SA_minus_rich": [
+            0.02604,
+            -0.03255,
+            0.09245
+          ],
+          "rich_SA_bit_minus_rich": [
+            -0.00911,
+            -0.11331,
+            0.08594
+          ],
+          "rich_SA_only1_minus_rich": [
+            0.01573,
+            -0.00901,
+            0.04948
+          ],
+          "rich_SA_winner_minus_rich": [
+            -0.01693,
+            -0.14583,
+            0.09505
+          ],
+          "human_full_minus_phyjudge": [
+            0.16716,
+            -0.02687,
+            0.38852
+          ],
+          "human_PTV_minus_phyjudge": [
+            0.15436,
+            -0.03054,
+            0.36589
+          ],
+          "human_persistence_minus_phyjudge": [
+            0.13264,
+            -0.0602,
+            0.34701
+          ],
+          "human_SA_minus_phyjudge": [
+            0.13922,
+            -0.04047,
+            0.34104
+          ],
+          "human_full_minus_qwen": [
+            0.14242,
+            -0.0537,
+            0.37355
+          ],
+          "human_PTV_minus_qwen": [
+            0.12962,
+            -0.06331,
+            0.35377
+          ],
+          "human_persistence_minus_qwen": [
+            0.1079,
+            -0.08264,
+            0.32514
+          ],
+          "human_SA_minus_qwen": [
+            0.11448,
+            -0.06901,
+            0.32672
+          ],
+          "human_full_minus_codex": [
+            -0.04291,
+            -0.20409,
+            0.1184
+          ],
+          "human_PTV_minus_codex": [
+            -0.05571,
+            -0.20942,
+            0.08693
+          ],
+          "human_persistence_minus_codex": [
+            -0.07743,
+            -0.22809,
+            0.08086
+          ],
+          "human_SA_minus_codex": [
+            -0.07085,
+            -0.23591,
+            0.0815
+          ],
+          "human_full_minus_veo": [
+            0.08339,
+            -0.11046,
+            0.30806
+          ],
+          "human_PTV_minus_veo": [
+            0.07059,
+            -0.11735,
+            0.28826
+          ],
+          "human_persistence_minus_veo": [
+            0.04887,
+            -0.13863,
+            0.26607
+          ],
+          "human_SA_minus_veo": [
+            0.05545,
+            -0.14898,
+            0.28105
+          ],
+          "human_full_minus_phyprobe": [
+            -0.03489,
+            -0.19651,
+            0.11904
+          ],
+          "human_PTV_minus_phyprobe": [
+            -0.04769,
+            -0.19466,
+            0.09647
+          ],
+          "human_persistence_minus_phyprobe": [
+            -0.06941,
+            -0.21442,
+            0.07187
+          ],
+          "human_SA_minus_phyprobe": [
+            -0.06283,
+            -0.23569,
+            0.10384
+          ]
+        }
+      }
+    }
+  }
+}

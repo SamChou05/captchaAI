@@ -1,0 +1,30 @@
+# Eight short examples for a local timing study
+
+I selected eight tabletop scenes after inspecting nine-frame strips of 80 generated videos. Each scene has two complete **5.0625-second** clips from the Wan2.2 family. The files show objects without identifiable people. Both candidates share the filmed initial condition. They differ in whether the expected action unfolds, its timing and other artifacts. This is an intentionally varied set for trying the question and estimating the time it takes. A representative training-data test should draw fresh items independently of this selection. The examples extend beyond the LTX and Cosmos replication and share some source scenes. [Exact clip IDs, source URLs, hashes and descriptions](manifest.json)
+
+The original MP4s are staged under `/private/tmp/lab-first/physics/replication/pilot/media/`. From this repository folder run `python3 fetch.py /path/to/local/study` to reproduce the 16 files, checksums, manifest and attribution text in a chosen directory. Each case contains `clips`, a list of relative file paths, and an optional plain-language two-step cue. The original prompt is in a separate field. Randomize the displayed side and omit model identities when asking for a preference.
+
+| Example | Two steps to look for |
+|---|---|
+| The arch | Pink block touches the arch → arch falls |
+| The pillows | Claws open → objects land on pillows |
+| The sand | Claw lets go → ball lands in the sand |
+| The dominoes | Arm reaches the line → dominoes topple |
+| The potato | Potato enters water → water rises |
+| The paper | Claw lets go → paper reaches water |
+| The rolling balls | Balls meet → balls separate |
+| The duck | Claw opens → duck falls into box |
+
+## Question and participant burden
+
+The original one-clip question reads “To what extent does the temporal sequence of physical events follow a physically plausible order?” People selected one of five scores, from completely implausible to fully plausible. They actually saw three clips of a shared prompt on a desktop page, learned the rubric using examples, played all the clips, and answered several questions per clip. Their acquired ratings establish which information a single score may contain. First-attempt completion time, willingness to answer and clarity for a new visitor require a fresh test. The clip duration is the cost of watching one complete playback, plus the time needed to read and respond. Two visitors can each see one 5.06-second clip for a pair. Shorter crops could affect the judgments. [Original interface](https://github.com/NU-World-Model-Embodied-AI/PhyGround/blob/main/evals/human_eval/screenshots/07_rate_group.png) · [Original question](https://github.com/NU-World-Model-Embodied-AI/PhyGround/blob/main/evals/physics_criteria.py) · [Study protocol](https://arxiv.org/html/2605.10806)
+
+One possible simple instruction is **“Did the events happen in a believable order?”** For the arch, the optional cue is “The pink block touches the arch. Then the arch falls.” Offer five ordered response buttons for a direct comparison with the original score, plus a skip. For the direct preference version, play both clips in sync and ask **“Which clip shows those steps in the right order?”** Offer left, right, tie, neither and skip. Showing a specified action sequence introduces a prompt-following criterion. The original rating asked about physical plausibility. Compare the two questions on separate visitors' first rounds and evaluate against an independent group’s three-score preference. Measure whether each person understood the instruction, time to first response, skips and replays. Keep both correct and incorrect event depictions in the study so that a missing action and a reversed sequence can be distinguished.
+
+Use the following draft only for a local implementation that records the named fields on-device and exports solely when the participant chooses. The UI and storage behavior still need implementation. “Help us study how people judge computer-generated motion. This device will record your answer, which clip you saw, the time you took, and whether you replayed or skipped it. Taking part is optional. You can stop at any time. You decide whether to export your results.” Provide an explicit opt-in action and a way to leave. Explain the destination of any export before sharing it. A later collection intended for training should state that purpose and who receives the data when requesting consent.
+
+## Clip provenance and attribution
+
+The PhyGround release licenses its dataset under **CC BY 4.0**. All 16 candidates use initial scenes identifiable by exact names from Google DeepMind’s Physics-IQ, whose research materials also use CC BY 4.0. The Wan2.2 model authors publish the model under Apache 2.0 and state that they claim no rights to generated content. These published terms support a local, attributed pilot using the supplied files. They describe the stimuli. A new participant's responses have their own consent terms. Keep the links to the original files and note any future edits, such as cropping or changing playback speed. The supplied clips are unmodified. [PhyGround license](https://huggingface.co/datasets/NU-World-Model-Embodied-AI/phyground/blob/daafe35165db3c3f6832d92039c9ae8d6808274a/LICENSE) · [Physics-IQ terms](https://github.com/google-deepmind/physics-IQ-benchmark#license-and-disclaimer) · [Wan2.2 model and output terms](https://github.com/Wan-Video/Wan2.2#license-agreement) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+Suggested credit for the local pilot is “Generated examples from PhyGround by Lin and colleagues, 2026, using Wan2.2 with Physics-IQ conditioning footage © 2024 DeepMind Technologies Limited. Videos licensed under CC BY 4.0. Study instructions are adapted for this pilot.” Include links to the original dataset, original footage and license. [PhyGround](https://phyground.github.io/) · [Physics-IQ](https://github.com/google-deepmind/physics-IQ-benchmark) · [License](https://creativecommons.org/licenses/by/4.0/)

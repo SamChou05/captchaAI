@@ -1,0 +1,1506 @@
+{
+  "PTV": {
+    "mean": {
+      "phyjudge": {
+        "ordinal_mse": 1.52761,
+        "binary_brier": 0.23294,
+        "binary_accuracy": 0.61638,
+        "retained_rating": 3.55952,
+        "bit_retained_rating": 3.55952
+      },
+      "qwen": {
+        "ordinal_mse": 1.91334,
+        "binary_brier": 0.26444,
+        "binary_accuracy": 0.56753,
+        "retained_rating": 3.39881,
+        "bit_retained_rating": 3.39881
+      },
+      "codex": {
+        "ordinal_mse": 1.69468,
+        "binary_brier": 0.31897,
+        "binary_accuracy": 0.58621,
+        "retained_rating": 3.57013,
+        "bit_retained_rating": 3.47964
+      },
+      "average": {
+        "ordinal_mse": 1.63405,
+        "binary_brier": 0.23789,
+        "binary_accuracy": 0.59052,
+        "retained_rating": 3.5625,
+        "bit_retained_rating": 3.56548
+      },
+      "population": {
+        "ordinal_mse": 1.73327,
+        "binary_brier": 0.25544,
+        "binary_accuracy": 0.48547,
+        "retained_rating": 3.24683,
+        "bit_retained_rating": 3.24683
+      },
+      "shift": {
+        "ordinal_mse": 1.55261,
+        "binary_brier": 0.23605,
+        "binary_accuracy": 0.61052,
+        "retained_rating": 3.55952,
+        "bit_retained_rating": 3.55952
+      },
+      "model_human": {
+        "ordinal_mse": 1.60282,
+        "binary_brier": 0.25237,
+        "binary_accuracy": 0.57284,
+        "retained_rating": 3.54201,
+        "bit_retained_rating": 3.49555
+      },
+      "all_human": {
+        "ordinal_mse": 1.58757,
+        "binary_brier": 0.2479,
+        "binary_accuracy": 0.59112,
+        "retained_rating": 3.58468,
+        "bit_retained_rating": 3.5378
+      },
+      "features_human": {
+        "ordinal_mse": 1.71582,
+        "binary_brier": 0.26492,
+        "binary_accuracy": 0.52439,
+        "retained_rating": 3.43015,
+        "bit_retained_rating": 3.40226
+      },
+      "model_shuffled": {
+        "ordinal_mse": 1.828,
+        "binary_brier": 0.26982,
+        "binary_accuracy": 0.49514,
+        "retained_rating": 3.24972,
+        "bit_retained_rating": 3.25249
+      },
+      "all_shuffled": {
+        "ordinal_mse": 1.86926,
+        "binary_brier": 0.27541,
+        "binary_accuracy": 0.49729,
+        "retained_rating": 3.2556,
+        "bit_retained_rating": 3.25884
+      },
+      "features_shuffled": {
+        "ordinal_mse": 1.8682,
+        "binary_brier": 0.27604,
+        "binary_accuracy": 0.49328,
+        "retained_rating": 3.24848,
+        "bit_retained_rating": 3.25144
+      },
+      "model_phyjudge": {
+        "ordinal_mse": 1.53565,
+        "binary_brier": 0.23406,
+        "binary_accuracy": 0.62514,
+        "retained_rating": 3.54783,
+        "bit_retained_rating": 3.54711
+      },
+      "all_phyjudge": {
+        "ordinal_mse": 1.52903,
+        "binary_brier": 0.23317,
+        "binary_accuracy": 0.62497,
+        "retained_rating": 3.55189,
+        "bit_retained_rating": 3.54975
+      },
+      "features_phyjudge": {
+        "ordinal_mse": 1.62324,
+        "binary_brier": 0.24494,
+        "binary_accuracy": 0.5723,
+        "retained_rating": 3.43641,
+        "bit_retained_rating": 3.43743
+      },
+      "model_qwen": {
+        "ordinal_mse": 1.83196,
+        "binary_brier": 0.25817,
+        "binary_accuracy": 0.56223,
+        "retained_rating": 3.43299,
+        "bit_retained_rating": 3.43811
+      },
+      "all_qwen": {
+        "ordinal_mse": 1.83398,
+        "binary_brier": 0.25829,
+        "binary_accuracy": 0.55934,
+        "retained_rating": 3.436,
+        "bit_retained_rating": 3.44185
+      },
+      "features_qwen": {
+        "ordinal_mse": 1.72222,
+        "binary_brier": 0.25617,
+        "binary_accuracy": 0.48655,
+        "retained_rating": 3.32237,
+        "bit_retained_rating": 3.32286
+      },
+      "model_codex": {
+        "ordinal_mse": 1.56849,
+        "binary_brier": 0.23959,
+        "binary_accuracy": 0.61555,
+        "retained_rating": 3.5164,
+        "bit_retained_rating": 3.5279
+      },
+      "all_codex": {
+        "ordinal_mse": 1.61498,
+        "binary_brier": 0.25079,
+        "binary_accuracy": 0.62314,
+        "retained_rating": 3.59547,
+        "bit_retained_rating": 3.60196
+      },
+      "features_codex": {
+        "ordinal_mse": 1.64865,
+        "binary_brier": 0.2562,
+        "binary_accuracy": 0.55261,
+        "retained_rating": 3.42865,
+        "bit_retained_rating": 3.40566
+      },
+      "calibrated": {
+        "ordinal_mse": 1.57586,
+        "binary_brier": 0.24171,
+        "binary_accuracy": 0.58677,
+        "retained_rating": 3.55788,
+        "bit_retained_rating": 3.55599
+      }
+    },
+    "model_human_minus_model_phyjudge": {
+      "ordinal_mse": [
+        0.06717,
+        -0.00527,
+        0.14029
+      ],
+      "binary_brier": [
+        0.01831,
+        0.00704,
+        0.02982
+      ],
+      "binary_accuracy": [
+        -0.0523,
+        -0.10082,
+        -0.00547
+      ],
+      "retained_rating": [
+        -0.00582,
+        -0.11702,
+        0.096
+      ],
+      "bit_retained_rating": [
+        -0.05156,
+        -0.16353,
+        0.05177
+      ]
+    },
+    "model_human_minus_model_qwen": {
+      "ordinal_mse": [
+        -0.22914,
+        -0.40036,
+        -0.06572
+      ],
+      "binary_brier": [
+        -0.0058,
+        -0.02825,
+        0.01683
+      ],
+      "binary_accuracy": [
+        0.01062,
+        -0.05272,
+        0.07406
+      ],
+      "retained_rating": [
+        0.10902,
+        -0.05363,
+        0.27927
+      ],
+      "bit_retained_rating": [
+        0.05744,
+        -0.09534,
+        0.21669
+      ]
+    },
+    "model_human_minus_phyjudge": {
+      "ordinal_mse": [
+        0.0752,
+        0.00062,
+        0.15036
+      ],
+      "binary_brier": [
+        0.01943,
+        0.00703,
+        0.03198
+      ],
+      "binary_accuracy": [
+        -0.04353,
+        -0.08968,
+        0.00282
+      ],
+      "retained_rating": [
+        -0.01751,
+        -0.12953,
+        0.08633
+      ],
+      "bit_retained_rating": [
+        -0.06397,
+        -0.17934,
+        0.04011
+      ]
+    },
+    "model_human_minus_model_shuffled": {
+      "ordinal_mse": [
+        -0.22518,
+        -0.37414,
+        -0.07532
+      ],
+      "binary_brier": [
+        -0.01745,
+        -0.03723,
+        0.0023
+      ],
+      "binary_accuracy": [
+        0.07771,
+        0.02773,
+        0.12893
+      ],
+      "retained_rating": [
+        0.29229,
+        0.13282,
+        0.45801
+      ],
+      "bit_retained_rating": [
+        0.24307,
+        0.09012,
+        0.40392
+      ]
+    },
+    "model_human_minus_shift": {
+      "ordinal_mse": [
+        0.0502,
+        -0.02328,
+        0.12361
+      ],
+      "binary_brier": [
+        0.01632,
+        0.0055,
+        0.02732
+      ],
+      "binary_accuracy": [
+        -0.03767,
+        -0.06933,
+        -0.00681
+      ],
+      "retained_rating": [
+        -0.01751,
+        -0.12953,
+        0.08633
+      ],
+      "bit_retained_rating": [
+        -0.06397,
+        -0.17934,
+        0.04011
+      ]
+    },
+    "model_human_minus_calibrated": {
+      "ordinal_mse": [
+        0.02696,
+        -0.05113,
+        0.10658
+      ],
+      "binary_brier": [
+        0.01066,
+        3e-05,
+        0.02165
+      ],
+      "binary_accuracy": [
+        -0.01392,
+        -0.04006,
+        0.01261
+      ],
+      "retained_rating": [
+        -0.01587,
+        -0.12703,
+        0.08798
+      ],
+      "bit_retained_rating": [
+        -0.06044,
+        -0.17435,
+        0.04251
+      ]
+    },
+    "model_human_minus_average": {
+      "ordinal_mse": [
+        -0.03124,
+        -0.14159,
+        0.07403
+      ],
+      "binary_brier": [
+        0.01448,
+        0.00049,
+        0.02854
+      ],
+      "binary_accuracy": [
+        -0.01767,
+        -0.06812,
+        0.03433
+      ],
+      "retained_rating": [
+        -0.02049,
+        -0.15361,
+        0.11349
+      ],
+      "bit_retained_rating": [
+        -0.06993,
+        -0.19106,
+        0.05146
+      ]
+    },
+    "features_human_minus_features_phyjudge": {
+      "ordinal_mse": [
+        0.09258,
+        0.01935,
+        0.1686
+      ],
+      "binary_brier": [
+        0.01998,
+        0.00723,
+        0.03303
+      ],
+      "binary_accuracy": [
+        -0.04791,
+        -0.09056,
+        -0.00557
+      ],
+      "retained_rating": [
+        -0.00626,
+        -0.1338,
+        0.1208
+      ],
+      "bit_retained_rating": [
+        -0.03516,
+        -0.16341,
+        0.08971
+      ]
+    },
+    "features_human_minus_features_qwen": {
+      "ordinal_mse": [
+        -0.0064,
+        -0.12507,
+        0.11082
+      ],
+      "binary_brier": [
+        0.00875,
+        -0.00864,
+        0.026
+      ],
+      "binary_accuracy": [
+        0.03784,
+        -0.03076,
+        0.10833
+      ],
+      "retained_rating": [
+        0.10778,
+        -0.03934,
+        0.2685
+      ],
+      "bit_retained_rating": [
+        0.0794,
+        -0.05537,
+        0.22339
+      ]
+    },
+    "features_human_minus_phyjudge": {
+      "ordinal_mse": [
+        0.18821,
+        0.06392,
+        0.31362
+      ],
+      "binary_brier": [
+        0.03198,
+        0.01178,
+        0.05363
+      ],
+      "binary_accuracy": [
+        -0.09199,
+        -0.15734,
+        -0.03209
+      ],
+      "retained_rating": [
+        -0.12937,
+        -0.33848,
+        0.06674
+      ],
+      "bit_retained_rating": [
+        -0.15726,
+        -0.35168,
+        0.02298
+      ]
+    },
+    "features_human_minus_shift": {
+      "ordinal_mse": [
+        0.16321,
+        0.04118,
+        0.28761
+      ],
+      "binary_brier": [
+        0.02887,
+        0.00898,
+        0.0498
+      ],
+      "binary_accuracy": [
+        -0.08613,
+        -0.14278,
+        -0.03318
+      ],
+      "retained_rating": [
+        -0.12937,
+        -0.33848,
+        0.06674
+      ],
+      "bit_retained_rating": [
+        -0.15726,
+        -0.35168,
+        0.02298
+      ]
+    },
+    "features_human_minus_calibrated": {
+      "ordinal_mse": [
+        0.13996,
+        0.03391,
+        0.25039
+      ],
+      "binary_brier": [
+        0.02321,
+        0.00698,
+        0.04049
+      ],
+      "binary_accuracy": [
+        -0.06238,
+        -0.11219,
+        -0.01638
+      ],
+      "retained_rating": [
+        -0.12773,
+        -0.33637,
+        0.06801
+      ],
+      "bit_retained_rating": [
+        -0.15373,
+        -0.34667,
+        0.02538
+      ]
+    },
+    "all_human_minus_all_phyjudge": {
+      "ordinal_mse": [
+        0.05854,
+        -0.03537,
+        0.15275
+      ],
+      "binary_brier": [
+        0.01473,
+        -0.00127,
+        0.03135
+      ],
+      "binary_accuracy": [
+        -0.03385,
+        -0.08676,
+        0.01756
+      ],
+      "retained_rating": [
+        0.03279,
+        -0.12222,
+        0.1816
+      ],
+      "bit_retained_rating": [
+        -0.01195,
+        -0.1758,
+        0.14607
+      ]
+    },
+    "all_human_minus_all_qwen": {
+      "ordinal_mse": [
+        -0.24641,
+        -0.43549,
+        -0.06949
+      ],
+      "binary_brier": [
+        -0.01039,
+        -0.03527,
+        0.01373
+      ],
+      "binary_accuracy": [
+        0.03178,
+        -0.03348,
+        0.09882
+      ],
+      "retained_rating": [
+        0.14868,
+        -0.04555,
+        0.33939
+      ],
+      "bit_retained_rating": [
+        0.09595,
+        -0.09569,
+        0.28273
+      ]
+    },
+    "all_human_minus_all_codex": {
+      "ordinal_mse": [
+        -0.02741,
+        -0.17951,
+        0.1145
+      ],
+      "binary_brier": [
+        -0.0029,
+        -0.02854,
+        0.02164
+      ],
+      "binary_accuracy": [
+        -0.03202,
+        -0.08043,
+        0.01674
+      ],
+      "retained_rating": [
+        -0.01079,
+        -0.15787,
+        0.13672
+      ],
+      "bit_retained_rating": [
+        -0.06416,
+        -0.19586,
+        0.05641
+      ]
+    },
+    "all_human_minus_phyjudge": {
+      "ordinal_mse": [
+        0.05995,
+        -0.04072,
+        0.16112
+      ],
+      "binary_brier": [
+        0.01496,
+        -0.00249,
+        0.03282
+      ],
+      "binary_accuracy": [
+        -0.02526,
+        -0.08001,
+        0.02862
+      ],
+      "retained_rating": [
+        0.02516,
+        -0.13012,
+        0.17215
+      ],
+      "bit_retained_rating": [
+        -0.02173,
+        -0.18698,
+        0.1363
+      ]
+    },
+    "all_human_minus_all_shuffled": {
+      "ordinal_mse": [
+        -0.28169,
+        -0.44049,
+        -0.12323
+      ],
+      "binary_brier": [
+        -0.02751,
+        -0.04942,
+        -0.00573
+      ],
+      "binary_accuracy": [
+        0.09383,
+        0.04354,
+        0.14429
+      ],
+      "retained_rating": [
+        0.32908,
+        0.18488,
+        0.47775
+      ],
+      "bit_retained_rating": [
+        0.27896,
+        0.13508,
+        0.42426
+      ]
+    },
+    "all_human_minus_shift": {
+      "ordinal_mse": [
+        0.03495,
+        -0.06586,
+        0.13614
+      ],
+      "binary_brier": [
+        0.01185,
+        -0.00474,
+        0.02853
+      ],
+      "binary_accuracy": [
+        -0.0194,
+        -0.06331,
+        0.02247
+      ],
+      "retained_rating": [
+        0.02516,
+        -0.13012,
+        0.17215
+      ],
+      "bit_retained_rating": [
+        -0.02173,
+        -0.18698,
+        0.1363
+      ]
+    },
+    "all_human_minus_calibrated": {
+      "ordinal_mse": [
+        0.01171,
+        -0.09265,
+        0.11601
+      ],
+      "binary_brier": [
+        0.00619,
+        -0.00981,
+        0.0226
+      ],
+      "binary_accuracy": [
+        0.00435,
+        -0.03631,
+        0.04457
+      ],
+      "retained_rating": [
+        0.0268,
+        -0.12743,
+        0.1741
+      ],
+      "bit_retained_rating": [
+        -0.01819,
+        -0.18214,
+        0.13858
+      ]
+    },
+    "all_human_minus_average": {
+      "ordinal_mse": [
+        -0.04649,
+        -0.17897,
+        0.08231
+      ],
+      "binary_brier": [
+        0.01001,
+        -0.00813,
+        0.02828
+      ],
+      "binary_accuracy": [
+        0.0006,
+        -0.05693,
+        0.05793
+      ],
+      "retained_rating": [
+        0.02218,
+        -0.15395,
+        0.18899
+      ],
+      "bit_retained_rating": [
+        -0.02768,
+        -0.20569,
+        0.14243
+      ]
+    },
+    "calibrated_minus_phyjudge": {
+      "ordinal_mse": [
+        0.04825,
+        0.01216,
+        0.08483
+      ],
+      "binary_brier": [
+        0.00877,
+        -1e-05,
+        0.01752
+      ],
+      "binary_accuracy": [
+        -0.02961,
+        -0.06582,
+        0.00716
+      ],
+      "retained_rating": [
+        -0.00164,
+        -0.0032,
+        -0.00036
+      ],
+      "bit_retained_rating": [
+        -0.00353,
+        -0.00738,
+        -0.00042
+      ]
+    },
+    "shift_minus_phyjudge": {
+      "ordinal_mse": [
+        0.025,
+        0.01158,
+        0.03747
+      ],
+      "binary_brier": [
+        0.00311,
+        -0.00129,
+        0.00728
+      ],
+      "binary_accuracy": [
+        -0.00586,
+        -0.03527,
+        0.02471
+      ],
+      "retained_rating": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bit_retained_rating": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "persistence": {
+    "mean": {
+      "phyjudge": {
+        "ordinal_mse": 1.68641,
+        "binary_brier": 0.25402,
+        "binary_accuracy": 0.59555,
+        "retained_rating": 3.64286,
+        "bit_retained_rating": 3.64286
+      },
+      "qwen": {
+        "ordinal_mse": 1.75892,
+        "binary_brier": 0.26963,
+        "binary_accuracy": 0.5467,
+        "retained_rating": 3.60565,
+        "bit_retained_rating": 3.67262
+      },
+      "codex": {
+        "ordinal_mse": 1.86566,
+        "binary_brier": 0.38578,
+        "binary_accuracy": 0.5431,
+        "retained_rating": 3.61059,
+        "bit_retained_rating": 3.63085
+      },
+      "average": {
+        "ordinal_mse": 1.63197,
+        "binary_brier": 0.2458,
+        "binary_accuracy": 0.57687,
+        "retained_rating": 3.68452,
+        "bit_retained_rating": 3.73363
+      },
+      "population": {
+        "ordinal_mse": 1.71609,
+        "binary_brier": 0.25461,
+        "binary_accuracy": 0.50575,
+        "retained_rating": 3.49683,
+        "bit_retained_rating": 3.49683
+      },
+      "shift": {
+        "ordinal_mse": 1.70072,
+        "binary_brier": 0.25643,
+        "binary_accuracy": 0.56862,
+        "retained_rating": 3.64286,
+        "bit_retained_rating": 3.64286
+      },
+      "model_human": {
+        "ordinal_mse": 1.69248,
+        "binary_brier": 0.25755,
+        "binary_accuracy": 0.5385,
+        "retained_rating": 3.67993,
+        "bit_retained_rating": 3.65269
+      },
+      "all_human": {
+        "ordinal_mse": 1.71015,
+        "binary_brier": 0.26006,
+        "binary_accuracy": 0.54224,
+        "retained_rating": 3.6915,
+        "bit_retained_rating": 3.65473
+      },
+      "features_human": {
+        "ordinal_mse": 1.7855,
+        "binary_brier": 0.26942,
+        "binary_accuracy": 0.50991,
+        "retained_rating": 3.56812,
+        "bit_retained_rating": 3.56289
+      },
+      "model_shuffled": {
+        "ordinal_mse": 1.8068,
+        "binary_brier": 0.26814,
+        "binary_accuracy": 0.50374,
+        "retained_rating": 3.5028,
+        "bit_retained_rating": 3.49715
+      },
+      "all_shuffled": {
+        "ordinal_mse": 1.84873,
+        "binary_brier": 0.27471,
+        "binary_accuracy": 0.50503,
+        "retained_rating": 3.50074,
+        "bit_retained_rating": 3.49844
+      },
+      "features_shuffled": {
+        "ordinal_mse": 1.85656,
+        "binary_brier": 0.27461,
+        "binary_accuracy": 0.50065,
+        "retained_rating": 3.491,
+        "bit_retained_rating": 3.49155
+      },
+      "model_phyjudge": {
+        "ordinal_mse": 1.65912,
+        "binary_brier": 0.25112,
+        "binary_accuracy": 0.60143,
+        "retained_rating": 3.7094,
+        "bit_retained_rating": 3.70219
+      },
+      "all_phyjudge": {
+        "ordinal_mse": 1.65293,
+        "binary_brier": 0.25057,
+        "binary_accuracy": 0.60006,
+        "retained_rating": 3.71889,
+        "bit_retained_rating": 3.70665
+      },
+      "features_phyjudge": {
+        "ordinal_mse": 1.65483,
+        "binary_brier": 0.24898,
+        "binary_accuracy": 0.51834,
+        "retained_rating": 3.62896,
+        "bit_retained_rating": 3.63011
+      },
+      "model_qwen": {
+        "ordinal_mse": 1.73175,
+        "binary_brier": 0.26753,
+        "binary_accuracy": 0.55711,
+        "retained_rating": 3.67756,
+        "bit_retained_rating": 3.66936
+      },
+      "all_qwen": {
+        "ordinal_mse": 1.72926,
+        "binary_brier": 0.26685,
+        "binary_accuracy": 0.55789,
+        "retained_rating": 3.69098,
+        "bit_retained_rating": 3.6893
+      },
+      "features_qwen": {
+        "ordinal_mse": 1.72129,
+        "binary_brier": 0.26627,
+        "binary_accuracy": 0.54095,
+        "retained_rating": 3.57525,
+        "bit_retained_rating": 3.57987
+      },
+      "model_codex": {
+        "ordinal_mse": 1.6341,
+        "binary_brier": 0.25736,
+        "binary_accuracy": 0.57276,
+        "retained_rating": 3.70057,
+        "bit_retained_rating": 3.68379
+      },
+      "all_codex": {
+        "ordinal_mse": 1.74991,
+        "binary_brier": 0.30383,
+        "binary_accuracy": 0.56236,
+        "retained_rating": 3.59979,
+        "bit_retained_rating": 3.59357
+      },
+      "features_codex": {
+        "ordinal_mse": 1.67039,
+        "binary_brier": 0.26265,
+        "binary_accuracy": 0.5243,
+        "retained_rating": 3.62922,
+        "bit_retained_rating": 3.57251
+      },
+      "calibrated": {
+        "ordinal_mse": 1.66333,
+        "binary_brier": 0.25054,
+        "binary_accuracy": 0.53833,
+        "retained_rating": 3.63749,
+        "bit_retained_rating": 3.62082
+      }
+    },
+    "model_human_minus_model_phyjudge": {
+      "ordinal_mse": [
+        0.03336,
+        -0.04163,
+        0.11059
+      ],
+      "binary_brier": [
+        0.00643,
+        -0.00674,
+        0.01938
+      ],
+      "binary_accuracy": [
+        -0.06293,
+        -0.11115,
+        -0.01926
+      ],
+      "retained_rating": [
+        -0.02948,
+        -0.14622,
+        0.07354
+      ],
+      "bit_retained_rating": [
+        -0.04949,
+        -0.1871,
+        0.0768
+      ]
+    },
+    "model_human_minus_model_qwen": {
+      "ordinal_mse": [
+        -0.03927,
+        -0.1891,
+        0.11038
+      ],
+      "binary_brier": [
+        -0.00998,
+        -0.03014,
+        0.01026
+      ],
+      "binary_accuracy": [
+        -0.01861,
+        -0.07098,
+        0.03363
+      ],
+      "retained_rating": [
+        0.00237,
+        -0.16752,
+        0.16135
+      ],
+      "bit_retained_rating": [
+        -0.01667,
+        -0.17538,
+        0.13685
+      ]
+    },
+    "model_human_minus_phyjudge": {
+      "ordinal_mse": [
+        0.00608,
+        -0.07651,
+        0.08861
+      ],
+      "binary_brier": [
+        0.00352,
+        -0.01117,
+        0.01773
+      ],
+      "binary_accuracy": [
+        -0.05705,
+        -0.10547,
+        -0.01201
+      ],
+      "retained_rating": [
+        0.03707,
+        -0.07558,
+        0.15384
+      ],
+      "bit_retained_rating": [
+        0.00984,
+        -0.12855,
+        0.14437
+      ]
+    },
+    "model_human_minus_model_shuffled": {
+      "ordinal_mse": [
+        -0.11432,
+        -0.21184,
+        -0.01225
+      ],
+      "binary_brier": [
+        -0.01059,
+        -0.02211,
+        0.00146
+      ],
+      "binary_accuracy": [
+        0.03476,
+        0.00131,
+        0.06831
+      ],
+      "retained_rating": [
+        0.17713,
+        0.06154,
+        0.28995
+      ],
+      "bit_retained_rating": [
+        0.15554,
+        0.0537,
+        0.25616
+      ]
+    },
+    "model_human_minus_shift": {
+      "ordinal_mse": [
+        -0.00824,
+        -0.07949,
+        0.05959
+      ],
+      "binary_brier": [
+        0.00112,
+        -0.01012,
+        0.01157
+      ],
+      "binary_accuracy": [
+        -0.03012,
+        -0.06051,
+        0.00054
+      ],
+      "retained_rating": [
+        0.03707,
+        -0.07558,
+        0.15384
+      ],
+      "bit_retained_rating": [
+        0.00984,
+        -0.12855,
+        0.14437
+      ]
+    },
+    "model_human_minus_calibrated": {
+      "ordinal_mse": [
+        0.02915,
+        -0.02064,
+        0.0809
+      ],
+      "binary_brier": [
+        0.00701,
+        0.00052,
+        0.01359
+      ],
+      "binary_accuracy": [
+        0.00017,
+        -0.02311,
+        0.02486
+      ],
+      "retained_rating": [
+        0.04243,
+        -0.06317,
+        0.15125
+      ],
+      "bit_retained_rating": [
+        0.03187,
+        -0.08844,
+        0.15193
+      ]
+    },
+    "model_human_minus_average": {
+      "ordinal_mse": [
+        0.06052,
+        -0.01908,
+        0.14047
+      ],
+      "binary_brier": [
+        0.01175,
+        0.00156,
+        0.0218
+      ],
+      "binary_accuracy": [
+        -0.03837,
+        -0.08127,
+        0.00509
+      ],
+      "retained_rating": [
+        -0.0046,
+        -0.13949,
+        0.12045
+      ],
+      "bit_retained_rating": [
+        -0.08094,
+        -0.22281,
+        0.04212
+      ]
+    },
+    "features_human_minus_features_phyjudge": {
+      "ordinal_mse": [
+        0.13067,
+        0.05685,
+        0.21109
+      ],
+      "binary_brier": [
+        0.02044,
+        0.00946,
+        0.03171
+      ],
+      "binary_accuracy": [
+        -0.00843,
+        -0.05555,
+        0.03676
+      ],
+      "retained_rating": [
+        -0.06084,
+        -0.1818,
+        0.05326
+      ],
+      "bit_retained_rating": [
+        -0.06722,
+        -0.21865,
+        0.08117
+      ]
+    },
+    "features_human_minus_features_qwen": {
+      "ordinal_mse": [
+        0.06421,
+        -0.04577,
+        0.16601
+      ],
+      "binary_brier": [
+        0.00315,
+        -0.01706,
+        0.02292
+      ],
+      "binary_accuracy": [
+        -0.03104,
+        -0.08435,
+        0.02543
+      ],
+      "retained_rating": [
+        -0.00714,
+        -0.14126,
+        0.12478
+      ],
+      "bit_retained_rating": [
+        -0.01698,
+        -0.16862,
+        0.13155
+      ]
+    },
+    "features_human_minus_phyjudge": {
+      "ordinal_mse": [
+        0.09909,
+        -0.043,
+        0.2376
+      ],
+      "binary_brier": [
+        0.01539,
+        -0.00571,
+        0.03662
+      ],
+      "binary_accuracy": [
+        -0.08564,
+        -0.14654,
+        -0.02664
+      ],
+      "retained_rating": [
+        -0.07474,
+        -0.24696,
+        0.08759
+      ],
+      "bit_retained_rating": [
+        -0.07997,
+        -0.26265,
+        0.09385
+      ]
+    },
+    "features_human_minus_shift": {
+      "ordinal_mse": [
+        0.08477,
+        -0.04656,
+        0.21274
+      ],
+      "binary_brier": [
+        0.01299,
+        -0.00632,
+        0.03241
+      ],
+      "binary_accuracy": [
+        -0.05871,
+        -0.10692,
+        -0.00956
+      ],
+      "retained_rating": [
+        -0.07474,
+        -0.24696,
+        0.08759
+      ],
+      "bit_retained_rating": [
+        -0.07997,
+        -0.26265,
+        0.09385
+      ]
+    },
+    "features_human_minus_calibrated": {
+      "ordinal_mse": [
+        0.12217,
+        0.03852,
+        0.20998
+      ],
+      "binary_brier": [
+        0.01888,
+        0.00802,
+        0.03057
+      ],
+      "binary_accuracy": [
+        -0.02842,
+        -0.06572,
+        0.00996
+      ],
+      "retained_rating": [
+        -0.06937,
+        -0.23318,
+        0.08654
+      ],
+      "bit_retained_rating": [
+        -0.05793,
+        -0.22207,
+        0.09897
+      ]
+    },
+    "all_human_minus_all_phyjudge": {
+      "ordinal_mse": [
+        0.05721,
+        -0.03916,
+        0.15709
+      ],
+      "binary_brier": [
+        0.00949,
+        -0.00614,
+        0.02445
+      ],
+      "binary_accuracy": [
+        -0.05782,
+        -0.10832,
+        -0.00917
+      ],
+      "retained_rating": [
+        -0.0274,
+        -0.17089,
+        0.09578
+      ],
+      "bit_retained_rating": [
+        -0.05192,
+        -0.1928,
+        0.07475
+      ]
+    },
+    "all_human_minus_all_qwen": {
+      "ordinal_mse": [
+        -0.01911,
+        -0.18342,
+        0.14517
+      ],
+      "binary_brier": [
+        -0.00679,
+        -0.02775,
+        0.01446
+      ],
+      "binary_accuracy": [
+        -0.01565,
+        -0.07029,
+        0.038
+      ],
+      "retained_rating": [
+        0.00051,
+        -0.19864,
+        0.18569
+      ],
+      "bit_retained_rating": [
+        -0.03457,
+        -0.21222,
+        0.12775
+      ]
+    },
+    "all_human_minus_all_codex": {
+      "ordinal_mse": [
+        -0.03976,
+        -0.21591,
+        0.13563
+      ],
+      "binary_brier": [
+        -0.04377,
+        -0.07868,
+        -0.00939
+      ],
+      "binary_accuracy": [
+        -0.02011,
+        -0.0689,
+        0.02994
+      ],
+      "retained_rating": [
+        0.0917,
+        -0.04271,
+        0.23246
+      ],
+      "bit_retained_rating": [
+        0.06116,
+        -0.09193,
+        0.21399
+      ]
+    },
+    "all_human_minus_phyjudge": {
+      "ordinal_mse": [
+        0.02374,
+        -0.07912,
+        0.12573
+      ],
+      "binary_brier": [
+        0.00604,
+        -0.0109,
+        0.0221
+      ],
+      "binary_accuracy": [
+        -0.0533,
+        -0.10414,
+        -0.00466
+      ],
+      "retained_rating": [
+        0.04864,
+        -0.0703,
+        0.1694
+      ],
+      "bit_retained_rating": [
+        0.01188,
+        -0.12685,
+        0.15137
+      ]
+    },
+    "all_human_minus_all_shuffled": {
+      "ordinal_mse": [
+        -0.13858,
+        -0.25559,
+        -0.01953
+      ],
+      "binary_brier": [
+        -0.01465,
+        -0.02798,
+        -0.00086
+      ],
+      "binary_accuracy": [
+        0.03721,
+        -0.00015,
+        0.07382
+      ],
+      "retained_rating": [
+        0.19075,
+        0.06944,
+        0.30985
+      ],
+      "bit_retained_rating": [
+        0.15629,
+        0.04531,
+        0.26279
+      ]
+    },
+    "all_human_minus_shift": {
+      "ordinal_mse": [
+        0.00942,
+        -0.08152,
+        0.09705
+      ],
+      "binary_brier": [
+        0.00363,
+        -0.00969,
+        0.01654
+      ],
+      "binary_accuracy": [
+        -0.02638,
+        -0.06348,
+        0.0105
+      ],
+      "retained_rating": [
+        0.04864,
+        -0.0703,
+        0.1694
+      ],
+      "bit_retained_rating": [
+        0.01188,
+        -0.12685,
+        0.15137
+      ]
+    },
+    "all_human_minus_calibrated": {
+      "ordinal_mse": [
+        0.04682,
+        -0.03204,
+        0.13101
+      ],
+      "binary_brier": [
+        0.00952,
+        5e-05,
+        0.01927
+      ],
+      "binary_accuracy": [
+        0.00392,
+        -0.02661,
+        0.0339
+      ],
+      "retained_rating": [
+        0.054,
+        -0.05788,
+        0.16805
+      ],
+      "bit_retained_rating": [
+        0.03391,
+        -0.08691,
+        0.15878
+      ]
+    },
+    "all_human_minus_average": {
+      "ordinal_mse": [
+        0.07818,
+        -0.02205,
+        0.18245
+      ],
+      "binary_brier": [
+        0.01426,
+        0.00241,
+        0.02694
+      ],
+      "binary_accuracy": [
+        -0.03463,
+        -0.08163,
+        0.01176
+      ],
+      "retained_rating": [
+        0.00697,
+        -0.16854,
+        0.16766
+      ],
+      "bit_retained_rating": [
+        -0.0789,
+        -0.24836,
+        0.07186
+      ]
+    },
+    "calibrated_minus_phyjudge": {
+      "ordinal_mse": [
+        -0.02307,
+        -0.11636,
+        0.06551
+      ],
+      "binary_brier": [
+        -0.00349,
+        -0.01885,
+        0.01105
+      ],
+      "binary_accuracy": [
+        -0.05722,
+        -0.11469,
+        -0.00342
+      ],
+      "retained_rating": [
+        -0.00536,
+        -0.01768,
+        0.00575
+      ],
+      "bit_retained_rating": [
+        -0.02204,
+        -0.04648,
+        -0.00088
+      ]
+    },
+    "shift_minus_phyjudge": {
+      "ordinal_mse": [
+        0.01432,
+        -0.0427,
+        0.07427
+      ],
+      "binary_brier": [
+        0.00241,
+        -0.00595,
+        0.01115
+      ],
+      "binary_accuracy": [
+        -0.02693,
+        -0.06649,
+        0.00976
+      ],
+      "retained_rating": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bit_retained_rating": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

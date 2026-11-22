@@ -1,0 +1,250 @@
+{
+  "prior_studies": {
+    "veo_wan_all": {
+      "pairs": 116,
+      "seen": 64,
+      "margin": 89,
+      "joint": 48,
+      "occurrences": 57
+    },
+    "veo_wan_ordinary": {
+      "pairs": 116,
+      "seen": 64,
+      "margin": 89,
+      "joint": 48,
+      "occurrences": 57
+    },
+    "ltx_all": {
+      "pairs": 103,
+      "seen": 37,
+      "margin": 84,
+      "joint": 31,
+      "occurrences": 36
+    },
+    "ltx_ordinary": {
+      "pairs": 101,
+      "seen": 37,
+      "margin": 82,
+      "joint": 31,
+      "occurrences": 36
+    },
+    "cosmos_all": {
+      "pairs": 97,
+      "seen": 35,
+      "margin": 77,
+      "joint": 26,
+      "occurrences": 28
+    },
+    "cosmos_ordinary": {
+      "pairs": 95,
+      "seen": 35,
+      "margin": 75,
+      "joint": 26,
+      "occurrences": 28
+    }
+  },
+  "groups_by_generator_pair": {
+    "cosmos-predict2.5-14b vs cosmos-predict2.5-2b": {
+      "pairs": 250,
+      "seen": 122,
+      "margin": 170,
+      "joint": 91,
+      "occurrences": 107
+    },
+    "cosmos-predict2.5-14b vs ltx-2-19b-dev": {
+      "pairs": 250,
+      "seen": 114,
+      "margin": 157,
+      "joint": 82,
+      "occurrences": 106
+    },
+    "cosmos-predict2.5-14b vs ltx-2.3-22b-dev": {
+      "pairs": 250,
+      "seen": 136,
+      "margin": 178,
+      "joint": 106,
+      "occurrences": 137
+    },
+    "cosmos-predict2.5-14b vs omniweaving": {
+      "pairs": 250,
+      "seen": 133,
+      "margin": 161,
+      "joint": 92,
+      "occurrences": 110
+    },
+    "cosmos-predict2.5-14b vs veo-3.1": {
+      "pairs": 250,
+      "seen": 123,
+      "margin": 170,
+      "joint": 92,
+      "occurrences": 129
+    },
+    "cosmos-predict2.5-14b vs wan2.2-i2v-a14b": {
+      "pairs": 250,
+      "seen": 139,
+      "margin": 162,
+      "joint": 92,
+      "occurrences": 121
+    },
+    "cosmos-predict2.5-14b vs wan2.2-ti2v-5b": {
+      "pairs": 250,
+      "seen": 138,
+      "margin": 166,
+      "joint": 101,
+      "occurrences": 125
+    },
+    "cosmos-predict2.5-2b vs ltx-2-19b-dev": {
+      "pairs": 250,
+      "seen": 142,
+      "margin": 176,
+      "joint": 112,
+      "occurrences": 148
+    },
+    "cosmos-predict2.5-2b vs ltx-2.3-22b-dev": {
+      "pairs": 250,
+      "seen": 127,
+      "margin": 161,
+      "joint": 83,
+      "occurrences": 98
+    },
+    "cosmos-predict2.5-2b vs omniweaving": {
+      "pairs": 250,
+      "seen": 138,
+      "margin": 168,
+      "joint": 96,
+      "occurrences": 123
+    },
+    "cosmos-predict2.5-2b vs veo-3.1": {
+      "pairs": 250,
+      "seen": 130,
+      "margin": 175,
+      "joint": 101,
+      "occurrences": 127
+    },
+    "cosmos-predict2.5-2b vs wan2.2-i2v-a14b": {
+      "pairs": 250,
+      "seen": 145,
+      "margin": 172,
+      "joint": 109,
+      "occurrences": 133
+    },
+    "cosmos-predict2.5-2b vs wan2.2-ti2v-5b": {
+      "pairs": 250,
+      "seen": 121,
+      "margin": 172,
+      "joint": 85,
+      "occurrences": 101
+    },
+    "ltx-2-19b-dev vs ltx-2.3-22b-dev": {
+      "pairs": 250,
+      "seen": 116,
+      "margin": 162,
+      "joint": 78,
+      "occurrences": 92
+    },
+    "ltx-2-19b-dev vs omniweaving": {
+      "pairs": 250,
+      "seen": 131,
+      "margin": 177,
+      "joint": 95,
+      "occurrences": 119
+    },
+    "ltx-2-19b-dev vs veo-3.1": {
+      "pairs": 250,
+      "seen": 131,
+      "margin": 173,
+      "joint": 94,
+      "occurrences": 116
+    },
+    "ltx-2-19b-dev vs wan2.2-i2v-a14b": {
+      "pairs": 250,
+      "seen": 132,
+      "margin": 175,
+      "joint": 102,
+      "occurrences": 132
+    },
+    "ltx-2-19b-dev vs wan2.2-ti2v-5b": {
+      "pairs": 250,
+      "seen": 149,
+      "margin": 164,
+      "joint": 105,
+      "occurrences": 121
+    },
+    "ltx-2.3-22b-dev vs omniweaving": {
+      "pairs": 250,
+      "seen": 136,
+      "margin": 165,
+      "joint": 94,
+      "occurrences": 113
+    },
+    "ltx-2.3-22b-dev vs veo-3.1": {
+      "pairs": 250,
+      "seen": 130,
+      "margin": 175,
+      "joint": 96,
+      "occurrences": 130
+    },
+    "ltx-2.3-22b-dev vs wan2.2-i2v-a14b": {
+      "pairs": 250,
+      "seen": 135,
+      "margin": 174,
+      "joint": 104,
+      "occurrences": 133
+    },
+    "ltx-2.3-22b-dev vs wan2.2-ti2v-5b": {
+      "pairs": 250,
+      "seen": 147,
+      "margin": 165,
+      "joint": 106,
+      "occurrences": 132
+    },
+    "omniweaving vs veo-3.1": {
+      "pairs": 250,
+      "seen": 127,
+      "margin": 170,
+      "joint": 97,
+      "occurrences": 117
+    },
+    "omniweaving vs wan2.2-i2v-a14b": {
+      "pairs": 250,
+      "seen": 113,
+      "margin": 157,
+      "joint": 83,
+      "occurrences": 101
+    },
+    "omniweaving vs wan2.2-ti2v-5b": {
+      "pairs": 250,
+      "seen": 136,
+      "margin": 175,
+      "joint": 96,
+      "occurrences": 114
+    },
+    "veo-3.1 vs wan2.2-i2v-a14b": {
+      "pairs": 250,
+      "seen": 122,
+      "margin": 159,
+      "joint": 83,
+      "occurrences": 103
+    },
+    "veo-3.1 vs wan2.2-ti2v-5b": {
+      "pairs": 250,
+      "seen": 130,
+      "margin": 178,
+      "joint": 105,
+      "occurrences": 133
+    },
+    "wan2.2-i2v-a14b vs wan2.2-ti2v-5b": {
+      "pairs": 250,
+      "seen": 129,
+      "margin": 177,
+      "joint": 94,
+      "occurrences": 112
+    }
+  },
+  "split": {
+    "n_subsets": "954313672646244084377139015242518810437253684875",
+    "match_579": "11382053368927378710462798098437801891181268849",
+    "eligible_displays": 1440,
+    "max_lost_three_prompts": 81
+  }
+}

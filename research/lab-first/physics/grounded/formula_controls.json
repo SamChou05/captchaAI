@@ -1,0 +1,698 @@
+{
+  "1": {
+    "prior_choices": [
+      "probe",
+      "always_veo",
+      "always_wan",
+      "codex",
+      "probe"
+    ],
+    "all": {
+      "n": 116,
+      "accuracy": {
+        "mean": {
+          "baseline": 0.53896,
+          "codex_all": 0.54506,
+          "best_historical": 0.47074,
+          "truth": 0.57903,
+          "drop_dimension": 0.5245,
+          "phyjudge": 0.54137,
+          "qwen": 0.5386,
+          "codex": 0.53845,
+          "other_prompt": 0.5224
+        },
+        "actual_minus": {
+          "baseline": [
+            0.04007,
+            -0.0081,
+            0.09259
+          ],
+          "codex_all": [
+            0.03396,
+            -0.00991,
+            0.07963
+          ],
+          "best_historical": [
+            0.10829,
+            0.03252,
+            0.18436
+          ],
+          "drop_dimension": [
+            0.05453,
+            0.01341,
+            0.09779
+          ],
+          "phyjudge": [
+            0.03766,
+            -0.0071,
+            0.08632
+          ],
+          "qwen": [
+            0.04043,
+            -0.00607,
+            0.08967
+          ],
+          "codex": [
+            0.04058,
+            -0.00194,
+            0.08681
+          ],
+          "other_prompt": [
+            0.05663,
+            0.02527,
+            0.08977
+          ]
+        }
+      },
+      "quality_over_random": {
+        "mean": {
+          "baseline": 0.02283,
+          "codex_all": 0.06043,
+          "best_historical": -0.00689,
+          "truth": 0.1057,
+          "drop_dimension": 0.0097,
+          "phyjudge": 0.01882,
+          "qwen": 0.01424,
+          "codex": 0.03329,
+          "other_prompt": 0.02438
+        },
+        "actual_minus": {
+          "baseline": [
+            0.08287,
+            -0.00171,
+            0.1799
+          ],
+          "codex_all": [
+            0.04527,
+            -0.02165,
+            0.1157
+          ],
+          "best_historical": [
+            0.11259,
+            -0.00975,
+            0.23438
+          ],
+          "drop_dimension": [
+            0.096,
+            0.02311,
+            0.18414
+          ],
+          "phyjudge": [
+            0.08688,
+            0.01003,
+            0.17991
+          ],
+          "qwen": [
+            0.09146,
+            0.01017,
+            0.18698
+          ],
+          "codex": [
+            0.07241,
+            0.00127,
+            0.14915
+          ],
+          "other_prompt": [
+            0.08132,
+            0.02732,
+            0.14258
+          ]
+        }
+      }
+    },
+    "low_margin": {
+      "n": 61,
+      "accuracy": {
+        "mean": {
+          "baseline": 0.51127,
+          "codex_all": 0.52561,
+          "best_historical": 0.48931,
+          "truth": 0.56603,
+          "drop_dimension": 0.48673,
+          "phyjudge": 0.51586,
+          "qwen": 0.50239,
+          "codex": 0.51029,
+          "other_prompt": 0.49672
+        },
+        "actual_minus": {
+          "baseline": [
+            0.05476,
+            -0.02866,
+            0.14077
+          ],
+          "codex_all": [
+            0.04041,
+            -0.02965,
+            0.11121
+          ],
+          "best_historical": [
+            0.07671,
+            -0.01291,
+            0.16813
+          ],
+          "drop_dimension": [
+            0.0793,
+            0.01522,
+            0.14834
+          ],
+          "phyjudge": [
+            0.05017,
+            -0.02529,
+            0.13216
+          ],
+          "qwen": [
+            0.06364,
+            -0.01389,
+            0.14588
+          ],
+          "codex": [
+            0.05573,
+            -0.01542,
+            0.12964
+          ],
+          "other_prompt": [
+            0.06931,
+            0.02076,
+            0.11888
+          ]
+        }
+      },
+      "quality_over_random": {
+        "mean": {
+          "baseline": -0.04312,
+          "codex_all": 0.01517,
+          "best_historical": 0.0502,
+          "truth": 0.09142,
+          "drop_dimension": -0.0658,
+          "phyjudge": -0.05074,
+          "qwen": -0.06355,
+          "codex": -0.02323,
+          "other_prompt": -0.01378
+        },
+        "actual_minus": {
+          "baseline": [
+            0.13454,
+            -0.00858,
+            0.30283
+          ],
+          "codex_all": [
+            0.07625,
+            -0.02779,
+            0.18274
+          ],
+          "best_historical": [
+            0.04122,
+            -0.08497,
+            0.17026
+          ],
+          "drop_dimension": [
+            0.15722,
+            0.03803,
+            0.30921
+          ],
+          "phyjudge": [
+            0.14216,
+            0.01334,
+            0.30463
+          ],
+          "qwen": [
+            0.15497,
+            0.01459,
+            0.32144
+          ],
+          "codex": [
+            0.11465,
+            0.00061,
+            0.23871
+          ],
+          "other_prompt": [
+            0.1052,
+            0.01914,
+            0.20864
+          ]
+        }
+      }
+    },
+    "high_margin": {
+      "n": 55,
+      "accuracy": {
+        "mean": {
+          "baseline": 0.56967,
+          "codex_all": 0.56664,
+          "best_historical": 0.45014,
+          "truth": 0.59345,
+          "drop_dimension": 0.56638,
+          "phyjudge": 0.56967,
+          "qwen": 0.57876,
+          "codex": 0.56967,
+          "other_prompt": 0.55088
+        },
+        "actual_minus": {
+          "baseline": [
+            0.02378,
+            -0.02306,
+            0.07661
+          ],
+          "codex_all": [
+            0.02681,
+            -0.02168,
+            0.0817
+          ],
+          "best_historical": [
+            0.14331,
+            0.01958,
+            0.27177
+          ],
+          "drop_dimension": [
+            0.02706,
+            -0.01995,
+            0.07969
+          ],
+          "phyjudge": [
+            0.02378,
+            -0.02306,
+            0.07661
+          ],
+          "qwen": [
+            0.01469,
+            -0.02781,
+            0.06475
+          ],
+          "codex": [
+            0.02378,
+            -0.02306,
+            0.07661
+          ],
+          "other_prompt": [
+            0.04256,
+            0.00209,
+            0.08508
+          ]
+        }
+      },
+      "quality_over_random": {
+        "mean": {
+          "baseline": 0.09597,
+          "codex_all": 0.11062,
+          "best_historical": -0.07021,
+          "truth": 0.12154,
+          "drop_dimension": 0.09345,
+          "phyjudge": 0.09597,
+          "qwen": 0.10052,
+          "codex": 0.09597,
+          "other_prompt": 0.06671
+        },
+        "actual_minus": {
+          "baseline": [
+            0.02556,
+            -0.04496,
+            0.1107
+          ],
+          "codex_all": [
+            0.01092,
+            -0.06324,
+            0.09979
+          ],
+          "best_historical": [
+            0.19175,
+            -0.01556,
+            0.41177
+          ],
+          "drop_dimension": [
+            0.02809,
+            -0.04256,
+            0.11412
+          ],
+          "phyjudge": [
+            0.02556,
+            -0.04496,
+            0.1107
+          ],
+          "qwen": [
+            0.02102,
+            -0.04332,
+            0.10417
+          ],
+          "codex": [
+            0.02556,
+            -0.04496,
+            0.1107
+          ],
+          "other_prompt": [
+            0.05483,
+            -0.0045,
+            0.11818
+          ]
+        }
+      }
+    }
+  },
+  "2": {
+    "prior_choices": [
+      "probe",
+      "always_veo",
+      "always_wan",
+      "codex",
+      "probe"
+    ],
+    "all": {
+      "n": 116,
+      "accuracy": {
+        "mean": {
+          "baseline": 0.53896,
+          "codex_all": 0.54506,
+          "best_historical": 0.47074,
+          "truth": 0.60173,
+          "drop_dimension": 0.53875,
+          "phyjudge": 0.54989,
+          "qwen": 0.53444,
+          "codex": 0.5465,
+          "other_prompt": 0.51144
+        },
+        "actual_minus": {
+          "baseline": [
+            0.06277,
+            0.00319,
+            0.12721
+          ],
+          "codex_all": [
+            0.05666,
+            -0.00134,
+            0.1191
+          ],
+          "best_historical": [
+            0.13099,
+            0.04798,
+            0.21717
+          ],
+          "drop_dimension": [
+            0.06297,
+            0.00571,
+            0.1272
+          ],
+          "phyjudge": [
+            0.05184,
+            -0.01073,
+            0.12074
+          ],
+          "qwen": [
+            0.06728,
+            0.0037,
+            0.13609
+          ],
+          "codex": [
+            0.05523,
+            -0.00349,
+            0.11649
+          ],
+          "other_prompt": [
+            0.09029,
+            0.04039,
+            0.14226
+          ]
+        }
+      },
+      "quality_over_random": {
+        "mean": {
+          "baseline": 0.02283,
+          "codex_all": 0.06043,
+          "best_historical": -0.00689,
+          "truth": 0.13158,
+          "drop_dimension": 0.03213,
+          "phyjudge": 0.02942,
+          "qwen": 0.01442,
+          "codex": 0.06498,
+          "other_prompt": 0.01469
+        },
+        "actual_minus": {
+          "baseline": [
+            0.10875,
+            0.0118,
+            0.21872
+          ],
+          "codex_all": [
+            0.07116,
+            -0.01694,
+            0.16662
+          ],
+          "best_historical": [
+            0.13848,
+            0.01362,
+            0.26803
+          ],
+          "drop_dimension": [
+            0.09945,
+            0.00539,
+            0.2075
+          ],
+          "phyjudge": [
+            0.10216,
+            0.0034,
+            0.2162
+          ],
+          "qwen": [
+            0.11716,
+            0.01416,
+            0.23474
+          ],
+          "codex": [
+            0.06661,
+            -0.01984,
+            0.15959
+          ],
+          "other_prompt": [
+            0.1169,
+            0.04061,
+            0.1956
+          ]
+        }
+      }
+    },
+    "low_margin": {
+      "n": 61,
+      "accuracy": {
+        "mean": {
+          "baseline": 0.51127,
+          "codex_all": 0.52561,
+          "best_historical": 0.48931,
+          "truth": 0.6094,
+          "drop_dimension": 0.51088,
+          "phyjudge": 0.53206,
+          "qwen": 0.50268,
+          "codex": 0.53791,
+          "other_prompt": 0.49269
+        },
+        "actual_minus": {
+          "baseline": [
+            0.09813,
+            0.0039,
+            0.19825
+          ],
+          "codex_all": [
+            0.08379,
+            -0.00605,
+            0.17737
+          ],
+          "best_historical": [
+            0.12009,
+            0.01314,
+            0.23058
+          ],
+          "drop_dimension": [
+            0.09852,
+            0.00647,
+            0.19591
+          ],
+          "phyjudge": [
+            0.07735,
+            -0.02166,
+            0.18238
+          ],
+          "qwen": [
+            0.10672,
+            0.00439,
+            0.2179
+          ],
+          "codex": [
+            0.07149,
+            -0.01064,
+            0.16215
+          ],
+          "other_prompt": [
+            0.11671,
+            0.04579,
+            0.18738
+          ]
+        }
+      },
+      "quality_over_random": {
+        "mean": {
+          "baseline": -0.04312,
+          "codex_all": 0.01517,
+          "best_historical": 0.0502,
+          "truth": 0.13842,
+          "drop_dimension": -0.02543,
+          "phyjudge": -0.03059,
+          "qwen": -0.05911,
+          "codex": 0.04796,
+          "other_prompt": -0.01347
+        },
+        "actual_minus": {
+          "baseline": [
+            0.18154,
+            0.02729,
+            0.35937
+          ],
+          "codex_all": [
+            0.12325,
+            -0.00798,
+            0.25628
+          ],
+          "best_historical": [
+            0.08822,
+            -0.05344,
+            0.23276
+          ],
+          "drop_dimension": [
+            0.16385,
+            0.01231,
+            0.34047
+          ],
+          "phyjudge": [
+            0.16901,
+            0.01599,
+            0.3518
+          ],
+          "qwen": [
+            0.19753,
+            0.03367,
+            0.39406
+          ],
+          "codex": [
+            0.09047,
+            -0.0333,
+            0.21652
+          ],
+          "other_prompt": [
+            0.15189,
+            0.03999,
+            0.27483
+          ]
+        }
+      }
+    },
+    "high_margin": {
+      "n": 55,
+      "accuracy": {
+        "mean": {
+          "baseline": 0.56967,
+          "codex_all": 0.56664,
+          "best_historical": 0.45014,
+          "truth": 0.59321,
+          "drop_dimension": 0.56967,
+          "phyjudge": 0.56967,
+          "qwen": 0.56967,
+          "codex": 0.55603,
+          "other_prompt": 0.53224
+        },
+        "actual_minus": {
+          "baseline": [
+            0.02355,
+            -0.05029,
+            0.10474
+          ],
+          "codex_all": [
+            0.02658,
+            -0.04477,
+            0.104
+          ],
+          "best_historical": [
+            0.14308,
+            0.00913,
+            0.28118
+          ],
+          "drop_dimension": [
+            0.02355,
+            -0.05029,
+            0.10474
+          ],
+          "phyjudge": [
+            0.02355,
+            -0.05029,
+            0.10474
+          ],
+          "qwen": [
+            0.02355,
+            -0.05029,
+            0.10474
+          ],
+          "codex": [
+            0.03718,
+            -0.03881,
+            0.12233
+          ],
+          "other_prompt": [
+            0.06097,
+            -0.01025,
+            0.13197
+          ]
+        }
+      },
+      "quality_over_random": {
+        "mean": {
+          "baseline": 0.09597,
+          "codex_all": 0.11062,
+          "best_historical": -0.07021,
+          "truth": 0.124,
+          "drop_dimension": 0.09597,
+          "phyjudge": 0.09597,
+          "qwen": 0.09597,
+          "codex": 0.08385,
+          "other_prompt": 0.04591
+        },
+        "actual_minus": {
+          "baseline": [
+            0.02802,
+            -0.09014,
+            0.16024
+          ],
+          "codex_all": [
+            0.01338,
+            -0.10125,
+            0.14168
+          ],
+          "best_historical": [
+            0.19421,
+            -0.01737,
+            0.42057
+          ],
+          "drop_dimension": [
+            0.02802,
+            -0.09014,
+            0.16024
+          ],
+          "phyjudge": [
+            0.02802,
+            -0.09014,
+            0.16024
+          ],
+          "qwen": [
+            0.02802,
+            -0.09014,
+            0.16024
+          ],
+          "codex": [
+            0.04014,
+            -0.0796,
+            0.1721
+          ],
+          "other_prompt": [
+            0.07808,
+            -0.02657,
+            0.1847
+          ]
+        }
+      }
+    }
+  }
+}

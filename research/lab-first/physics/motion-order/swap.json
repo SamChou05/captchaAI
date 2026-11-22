@@ -1,0 +1,201 @@
+{
+  "action_codes": {
+    "original": [
+      250,
+      12,
+      74,
+      48,
+      12,
+      0
+    ],
+    "swapped_halves": [
+      77,
+      155,
+      104,
+      45,
+      15,
+      0
+    ],
+    "swapped_then_corrected": [
+      158,
+      74,
+      104,
+      45,
+      15,
+      0
+    ]
+  },
+  "original_both_in_order_count": 250,
+  "rotated_codes_for_original_both": [
+    71,
+    138,
+    33,
+    5,
+    3,
+    0
+  ],
+  "outcomes": {
+    "all": {
+      "rates": {
+        "original_order": [
+          0.68939,
+          0.66246,
+          0.71441
+        ],
+        "original_graded": [
+          0.69108,
+          0.66498,
+          0.71564
+        ],
+        "original_both": [
+          0.67593,
+          0.64456,
+          0.70578
+        ],
+        "swapped_halves_order": [
+          0.46886,
+          0.43519,
+          0.5033
+        ],
+        "swapped_halves_graded": [
+          0.50421,
+          0.46962,
+          0.53872
+        ],
+        "swapped_halves_both": [
+          0.63721,
+          0.59983,
+          0.67177
+        ],
+        "swapped_then_corrected_order": [
+          0.64731,
+          0.61447,
+          0.6793
+        ],
+        "swapped_then_corrected_graded": [
+          0.64899,
+          0.61649,
+          0.67997
+        ],
+        "swapped_then_corrected_both": [
+          0.63721,
+          0.59983,
+          0.67177
+        ]
+      },
+      "change": {
+        "swapped_halves_order": [
+          -0.22054,
+          -0.26403,
+          -0.17647
+        ],
+        "swapped_then_corrected_order": [
+          -0.04209,
+          -0.07096,
+          -0.01485
+        ],
+        "swapped_halves_graded": [
+          -0.18687,
+          -0.23001,
+          -0.14456
+        ],
+        "swapped_then_corrected_graded": [
+          -0.04209,
+          -0.07045,
+          -0.01634
+        ],
+        "swapped_halves_both": [
+          -0.03872,
+          -0.07,
+          -0.01122
+        ],
+        "swapped_then_corrected_both": [
+          -0.03872,
+          -0.07,
+          -0.01122
+        ]
+      }
+    },
+    "decisive": {
+      "rates": {
+        "original_order": [
+          0.87625,
+          0.82993,
+          0.91883
+        ],
+        "original_graded": [
+          0.8796,
+          0.83444,
+          0.92157
+        ],
+        "original_both": [
+          0.8495,
+          0.79381,
+          0.899
+        ],
+        "swapped_halves_order": [
+          0.43813,
+          0.37123,
+          0.50645
+        ],
+        "swapped_halves_graded": [
+          0.50836,
+          0.43894,
+          0.57744
+        ],
+        "swapped_halves_both": [
+          0.77258,
+          0.70066,
+          0.83976
+        ],
+        "swapped_then_corrected_order": [
+          0.79264,
+          0.73,
+          0.85197
+        ],
+        "swapped_then_corrected_graded": [
+          0.79599,
+          0.73498,
+          0.85449
+        ],
+        "swapped_then_corrected_both": [
+          0.77258,
+          0.70066,
+          0.83976
+        ]
+      },
+      "change": {
+        "swapped_halves_order": [
+          -0.43813,
+          -0.51961,
+          -0.35713
+        ],
+        "swapped_then_corrected_order": [
+          -0.08361,
+          -0.13962,
+          -0.0298
+        ],
+        "swapped_halves_graded": [
+          -0.37124,
+          -0.45484,
+          -0.29044
+        ],
+        "swapped_then_corrected_graded": [
+          -0.08361,
+          -0.1392,
+          -0.03164
+        ],
+        "swapped_halves_both": [
+          -0.07692,
+          -0.13755,
+          -0.02201
+        ],
+        "swapped_then_corrected_both": [
+          -0.07692,
+          -0.13755,
+          -0.02201
+        ]
+      }
+    }
+  }
+}

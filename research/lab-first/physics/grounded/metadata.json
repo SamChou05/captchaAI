@@ -1,0 +1,71 @@
+{
+  "users": 201,
+  "n": 116,
+  "triples": 280,
+  "repetition": {
+    "3": 34,
+    "2": 76,
+    "4": 5,
+    "6": 1
+  },
+  "ratings": {
+    "PTV": {
+      "3": 61,
+      "2": 43,
+      "4": 84,
+      "5": 53,
+      "1": 39
+    },
+    "persistence": {
+      "2": 39,
+      "4": 73,
+      "1": 26,
+      "3": 62,
+      "5": 80
+    },
+    "SA": {
+      "3": 70,
+      "2": 57,
+      "4": 66,
+      "5": 59,
+      "1": 28
+    }
+  },
+  "fold_audit": [
+    {
+      "test_n": 24,
+      "train_clips_with_one": 89,
+      "train_clips_with_two": 72,
+      "train_users": 143,
+      "test_users": 58
+    },
+    {
+      "test_n": 23,
+      "train_clips_with_one": 93,
+      "train_clips_with_two": 77,
+      "train_users": 149,
+      "test_users": 52
+    },
+    {
+      "test_n": 23,
+      "train_clips_with_one": 92,
+      "train_clips_with_two": 77,
+      "train_users": 149,
+      "test_users": 52
+    },
+    {
+      "test_n": 23,
+      "train_clips_with_one": 91,
+      "train_clips_with_two": 78,
+      "train_users": 154,
+      "test_users": 47
+    },
+    {
+      "test_n": 23,
+      "train_clips_with_one": 92,
+      "train_clips_with_two": 78,
+      "train_users": 147,
+      "test_users": 54
+    }
+  ]
+}

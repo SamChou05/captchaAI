@@ -1,0 +1,9 @@
+Please read only /private/tmp/lab-first/physics/replication/reader/01.jpg through 67.jpg via view_image. Each numbered prompt has two actual generated clips A and B shown as rows of nine evenly spaced frames. Watch from left to right, and score each video on three criteria in this order.
+
+1. PTV. Original question: “To what extent does the temporal sequence of physical events follow a physically plausible order?” Think about causes preceding visible effects, such as an object contacting another before the second moves.
+2. Persistence. Do objects keep their identity, appearance and shape throughout, without unexplained changes or disappearances?
+3. Prompt adherence. Did the stated objects and action actually appear as the prompt describes?
+
+Use 1 = completely implausible or mismatched, 2 = mostly implausible, 3 = partly plausible, 4 = mostly plausible, 5 = fully plausible. Judge each video, and use your best estimate when unsure. Apply the three criteria independently.
+
+Write one line per displayed number, in order 1 to 200, with six digits and no ID. Example 454321 means A scored 4,5,4 and B scored 3,2,1. Save the 200 lines in /private/tmp/lab-first/physics/replication/reader/answers.txt. Read only the numbered sheets, no other files, processing, metadata or external sources. You are blind to the two generators, human scores and downstream decision.

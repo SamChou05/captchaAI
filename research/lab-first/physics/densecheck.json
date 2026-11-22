@@ -1,0 +1,26 @@
+{
+  "48x480": {
+    "count": 16,
+    "matches": 8,
+    "pairs": 8,
+    "mean_abs_error": 0.0,
+    "pearson": 1.0,
+    "spearman": 1.0
+  },
+  "8x224": {
+    "count": 16,
+    "matches": 8,
+    "pairs": 8,
+    "mean_abs_error": 0.17349568498320878,
+    "pearson": 0.19979315268860973,
+    "spearman": 0.2411764705882353
+  },
+  "4x480": {
+    "count": 16,
+    "matches": 5,
+    "pairs": 8,
+    "mean_abs_error": 0.03340514190495014,
+    "pearson": 0.9605567247859539,
+    "spearman": 0.9088235294117648
+  }
+}

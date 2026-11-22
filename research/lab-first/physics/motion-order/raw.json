@@ -1,0 +1,225 @@
+{
+  "meta": {
+    "seconds": {
+      "CogVideo": [
+        10.0625
+      ],
+      "HunyuanVideo": [
+        5.375
+      ],
+      "Kling": [
+        10.041666666666666
+      ],
+      "Sora": [
+        5.0
+      ]
+    },
+    "codex_events": [
+      191,
+      4,
+      125,
+      54,
+      2,
+      20
+    ],
+    "qwen_events": [
+      250,
+      12,
+      74,
+      48,
+      12,
+      0
+    ],
+    "pair_order_agreement": 0.6952861952861953,
+    "pair_original_side_mass": 0.44000797984989903,
+    "pair_average_tie_mass": 0.04977663534596211
+  },
+  "automatic": {
+    "codex": {
+      "pair": 0.68519,
+      "decisive": 0.86789,
+      "conflict": 0.62057,
+      "best_four": 0.70875
+    },
+    "event_order": {
+      "pair": 0.58081,
+      "decisive": 0.66054,
+      "conflict": 0.55319,
+      "best_four": 0.58838
+    },
+    "event_both": {
+      "pair": 0.57912,
+      "decisive": 0.65719,
+      "conflict": 0.54965,
+      "best_four": 0.58081
+    },
+    "event_first": {
+      "pair": 0.53199,
+      "decisive": 0.56355,
+      "conflict": 0.51064,
+      "best_four": 0.52609
+    },
+    "event_second": {
+      "pair": 0.56902,
+      "decisive": 0.63712,
+      "conflict": 0.54965,
+      "best_four": 0.56481
+    },
+    "event_count": {
+      "pair": 0.58502,
+      "decisive": 0.6689,
+      "conflict": 0.55674,
+      "best_four": 0.58249
+    },
+    "event_graded": {
+      "pair": 0.58754,
+      "decisive": 0.67391,
+      "conflict": 0.56028,
+      "best_four": 0.59007
+    },
+    "qevent_order": {
+      "pair": 0.68939,
+      "decisive": 0.87625,
+      "conflict": 0.64184,
+      "best_four": 0.73232
+    },
+    "qevent_both": {
+      "pair": 0.67593,
+      "decisive": 0.8495,
+      "conflict": 0.62057,
+      "best_four": 0.71717
+    },
+    "qevent_first": {
+      "pair": 0.63552,
+      "decisive": 0.76923,
+      "conflict": 0.5922,
+      "best_four": 0.65488
+    },
+    "qevent_second": {
+      "pair": 0.64731,
+      "decisive": 0.79264,
+      "conflict": 0.57801,
+      "best_four": 0.64983
+    },
+    "qevent_count": {
+      "pair": 0.68266,
+      "decisive": 0.86288,
+      "conflict": 0.62057,
+      "best_four": 0.73064
+    },
+    "qevent_graded": {
+      "pair": 0.69108,
+      "decisive": 0.8796,
+      "conflict": 0.64184,
+      "best_four": 0.73232
+    },
+    "qwen_match": {
+      "pair": 0.67424,
+      "decisive": 0.84615,
+      "conflict": 0.60638,
+      "best_four": 0.71886
+    },
+    "qwen_match_both": {
+      "pair": 0.66919,
+      "decisive": 0.83612,
+      "conflict": 0.5922,
+      "best_four": 0.71886
+    },
+    "qwen_ends": {
+      "pair": 0.58586,
+      "decisive": 0.67057,
+      "conflict": 0.58865,
+      "best_four": 0.59175
+    },
+    "qwen_ends_both": {
+      "pair": 0.58586,
+      "decisive": 0.67057,
+      "conflict": 0.58156,
+      "best_four": 0.59091
+    },
+    "qpair": {
+      "pair": 0.63215,
+      "decisive": 0.76254,
+      "conflict": 0.37943,
+      "best_four": 0.6431
+    },
+    "qpair_hard": {
+      "pair": 0.63047,
+      "decisive": 0.7592,
+      "conflict": 0.37943,
+      "best_four": 0.64871
+    },
+    "kling_vq": {
+      "pair": 0.53872,
+      "decisive": 0.57692,
+      "conflict": 0.50709,
+      "best_four": 0.51178
+    },
+    "kling_mq": {
+      "pair": 0.46717,
+      "decisive": 0.43478,
+      "conflict": 0.46454,
+      "best_four": 0.47138
+    },
+    "kling_ta": {
+      "pair": 0.64057,
+      "decisive": 0.77926,
+      "conflict": 0.52128,
+      "best_four": 0.66835
+    },
+    "mean": {
+      "pair": 0.6633,
+      "decisive": 0.82441,
+      "conflict": 0.52128,
+      "best_four": 0.72222
+    }
+  },
+  "ternary": {
+    "always_tie": {
+      "accuracy": 0.49663299663299665,
+      "tie_rate": 1.0,
+      "decisive_agreement": 0.0
+    },
+    "codex": {
+      "accuracy": 0.5084175084175084,
+      "tie_rate": 0.09427609427609428,
+      "decisive_agreement": 0.8528428093645485
+    },
+    "qpair_hard": {
+      "accuracy": 0.38215488215488214,
+      "tie_rate": 0.0,
+      "decisive_agreement": 0.7591973244147158
+    },
+    "event": {
+      "accuracy": 0.48148148148148145,
+      "tie_rate": 0.4478114478114478,
+      "decisive_agreement": 0.47157190635451507
+    }
+  },
+  "ci": {
+    "codex": {
+      "all": [
+        0.68519,
+        0.6532,
+        0.715
+      ],
+      "decisive": [
+        0.86789,
+        0.80968,
+        0.92161
+      ]
+    },
+    "qwen_full_vs_endpoints": {
+      "all": [
+        0.08838,
+        0.04833,
+        0.1284
+      ],
+      "decisive": [
+        0.17559,
+        0.09554,
+        0.25699
+      ]
+    }
+  }
+}

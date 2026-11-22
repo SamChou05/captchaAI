@@ -1,0 +1,181 @@
+{
+  "rates": {
+    "human": {
+      "pair": 0.68478,
+      "decisive": 0.86708
+    },
+    "shuffled": {
+      "pair": 0.57348,
+      "decisive": 0.64599
+    },
+    "codex": {
+      "pair": 0.68918,
+      "decisive": 0.87582
+    },
+    "qpair": {
+      "pair": 0.64848,
+      "decisive": 0.79498
+    },
+    "qwen_match": {
+      "pair": 0.68915,
+      "decisive": 0.87577
+    },
+    "mean": {
+      "pair": 0.68346,
+      "decisive": 0.86446
+    },
+    "qevent_order": {
+      "pair": 0.69508,
+      "decisive": 0.88754
+    },
+    "qevent_graded": {
+      "pair": 0.69535,
+      "decisive": 0.88809
+    },
+    "selected": {
+      "pair": 0.67861,
+      "decisive": 0.85483
+    },
+    "raw_codex": {
+      "pair": 0.68519,
+      "decisive": 0.86789
+    },
+    "raw_qpair": {
+      "pair": 0.63215,
+      "decisive": 0.76254
+    },
+    "raw_qwen_match": {
+      "pair": 0.67424,
+      "decisive": 0.84615
+    },
+    "raw_qwen_match_both": {
+      "pair": 0.66919,
+      "decisive": 0.83612
+    },
+    "raw_qwen_ends": {
+      "pair": 0.58586,
+      "decisive": 0.67057
+    },
+    "raw_qevent_order": {
+      "pair": 0.68939,
+      "decisive": 0.87625
+    },
+    "raw_qevent_graded": {
+      "pair": 0.69108,
+      "decisive": 0.8796
+    },
+    "raw_event_order": {
+      "pair": 0.58081,
+      "decisive": 0.66054
+    },
+    "raw_event_graded": {
+      "pair": 0.58754,
+      "decisive": 0.67391
+    },
+    "raw_kling_ta": {
+      "pair": 0.64057,
+      "decisive": 0.77926
+    },
+    "raw_mean": {
+      "pair": 0.6633,
+      "decisive": 0.82441
+    }
+  },
+  "human_minus": {
+    "shuffled": [
+      0.11129,
+      0.09268,
+      0.12935
+    ],
+    "codex": [
+      -0.0044,
+      -0.01915,
+      0.01105
+    ],
+    "qpair": [
+      0.03629,
+      0.01369,
+      0.06056
+    ],
+    "qwen_match": [
+      -0.00437,
+      -0.0166,
+      0.00785
+    ],
+    "mean": [
+      0.00132,
+      -0.01295,
+      0.01722
+    ],
+    "qevent_order": [
+      -0.0103,
+      -0.02366,
+      0.00233
+    ],
+    "qevent_graded": [
+      -0.01058,
+      -0.02364,
+      0.00176
+    ],
+    "selected": [
+      0.00617,
+      -0.00343,
+      0.01539
+    ],
+    "raw_codex": [
+      -0.00041,
+      -0.01501,
+      0.01468
+    ],
+    "raw_qpair": [
+      0.05262,
+      0.02631,
+      0.08142
+    ],
+    "raw_qwen_match": [
+      0.01053,
+      -0.00844,
+      0.03029
+    ],
+    "raw_qwen_match_both": [
+      0.01559,
+      -0.00307,
+      0.0355
+    ],
+    "raw_qwen_ends": [
+      0.09892,
+      0.06326,
+      0.13396
+    ],
+    "raw_qevent_order": [
+      -0.00462,
+      -0.02425,
+      0.01479
+    ],
+    "raw_qevent_graded": [
+      -0.0063,
+      -0.02581,
+      0.01268
+    ],
+    "raw_event_order": [
+      0.10397,
+      0.07366,
+      0.13422
+    ],
+    "raw_event_graded": [
+      0.09723,
+      0.06676,
+      0.12786
+    ],
+    "raw_kling_ta": [
+      0.0442,
+      0.01655,
+      0.07273
+    ],
+    "raw_mean": [
+      0.02148,
+      0.0004,
+      0.04414
+    ]
+  }
+}

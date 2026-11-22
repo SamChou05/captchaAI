@@ -1,0 +1,409 @@
+[
+  {
+    "ids": [
+      5827,
+      3147,
+      5514,
+      6093,
+      284
+    ],
+    "question": "Does the orange ball finish inside the black crate?",
+    "scene": 13
+  },
+  {
+    "ids": [
+      6852,
+      4682,
+      5576,
+      4259,
+      6379
+    ],
+    "question": "Is the mug handle hidden behind the mug at the end?",
+    "scene": 28
+  },
+  {
+    "ids": [
+      5764,
+      5012,
+      3693,
+      2561,
+      5062
+    ],
+    "question": "Does the black weight sink lower into the pillow?",
+    "scene": 0
+  },
+  {
+    "ids": [
+      4720,
+      5595,
+      3481,
+      6287,
+      1757
+    ],
+    "question": "Is the green paper in two separate pieces at the end?",
+    "scene": 26
+  },
+  {
+    "ids": [
+      5326,
+      4599,
+      5001,
+      1354,
+      4310
+    ],
+    "question": "Does the blue ball finish resting in the green sand?",
+    "scene": 27
+  },
+  {
+    "ids": [
+      7148,
+      1035,
+      3348,
+      2795,
+      4336
+    ],
+    "question": "Is the blue ball still on the tabletop at the end?",
+    "scene": 9
+  },
+  {
+    "ids": [
+      7194,
+      6049,
+      416,
+      561,
+      942
+    ],
+    "question": "Is any of the yellow duck visible above the box at the end?",
+    "scene": 18
+  },
+  {
+    "ids": [
+      4245,
+      5421,
+      3364,
+      3869,
+      6006
+    ],
+    "question": "Is the green ball still visible in the final frame?",
+    "scene": 38
+  },
+  {
+    "ids": [
+      1785,
+      6009,
+      3759,
+      4985,
+      6596
+    ],
+    "question": "Does a curved red paint streak form on the surface?",
+    "scene": 35
+  },
+  {
+    "ids": [
+      4668,
+      935,
+      1656,
+      5766,
+      2679
+    ],
+    "question": "Is the white domino still visible above the liquid at the end?",
+    "scene": 32
+  },
+  {
+    "ids": [
+      4734,
+      530,
+      6861,
+      1275,
+      6839
+    ],
+    "question": "Does the yellow duck move to a different spot on the table?",
+    "scene": 25
+  },
+  {
+    "ids": [
+      4246,
+      6219,
+      2955,
+      1896,
+      4069
+    ],
+    "question": "Is the mug still upright and intact under the weight at the end?",
+    "scene": 7
+  },
+  {
+    "ids": [
+      3103,
+      2602,
+      3830,
+      2845,
+      2907
+    ],
+    "question": "Does the paper rotate to show a tent-like shape in profile?",
+    "scene": 47
+  },
+  {
+    "ids": [
+      4994,
+      3435,
+      3043,
+      5039,
+      6882
+    ],
+    "question": "Do the two objects finish resting on separate pillows?",
+    "scene": 45
+  },
+  {
+    "ids": [
+      5331,
+      1916,
+      3951,
+      6719,
+      4296
+    ],
+    "question": "Does the black weight get knocked onto its side?",
+    "scene": 4
+  },
+  {
+    "ids": [
+      2969,
+      6144,
+      5948,
+      3585,
+      1032
+    ],
+    "question": "Do any of the colorful blocks stay vertical at the end?",
+    "scene": 10
+  },
+  {
+    "ids": [
+      1365,
+      5979,
+      1553,
+      6437,
+      894
+    ],
+    "question": "Does the orange ball rise up together with the basket?",
+    "scene": 42
+  },
+  {
+    "ids": [
+      1862,
+      991,
+      4378,
+      4482,
+      5138
+    ],
+    "question": "Does the blue block rotate from the right of the mug to its left?",
+    "scene": 6
+  },
+  {
+    "ids": [
+      6388,
+      1574,
+      971,
+      4885,
+      6663
+    ],
+    "question": "Are either of the two rolling balls visible in the final frame?",
+    "scene": 23
+  },
+  {
+    "ids": [
+      1634,
+      5130,
+      1179,
+      4381,
+      5469
+    ],
+    "question": "Does the gray ball appear to the right of the white object at any point?",
+    "scene": 50
+  },
+  {
+    "ids": [
+      3264,
+      4574,
+      2146,
+      5494,
+      4739
+    ],
+    "question": "Does the foreground teapot spout rotate from the right side to the left?",
+    "scene": 36
+  },
+  {
+    "ids": [
+      674,
+      5399,
+      2757,
+      3523,
+      4447
+    ],
+    "question": "Does the teapot spout rotate from the right side of the image to the left?",
+    "scene": 29
+  },
+  {
+    "ids": [
+      2199,
+      1268,
+      2175,
+      3280,
+      2225
+    ],
+    "question": "Does the blue block finish on the tabletop beside the red block?",
+    "scene": 15
+  },
+  {
+    "ids": [
+      2204,
+      5340,
+      6674,
+      2766,
+      4481
+    ],
+    "question": "Is the rolling ball still visible in the final frame?",
+    "scene": 3
+  },
+  {
+    "ids": [
+      6990,
+      1492,
+      3393,
+      3168,
+      3885
+    ],
+    "question": "Does red liquid spill onto the tray?",
+    "scene": 33
+  },
+  {
+    "ids": [
+      6560,
+      5225,
+      6496,
+      7191,
+      6934
+    ],
+    "question": "Does the cloth completely cover the teapot at the end?",
+    "scene": 19
+  },
+  {
+    "ids": [
+      1873,
+      5034,
+      887,
+      1369,
+      1771
+    ],
+    "question": "Do the dominoes on the far left side of the duck fall?",
+    "scene": 56
+  },
+  {
+    "ids": [
+      6474,
+      6567,
+      1442,
+      704,
+      1700
+    ],
+    "question": "Is the smiley face still visible on the yellow ball at the end?",
+    "scene": 37
+  },
+  {
+    "ids": [
+      3204,
+      5895,
+      5356,
+      4272,
+      16
+    ],
+    "question": "Is the orange ball still touching the brown ball at the end?",
+    "scene": 12
+  },
+  {
+    "ids": [
+      4230,
+      1705,
+      2336,
+      4074,
+      6897
+    ],
+    "question": "Does the paper towel remain standing vertically in the dish at the end?",
+    "scene": 44
+  },
+  {
+    "ids": [
+      1252,
+      4414,
+      3492,
+      6786,
+      6856
+    ],
+    "question": "Does the nearer green ball come to rest against the nearer black weight?",
+    "scene": 31
+  },
+  {
+    "ids": [
+      1407,
+      4938,
+      5312,
+      6625,
+      5350
+    ],
+    "question": "Does the gate of colored blocks stay standing under the pink block?",
+    "scene": 48
+  },
+  {
+    "ids": [
+      6515,
+      1731,
+      5580,
+      2945,
+      4535
+    ],
+    "question": "Do any of the three dominoes on the far left stay standing at the end?",
+    "scene": 8
+  },
+  {
+    "ids": [
+      902,
+      2686,
+      1367,
+      2009,
+      4515
+    ],
+    "question": "Does red liquid accumulate around the duck in the tray?",
+    "scene": 54
+  },
+  {
+    "ids": [
+      1778,
+      5140,
+      3569,
+      6508,
+      3385
+    ],
+    "question": "Is the blue ball still visible at the end?",
+    "scene": 52
+  },
+  {
+    "ids": [
+      3169,
+      4127,
+      6183,
+      2244,
+      2002
+    ],
+    "question": "Is the brown ball still visible on the tabletop at the end?",
+    "scene": 22
+  },
+  {
+    "ids": [
+      4044,
+      4357,
+      5793,
+      5821,
+      2730
+    ],
+    "question": "Is the crumpled paper visible in the bowl at the end?",
+    "scene": 46
+  }
+]

@@ -1,0 +1,656 @@
+{
+  "standard": {
+    "all": {
+      "mean": {
+        "coverage": 0.39286,
+        "agreement": 0.69644,
+        "correct": 0.65334,
+        "wrong": 0.26046,
+        "indecisive": 0.0862
+      },
+      "two": {
+        "coverage": 0.64645,
+        "agreement": 0.60867,
+        "correct": 0.56779,
+        "wrong": 0.35044,
+        "indecisive": 0.08177
+      },
+      "one": {
+        "coverage": 0.58357,
+        "agreement": 0.61717,
+        "correct": 0.57819,
+        "wrong": 0.34385,
+        "indecisive": 0.07797
+      },
+      "two_binary": {
+        "coverage": 0.49472,
+        "agreement": 0.58707,
+        "correct": 0.54907,
+        "wrong": 0.37492,
+        "indecisive": 0.07601
+      },
+      "two_tertiary": {
+        "coverage": 0.58983,
+        "agreement": 0.58892,
+        "correct": 0.55092,
+        "wrong": 0.37308,
+        "indecisive": 0.076
+      },
+      "answers": {
+        "coverage": 0.81633,
+        "agreement": 0.59838,
+        "correct": 0.56297,
+        "wrong": 0.36622,
+        "indecisive": 0.07081
+      },
+      "phyjudge": {
+        "coverage": 0.37245,
+        "agreement": 0.69739,
+        "correct": 0.65116,
+        "wrong": 0.25638,
+        "indecisive": 0.09246
+      },
+      "stack_all": {
+        "coverage": 0.44388,
+        "agreement": 0.68107,
+        "correct": 0.63802,
+        "wrong": 0.27588,
+        "indecisive": 0.0861
+      },
+      "full_human": {
+        "coverage": 0.92567,
+        "agreement": 0.57971,
+        "correct": 0.54297,
+        "wrong": 0.38355,
+        "indecisive": 0.07348
+      },
+      "stack_matched_human": {
+        "coverage": 0.5268,
+        "agreement": 0.65115,
+        "correct": 0.6121,
+        "wrong": 0.30979,
+        "indecisive": 0.0781
+      }
+    },
+    "ltx": {
+      "mean": {
+        "coverage": 0.34653,
+        "agreement": 0.71702,
+        "correct": 0.67206,
+        "wrong": 0.23802,
+        "indecisive": 0.08992
+      },
+      "two": {
+        "coverage": 0.60854,
+        "agreement": 0.62391,
+        "correct": 0.5862,
+        "wrong": 0.33837,
+        "indecisive": 0.07543
+      },
+      "one": {
+        "coverage": 0.55449,
+        "agreement": 0.62943,
+        "correct": 0.59221,
+        "wrong": 0.33336,
+        "indecisive": 0.07442
+      },
+      "two_binary": {
+        "coverage": 0.4879,
+        "agreement": 0.61519,
+        "correct": 0.58478,
+        "wrong": 0.3544,
+        "indecisive": 0.06082
+      },
+      "two_tertiary": {
+        "coverage": 0.56135,
+        "agreement": 0.60523,
+        "correct": 0.57551,
+        "wrong": 0.36506,
+        "indecisive": 0.05943
+      },
+      "answers": {
+        "coverage": 0.76238,
+        "agreement": 0.58499,
+        "correct": 0.55195,
+        "wrong": 0.38196,
+        "indecisive": 0.06609
+      },
+      "phyjudge": {
+        "coverage": 0.35644,
+        "agreement": 0.7338,
+        "correct": 0.68858,
+        "wrong": 0.22099,
+        "indecisive": 0.09043
+      },
+      "stack_all": {
+        "coverage": 0.33663,
+        "agreement": 0.68828,
+        "correct": 0.64322,
+        "wrong": 0.26667,
+        "indecisive": 0.09011
+      },
+      "full_human": {
+        "coverage": 0.93144,
+        "agreement": 0.60674,
+        "correct": 0.572,
+        "wrong": 0.35852,
+        "indecisive": 0.06948
+      },
+      "stack_matched_human": {
+        "coverage": 0.46268,
+        "agreement": 0.64005,
+        "correct": 0.60714,
+        "wrong": 0.32705,
+        "indecisive": 0.0658
+      }
+    },
+    "cosmos": {
+      "mean": {
+        "coverage": 0.44211,
+        "agreement": 0.67928,
+        "correct": 0.63773,
+        "wrong": 0.27917,
+        "indecisive": 0.0831
+      },
+      "two": {
+        "coverage": 0.68674,
+        "agreement": 0.59431,
+        "correct": 0.55044,
+        "wrong": 0.36182,
+        "indecisive": 0.08774
+      },
+      "one": {
+        "coverage": 0.61449,
+        "agreement": 0.60541,
+        "correct": 0.56473,
+        "wrong": 0.3539,
+        "indecisive": 0.08136
+      },
+      "two_binary": {
+        "coverage": 0.50196,
+        "agreement": 0.55802,
+        "correct": 0.51217,
+        "wrong": 0.39613,
+        "indecisive": 0.0917
+      },
+      "two_tertiary": {
+        "coverage": 0.62011,
+        "agreement": 0.57322,
+        "correct": 0.52724,
+        "wrong": 0.38081,
+        "indecisive": 0.09195
+      },
+      "answers": {
+        "coverage": 0.87368,
+        "agreement": 0.61079,
+        "correct": 0.5732,
+        "wrong": 0.35161,
+        "indecisive": 0.07518
+      },
+      "phyjudge": {
+        "coverage": 0.38947,
+        "agreement": 0.66197,
+        "correct": 0.61475,
+        "wrong": 0.29082,
+        "indecisive": 0.09443
+      },
+      "stack_all": {
+        "coverage": 0.55789,
+        "agreement": 0.67645,
+        "correct": 0.63468,
+        "wrong": 0.28178,
+        "indecisive": 0.08353
+      },
+      "full_human": {
+        "coverage": 0.91954,
+        "agreement": 0.5506,
+        "correct": 0.5117,
+        "wrong": 0.4105,
+        "indecisive": 0.0778
+      },
+      "stack_matched_human": {
+        "coverage": 0.59496,
+        "agreement": 0.66034,
+        "correct": 0.6162,
+        "wrong": 0.29553,
+        "indecisive": 0.08827
+      }
+    }
+  },
+  "relaxed": {
+    "all": {
+      "mean": {
+        "coverage": 0.39286,
+        "agreement": 0.70079,
+        "correct": 0.6491,
+        "wrong": 0.24752,
+        "indecisive": 0.10338
+      },
+      "two": {
+        "coverage": 0.6301,
+        "agreement": 0.62444,
+        "correct": 0.57543,
+        "wrong": 0.32656,
+        "indecisive": 0.09801
+      },
+      "one": {
+        "coverage": 0.58391,
+        "agreement": 0.6231,
+        "correct": 0.57513,
+        "wrong": 0.32893,
+        "indecisive": 0.09594
+      },
+      "two_binary": {
+        "coverage": 0.48204,
+        "agreement": 0.59529,
+        "correct": 0.54809,
+        "wrong": 0.35751,
+        "indecisive": 0.09441
+      },
+      "two_tertiary": {
+        "coverage": 0.57768,
+        "agreement": 0.60027,
+        "correct": 0.55335,
+        "wrong": 0.3528,
+        "indecisive": 0.09385
+      },
+      "answers": {
+        "coverage": 0.81633,
+        "agreement": 0.59891,
+        "correct": 0.55512,
+        "wrong": 0.3573,
+        "indecisive": 0.08758
+      },
+      "phyjudge": {
+        "coverage": 0.37245,
+        "agreement": 0.70349,
+        "correct": 0.6507,
+        "wrong": 0.24372,
+        "indecisive": 0.10558
+      },
+      "stack_all": {
+        "coverage": 0.44388,
+        "agreement": 0.68317,
+        "correct": 0.62886,
+        "wrong": 0.26252,
+        "indecisive": 0.10863
+      },
+      "full_human": {
+        "coverage": 0.90594,
+        "agreement": 0.59118,
+        "correct": 0.54377,
+        "wrong": 0.36141,
+        "indecisive": 0.09482
+      },
+      "stack_matched_human": {
+        "coverage": 0.52639,
+        "agreement": 0.65658,
+        "correct": 0.61014,
+        "wrong": 0.29698,
+        "indecisive": 0.09288
+      }
+    },
+    "ltx": {
+      "mean": {
+        "coverage": 0.34653,
+        "agreement": 0.72543,
+        "correct": 0.67551,
+        "wrong": 0.22464,
+        "indecisive": 0.09986
+      },
+      "two": {
+        "coverage": 0.5939,
+        "agreement": 0.63197,
+        "correct": 0.59104,
+        "wrong": 0.32711,
+        "indecisive": 0.08185
+      },
+      "one": {
+        "coverage": 0.55616,
+        "agreement": 0.62598,
+        "correct": 0.58313,
+        "wrong": 0.33116,
+        "indecisive": 0.08571
+      },
+      "two_binary": {
+        "coverage": 0.47761,
+        "agreement": 0.60985,
+        "correct": 0.57226,
+        "wrong": 0.35257,
+        "indecisive": 0.07518
+      },
+      "two_tertiary": {
+        "coverage": 0.54878,
+        "agreement": 0.60655,
+        "correct": 0.5728,
+        "wrong": 0.35969,
+        "indecisive": 0.0675
+      },
+      "answers": {
+        "coverage": 0.76238,
+        "agreement": 0.58589,
+        "correct": 0.5496,
+        "wrong": 0.37782,
+        "indecisive": 0.07258
+      },
+      "phyjudge": {
+        "coverage": 0.35644,
+        "agreement": 0.73774,
+        "correct": 0.69203,
+        "wrong": 0.21655,
+        "indecisive": 0.09142
+      },
+      "stack_all": {
+        "coverage": 0.33663,
+        "agreement": 0.68963,
+        "correct": 0.64161,
+        "wrong": 0.26235,
+        "indecisive": 0.09604
+      },
+      "full_human": {
+        "coverage": 0.92068,
+        "agreement": 0.61465,
+        "correct": 0.57367,
+        "wrong": 0.34436,
+        "indecisive": 0.08197
+      },
+      "stack_matched_human": {
+        "coverage": 0.46149,
+        "agreement": 0.64321,
+        "correct": 0.60563,
+        "wrong": 0.31921,
+        "indecisive": 0.07516
+      }
+    },
+    "cosmos": {
+      "mean": {
+        "coverage": 0.44211,
+        "agreement": 0.68026,
+        "correct": 0.6271,
+        "wrong": 0.26658,
+        "indecisive": 0.10632
+      },
+      "two": {
+        "coverage": 0.66857,
+        "agreement": 0.61732,
+        "correct": 0.56069,
+        "wrong": 0.32604,
+        "indecisive": 0.11327
+      },
+      "one": {
+        "coverage": 0.61341,
+        "agreement": 0.62033,
+        "correct": 0.56743,
+        "wrong": 0.32677,
+        "indecisive": 0.1058
+      },
+      "two_binary": {
+        "coverage": 0.48674,
+        "agreement": 0.5801,
+        "correct": 0.52287,
+        "wrong": 0.36266,
+        "indecisive": 0.11447
+      },
+      "two_tertiary": {
+        "coverage": 0.6084,
+        "agreement": 0.59425,
+        "correct": 0.5347,
+        "wrong": 0.34619,
+        "indecisive": 0.11911
+      },
+      "answers": {
+        "coverage": 0.87368,
+        "agreement": 0.61098,
+        "correct": 0.56023,
+        "wrong": 0.33827,
+        "indecisive": 0.1015
+      },
+      "phyjudge": {
+        "coverage": 0.38947,
+        "agreement": 0.67016,
+        "correct": 0.61048,
+        "wrong": 0.27016,
+        "indecisive": 0.11936
+      },
+      "stack_all": {
+        "coverage": 0.55789,
+        "agreement": 0.67903,
+        "correct": 0.62068,
+        "wrong": 0.26262,
+        "indecisive": 0.1167
+      },
+      "full_human": {
+        "coverage": 0.89028,
+        "agreement": 0.56537,
+        "correct": 0.51091,
+        "wrong": 0.38016,
+        "indecisive": 0.10894
+      },
+      "stack_matched_human": {
+        "coverage": 0.59539,
+        "agreement": 0.6676,
+        "correct": 0.61386,
+        "wrong": 0.27865,
+        "indecisive": 0.10749
+      }
+    }
+  },
+  "consensus": {
+    "all": {
+      "mean": {
+        "coverage": 0.325,
+        "agreement": 0.67949,
+        "correct": 0.54274,
+        "wrong": 0.19872,
+        "indecisive": 0.25855
+      },
+      "two": {
+        "coverage": 0.63542,
+        "agreement": 0.53661,
+        "correct": 0.4306,
+        "wrong": 0.33989,
+        "indecisive": 0.22951
+      },
+      "one": {
+        "coverage": 0.55958,
+        "agreement": 0.53649,
+        "correct": 0.41909,
+        "wrong": 0.34376,
+        "indecisive": 0.23716
+      },
+      "two_binary": {
+        "coverage": 0.45569,
+        "agreement": 0.48308,
+        "correct": 0.38403,
+        "wrong": 0.427,
+        "indecisive": 0.18897
+      },
+      "two_tertiary": {
+        "coverage": 0.55708,
+        "agreement": 0.53104,
+        "correct": 0.44253,
+        "wrong": 0.37921,
+        "indecisive": 0.17826
+      },
+      "answers": {
+        "coverage": 0.725,
+        "agreement": 0.50479,
+        "correct": 0.40038,
+        "wrong": 0.42241,
+        "indecisive": 0.1772
+      },
+      "phyjudge": {
+        "coverage": 0.35,
+        "agreement": 0.59306,
+        "correct": 0.4373,
+        "wrong": 0.24762,
+        "indecisive": 0.31508
+      },
+      "stack_all": {
+        "coverage": 0.35,
+        "agreement": 0.66647,
+        "correct": 0.52063,
+        "wrong": 0.23571,
+        "indecisive": 0.24365
+      },
+      "full_human": {
+        "coverage": 0.88208,
+        "agreement": 0.53039,
+        "correct": 0.44749,
+        "wrong": 0.36215,
+        "indecisive": 0.19036
+      },
+      "stack_matched_human": {
+        "coverage": 0.54222,
+        "agreement": 0.52318,
+        "correct": 0.43673,
+        "wrong": 0.40574,
+        "indecisive": 0.15753
+      }
+    },
+    "ltx": {
+      "mean": {
+        "coverage": 0.3913,
+        "agreement": 0.68981,
+        "correct": 0.50617,
+        "wrong": 0.17593,
+        "indecisive": 0.3179
+      },
+      "two": {
+        "coverage": 0.63285,
+        "agreement": 0.5563,
+        "correct": 0.45992,
+        "wrong": 0.2958,
+        "indecisive": 0.24427
+      },
+      "one": {
+        "coverage": 0.5308,
+        "agreement": 0.5603,
+        "correct": 0.4289,
+        "wrong": 0.29807,
+        "indecisive": 0.27304
+      },
+      "two_binary": {
+        "coverage": 0.45411,
+        "agreement": 0.49202,
+        "correct": 0.41223,
+        "wrong": 0.41489,
+        "indecisive": 0.17287
+      },
+      "two_tertiary": {
+        "coverage": 0.53502,
+        "agreement": 0.56659,
+        "correct": 0.49436,
+        "wrong": 0.34086,
+        "indecisive": 0.16479
+      },
+      "answers": {
+        "coverage": 0.69565,
+        "agreement": 0.48524,
+        "correct": 0.35417,
+        "wrong": 0.43229,
+        "indecisive": 0.21354
+      },
+      "phyjudge": {
+        "coverage": 0.34783,
+        "agreement": 0.59896,
+        "correct": 0.44792,
+        "wrong": 0.26736,
+        "indecisive": 0.28472
+      },
+      "stack_all": {
+        "coverage": 0.26087,
+        "agreement": 0.63194,
+        "correct": 0.43056,
+        "wrong": 0.22685,
+        "indecisive": 0.34259
+      },
+      "full_human": {
+        "coverage": 0.87319,
+        "agreement": 0.53043,
+        "correct": 0.46473,
+        "wrong": 0.3361,
+        "indecisive": 0.19917
+      },
+      "stack_matched_human": {
+        "coverage": 0.5314,
+        "agreement": 0.39205,
+        "correct": 0.29318,
+        "wrong": 0.5,
+        "indecisive": 0.20682
+      }
+    },
+    "cosmos": {
+      "mean": {
+        "coverage": 0.23529,
+        "agreement": 0.65625,
+        "correct": 0.625,
+        "wrong": 0.25,
+        "indecisive": 0.125
+      },
+      "two": {
+        "coverage": 0.63889,
+        "agreement": 0.51023,
+        "correct": 0.3913,
+        "wrong": 0.39898,
+        "indecisive": 0.20972
+      },
+      "one": {
+        "coverage": 0.59853,
+        "agreement": 0.50792,
+        "correct": 0.40732,
+        "wrong": 0.39858,
+        "indecisive": 0.1941
+      },
+      "two_binary": {
+        "coverage": 0.45784,
+        "agreement": 0.47109,
+        "correct": 0.34618,
+        "wrong": 0.44325,
+        "indecisive": 0.21056
+      },
+      "two_tertiary": {
+        "coverage": 0.58693,
+        "agreement": 0.48719,
+        "correct": 0.37862,
+        "wrong": 0.4265,
+        "indecisive": 0.19488
+      },
+      "answers": {
+        "coverage": 0.76471,
+        "agreement": 0.52885,
+        "correct": 0.45726,
+        "wrong": 0.41026,
+        "indecisive": 0.13248
+      },
+      "phyjudge": {
+        "coverage": 0.35294,
+        "agreement": 0.58519,
+        "correct": 0.42315,
+        "wrong": 0.2213,
+        "indecisive": 0.35556
+      },
+      "stack_all": {
+        "coverage": 0.47059,
+        "agreement": 0.69236,
+        "correct": 0.58819,
+        "wrong": 0.24236,
+        "indecisive": 0.16944
+      },
+      "full_human": {
+        "coverage": 0.89412,
+        "agreement": 0.53034,
+        "correct": 0.42471,
+        "wrong": 0.39656,
+        "indecisive": 0.17873
+      },
+      "stack_matched_human": {
+        "coverage": 0.55686,
+        "agreement": 0.69249,
+        "correct": 0.62207,
+        "wrong": 0.28404,
+        "indecisive": 0.0939
+      }
+    }
+  }
+}

@@ -1,0 +1,646 @@
+{
+  "other_seeds": {
+    "all": {
+      "n": 594,
+      "means": {
+        "codex": 0.60227,
+        "event_order": 0.5404,
+        "event_graded": 0.54082,
+        "qevent_order": 0.60732,
+        "qevent_graded": 0.60816,
+        "qwen_match": 0.61069,
+        "qwen_match_both": 0.60901,
+        "qwen_ends": 0.52652,
+        "qpair": 0.57702,
+        "kling_ta": 0.58628,
+        "mean": 0.59596,
+        "observed": 0.58628,
+        "random": 0.5,
+        "full_prior": 0.62668,
+        "full_human": 0.63005,
+        "full_teacher": 0.62668,
+        "without_id_prior": 0.60564,
+        "without_id_human": 0.61069,
+        "without_id_teacher": 0.60564,
+        "selector_prior": 0.60059,
+        "selector_human": 0.61069,
+        "selector_teacher": 0.60396,
+        "identity_prior": 0.61911,
+        "identity_human": 0.62753,
+        "identity_teacher": 0.625,
+        "codex_prior": 0.60227,
+        "codex_human": 0.61027,
+        "codex_teacher": 0.60227
+      },
+      "effects": {
+        "full_human−full_prior": [
+          0.00337,
+          -0.0068,
+          0.01389
+        ],
+        "full_human−full_teacher": [
+          0.00337,
+          -0.0068,
+          0.01389
+        ],
+        "full_human−identity_prior": [
+          0.01094,
+          -0.00667,
+          0.02806
+        ],
+        "full_human−codex": [
+          0.02778,
+          0.00595,
+          0.05009
+        ],
+        "without_id_human−without_id_prior": [
+          0.00505,
+          -0.0068,
+          0.01768
+        ],
+        "without_id_human−without_id_teacher": [
+          0.00505,
+          -0.0068,
+          0.01768
+        ],
+        "without_id_human−full_prior": [
+          -0.01599,
+          -0.03609,
+          0.00258
+        ],
+        "without_id_human−identity_prior": [
+          -0.00842,
+          -0.03265,
+          0.01583
+        ],
+        "without_id_human−codex": [
+          0.00842,
+          -0.0101,
+          0.02793
+        ],
+        "selector_human−selector_prior": [
+          0.0101,
+          -0.0025,
+          0.02525
+        ],
+        "selector_human−selector_teacher": [
+          0.00673,
+          -0.01289,
+          0.02862
+        ],
+        "selector_human−full_prior": [
+          -0.01599,
+          -0.03867,
+          0.00687
+        ],
+        "selector_human−identity_prior": [
+          -0.00842,
+          -0.03367,
+          0.01733
+        ],
+        "selector_human−codex": [
+          0.00842,
+          -0.01503,
+          0.03251
+        ],
+        "identity_human−identity_prior": [
+          0.00842,
+          -0.00515,
+          0.02148
+        ],
+        "identity_human−identity_teacher": [
+          0.00253,
+          -0.01073,
+          0.01599
+        ],
+        "identity_human−full_prior": [
+          0.00084,
+          -0.0132,
+          0.01485
+        ],
+        "identity_human−codex": [
+          0.02525,
+          0.0016,
+          0.04917
+        ],
+        "codex_human−codex_prior": [
+          0.008,
+          -0.00695,
+          0.02542
+        ],
+        "codex_human−codex_teacher": [
+          0.008,
+          -0.00695,
+          0.02542
+        ],
+        "codex_human−full_prior": [
+          -0.01641,
+          -0.03837,
+          0.00375
+        ],
+        "codex_human−identity_prior": [
+          -0.00884,
+          -0.03401,
+          0.01572
+        ],
+        "codex_human−codex": [
+          0.008,
+          -0.00695,
+          0.02542
+        ],
+        "observed−codex": [
+          -0.01599,
+          -0.03881,
+          0.00789
+        ],
+        "observed−full_prior": [
+          -0.0404,
+          -0.06229,
+          -0.01923
+        ]
+      }
+    },
+    "conflict": {
+      "n": 141,
+      "means": {
+        "codex": 0.56383,
+        "event_order": 0.51064,
+        "event_graded": 0.51418,
+        "qevent_order": 0.58511,
+        "qevent_graded": 0.57447,
+        "qwen_match": 0.58156,
+        "qwen_match_both": 0.58156,
+        "qwen_ends": 0.48404,
+        "qpair": 0.43617,
+        "kling_ta": 0.51418,
+        "mean": 0.51418,
+        "observed": 0.57092,
+        "random": 0.5,
+        "full_prior": 0.58865,
+        "full_human": 0.60993,
+        "full_teacher": 0.58865,
+        "without_id_prior": 0.54965,
+        "without_id_human": 0.58156,
+        "without_id_teacher": 0.54965,
+        "selector_prior": 0.55674,
+        "selector_human": 0.57447,
+        "selector_teacher": 0.56383,
+        "identity_prior": 0.59929,
+        "identity_human": 0.62766,
+        "identity_teacher": 0.61348,
+        "codex_prior": 0.56383,
+        "codex_human": 0.58865,
+        "codex_teacher": 0.56383
+      },
+      "effects": {
+        "full_human−full_prior": [
+          0.02128,
+          0.0,
+          0.04545
+        ],
+        "full_human−full_teacher": [
+          0.02128,
+          0.0,
+          0.04545
+        ],
+        "full_human−identity_prior": [
+          0.01064,
+          -0.02159,
+          0.04255
+        ],
+        "full_human−codex": [
+          0.0461,
+          -0.00645,
+          0.10211
+        ],
+        "without_id_human−without_id_prior": [
+          0.03191,
+          -0.00365,
+          0.07354
+        ],
+        "without_id_human−without_id_teacher": [
+          0.03191,
+          -0.00365,
+          0.07354
+        ],
+        "without_id_human−full_prior": [
+          -0.00709,
+          -0.05783,
+          0.04249
+        ],
+        "without_id_human−identity_prior": [
+          -0.01773,
+          -0.06291,
+          0.02612
+        ],
+        "without_id_human−codex": [
+          0.01773,
+          -0.02597,
+          0.06667
+        ],
+        "selector_human−selector_prior": [
+          0.01773,
+          -0.01333,
+          0.0487
+        ],
+        "selector_human−selector_teacher": [
+          0.01064,
+          -0.03488,
+          0.05785
+        ],
+        "selector_human−full_prior": [
+          -0.01418,
+          -0.06688,
+          0.03819
+        ],
+        "selector_human−identity_prior": [
+          -0.02482,
+          -0.07534,
+          0.02917
+        ],
+        "selector_human−codex": [
+          0.01064,
+          -0.04375,
+          0.06818
+        ],
+        "identity_human−identity_prior": [
+          0.02837,
+          0.0035,
+          0.05906
+        ],
+        "identity_human−identity_teacher": [
+          0.01418,
+          -0.01909,
+          0.05162
+        ],
+        "identity_human−full_prior": [
+          0.03901,
+          0.00357,
+          0.07857
+        ],
+        "identity_human−codex": [
+          0.06383,
+          0.0137,
+          0.11679
+        ],
+        "codex_human−codex_prior": [
+          0.02482,
+          -0.00962,
+          0.06835
+        ],
+        "codex_human−codex_teacher": [
+          0.02482,
+          -0.00962,
+          0.06835
+        ],
+        "codex_human−full_prior": [
+          0.0,
+          -0.05604,
+          0.05435
+        ],
+        "codex_human−identity_prior": [
+          -0.01064,
+          -0.0617,
+          0.04105
+        ],
+        "codex_human−codex": [
+          0.02482,
+          -0.00962,
+          0.06835
+        ],
+        "observed−codex": [
+          0.00709,
+          -0.04323,
+          0.06298
+        ],
+        "observed−full_prior": [
+          -0.01773,
+          -0.06738,
+          0.03214
+        ]
+      }
+    }
+  },
+  "other_rivals": {
+    "all": {
+      "n": 594,
+      "means": {
+        "codex": 0.59196,
+        "event_order": 0.5404,
+        "event_graded": 0.54377,
+        "qevent_order": 0.59428,
+        "qevent_graded": 0.59554,
+        "qwen_match": 0.58586,
+        "qwen_match_both": 0.58375,
+        "qwen_ends": 0.54524,
+        "qpair": 0.56397,
+        "kling_ta": 0.56776,
+        "mean": 0.58081,
+        "observed": 0.61827,
+        "random": 0.5,
+        "full_prior": 0.59638,
+        "full_human": 0.61953,
+        "full_teacher": 0.59554,
+        "without_id_prior": 0.59722,
+        "without_id_human": 0.61953,
+        "without_id_teacher": 0.59722,
+        "selector_prior": 0.59028,
+        "selector_human": 0.61932,
+        "selector_teacher": 0.59449,
+        "identity_prior": 0.5585,
+        "identity_human": 0.61995,
+        "identity_teacher": 0.59049,
+        "codex_prior": 0.59196,
+        "codex_human": 0.61953,
+        "codex_teacher": 0.59196
+      },
+      "effects": {
+        "full_human−full_prior": [
+          0.02315,
+          0.01318,
+          0.03417
+        ],
+        "full_human−full_teacher": [
+          0.02399,
+          0.01389,
+          0.03507
+        ],
+        "full_human−identity_prior": [
+          0.06103,
+          0.04596,
+          0.07702
+        ],
+        "full_human−codex": [
+          0.02757,
+          0.01541,
+          0.04083
+        ],
+        "without_id_human−without_id_prior": [
+          0.02231,
+          0.01167,
+          0.03383
+        ],
+        "without_id_human−without_id_teacher": [
+          0.02231,
+          0.01167,
+          0.03383
+        ],
+        "without_id_human−full_prior": [
+          0.02315,
+          0.01318,
+          0.03417
+        ],
+        "without_id_human−identity_prior": [
+          0.06103,
+          0.04596,
+          0.07702
+        ],
+        "without_id_human−codex": [
+          0.02757,
+          0.01541,
+          0.04083
+        ],
+        "selector_human−selector_prior": [
+          0.02904,
+          0.01774,
+          0.04167
+        ],
+        "selector_human−selector_teacher": [
+          0.02483,
+          0.01294,
+          0.03809
+        ],
+        "selector_human−full_prior": [
+          0.02294,
+          0.01292,
+          0.03383
+        ],
+        "selector_human−identity_prior": [
+          0.06082,
+          0.04566,
+          0.07696
+        ],
+        "selector_human−codex": [
+          0.02736,
+          0.01509,
+          0.04061
+        ],
+        "identity_human−identity_prior": [
+          0.06145,
+          0.04677,
+          0.07744
+        ],
+        "identity_human−identity_teacher": [
+          0.02946,
+          0.01667,
+          0.04335
+        ],
+        "identity_human−full_prior": [
+          0.02357,
+          0.0133,
+          0.03465
+        ],
+        "identity_human−codex": [
+          0.02799,
+          0.01573,
+          0.04126
+        ],
+        "codex_human−codex_prior": [
+          0.02757,
+          0.01562,
+          0.04104
+        ],
+        "codex_human−codex_teacher": [
+          0.02757,
+          0.01562,
+          0.04104
+        ],
+        "codex_human−full_prior": [
+          0.02315,
+          0.01297,
+          0.03406
+        ],
+        "codex_human−identity_prior": [
+          0.06103,
+          0.04566,
+          0.07738
+        ],
+        "codex_human−codex": [
+          0.02757,
+          0.01562,
+          0.04104
+        ],
+        "observed−codex": [
+          0.0263,
+          0.01403,
+          0.03979
+        ],
+        "observed−full_prior": [
+          0.02189,
+          0.01128,
+          0.03325
+        ]
+      }
+    },
+    "conflict": {
+      "n": 141,
+      "means": {
+        "codex": 0.57447,
+        "event_order": 0.53989,
+        "event_graded": 0.54344,
+        "qevent_order": 0.58333,
+        "qevent_graded": 0.58333,
+        "qwen_match": 0.56383,
+        "qwen_match_both": 0.55851,
+        "qwen_ends": 0.55142,
+        "qpair": 0.44858,
+        "kling_ta": 0.52305,
+        "mean": 0.52305,
+        "observed": 0.61613,
+        "random": 0.51152,
+        "full_prior": 0.59574,
+        "full_human": 0.62057,
+        "full_teacher": 0.59574,
+        "without_id_prior": 0.59043,
+        "without_id_human": 0.62057,
+        "without_id_teacher": 0.59043,
+        "selector_prior": 0.57801,
+        "selector_human": 0.62057,
+        "selector_teacher": 0.58333,
+        "identity_prior": 0.55142,
+        "identity_human": 0.61879,
+        "identity_teacher": 0.57447,
+        "codex_prior": 0.57447,
+        "codex_human": 0.61879,
+        "codex_teacher": 0.57447
+      },
+      "effects": {
+        "full_human−full_prior": [
+          0.02482,
+          0.00741,
+          0.04492
+        ],
+        "full_human−full_teacher": [
+          0.02482,
+          0.00741,
+          0.04492
+        ],
+        "full_human−identity_prior": [
+          0.06915,
+          0.03918,
+          0.10282
+        ],
+        "full_human−codex": [
+          0.0461,
+          0.02127,
+          0.07353
+        ],
+        "without_id_human−without_id_prior": [
+          0.03014,
+          0.00968,
+          0.05308
+        ],
+        "without_id_human−without_id_teacher": [
+          0.03014,
+          0.00968,
+          0.05308
+        ],
+        "without_id_human−full_prior": [
+          0.02482,
+          0.00741,
+          0.04492
+        ],
+        "without_id_human−identity_prior": [
+          0.06915,
+          0.03918,
+          0.10282
+        ],
+        "without_id_human−codex": [
+          0.0461,
+          0.02127,
+          0.07353
+        ],
+        "selector_human−selector_prior": [
+          0.04255,
+          0.01809,
+          0.07008
+        ],
+        "selector_human−selector_teacher": [
+          0.03723,
+          0.01471,
+          0.06204
+        ],
+        "selector_human−full_prior": [
+          0.02482,
+          0.00741,
+          0.04492
+        ],
+        "selector_human−identity_prior": [
+          0.06915,
+          0.03918,
+          0.10282
+        ],
+        "selector_human−codex": [
+          0.0461,
+          0.02127,
+          0.07353
+        ],
+        "identity_human−identity_prior": [
+          0.06738,
+          0.0374,
+          0.10037
+        ],
+        "identity_human−identity_teacher": [
+          0.04433,
+          0.01859,
+          0.07279
+        ],
+        "identity_human−full_prior": [
+          0.02305,
+          0.00521,
+          0.04375
+        ],
+        "identity_human−codex": [
+          0.04433,
+          0.01859,
+          0.07279
+        ],
+        "codex_human−codex_prior": [
+          0.04433,
+          0.01923,
+          0.07169
+        ],
+        "codex_human−codex_teacher": [
+          0.04433,
+          0.01923,
+          0.07169
+        ],
+        "codex_human−full_prior": [
+          0.02305,
+          0.0061,
+          0.04286
+        ],
+        "codex_human−identity_prior": [
+          0.06738,
+          0.03691,
+          0.10185
+        ],
+        "codex_human−codex": [
+          0.04433,
+          0.01923,
+          0.07169
+        ],
+        "observed−codex": [
+          0.04167,
+          0.01551,
+          0.07037
+        ],
+        "observed−full_prior": [
+          0.02039,
+          0.00197,
+          0.04074
+        ]
+      }
+    }
+  }
+}

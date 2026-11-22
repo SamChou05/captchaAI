@@ -1,0 +1,2000 @@
+{
+  "5827": {
+    "wmreward": 0.5494031071662903,
+    "latent_reference": 0.8941298127174377,
+    "latent_reference_motion": 0.5918850898742676,
+    "spatial_iou": 0.4405944871684092,
+    "weighted_spatial_iou": 0.35464424803526035,
+    "temporal_iou": 0.06410657433901439,
+    "physics_iq_motion": 0.28644843651422797
+  },
+  "3147": {
+    "wmreward": 0.5782155156135559,
+    "latent_reference": 0.9270383715629578,
+    "latent_reference_motion": 0.7340799570083618,
+    "spatial_iou": 0.3722779434354387,
+    "weighted_spatial_iou": 0.33072412382381017,
+    "temporal_iou": 0.5178724318999851,
+    "physics_iq_motion": 0.4069581663864113
+  },
+  "5514": {
+    "wmreward": 0.5385101556777954,
+    "latent_reference": 0.8992325067520142,
+    "latent_reference_motion": 0.6311723589897156,
+    "spatial_iou": 0.4242530447735039,
+    "weighted_spatial_iou": 0.19983481022383856,
+    "temporal_iou": 0.09410064740259984,
+    "physics_iq_motion": 0.2393961674666474
+  },
+  "6093": {
+    "wmreward": 0.5503632068634033,
+    "latent_reference": 0.8777029514312744,
+    "latent_reference_motion": 0.524268627166748,
+    "spatial_iou": 0.4271372648061624,
+    "weighted_spatial_iou": 0.141303805449836,
+    "temporal_iou": 0.10031561385638949,
+    "physics_iq_motion": 0.22291889470412926
+  },
+  "284": {
+    "wmreward": 0.5331218123435975,
+    "latent_reference": 0.8491255044937134,
+    "latent_reference_motion": 0.4444373846054077,
+    "spatial_iou": 0.19681052688579628,
+    "weighted_spatial_iou": 0.14969784122653437,
+    "temporal_iou": 0.06507928270539101,
+    "physics_iq_motion": 0.1371958836059072
+  },
+  "6852": {
+    "wmreward": 0.5729318618774414,
+    "latent_reference": 0.9567481279373169,
+    "latent_reference_motion": 0.7950893640518188,
+    "spatial_iou": 0.47799163179916315,
+    "weighted_spatial_iou": 0.3595207925354222,
+    "temporal_iou": 0.1361956885243991,
+    "physics_iq_motion": 0.3245693709529948
+  },
+  "4259": {
+    "wmreward": 0.5615205883979797,
+    "latent_reference": 0.9413325190544128,
+    "latent_reference_motion": 0.7022984623908997,
+    "spatial_iou": 0.223988215227167,
+    "weighted_spatial_iou": 0.3011397493497281,
+    "temporal_iou": 0.16185588714431492,
+    "physics_iq_motion": 0.22899461724040338
+  },
+  "6379": {
+    "wmreward": 0.572069239616394,
+    "latent_reference": 0.9720521569252014,
+    "latent_reference_motion": 0.8866670727729797,
+    "spatial_iou": 0.5345092024539877,
+    "weighted_spatial_iou": 0.584785186536532,
+    "temporal_iou": 0.34504723989322683,
+    "physics_iq_motion": 0.4881138762945822
+  },
+  "4682": {
+    "wmreward": 0.5638375759124756,
+    "latent_reference": 0.9532210826873779,
+    "latent_reference_motion": 0.7294870018959045,
+    "spatial_iou": 0.4139641358260206,
+    "weighted_spatial_iou": 0.2934896561364272,
+    "temporal_iou": 0.12689527343723936,
+    "physics_iq_motion": 0.278116355133229
+  },
+  "5576": {
+    "wmreward": 0.5757500648498535,
+    "latent_reference": 0.970036506652832,
+    "latent_reference_motion": 0.8962373733520508,
+    "spatial_iou": 0.6710886502421562,
+    "weighted_spatial_iou": 0.5801592797783933,
+    "temporal_iou": 0.3299034664151818,
+    "physics_iq_motion": 0.5270504654785771
+  },
+  "5764": {
+    "wmreward": 0.5352272987365723,
+    "latent_reference": 0.9195597767829895,
+    "latent_reference_motion": 0.6773545145988464,
+    "spatial_iou": 0.2115191088019846,
+    "weighted_spatial_iou": 0.17744880429570778,
+    "temporal_iou": 0.08897731055182169,
+    "physics_iq_motion": 0.15931507454983804
+  },
+  "5012": {
+    "wmreward": 0.57022145986557,
+    "latent_reference": 0.9471743702888489,
+    "latent_reference_motion": 0.8215505480766296,
+    "spatial_iou": 0.684377262853005,
+    "weighted_spatial_iou": 0.5094615057793078,
+    "temporal_iou": 0.15538403058384623,
+    "physics_iq_motion": 0.44974093307205304
+  },
+  "3693": {
+    "wmreward": 0.5592697978019714,
+    "latent_reference": 0.9326992034912109,
+    "latent_reference_motion": 0.7691373825073242,
+    "spatial_iou": 0.580270412181675,
+    "weighted_spatial_iou": 0.4611502647434727,
+    "temporal_iou": 0.18941992843367214,
+    "physics_iq_motion": 0.4102802017862733
+  },
+  "2561": {
+    "wmreward": 0.5577223539352417,
+    "latent_reference": 0.9395156502723694,
+    "latent_reference_motion": 0.7547463774681091,
+    "spatial_iou": 0.49359544565024016,
+    "weighted_spatial_iou": 0.4253348090758163,
+    "temporal_iou": 0.08179059286462978,
+    "physics_iq_motion": 0.3335736158635621
+  },
+  "5062": {
+    "wmreward": 0.5413689136505127,
+    "latent_reference": 0.9147219657897949,
+    "latent_reference_motion": 0.5869686603546143,
+    "spatial_iou": 0.24465663832570309,
+    "weighted_spatial_iou": 0.2293335929186905,
+    "temporal_iou": 0.12638675446643735,
+    "physics_iq_motion": 0.20012566190361028
+  },
+  "4720": {
+    "wmreward": 0.5168470978736878,
+    "latent_reference": 0.8356062769889832,
+    "latent_reference_motion": 0.46917498111724854,
+    "spatial_iou": 0.5157949927906672,
+    "weighted_spatial_iou": 0.24222556769161446,
+    "temporal_iou": 0.09163472851716235,
+    "physics_iq_motion": 0.2832184296664813
+  },
+  "5595": {
+    "wmreward": 0.5219606161117554,
+    "latent_reference": 0.823435366153717,
+    "latent_reference_motion": 0.5415831208229065,
+    "spatial_iou": 0.6100549750304252,
+    "weighted_spatial_iou": 0.3850858243811303,
+    "temporal_iou": 0.045894482123740074,
+    "physics_iq_motion": 0.34701176051176524
+  },
+  "3481": {
+    "wmreward": 0.5040066480636597,
+    "latent_reference": 0.8229255080223083,
+    "latent_reference_motion": 0.4456172585487366,
+    "spatial_iou": 0.47875312882007104,
+    "weighted_spatial_iou": 0.20891050327789643,
+    "temporal_iou": 0.06456872082203607,
+    "physics_iq_motion": 0.25074411764000115
+  },
+  "6287": {
+    "wmreward": 0.5063312172889709,
+    "latent_reference": 0.8084448575973511,
+    "latent_reference_motion": 0.48536917567253113,
+    "spatial_iou": 0.5279511180447218,
+    "weighted_spatial_iou": 0.2453714064061824,
+    "temporal_iou": 0.05733802931069594,
+    "physics_iq_motion": 0.27688685125386675
+  },
+  "1757": {
+    "wmreward": 0.506923931837082,
+    "latent_reference": 0.8160597681999207,
+    "latent_reference_motion": 0.5211689472198486,
+    "spatial_iou": 0.5144315727469075,
+    "weighted_spatial_iou": 0.2891705069124424,
+    "temporal_iou": 0.05316379979693544,
+    "physics_iq_motion": 0.28558862648542843
+  },
+  "5326": {
+    "wmreward": 0.5622363209724426,
+    "latent_reference": 0.9198010563850403,
+    "latent_reference_motion": 0.6697652339935303,
+    "spatial_iou": 0.46814715118887396,
+    "weighted_spatial_iou": 0.335277256103588,
+    "temporal_iou": 0.2304935330140734,
+    "physics_iq_motion": 0.34463931343551174
+  },
+  "4599": {
+    "wmreward": 0.5803959727287292,
+    "latent_reference": 0.8954240679740906,
+    "latent_reference_motion": 0.7635169625282288,
+    "spatial_iou": 0.0753171247357294,
+    "weighted_spatial_iou": 0.044785553047404066,
+    "temporal_iou": 0.48355770984667434,
+    "physics_iq_motion": 0.20122012920993593
+  },
+  "5001": {
+    "wmreward": 0.5649236798286438,
+    "latent_reference": 0.9030332565307617,
+    "latent_reference_motion": 0.7332746386528015,
+    "spatial_iou": 0.3828707375099128,
+    "weighted_spatial_iou": 0.11458954322081688,
+    "temporal_iou": 0.05228669427365849,
+    "physics_iq_motion": 0.18324899166812939
+  },
+  "1354": {
+    "wmreward": 0.5498936533927917,
+    "latent_reference": 0.8615009188652039,
+    "latent_reference_motion": 0.5047552585601807,
+    "spatial_iou": 0.21631344334089309,
+    "weighted_spatial_iou": 0.08239115761052987,
+    "temporal_iou": 0.15802982117493122,
+    "physics_iq_motion": 0.1522448073754514
+  },
+  "4310": {
+    "wmreward": 0.5542126178741456,
+    "latent_reference": 0.8529622554779053,
+    "latent_reference_motion": 0.5660780668258667,
+    "spatial_iou": 0.31458437033349923,
+    "weighted_spatial_iou": 0.09703091921277542,
+    "temporal_iou": 0.03474320109008996,
+    "physics_iq_motion": 0.14878616354545485
+  },
+  "7148": {
+    "wmreward": 0.5408398985862732,
+    "latent_reference": 0.802247941493988,
+    "latent_reference_motion": 0.5529862642288208,
+    "spatial_iou": 0.11636169834784153,
+    "weighted_spatial_iou": 0.04619442612709541,
+    "temporal_iou": 0.027725653876721143,
+    "physics_iq_motion": 0.0634272594505527
+  },
+  "1035": {
+    "wmreward": 0.564898145198822,
+    "latent_reference": 0.8547841310501099,
+    "latent_reference_motion": 0.7406080365180969,
+    "spatial_iou": 0.4328279266572638,
+    "weighted_spatial_iou": 0.37851357789423534,
+    "temporal_iou": 0.756447083551944,
+    "physics_iq_motion": 0.522596196034481
+  },
+  "3348": {
+    "wmreward": 0.5398890852928162,
+    "latent_reference": 0.8621588945388794,
+    "latent_reference_motion": 0.4881300628185272,
+    "spatial_iou": 0.3598402578294682,
+    "weighted_spatial_iou": 0.1488157550379482,
+    "temporal_iou": 0.14171057213635932,
+    "physics_iq_motion": 0.21678886166792524
+  },
+  "4336": {
+    "wmreward": 0.5632947444915771,
+    "latent_reference": 0.7982581257820129,
+    "latent_reference_motion": 0.5156232118606567,
+    "spatial_iou": 0.04291417165668663,
+    "weighted_spatial_iou": 0.05198019801980198,
+    "temporal_iou": 0.3,
+    "physics_iq_motion": 0.13163145655882955
+  },
+  "2795": {
+    "wmreward": 0.5529388308525085,
+    "latent_reference": 0.8579604625701904,
+    "latent_reference_motion": 0.6578705906867981,
+    "spatial_iou": 0.4848512254680293,
+    "weighted_spatial_iou": 0.11474079084927126,
+    "temporal_iou": 0.15365080737156586,
+    "physics_iq_motion": 0.25108094122962216
+  },
+  "7194": {
+    "wmreward": 0.5764279007911682,
+    "latent_reference": 0.8313184380531311,
+    "latent_reference_motion": 0.561828076839447,
+    "spatial_iou": 0.002890173410404624,
+    "weighted_spatial_iou": 0.001784121320249777,
+    "temporal_iou": 0.58,
+    "physics_iq_motion": 0.1948914315768848
+  },
+  "416": {
+    "wmreward": 0.576029896736145,
+    "latent_reference": 0.8718655109405518,
+    "latent_reference_motion": 0.6729760766029358,
+    "spatial_iou": 0.06738925541941565,
+    "weighted_spatial_iou": 0.01319505736981465,
+    "temporal_iou": 0.020455580865603645,
+    "physics_iq_motion": 0.03367996455161131
+  },
+  "561": {
+    "wmreward": 0.5851011872291565,
+    "latent_reference": 0.8919826149940491,
+    "latent_reference_motion": 0.6658143401145935,
+    "spatial_iou": 0.05305039787798409,
+    "weighted_spatial_iou": 0.03555706061632238,
+    "temporal_iou": 0.66,
+    "physics_iq_motion": 0.2495358194981022
+  },
+  "6049": {
+    "wmreward": 0.5758837223052978,
+    "latent_reference": 0.889594316482544,
+    "latent_reference_motion": 0.6365083456039429,
+    "spatial_iou": 0.1474820143884892,
+    "weighted_spatial_iou": 0.04866969500324465,
+    "temporal_iou": 0.38,
+    "physics_iq_motion": 0.19205056979724464
+  },
+  "942": {
+    "wmreward": 0.5756828308105468,
+    "latent_reference": 0.8722777962684631,
+    "latent_reference_motion": 0.5405718684196472,
+    "spatial_iou": 0.10103181427343078,
+    "weighted_spatial_iou": 0.013170223841749089,
+    "temporal_iou": 0.20150199416779518,
+    "physics_iq_motion": 0.10523467742765835
+  },
+  "4245": {
+    "wmreward": 0.5281485080718994,
+    "latent_reference": 0.7462369799613953,
+    "latent_reference_motion": 0.3951229155063629,
+    "spatial_iou": 0.12117898245065875,
+    "weighted_spatial_iou": 0.05611616279898581,
+    "temporal_iou": 0.03208697767088157,
+    "physics_iq_motion": 0.0697940409735087
+  },
+  "5421": {
+    "wmreward": 0.5184799313545227,
+    "latent_reference": 0.7975099682807922,
+    "latent_reference_motion": 0.5008159279823303,
+    "spatial_iou": 0.09455280320891638,
+    "weighted_spatial_iou": 0.053213652711989134,
+    "temporal_iou": 0.03957542834830272,
+    "physics_iq_motion": 0.06244729475640274
+  },
+  "3364": {
+    "wmreward": 0.5539026379585266,
+    "latent_reference": 0.8529924154281616,
+    "latent_reference_motion": 0.5533069372177124,
+    "spatial_iou": 0.040420114576702734,
+    "weighted_spatial_iou": 0.029748800451594695,
+    "temporal_iou": 0.28,
+    "physics_iq_motion": 0.11672297167609914
+  },
+  "3869": {
+    "wmreward": 0.5213681042194367,
+    "latent_reference": 0.7839144468307495,
+    "latent_reference_motion": 0.4397387206554413,
+    "spatial_iou": 0.0739421770301298,
+    "weighted_spatial_iou": 0.026395939086294416,
+    "temporal_iou": 0.031939248423656474,
+    "physics_iq_motion": 0.04409245484669356
+  },
+  "6006": {
+    "wmreward": 0.5761338472366333,
+    "latent_reference": 0.9304199814796448,
+    "latent_reference_motion": 0.7567968964576721,
+    "spatial_iou": 0.2502757555702625,
+    "weighted_spatial_iou": 0.1471930808040362,
+    "temporal_iou": 0.08338585079203184,
+    "physics_iq_motion": 0.16028489572211016
+  },
+  "1785": {
+    "wmreward": 0.5251241087913513,
+    "latent_reference": 0.8670099973678589,
+    "latent_reference_motion": 0.5907945036888123,
+    "spatial_iou": 0.20275634783911317,
+    "weighted_spatial_iou": 0.10134242957746478,
+    "temporal_iou": 0.07880872490927757,
+    "physics_iq_motion": 0.12763583410861853
+  },
+  "6009": {
+    "wmreward": 0.5278341054916382,
+    "latent_reference": 0.8913075923919678,
+    "latent_reference_motion": 0.6864564418792725,
+    "spatial_iou": 0.28249312557286893,
+    "weighted_spatial_iou": 0.14997997095788895,
+    "temporal_iou": 0.07143703757689605,
+    "physics_iq_motion": 0.1679700447025513
+  },
+  "3759": {
+    "wmreward": 0.530878210067749,
+    "latent_reference": 0.8797529935836792,
+    "latent_reference_motion": 0.7373802065849304,
+    "spatial_iou": 0.5242469879518072,
+    "weighted_spatial_iou": 0.2516853378686484,
+    "temporal_iou": 0.12012383991186554,
+    "physics_iq_motion": 0.29868538857744037
+  },
+  "6596": {
+    "wmreward": 0.5243534445762634,
+    "latent_reference": 0.9022387266159058,
+    "latent_reference_motion": 0.6668726205825806,
+    "spatial_iou": 0.2079525674499565,
+    "weighted_spatial_iou": 0.15116426087872722,
+    "temporal_iou": 0.03320031653659585,
+    "physics_iq_motion": 0.13077238162175986
+  },
+  "4985": {
+    "wmreward": 0.522663950920105,
+    "latent_reference": 0.879498302936554,
+    "latent_reference_motion": 0.6495732069015503,
+    "spatial_iou": 0.20732948761452324,
+    "weighted_spatial_iou": 0.09999456728418536,
+    "temporal_iou": 0.04598763225936649,
+    "physics_iq_motion": 0.11777056238602503
+  },
+  "4668": {
+    "wmreward": 0.5574888467788697,
+    "latent_reference": 0.9305149912834167,
+    "latent_reference_motion": 0.7234153151512146,
+    "spatial_iou": 0.2750867662592425,
+    "weighted_spatial_iou": 0.12767459809186002,
+    "temporal_iou": 0.05071127361637482,
+    "physics_iq_motion": 0.15115754598915912
+  },
+  "1656": {
+    "wmreward": 0.547780168056488,
+    "latent_reference": 0.940439760684967,
+    "latent_reference_motion": 0.7646018266677856,
+    "spatial_iou": 0.3323709852038975,
+    "weighted_spatial_iou": 0.11443917176556755,
+    "temporal_iou": 0.04375733448889287,
+    "physics_iq_motion": 0.16352249715278597
+  },
+  "935": {
+    "wmreward": 0.5712539911270141,
+    "latent_reference": 0.9704554677009583,
+    "latent_reference_motion": 0.900057852268219,
+    "spatial_iou": 0.3996797071608328,
+    "weighted_spatial_iou": 0.22353480153146374,
+    "temporal_iou": 0.0766933684412421,
+    "physics_iq_motion": 0.23330262571117955
+  },
+  "5766": {
+    "wmreward": 0.5746449589729309,
+    "latent_reference": 0.9725590348243713,
+    "latent_reference_motion": 0.875594437122345,
+    "spatial_iou": 0.47114129015408723,
+    "weighted_spatial_iou": 0.2882295529962912,
+    "temporal_iou": 0.07543263330383886,
+    "physics_iq_motion": 0.2782678254847391
+  },
+  "2679": {
+    "wmreward": 0.5667772889137268,
+    "latent_reference": 0.9684930443763733,
+    "latent_reference_motion": 0.8514237403869629,
+    "spatial_iou": 0.3532668881506091,
+    "weighted_spatial_iou": 0.20099810176964056,
+    "temporal_iou": 0.1916845286808773,
+    "physics_iq_motion": 0.24864983953370898
+  },
+  "4734": {
+    "wmreward": 0.5899195909500122,
+    "latent_reference": 0.9409937262535095,
+    "latent_reference_motion": 0.7768628001213074,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "6861": {
+    "wmreward": 0.5814238667488099,
+    "latent_reference": 0.9432817697525024,
+    "latent_reference_motion": 0.8676878809928894,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "1275": {
+    "wmreward": 0.5829401135444641,
+    "latent_reference": 0.9404732584953308,
+    "latent_reference_motion": 0.8458132147789001,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "6839": {
+    "wmreward": 0.5579754710197449,
+    "latent_reference": 0.913346529006958,
+    "latent_reference_motion": 0.7615336775779724,
+    "spatial_iou": 0.0,
+    "weighted_spatial_iou": 0.0,
+    "temporal_iou": 0.84,
+    "physics_iq_motion": 0.27999999999999997
+  },
+  "530": {
+    "wmreward": 0.5438427686691284,
+    "latent_reference": 0.7594105005264282,
+    "latent_reference_motion": 0.3696550130844116,
+    "spatial_iou": 0.0,
+    "weighted_spatial_iou": 0.0,
+    "temporal_iou": 0.08,
+    "physics_iq_motion": 0.02666666666666667
+  },
+  "4246": {
+    "wmreward": 0.531164288520813,
+    "latent_reference": 0.793334424495697,
+    "latent_reference_motion": 0.4344346225261688,
+    "spatial_iou": 0.019282158763426774,
+    "weighted_spatial_iou": 0.005963438265145181,
+    "temporal_iou": 0.028013941528142718,
+    "physics_iq_motion": 0.01775317951890489
+  },
+  "1896": {
+    "wmreward": 0.579738450050354,
+    "latent_reference": 0.9180065989494324,
+    "latent_reference_motion": 0.7404459118843079,
+    "spatial_iou": 0.2551546391752577,
+    "weighted_spatial_iou": 0.12690074647497926,
+    "temporal_iou": 0.5059041273364309,
+    "physics_iq_motion": 0.2959865043288893
+  },
+  "4069": {
+    "wmreward": 0.582470715045929,
+    "latent_reference": 0.9126520156860352,
+    "latent_reference_motion": 0.6169028878211975,
+    "spatial_iou": 0.2429718875502008,
+    "weighted_spatial_iou": 0.23919753086419754,
+    "temporal_iou": 0.5524206056659281,
+    "physics_iq_motion": 0.34486334136010877
+  },
+  "6219": {
+    "wmreward": 0.5781168222427369,
+    "latent_reference": 0.9213383197784424,
+    "latent_reference_motion": 0.7422617077827454,
+    "spatial_iou": 0.0,
+    "weighted_spatial_iou": 0.0,
+    "temporal_iou": 0.78,
+    "physics_iq_motion": 0.26
+  },
+  "2955": {
+    "wmreward": 0.5765804409980774,
+    "latent_reference": 0.8906470537185669,
+    "latent_reference_motion": 0.5851855874061584,
+    "spatial_iou": 0.030993705893572383,
+    "weighted_spatial_iou": 0.03408484848484848,
+    "temporal_iou": 0.4284597928314842,
+    "physics_iq_motion": 0.1645127824033017
+  },
+  "3103": {
+    "wmreward": 0.4945103466510773,
+    "latent_reference": 0.7515509724617004,
+    "latent_reference_motion": 0.4316466450691223,
+    "spatial_iou": 0.24449159140454688,
+    "weighted_spatial_iou": 0.22633141531663611,
+    "temporal_iou": 0.10600157740374001,
+    "physics_iq_motion": 0.19227486137497432
+  },
+  "2602": {
+    "wmreward": 0.5232536792755127,
+    "latent_reference": 0.9218013286590576,
+    "latent_reference_motion": 0.6441147327423096,
+    "spatial_iou": 0.5518408415275554,
+    "weighted_spatial_iou": 0.46438688989002774,
+    "temporal_iou": 0.15598827321091557,
+    "physics_iq_motion": 0.39073866820949954
+  },
+  "3830": {
+    "wmreward": 0.5204303622245788,
+    "latent_reference": 0.9091141223907471,
+    "latent_reference_motion": 0.6394752264022827,
+    "spatial_iou": 0.6896551724137931,
+    "weighted_spatial_iou": 0.4776341222836063,
+    "temporal_iou": 0.1437141904853779,
+    "physics_iq_motion": 0.4370011617275924
+  },
+  "2907": {
+    "wmreward": 0.5139299392700195,
+    "latent_reference": 0.8895233273506165,
+    "latent_reference_motion": 0.5804396271705627,
+    "spatial_iou": 0.4362628950534028,
+    "weighted_spatial_iou": 0.2669542006605239,
+    "temporal_iou": 0.10919981740727,
+    "physics_iq_motion": 0.2708056377070656
+  },
+  "2845": {
+    "wmreward": 0.5213631749153137,
+    "latent_reference": 0.8887766003608704,
+    "latent_reference_motion": 0.5587862133979797,
+    "spatial_iou": 0.6838566368493726,
+    "weighted_spatial_iou": 0.38504641410066587,
+    "temporal_iou": 0.10662479027369644,
+    "physics_iq_motion": 0.391842613741245
+  },
+  "4994": {
+    "wmreward": 0.5312005519866944,
+    "latent_reference": 0.8047933578491211,
+    "latent_reference_motion": 0.48242300748825073,
+    "spatial_iou": 0.11649642492339121,
+    "weighted_spatial_iou": 0.04426571554149974,
+    "temporal_iou": 0.03369660625020779,
+    "physics_iq_motion": 0.06481958223836624
+  },
+  "3043": {
+    "wmreward": 0.5611615777015686,
+    "latent_reference": 0.8864645957946777,
+    "latent_reference_motion": 0.6897607445716858,
+    "spatial_iou": 0.3579655317360235,
+    "weighted_spatial_iou": 0.1591556785797074,
+    "temporal_iou": 0.3094519023841325,
+    "physics_iq_motion": 0.27552437089995446
+  },
+  "6882": {
+    "wmreward": 0.5396592497825623,
+    "latent_reference": 0.8489819765090942,
+    "latent_reference_motion": 0.49466055631637573,
+    "spatial_iou": 0.17121833357739055,
+    "weighted_spatial_iou": 0.07491876647661087,
+    "temporal_iou": 0.05289085475467373,
+    "physics_iq_motion": 0.09967598493622505
+  },
+  "3435": {
+    "wmreward": 0.5642887234687806,
+    "latent_reference": 0.875447154045105,
+    "latent_reference_motion": 0.6028557419776917,
+    "spatial_iou": 0.36132208157524615,
+    "weighted_spatial_iou": 0.21038000275697286,
+    "temporal_iou": 0.041852296783509414,
+    "physics_iq_motion": 0.20451812703857616
+  },
+  "5039": {
+    "wmreward": 0.5653747677803039,
+    "latent_reference": 0.8906346559524536,
+    "latent_reference_motion": 0.6666589379310608,
+    "spatial_iou": 0.2231029322099662,
+    "weighted_spatial_iou": 0.09026437038005646,
+    "temporal_iou": 0.10559453681039858,
+    "physics_iq_motion": 0.1396539464668071
+  },
+  "5331": {
+    "wmreward": 0.547249698638916,
+    "latent_reference": 0.8966470956802368,
+    "latent_reference_motion": 0.6878218650817871,
+    "spatial_iou": 0.19103558394160583,
+    "weighted_spatial_iou": 0.08289432093562323,
+    "temporal_iou": 0.03414526902488116,
+    "physics_iq_motion": 0.10269172463403675
+  },
+  "1916": {
+    "wmreward": 0.5618469953536988,
+    "latent_reference": 0.9132870435714722,
+    "latent_reference_motion": 0.6809219121932983,
+    "spatial_iou": 0.20194728890381064,
+    "weighted_spatial_iou": 0.10782640778490062,
+    "temporal_iou": 0.2869426688601124,
+    "physics_iq_motion": 0.19890545518294123
+  },
+  "3951": {
+    "wmreward": 0.5664249062538147,
+    "latent_reference": 0.9053136110305786,
+    "latent_reference_motion": 0.7406262159347534,
+    "spatial_iou": 0.07255885758394442,
+    "weighted_spatial_iou": 0.04201133328991077,
+    "temporal_iou": 0.5806336451995417,
+    "physics_iq_motion": 0.23173461202446566
+  },
+  "6719": {
+    "wmreward": 0.5611384272575378,
+    "latent_reference": 0.8911212086677551,
+    "latent_reference_motion": 0.6819911599159241,
+    "spatial_iou": 0.041918636613523914,
+    "weighted_spatial_iou": 0.03399765533411489,
+    "temporal_iou": 0.026651076628962732,
+    "physics_iq_motion": 0.03418912285886718
+  },
+  "4296": {
+    "wmreward": 0.5650169491767884,
+    "latent_reference": 0.9230391979217529,
+    "latent_reference_motion": 0.7227628827095032,
+    "spatial_iou": 0.19459564541213065,
+    "weighted_spatial_iou": 0.1179944558274075,
+    "temporal_iou": 0.29124360670700306,
+    "physics_iq_motion": 0.20127790264884707
+  },
+  "2969": {
+    "wmreward": 0.5190630912780761,
+    "latent_reference": 0.8336635231971741,
+    "latent_reference_motion": 0.5648517608642578,
+    "spatial_iou": 0.34342319312107833,
+    "weighted_spatial_iou": 0.24235051498615504,
+    "temporal_iou": 0.19977329093566396,
+    "physics_iq_motion": 0.2618489996809658
+  },
+  "6144": {
+    "wmreward": 0.503191739320755,
+    "latent_reference": 0.8392144441604614,
+    "latent_reference_motion": 0.4019465148448944,
+    "spatial_iou": 0.55942739570109,
+    "weighted_spatial_iou": 0.3226497808085728,
+    "temporal_iou": 0.028456770279378683,
+    "physics_iq_motion": 0.3035113155963472
+  },
+  "5948": {
+    "wmreward": 0.5288170337677002,
+    "latent_reference": 0.7758108973503113,
+    "latent_reference_motion": 0.4191598892211914,
+    "spatial_iou": 0.42868517437231274,
+    "weighted_spatial_iou": 0.28549784939333633,
+    "temporal_iou": 0.02475417285178443,
+    "physics_iq_motion": 0.2463123988724778
+  },
+  "1032": {
+    "wmreward": 0.5210962533950806,
+    "latent_reference": 0.7925123572349548,
+    "latent_reference_motion": 0.4835664629936218,
+    "spatial_iou": 0.38140362968068,
+    "weighted_spatial_iou": 0.2515841443029117,
+    "temporal_iou": 0.023614897009774514,
+    "physics_iq_motion": 0.2188675569977887
+  },
+  "3585": {
+    "wmreward": 0.5384814381599426,
+    "latent_reference": 0.8206484913825989,
+    "latent_reference_motion": 0.46965327858924866,
+    "spatial_iou": 0.09371159908104931,
+    "weighted_spatial_iou": 0.07151928205562376,
+    "temporal_iou": 0.030338651953875976,
+    "physics_iq_motion": 0.06518984436351634
+  },
+  "1365": {
+    "wmreward": 0.523676061630249,
+    "latent_reference": 0.8016465306282043,
+    "latent_reference_motion": 0.48246169090270996,
+    "spatial_iou": 0.6263736263736264,
+    "weighted_spatial_iou": 0.33298137785014476,
+    "temporal_iou": 0.09946809031026824,
+    "physics_iq_motion": 0.3529410315113464
+  },
+  "5979": {
+    "wmreward": 0.5317707777023315,
+    "latent_reference": 0.768316388130188,
+    "latent_reference_motion": 0.27913954854011536,
+    "spatial_iou": 0.7566606517354846,
+    "weighted_spatial_iou": 0.47073302117432564,
+    "temporal_iou": 0.13030107956337353,
+    "physics_iq_motion": 0.45256491749106126
+  },
+  "1553": {
+    "wmreward": 0.5534029960632324,
+    "latent_reference": 0.7214732766151428,
+    "latent_reference_motion": 0.4608182907104492,
+    "spatial_iou": 0.3539273517541136,
+    "weighted_spatial_iou": 0.20207053091955932,
+    "temporal_iou": 0.04739432904520788,
+    "physics_iq_motion": 0.20113073723962693
+  },
+  "894": {
+    "wmreward": 0.5441103100776672,
+    "latent_reference": 0.770560622215271,
+    "latent_reference_motion": 0.3457624316215515,
+    "spatial_iou": 0.35060915700530554,
+    "weighted_spatial_iou": 0.1978655862064613,
+    "temporal_iou": 0.05835120581859681,
+    "physics_iq_motion": 0.20227531634345453
+  },
+  "6437": {
+    "wmreward": 0.5413904070854187,
+    "latent_reference": 0.8829838037490845,
+    "latent_reference_motion": 0.7950905561447144,
+    "spatial_iou": 0.7276813655761024,
+    "weighted_spatial_iou": 0.5584239444542911,
+    "temporal_iou": 0.08214043336823654,
+    "physics_iq_motion": 0.45608191446621
+  },
+  "1862": {
+    "wmreward": 0.5716149568557739,
+    "latent_reference": 0.9617836475372314,
+    "latent_reference_motion": 0.8744106292724609,
+    "spatial_iou": 0.7120812182741116,
+    "weighted_spatial_iou": 0.6439665582907571,
+    "temporal_iou": 0.370454517096327,
+    "physics_iq_motion": 0.5755007645537319
+  },
+  "991": {
+    "wmreward": 0.5652942895889282,
+    "latent_reference": 0.9657865762710571,
+    "latent_reference_motion": 0.8587079048156738,
+    "spatial_iou": 0.7434282858570714,
+    "weighted_spatial_iou": 0.6647915287888815,
+    "temporal_iou": 0.3131047723617867,
+    "physics_iq_motion": 0.5737748623359131
+  },
+  "4482": {
+    "wmreward": 0.5752256155014038,
+    "latent_reference": 0.9186080694198608,
+    "latent_reference_motion": 0.7219761610031128,
+    "spatial_iou": 0.19888401753686727,
+    "weighted_spatial_iou": 0.07365553900963225,
+    "temporal_iou": 0.031991880305525175,
+    "physics_iq_motion": 0.1015104789506749
+  },
+  "5138": {
+    "wmreward": 0.5522097229957581,
+    "latent_reference": 0.9380898475646973,
+    "latent_reference_motion": 0.7937215566635132,
+    "spatial_iou": 0.41410448418641527,
+    "weighted_spatial_iou": 0.36377999561993557,
+    "temporal_iou": 0.23694252034283272,
+    "physics_iq_motion": 0.3382756667163946
+  },
+  "4378": {
+    "wmreward": 0.5705617189407348,
+    "latent_reference": 0.8976432681083679,
+    "latent_reference_motion": 0.6559703946113586,
+    "spatial_iou": 0.3523662947287418,
+    "weighted_spatial_iou": 0.31578503273167063,
+    "temporal_iou": 0.10954891228968278,
+    "physics_iq_motion": 0.25923341325003174
+  },
+  "6388": {
+    "wmreward": 0.5701286196708679,
+    "latent_reference": 0.9159008860588074,
+    "latent_reference_motion": 0.7955503463745117,
+    "spatial_iou": 0.1356270549553781,
+    "weighted_spatial_iou": 0.07254966951978006,
+    "temporal_iou": 0.1136759094594857,
+    "physics_iq_motion": 0.10728421131154796
+  },
+  "1574": {
+    "wmreward": 0.5567655205726624,
+    "latent_reference": 0.9127706289291382,
+    "latent_reference_motion": 0.7450268864631653,
+    "spatial_iou": 0.4021028870143757,
+    "weighted_spatial_iou": 0.1375785906530243,
+    "temporal_iou": 0.039665015938348674,
+    "physics_iq_motion": 0.19311549786858287
+  },
+  "971": {
+    "wmreward": 0.5716246247291565,
+    "latent_reference": 0.816307008266449,
+    "latent_reference_motion": 0.5221837759017944,
+    "spatial_iou": 0.04524391271379223,
+    "weighted_spatial_iou": 0.03125483920920869,
+    "temporal_iou": 0.0461669643639856,
+    "physics_iq_motion": 0.04088857209566218
+  },
+  "4885": {
+    "wmreward": 0.553838562965393,
+    "latent_reference": 0.8700053095817566,
+    "latent_reference_motion": 0.5947465300559998,
+    "spatial_iou": 0.1061764098326792,
+    "weighted_spatial_iou": 0.05980142775088209,
+    "temporal_iou": 0.12918953975689237,
+    "physics_iq_motion": 0.09838912578015123
+  },
+  "6663": {
+    "wmreward": 0.5401623368263244,
+    "latent_reference": 0.8583493232727051,
+    "latent_reference_motion": 0.6654676198959351,
+    "spatial_iou": 0.27613377692172997,
+    "weighted_spatial_iou": 0.10981155794377549,
+    "temporal_iou": 0.04428866270517497,
+    "physics_iq_motion": 0.14341133252356014
+  },
+  "1634": {
+    "wmreward": 0.5534286499023438,
+    "latent_reference": 0.8311182856559753,
+    "latent_reference_motion": 0.6227356791496277,
+    "spatial_iou": 0.0006022282445046673,
+    "weighted_spatial_iou": 0.00042735042735042735,
+    "temporal_iou": 0.68,
+    "physics_iq_motion": 0.22700985955728503
+  },
+  "5130": {
+    "wmreward": 0.5437120795249939,
+    "latent_reference": 0.8867077231407166,
+    "latent_reference_motion": 0.6846800446510315,
+    "spatial_iou": 0.08943089430894309,
+    "weighted_spatial_iou": 0.0531169055430841,
+    "temporal_iou": 0.14736894135829726,
+    "physics_iq_motion": 0.09663891373677481
+  },
+  "1179": {
+    "wmreward": 0.5293326139450073,
+    "latent_reference": 0.7136984467506409,
+    "latent_reference_motion": 0.38677453994750977,
+    "spatial_iou": 0.0550473124190192,
+    "weighted_spatial_iou": 0.013214248117592958,
+    "temporal_iou": 0.02637686670375957,
+    "physics_iq_motion": 0.03154614241345724
+  },
+  "4381": {
+    "wmreward": 0.5441347479820251,
+    "latent_reference": 0.8894991278648376,
+    "latent_reference_motion": 0.6829538941383362,
+    "spatial_iou": 0.07252085264133457,
+    "weighted_spatial_iou": 0.033335893693832094,
+    "temporal_iou": 0.032265007916397526,
+    "physics_iq_motion": 0.0460405847505214
+  },
+  "5469": {
+    "wmreward": 0.5506941437721252,
+    "latent_reference": 0.897189736366272,
+    "latent_reference_motion": 0.5757823586463928,
+    "spatial_iou": 0.0858250276854928,
+    "weighted_spatial_iou": 0.042696361579229444,
+    "temporal_iou": 0.22513889415072572,
+    "physics_iq_motion": 0.11788676113848266
+  },
+  "3264": {
+    "wmreward": 0.5451087832450867,
+    "latent_reference": 0.9787935018539429,
+    "latent_reference_motion": 0.9107711315155029,
+    "spatial_iou": 0.8286742905548496,
+    "weighted_spatial_iou": 0.6170162620787178,
+    "temporal_iou": 0.28493376741024456,
+    "physics_iq_motion": 0.5768747733479374
+  },
+  "2146": {
+    "wmreward": 0.5407973289489746,
+    "latent_reference": 0.958999514579773,
+    "latent_reference_motion": 0.8171613812446594,
+    "spatial_iou": 0.7550570799118766,
+    "weighted_spatial_iou": 0.5013025776637386,
+    "temporal_iou": 0.19368078781520506,
+    "physics_iq_motion": 0.4833468151302735
+  },
+  "5494": {
+    "wmreward": 0.5323394179344177,
+    "latent_reference": 0.9207032322883606,
+    "latent_reference_motion": 0.7049478888511658,
+    "spatial_iou": 0.42857142857142855,
+    "weighted_spatial_iou": 0.34771733103320807,
+    "temporal_iou": 0.1301922856538515,
+    "physics_iq_motion": 0.30216034841949607
+  },
+  "4739": {
+    "wmreward": 0.53516685962677,
+    "latent_reference": 0.9602293372154236,
+    "latent_reference_motion": 0.8248534798622131,
+    "spatial_iou": 0.7366285503504242,
+    "weighted_spatial_iou": 0.47602808649567296,
+    "temporal_iou": 0.205478074629385,
+    "physics_iq_motion": 0.4727115704918274
+  },
+  "4574": {
+    "wmreward": 0.5414642691612244,
+    "latent_reference": 0.8613846302032471,
+    "latent_reference_motion": 0.5962364077568054,
+    "spatial_iou": 0.28098688075190914,
+    "weighted_spatial_iou": 0.21383097840575846,
+    "temporal_iou": 0.08243880491196044,
+    "physics_iq_motion": 0.19241888802320936
+  },
+  "674": {
+    "wmreward": 0.546264910697937,
+    "latent_reference": 0.9199216961860657,
+    "latent_reference_motion": 0.6758454442024231,
+    "spatial_iou": 0.6046152261254765,
+    "weighted_spatial_iou": 0.3309275100071284,
+    "temporal_iou": 0.12165445715242316,
+    "physics_iq_motion": 0.3523990644283426
+  },
+  "5399": {
+    "wmreward": 0.5366148233413697,
+    "latent_reference": 0.9744536280632019,
+    "latent_reference_motion": 0.8856629729270935,
+    "spatial_iou": 0.9324813631522897,
+    "weighted_spatial_iou": 0.7396420350821494,
+    "temporal_iou": 0.39623506432316646,
+    "physics_iq_motion": 0.6894528208525351
+  },
+  "2757": {
+    "wmreward": 0.5361665248870849,
+    "latent_reference": 0.9561840891838074,
+    "latent_reference_motion": 0.8390041589736938,
+    "spatial_iou": 0.8295000950389659,
+    "weighted_spatial_iou": 0.5898236419149135,
+    "temporal_iou": 0.2831511632946554,
+    "physics_iq_motion": 0.5674916334161783
+  },
+  "3523": {
+    "wmreward": 0.5313042163848877,
+    "latent_reference": 0.9706177115440369,
+    "latent_reference_motion": 0.8742415904998779,
+    "spatial_iou": 0.9033442088091354,
+    "weighted_spatial_iou": 0.7158192500181331,
+    "temporal_iou": 0.3711006010218034,
+    "physics_iq_motion": 0.663421353283024
+  },
+  "4447": {
+    "wmreward": 0.5342859506607056,
+    "latent_reference": 0.9719441533088684,
+    "latent_reference_motion": 0.8935816287994385,
+    "spatial_iou": 0.8907504012841091,
+    "weighted_spatial_iou": 0.693619236845885,
+    "temporal_iou": 0.3878062266259801,
+    "physics_iq_motion": 0.6573919549186581
+  },
+  "2199": {
+    "wmreward": 0.5393573045730591,
+    "latent_reference": 0.8169986009597778,
+    "latent_reference_motion": 0.4755006730556488,
+    "spatial_iou": 0.24072052401746724,
+    "weighted_spatial_iou": 0.16424407543264183,
+    "temporal_iou": 0.02629297330138596,
+    "physics_iq_motion": 0.14375252425049836
+  },
+  "2175": {
+    "wmreward": 0.521148955821991,
+    "latent_reference": 0.8015596866607666,
+    "latent_reference_motion": 0.41146767139434814,
+    "spatial_iou": 0.21310254978596688,
+    "weighted_spatial_iou": 0.09534472053791992,
+    "temporal_iou": 0.03251432764361864,
+    "physics_iq_motion": 0.11365386598916849
+  },
+  "3280": {
+    "wmreward": 0.5725830554962158,
+    "latent_reference": 0.8780192136764526,
+    "latent_reference_motion": 0.5648497343063354,
+    "spatial_iou": 0.20470350233910733,
+    "weighted_spatial_iou": 0.16393561660413894,
+    "temporal_iou": 0.02505504714038291,
+    "physics_iq_motion": 0.13123138869454307
+  },
+  "1268": {
+    "wmreward": 0.5488775730133056,
+    "latent_reference": 0.8295697569847107,
+    "latent_reference_motion": 0.48771604895591736,
+    "spatial_iou": 0.047503511684331506,
+    "weighted_spatial_iou": 0.027700298162931614,
+    "temporal_iou": 0.5,
+    "physics_iq_motion": 0.19173460328242106
+  },
+  "2225": {
+    "wmreward": 0.5560594797134399,
+    "latent_reference": 0.8726506233215332,
+    "latent_reference_motion": 0.6485334634780884,
+    "spatial_iou": 0.3205025927403271,
+    "weighted_spatial_iou": 0.14651249030779084,
+    "temporal_iou": 0.033656422829166394,
+    "physics_iq_motion": 0.1668905019590948
+  },
+  "2204": {
+    "wmreward": 0.5849183440208435,
+    "latent_reference": 0.855095624923706,
+    "latent_reference_motion": 0.6923648118972778,
+    "spatial_iou": 0.40939726554977857,
+    "weighted_spatial_iou": 0.26998284734133793,
+    "temporal_iou": 0.5611935525521706,
+    "physics_iq_motion": 0.4135245551477624
+  },
+  "5340": {
+    "wmreward": 0.6046881914138794,
+    "latent_reference": 0.9583329558372498,
+    "latent_reference_motion": 0.879577100276947,
+    "spatial_iou": 0.39815414507772023,
+    "weighted_spatial_iou": 0.26574494068388,
+    "temporal_iou": 0.7276072502952564,
+    "physics_iq_motion": 0.46383544535228555
+  },
+  "6674": {
+    "wmreward": 0.5368902206420898,
+    "latent_reference": 0.7722017765045166,
+    "latent_reference_motion": 0.5208690762519836,
+    "spatial_iou": 0.047015743190869486,
+    "weighted_spatial_iou": 0.028365152022626624,
+    "temporal_iou": 0.037248598385133475,
+    "physics_iq_motion": 0.03754316453287653
+  },
+  "4481": {
+    "wmreward": 0.5656580448150634,
+    "latent_reference": 0.8850446343421936,
+    "latent_reference_motion": 0.6579840183258057,
+    "spatial_iou": 0.20788466672599448,
+    "weighted_spatial_iou": 0.10849223988196403,
+    "temporal_iou": 0.031377241426049356,
+    "physics_iq_motion": 0.1159180493446693
+  },
+  "2766": {
+    "wmreward": 0.5236756086349488,
+    "latent_reference": 0.7760787010192871,
+    "latent_reference_motion": 0.47333458065986633,
+    "spatial_iou": 0.1259874213836478,
+    "weighted_spatial_iou": 0.040189032194545636,
+    "temporal_iou": 0.040402145279983204,
+    "physics_iq_motion": 0.06885953295272555
+  },
+  "6990": {
+    "wmreward": 0.5668514013290405,
+    "latent_reference": 0.890523374080658,
+    "latent_reference_motion": 0.53533536195755,
+    "spatial_iou": 0.03631532329495128,
+    "weighted_spatial_iou": 0.022800869449496518,
+    "temporal_iou": 0.022463982544137263,
+    "physics_iq_motion": 0.027193391762861688
+  },
+  "3393": {
+    "wmreward": 0.5420287489891052,
+    "latent_reference": 0.9143510460853577,
+    "latent_reference_motion": 0.6239590644836426,
+    "spatial_iou": 0.20139243740419008,
+    "weighted_spatial_iou": 0.10521746084333908,
+    "temporal_iou": 0.027225037300649374,
+    "physics_iq_motion": 0.11127831184939285
+  },
+  "3168": {
+    "wmreward": 0.571056354045868,
+    "latent_reference": 0.9223372936248779,
+    "latent_reference_motion": 0.7411030530929565,
+    "spatial_iou": 0.014589359828952334,
+    "weighted_spatial_iou": 0.013457902346791235,
+    "temporal_iou": 0.0229106082239202,
+    "physics_iq_motion": 0.016985956799887923
+  },
+  "1492": {
+    "wmreward": 0.5557161331176758,
+    "latent_reference": 0.9084163308143616,
+    "latent_reference_motion": 0.6979010105133057,
+    "spatial_iou": 0.02804906633330729,
+    "weighted_spatial_iou": 0.01019581601746848,
+    "temporal_iou": 0.02259303164416967,
+    "physics_iq_motion": 0.020279304664981814
+  },
+  "3885": {
+    "wmreward": 0.5745391130447388,
+    "latent_reference": 0.9078569412231445,
+    "latent_reference_motion": 0.7264702916145325,
+    "spatial_iou": 0.012515644555694618,
+    "weighted_spatial_iou": 0.006643264258483373,
+    "temporal_iou": 0.02353492841089241,
+    "physics_iq_motion": 0.014231279075023468
+  },
+  "6560": {
+    "wmreward": 0.5216029763221741,
+    "latent_reference": 0.756624162197113,
+    "latent_reference_motion": 0.5620131492614746,
+    "spatial_iou": 0.9872046389694266,
+    "weighted_spatial_iou": 0.45905510732776705,
+    "temporal_iou": 0.1031846188484907,
+    "physics_iq_motion": 0.5164814550485614
+  },
+  "5225": {
+    "wmreward": 0.5354928255081177,
+    "latent_reference": 0.7864564061164856,
+    "latent_reference_motion": 0.5721331834793091,
+    "spatial_iou": 0.8223611111111111,
+    "weighted_spatial_iou": 0.4545764140908757,
+    "temporal_iou": 0.10724595573101386,
+    "physics_iq_motion": 0.46139449364433355
+  },
+  "6496": {
+    "wmreward": 0.5341577172279358,
+    "latent_reference": 0.6401824951171875,
+    "latent_reference_motion": 0.3020792603492737,
+    "spatial_iou": 0.5281206415620642,
+    "weighted_spatial_iou": 0.3678001387925052,
+    "temporal_iou": 0.024538713172690397,
+    "physics_iq_motion": 0.3068198311757533
+  },
+  "7191": {
+    "wmreward": 0.4970137536525726,
+    "latent_reference": 0.6882257461547852,
+    "latent_reference_motion": 0.35525834560394287,
+    "spatial_iou": 0.8767534722222222,
+    "weighted_spatial_iou": 0.3637972098570164,
+    "temporal_iou": 0.07410268929172907,
+    "physics_iq_motion": 0.4382177904569893
+  },
+  "6934": {
+    "wmreward": 0.5109792470932006,
+    "latent_reference": 0.737919270992279,
+    "latent_reference_motion": 0.45338213443756104,
+    "spatial_iou": 0.9382465277777777,
+    "weighted_spatial_iou": 0.35233278146748265,
+    "temporal_iou": 0.14979442836743698,
+    "physics_iq_motion": 0.4801245792042325
+  },
+  "1873": {
+    "wmreward": 0.5643288850784302,
+    "latent_reference": 0.9219877123832703,
+    "latent_reference_motion": 0.6448532938957214,
+    "spatial_iou": 0.35213204951856947,
+    "weighted_spatial_iou": 0.15561587178492955,
+    "temporal_iou": 0.03611180569117446,
+    "physics_iq_motion": 0.18128657566489115
+  },
+  "5034": {
+    "wmreward": 0.5200040221214295,
+    "latent_reference": 0.8368627429008484,
+    "latent_reference_motion": 0.5215528607368469,
+    "spatial_iou": 0.09129886506935687,
+    "weighted_spatial_iou": 0.05083554406729701,
+    "temporal_iou": 0.02198567093301883,
+    "physics_iq_motion": 0.05470669335655757
+  },
+  "887": {
+    "wmreward": 0.5059701085090638,
+    "latent_reference": 0.8241365551948547,
+    "latent_reference_motion": 0.39056673645973206,
+    "spatial_iou": 0.0811145291892083,
+    "weighted_spatial_iou": 0.040270725734760766,
+    "temporal_iou": 0.0317101809758135,
+    "physics_iq_motion": 0.05103181196659418
+  },
+  "1369": {
+    "wmreward": 0.5489806175231934,
+    "latent_reference": 0.9193359017372131,
+    "latent_reference_motion": 0.6459611058235168,
+    "spatial_iou": 0.17943403746512554,
+    "weighted_spatial_iou": 0.15323796565292538,
+    "temporal_iou": 0.03399048627690702,
+    "physics_iq_motion": 0.12222082979831932
+  },
+  "1771": {
+    "wmreward": 0.5430123090744019,
+    "latent_reference": 0.9032721519470215,
+    "latent_reference_motion": 0.6246750950813293,
+    "spatial_iou": 0.22713671217505144,
+    "weighted_spatial_iou": 0.10897945148629902,
+    "temporal_iou": 0.03790168437680903,
+    "physics_iq_motion": 0.12467261601271983
+  },
+  "6474": {
+    "wmreward": 0.5394365549087524,
+    "latent_reference": 0.8631619811058044,
+    "latent_reference_motion": 0.6138513088226318,
+    "spatial_iou": 0.27789601702645184,
+    "weighted_spatial_iou": 0.2206577894200684,
+    "temporal_iou": 0.08312992276621928,
+    "physics_iq_motion": 0.19389457640424648
+  },
+  "6567": {
+    "wmreward": 0.5506976485252381,
+    "latent_reference": 0.9450362324714661,
+    "latent_reference_motion": 0.7143599987030029,
+    "spatial_iou": 0.42795698924731185,
+    "weighted_spatial_iou": 0.1931121245478849,
+    "temporal_iou": 0.10092367099671076,
+    "physics_iq_motion": 0.24066426159730248
+  },
+  "1442": {
+    "wmreward": 0.5468716025352478,
+    "latent_reference": 0.9190459847450256,
+    "latent_reference_motion": 0.539918839931488,
+    "spatial_iou": 0.25407747196738023,
+    "weighted_spatial_iou": 0.14142176791729585,
+    "temporal_iou": 0.08916457393926193,
+    "physics_iq_motion": 0.16155460460797932
+  },
+  "1700": {
+    "wmreward": 0.5417727589607239,
+    "latent_reference": 0.9440791606903076,
+    "latent_reference_motion": 0.7201167345046997,
+    "spatial_iou": 0.495,
+    "weighted_spatial_iou": 0.23938964920560013,
+    "temporal_iou": 0.14369975230048185,
+    "physics_iq_motion": 0.29269646716869396
+  },
+  "704": {
+    "wmreward": 0.5387481093406677,
+    "latent_reference": 0.9262956976890564,
+    "latent_reference_motion": 0.6830126047134399,
+    "spatial_iou": 0.058361913619717494,
+    "weighted_spatial_iou": 0.1415058999812699,
+    "temporal_iou": 0.11147594881617527,
+    "physics_iq_motion": 0.10378125413905422
+  },
+  "3204": {
+    "wmreward": 0.5597786068916321,
+    "latent_reference": 0.8520177602767944,
+    "latent_reference_motion": 0.5757381916046143,
+    "spatial_iou": 0.0,
+    "weighted_spatial_iou": 0.0,
+    "temporal_iou": 0.68,
+    "physics_iq_motion": 0.22666666666666668
+  },
+  "5356": {
+    "wmreward": 0.5642029762268066,
+    "latent_reference": 0.916749119758606,
+    "latent_reference_motion": 0.729725182056427,
+    "spatial_iou": 0.10696890221056575,
+    "weighted_spatial_iou": 0.057988523104802174,
+    "temporal_iou": 0.42527728526856357,
+    "physics_iq_motion": 0.19674490352797716
+  },
+  "4272": {
+    "wmreward": 0.5707838535308838,
+    "latent_reference": 0.9329856634140015,
+    "latent_reference_motion": 0.7874507308006287,
+    "spatial_iou": 0.24644464446444644,
+    "weighted_spatial_iou": 0.12965081689625188,
+    "temporal_iou": 0.040298893631777986,
+    "physics_iq_motion": 0.13879811833082542
+  },
+  "16": {
+    "wmreward": 0.550692105293274,
+    "latent_reference": 0.8823609352111816,
+    "latent_reference_motion": 0.6180341839790344,
+    "spatial_iou": 0.2672394043528064,
+    "weighted_spatial_iou": 0.10104422604422604,
+    "temporal_iou": 0.02393526876833667,
+    "physics_iq_motion": 0.13073963305512304
+  },
+  "5895": {
+    "wmreward": 0.5614125609397889,
+    "latent_reference": 0.8929170966148376,
+    "latent_reference_motion": 0.6357631087303162,
+    "spatial_iou": 0.14530702563156925,
+    "weighted_spatial_iou": 0.08975752705960202,
+    "temporal_iou": 0.025298409606383642,
+    "physics_iq_motion": 0.08678765409918497
+  },
+  "4230": {
+    "wmreward": 0.5633360624313355,
+    "latent_reference": 0.9038379788398743,
+    "latent_reference_motion": 0.7212152481079102,
+    "spatial_iou": 0.3375015175427947,
+    "weighted_spatial_iou": 0.2078322462291072,
+    "temporal_iou": 0.11839076320462302,
+    "physics_iq_motion": 0.22124150899217498
+  },
+  "2336": {
+    "wmreward": 0.5282328248023986,
+    "latent_reference": 0.8613618612289429,
+    "latent_reference_motion": 0.6218318343162537,
+    "spatial_iou": 0.40803182420913053,
+    "weighted_spatial_iou": 0.18032530497341256,
+    "temporal_iou": 0.10966000684574649,
+    "physics_iq_motion": 0.23267237867609655
+  },
+  "4074": {
+    "wmreward": 0.539083743095398,
+    "latent_reference": 0.8979060649871826,
+    "latent_reference_motion": 0.6631343960762024,
+    "spatial_iou": 0.2773489355425537,
+    "weighted_spatial_iou": 0.18874695524441717,
+    "temporal_iou": 0.042805787042080296,
+    "physics_iq_motion": 0.16963389260968373
+  },
+  "1705": {
+    "wmreward": 0.5436651110649109,
+    "latent_reference": 0.8758187890052795,
+    "latent_reference_motion": 0.6650999188423157,
+    "spatial_iou": 0.3427254872337211,
+    "weighted_spatial_iou": 0.1433927203377398,
+    "temporal_iou": 0.03363023981660911,
+    "physics_iq_motion": 0.17324948246269
+  },
+  "6897": {
+    "wmreward": 0.5234872698783875,
+    "latent_reference": 0.8708183765411377,
+    "latent_reference_motion": 0.4934372305870056,
+    "spatial_iou": 0.4603174603174603,
+    "weighted_spatial_iou": 0.17864014577148027,
+    "temporal_iou": 0.03611735860540257,
+    "physics_iq_motion": 0.2250249882314477
+  },
+  "1252": {
+    "wmreward": 0.5481043100357056,
+    "latent_reference": 0.9471287727355957,
+    "latent_reference_motion": 0.8414210081100464,
+    "spatial_iou": 0.7073032914253425,
+    "weighted_spatial_iou": 0.4795358394778194,
+    "temporal_iou": 0.6241909918584941,
+    "physics_iq_motion": 0.6036767075872187
+  },
+  "6856": {
+    "wmreward": 0.5241302967071533,
+    "latent_reference": 0.8456200957298279,
+    "latent_reference_motion": 0.6355165243148804,
+    "spatial_iou": 0.10324132897191209,
+    "weighted_spatial_iou": 0.06979126871114508,
+    "temporal_iou": 0.08517258084963601,
+    "physics_iq_motion": 0.08606839284423107
+  },
+  "4414": {
+    "wmreward": 0.5466989517211914,
+    "latent_reference": 0.8871792554855347,
+    "latent_reference_motion": 0.5916861891746521,
+    "spatial_iou": 0.25930295879469956,
+    "weighted_spatial_iou": 0.1500276593667632,
+    "temporal_iou": 0.03728055003533859,
+    "physics_iq_motion": 0.1488703893989338
+  },
+  "3492": {
+    "wmreward": 0.5606005072593689,
+    "latent_reference": 0.9318238496780396,
+    "latent_reference_motion": 0.8190436959266663,
+    "spatial_iou": 0.4995541685242978,
+    "weighted_spatial_iou": 0.31446476895843084,
+    "temporal_iou": 0.376823288173658,
+    "physics_iq_motion": 0.3969474085521289
+  },
+  "6786": {
+    "wmreward": 0.5574241042137146,
+    "latent_reference": 0.9336878657341003,
+    "latent_reference_motion": 0.7245290279388428,
+    "spatial_iou": 0.8105733662145499,
+    "weighted_spatial_iou": 0.5297656602073005,
+    "temporal_iou": 0.0832046178794918,
+    "physics_iq_motion": 0.4745145481004474
+  },
+  "1407": {
+    "wmreward": 0.5562801718711853,
+    "latent_reference": 0.8707984685897827,
+    "latent_reference_motion": 0.6963960528373718,
+    "spatial_iou": 0.015247776365946633,
+    "weighted_spatial_iou": 0.0022022389429253073,
+    "temporal_iou": 0.74,
+    "physics_iq_motion": 0.2524833384362906
+  },
+  "4938": {
+    "wmreward": 0.5627032160758972,
+    "latent_reference": 0.9072428345680237,
+    "latent_reference_motion": 0.7327139377593994,
+    "spatial_iou": 0.2068671963677639,
+    "weighted_spatial_iou": 0.16439171216575668,
+    "temporal_iou": 0.07652259802187394,
+    "physics_iq_motion": 0.1492605021851315
+  },
+  "6625": {
+    "wmreward": 0.5675689935684204,
+    "latent_reference": 0.9204135537147522,
+    "latent_reference_motion": 0.76445472240448,
+    "spatial_iou": 0.2998630762209037,
+    "weighted_spatial_iou": 0.19300575475874282,
+    "temporal_iou": 0.023657477386726945,
+    "physics_iq_motion": 0.1721754361221245
+  },
+  "5312": {
+    "wmreward": 0.5695904493331909,
+    "latent_reference": 0.9074485898017883,
+    "latent_reference_motion": 0.7413126230239868,
+    "spatial_iou": 0.436241610738255,
+    "weighted_spatial_iou": 0.328684127485011,
+    "temporal_iou": 0.1551519119405162,
+    "physics_iq_motion": 0.30669255005459406
+  },
+  "5350": {
+    "wmreward": 0.5886953353881836,
+    "latent_reference": 0.9655960202217102,
+    "latent_reference_motion": 0.8594996929168701,
+    "spatial_iou": 0.0,
+    "weighted_spatial_iou": 0.0,
+    "temporal_iou": 0.78,
+    "physics_iq_motion": 0.26
+  },
+  "6515": {
+    "wmreward": 0.533346688747406,
+    "latent_reference": 0.8725438117980957,
+    "latent_reference_motion": 0.5854193568229675,
+    "spatial_iou": 0.09228290460581143,
+    "weighted_spatial_iou": 0.0436240960117882,
+    "temporal_iou": 0.023072893586597795,
+    "physics_iq_motion": 0.05299329806806582
+  },
+  "1731": {
+    "wmreward": 0.5336189866065979,
+    "latent_reference": 0.8542104363441467,
+    "latent_reference_motion": 0.6181192398071289,
+    "spatial_iou": 0.14318967810587924,
+    "weighted_spatial_iou": 0.06524735794149181,
+    "temporal_iou": 0.10185719705297255,
+    "physics_iq_motion": 0.10343141103344787
+  },
+  "5580": {
+    "wmreward": 0.5451941609382629,
+    "latent_reference": 0.8483925461769104,
+    "latent_reference_motion": 0.6295635104179382,
+    "spatial_iou": 0.08916245641500035,
+    "weighted_spatial_iou": 0.05976158426407635,
+    "temporal_iou": 0.03979395807875209,
+    "physics_iq_motion": 0.06290599958594294
+  },
+  "2945": {
+    "wmreward": 0.5491469025611877,
+    "latent_reference": 0.8946797251701355,
+    "latent_reference_motion": 0.604105532169342,
+    "spatial_iou": 0.17950015177577658,
+    "weighted_spatial_iou": 0.09252994011976048,
+    "temporal_iou": 0.0233449134439019,
+    "physics_iq_motion": 0.09845833511314632
+  },
+  "4535": {
+    "wmreward": 0.5477655172348023,
+    "latent_reference": 0.9165829420089722,
+    "latent_reference_motion": 0.7470039129257202,
+    "spatial_iou": 0.2774847870182556,
+    "weighted_spatial_iou": 0.16373749926031125,
+    "temporal_iou": 0.07494854954408973,
+    "physics_iq_motion": 0.17205694527421886
+  },
+  "902": {
+    "wmreward": 0.5425721883773804,
+    "latent_reference": 0.9233201146125793,
+    "latent_reference_motion": 0.759775698184967,
+    "spatial_iou": 0.07198443579766536,
+    "weighted_spatial_iou": 0.037397827790840894,
+    "temporal_iou": 0.022039118988809597,
+    "physics_iq_motion": 0.04380712752577195
+  },
+  "1367": {
+    "wmreward": 0.5541825652122497,
+    "latent_reference": 0.9271771907806396,
+    "latent_reference_motion": 0.7540718913078308,
+    "spatial_iou": 0.5935327298963663,
+    "weighted_spatial_iou": 0.2569246566551149,
+    "temporal_iou": 0.06203756386160387,
+    "physics_iq_motion": 0.3041649834710283
+  },
+  "4515": {
+    "wmreward": 0.5599035620689392,
+    "latent_reference": 0.9448203444480896,
+    "latent_reference_motion": 0.7529065608978271,
+    "spatial_iou": 0.44495064540622625,
+    "weighted_spatial_iou": 0.28801739505181295,
+    "temporal_iou": 0.05322219793569872,
+    "physics_iq_motion": 0.2620634127979126
+  },
+  "2686": {
+    "wmreward": 0.5460602879524231,
+    "latent_reference": 0.8474199771881104,
+    "latent_reference_motion": 0.5433470010757446,
+    "spatial_iou": 0.04655775178163238,
+    "weighted_spatial_iou": 0.025934093897111838,
+    "temporal_iou": 0.02786202674039722,
+    "physics_iq_motion": 0.03345129080638048
+  },
+  "2009": {
+    "wmreward": 0.5595826029777526,
+    "latent_reference": 0.9439926147460938,
+    "latent_reference_motion": 0.8384602665901184,
+    "spatial_iou": 0.4793128131710809,
+    "weighted_spatial_iou": 0.2877975158573148,
+    "temporal_iou": 0.05179186310151094,
+    "physics_iq_motion": 0.2729673973766355
+  },
+  "1778": {
+    "wmreward": 0.5591719388961792,
+    "latent_reference": 0.833926260471344,
+    "latent_reference_motion": 0.5110763907432556,
+    "spatial_iou": 0.1821642196846112,
+    "weighted_spatial_iou": 0.10710160513004341,
+    "temporal_iou": 0.02,
+    "physics_iq_motion": 0.10308860827155153
+  },
+  "5140": {
+    "wmreward": 0.552659022808075,
+    "latent_reference": 0.9015629291534424,
+    "latent_reference_motion": 0.5910197496414185,
+    "spatial_iou": 0.36397236059778243,
+    "weighted_spatial_iou": 0.22266435356488615,
+    "temporal_iou": 0.13112816258419654,
+    "physics_iq_motion": 0.23925495891562173
+  },
+  "3569": {
+    "wmreward": 0.5619001388549805,
+    "latent_reference": 0.8871085047721863,
+    "latent_reference_motion": 0.6670165657997131,
+    "spatial_iou": 0.3935514461830251,
+    "weighted_spatial_iou": 0.23876100362472344,
+    "temporal_iou": 0.05282804151473601,
+    "physics_iq_motion": 0.2283801637741615
+  },
+  "6508": {
+    "wmreward": 0.5539734482765197,
+    "latent_reference": 0.8948435187339783,
+    "latent_reference_motion": 0.6768712997436523,
+    "spatial_iou": 0.36670353982300885,
+    "weighted_spatial_iou": 0.23374034388238227,
+    "temporal_iou": 0.08450386822394546,
+    "physics_iq_motion": 0.22831591730977885
+  },
+  "3385": {
+    "wmreward": 0.5666610598564148,
+    "latent_reference": 0.905256986618042,
+    "latent_reference_motion": 0.6416046619415283,
+    "spatial_iou": 0.4153413261561047,
+    "weighted_spatial_iou": 0.23270403290971864,
+    "temporal_iou": 0.046155893161323645,
+    "physics_iq_motion": 0.23140041740904896
+  },
+  "3169": {
+    "wmreward": 0.5142294526100158,
+    "latent_reference": 0.7349129319190979,
+    "latent_reference_motion": 0.4404905438423157,
+    "spatial_iou": 0.11702531864184311,
+    "weighted_spatial_iou": 0.040867931675206415,
+    "temporal_iou": 0.05449723001217173,
+    "physics_iq_motion": 0.07079682677640708
+  },
+  "2244": {
+    "wmreward": 0.5166475713253021,
+    "latent_reference": 0.6668111681938171,
+    "latent_reference_motion": 0.34130045771598816,
+    "spatial_iou": 0.10857068623948557,
+    "weighted_spatial_iou": 0.038603633050058435,
+    "temporal_iou": 0.03437035550122444,
+    "physics_iq_motion": 0.06051489159692281
+  },
+  "4127": {
+    "wmreward": 0.5306707143783569,
+    "latent_reference": 0.7641497254371643,
+    "latent_reference_motion": 0.45493191480636597,
+    "spatial_iou": 0.15563849102279603,
+    "weighted_spatial_iou": 0.05683729354435293,
+    "temporal_iou": 0.04305604471807617,
+    "physics_iq_motion": 0.08517727642840837
+  },
+  "6183": {
+    "wmreward": 0.5544881582260132,
+    "latent_reference": 0.8242769837379456,
+    "latent_reference_motion": 0.5357485413551331,
+    "spatial_iou": 0.08570549315279273,
+    "weighted_spatial_iou": 0.08128926757896549,
+    "temporal_iou": 0.14,
+    "physics_iq_motion": 0.10233158691058608
+  },
+  "2002": {
+    "wmreward": 0.5537558555603027,
+    "latent_reference": 0.8818531036376953,
+    "latent_reference_motion": 0.721943736076355,
+    "spatial_iou": 0.14452501482190905,
+    "weighted_spatial_iou": 0.055238458100394926,
+    "temporal_iou": 0.03138240529840544,
+    "physics_iq_motion": 0.07704862607356981
+  },
+  "4044": {
+    "wmreward": 0.5623077511787414,
+    "latent_reference": 0.9332190155982971,
+    "latent_reference_motion": 0.6943185329437256,
+    "spatial_iou": 0.3090559589918838,
+    "weighted_spatial_iou": 0.14303268224179752,
+    "temporal_iou": 0.04820538779427411,
+    "physics_iq_motion": 0.1667646763426518
+  },
+  "4357": {
+    "wmreward": 0.5769376158714294,
+    "latent_reference": 0.9656451940536499,
+    "latent_reference_motion": 0.8150200843811035,
+    "spatial_iou": 0.41823982983249136,
+    "weighted_spatial_iou": 0.3351075411898483,
+    "temporal_iou": 0.10040980860763142,
+    "physics_iq_motion": 0.2845857265433237
+  },
+  "5821": {
+    "wmreward": 0.5574569225311279,
+    "latent_reference": 0.9338586330413818,
+    "latent_reference_motion": 0.6643560528755188,
+    "spatial_iou": 0.4608582574772432,
+    "weighted_spatial_iou": 0.23311663994008125,
+    "temporal_iou": 0.0660340991034327,
+    "physics_iq_motion": 0.2533363321735857
+  },
+  "2730": {
+    "wmreward": 0.5235684394836426,
+    "latent_reference": 0.881001889705658,
+    "latent_reference_motion": 0.5353753566741943,
+    "spatial_iou": 0.2181639505364016,
+    "weighted_spatial_iou": 0.11090552686938229,
+    "temporal_iou": 0.05205151140819755,
+    "physics_iq_motion": 0.12704032960466047
+  },
+  "5793": {
+    "wmreward": 0.5231069684028625,
+    "latent_reference": 0.8895893096923828,
+    "latent_reference_motion": 0.593341052532196,
+    "spatial_iou": 0.1894328508315075,
+    "weighted_spatial_iou": 0.09957241915461876,
+    "temporal_iou": 0.0593806014776315,
+    "physics_iq_motion": 0.1161286238212526
+  },
+  "99": {
+    "wmreward": 0.5705099940299988,
+    "latent_reference": 1.0,
+    "latent_reference_motion": 1.000000238418579,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "825": {
+    "wmreward": 0.620727789402008,
+    "latent_reference": 1.0,
+    "latent_reference_motion": 0.9999999403953552,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "866": {
+    "wmreward": 0.5824935674667359,
+    "latent_reference": 1.0000001192092896,
+    "latent_reference_motion": 1.0000001192092896,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "996": {
+    "wmreward": 0.5615440845489502,
+    "latent_reference": 1.0000001192092896,
+    "latent_reference_motion": 1.0000001192092896,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "1003": {
+    "wmreward": 0.602192497253418,
+    "latent_reference": 1.0,
+    "latent_reference_motion": 1.0,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "1137": {
+    "wmreward": 0.5821057081222534,
+    "latent_reference": 1.0,
+    "latent_reference_motion": 1.0,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "1182": {
+    "wmreward": 0.6017329931259155,
+    "latent_reference": 1.0,
+    "latent_reference_motion": 1.0,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "1263": {
+    "wmreward": 0.5589025616645813,
+    "latent_reference": 1.0000001192092896,
+    "latent_reference_motion": 0.9999997615814209,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "1606": {
+    "wmreward": 0.5833567976951599,
+    "latent_reference": 1.0,
+    "latent_reference_motion": 1.0,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "1959": {
+    "wmreward": 0.5813871860504151,
+    "latent_reference": 1.0000001192092896,
+    "latent_reference_motion": 1.0000001192092896,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "1979": {
+    "wmreward": 0.5841368675231934,
+    "latent_reference": 0.9999999403953552,
+    "latent_reference_motion": 0.9999998807907104,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "2277": {
+    "wmreward": 0.6023991703987122,
+    "latent_reference": 1.0000001192092896,
+    "latent_reference_motion": 1.0000001192092896,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "2867": {
+    "wmreward": 0.577970004081726,
+    "latent_reference": 1.0000001192092896,
+    "latent_reference_motion": 1.0,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "3519": {
+    "wmreward": 0.6123355865478516,
+    "latent_reference": 1.0,
+    "latent_reference_motion": 0.9999998807907104,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "3520": {
+    "wmreward": 0.6126758575439453,
+    "latent_reference": 0.9999998807907104,
+    "latent_reference_motion": 0.9999999403953552,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "3623": {
+    "wmreward": 0.6010349273681641,
+    "latent_reference": 1.0000001192092896,
+    "latent_reference_motion": 1.0,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "3627": {
+    "wmreward": 0.5410981774330139,
+    "latent_reference": 1.0,
+    "latent_reference_motion": 0.9999999403953552,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "3648": {
+    "wmreward": 0.5980162262916565,
+    "latent_reference": 0.9999999403953552,
+    "latent_reference_motion": 1.0,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "3661": {
+    "wmreward": 0.5807128429412842,
+    "latent_reference": 1.0000001192092896,
+    "latent_reference_motion": 0.9999998807907104,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "3664": {
+    "wmreward": 0.5405099749565124,
+    "latent_reference": 1.0,
+    "latent_reference_motion": 0.9999998807907104,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "3982": {
+    "wmreward": 0.5659140229225159,
+    "latent_reference": 1.0000001192092896,
+    "latent_reference_motion": 0.9999999403953552,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "4377": {
+    "wmreward": 0.5836313843727112,
+    "latent_reference": 1.0,
+    "latent_reference_motion": 0.9999998807907104,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "4559": {
+    "wmreward": 0.5624618649482727,
+    "latent_reference": 0.9999999403953552,
+    "latent_reference_motion": 0.9999998807907104,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "4969": {
+    "wmreward": 0.578291118144989,
+    "latent_reference": 1.0000001192092896,
+    "latent_reference_motion": 1.0000001192092896,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "4981": {
+    "wmreward": 0.5479318261146545,
+    "latent_reference": 0.9999999403953552,
+    "latent_reference_motion": 0.9999998807907104,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "5126": {
+    "wmreward": 0.5722344994544983,
+    "latent_reference": 1.0,
+    "latent_reference_motion": 0.9999998807907104,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "5224": {
+    "wmreward": 0.5915832281112671,
+    "latent_reference": 0.9999998211860657,
+    "latent_reference_motion": 1.0,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "5353": {
+    "wmreward": 0.5661517739295959,
+    "latent_reference": 1.0,
+    "latent_reference_motion": 0.9999998807907104,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "5425": {
+    "wmreward": 0.583818519115448,
+    "latent_reference": 1.0,
+    "latent_reference_motion": 1.0,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "5585": {
+    "wmreward": 0.603618037700653,
+    "latent_reference": 0.9999999403953552,
+    "latent_reference_motion": 1.0,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "5760": {
+    "wmreward": 0.5842389822006225,
+    "latent_reference": 1.0000001192092896,
+    "latent_reference_motion": 0.9999998807907104,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "5939": {
+    "wmreward": 0.5324068665504456,
+    "latent_reference": 1.0000001192092896,
+    "latent_reference_motion": 0.9999999403953552,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "5957": {
+    "wmreward": 0.5906365394592286,
+    "latent_reference": 1.0000001192092896,
+    "latent_reference_motion": 1.0,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "6546": {
+    "wmreward": 0.5790540218353272,
+    "latent_reference": 1.0000001192092896,
+    "latent_reference_motion": 0.9999998807907104,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "6743": {
+    "wmreward": 0.5979149222373963,
+    "latent_reference": 1.0,
+    "latent_reference_motion": 1.0,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "7019": {
+    "wmreward": 0.5608582496643066,
+    "latent_reference": 0.9999999403953552,
+    "latent_reference_motion": 0.9999998807907104,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  },
+  "7142": {
+    "wmreward": 0.5768949270248414,
+    "latent_reference": 0.9999999403953552,
+    "latent_reference_motion": 0.9999999403953552,
+    "spatial_iou": 1.0,
+    "weighted_spatial_iou": 1.0,
+    "temporal_iou": 1.0,
+    "physics_iq_motion": 1.0
+  }
+}

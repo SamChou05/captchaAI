@@ -1,0 +1,67 @@
+{
+  "full": {
+    "n": 180,
+    "unique_hashes": 180,
+    "overlap": 0,
+    "accepted": 128,
+    "bad_logit_quartiles": [
+      -12.651348114013672,
+      -6.422162771224976,
+      -2.7967900037765503,
+      1.4368118047714233,
+      14.209816932678223
+    ]
+  },
+  "short": {
+    "n": 180,
+    "unique_hashes": 180,
+    "overlap": 0,
+    "accepted": 87,
+    "bad_logit_quartiles": [
+      -13.618852615356445,
+      -3.2990841269493103,
+      0.906715989112854,
+      4.752307057380676,
+      17.774356842041016
+    ]
+  },
+  "short_comparison": {
+    "n": 180,
+    "same_decision": 139,
+    "bad_logit_mean_abs_difference": 3.514064438972208,
+    "score_mean_abs_difference": 0.22055398151290195,
+    "rank_correlation": 0.9347325534738726
+  },
+  "cpu_comparison": {
+    "n": 1,
+    "same_decision": 1,
+    "bad_logit_mean_abs_difference": 0.08315181732177734,
+    "score_mean_abs_difference": 0.0009744190749108039
+  },
+  "four_frame_parity": [
+    {
+      "id": "180",
+      "frames": 4,
+      "cosine_mean": 0.999924898147583,
+      "cosine_min": 0.9687764644622803,
+      "reference_logit": 11.026165008544922,
+      "mlx_logit": 11.074342727661133
+    },
+    {
+      "id": "171",
+      "frames": 4,
+      "cosine_mean": 0.9998183846473694,
+      "cosine_min": 0.9910850524902344,
+      "reference_logit": 1.7281867265701294,
+      "mlx_logit": 1.770172357559204
+    },
+    {
+      "id": "168",
+      "frames": 4,
+      "cosine_mean": 0.9999340772628784,
+      "cosine_min": 0.9971597790718079,
+      "reference_logit": -0.013570547103881836,
+      "mlx_logit": 0.011131763458251953
+    }
+  ]
+}

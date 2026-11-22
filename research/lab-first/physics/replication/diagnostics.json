@@ -1,0 +1,30 @@
+{
+  "all": {
+    "pairs": 196,
+    "clips": 392,
+    "prompts": 124,
+    "new_prompts": 26,
+    "respondents": 315,
+    "new_people": 66,
+    "rating_triples": 981
+  },
+  "cosmos": {
+    "pairs": 95,
+    "clips": 190,
+    "prompts": 95,
+    "new_prompts": 18,
+    "respondents": 247,
+    "new_people": 41,
+    "rating_triples": 474
+  },
+  "ltx": {
+    "pairs": 101,
+    "clips": 202,
+    "prompts": 101,
+    "new_prompts": 19,
+    "respondents": 271,
+    "new_people": 58,
+    "rating_triples": 507
+  },
+  "strict_permutations": 2460
+}

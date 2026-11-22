@@ -1,0 +1,1052 @@
+{
+  "adaptation": {
+    "prompts": 64,
+    "wan_higher": 25,
+    "ray2_higher": 20,
+    "ties": 19,
+    "pc_counts": {
+      "wan": [
+        3,
+        6,
+        18,
+        26,
+        11
+      ],
+      "ray2": [
+        3,
+        9,
+        22,
+        16,
+        14
+      ]
+    }
+  },
+  "test": {
+    "prompts": 160,
+    "wan_higher": 58,
+    "ray2_higher": 50,
+    "ties": 52,
+    "pc_counts": {
+      "wan": [
+        6,
+        18,
+        43,
+        77,
+        16
+      ],
+      "ray2": [
+        9,
+        22,
+        49,
+        57,
+        23
+      ]
+    }
+  },
+  "selected_from_64": {
+    "incumbent": "blend"
+  },
+  "penalties": {
+    "ordinal": 0.1,
+    "binary": 10.0,
+    "ternary": 1.0,
+    "teacher_videophy2": 0.01,
+    "teacher_phyprobe": 0.01,
+    "teacher_blend": 0.01,
+    "score_only": 100.0,
+    "without_id": 0.1,
+    "residual": 0.1
+  },
+  "results": {
+    "wan": {
+      "selected_pc": 3.49375,
+      "mean_regret": 0.45625,
+      "pair_accuracy": 0.5370370370370371,
+      "wan_share": 1.0,
+      "spearman": {
+        "wan": null,
+        "ray2": null
+      }
+    },
+    "ray2": {
+      "selected_pc": 3.39375,
+      "mean_regret": 0.55625,
+      "pair_accuracy": 0.46296296296296297,
+      "wan_share": 0.0,
+      "spearman": {
+        "wan": null,
+        "ray2": null
+      }
+    },
+    "videophy2": {
+      "selected_pc": 3.490625,
+      "mean_regret": 0.459375,
+      "pair_accuracy": 0.5324074074074074,
+      "wan_share": 0.5125,
+      "spearman": {
+        "wan": 0.19199695480319448,
+        "ray2": 0.38039688007915967
+      }
+    },
+    "phyprobe": {
+      "selected_pc": 3.50625,
+      "mean_regret": 0.44375,
+      "pair_accuracy": 0.5555555555555556,
+      "wan_share": 0.35,
+      "spearman": {
+        "wan": 0.10352139667675432,
+        "ray2": 0.27573617809865647
+      }
+    },
+    "blend": {
+      "selected_pc": 3.54375,
+      "mean_regret": 0.40625,
+      "pair_accuracy": 0.5925925925925926,
+      "wan_share": 0.38125,
+      "spearman": {
+        "wan": 0.18157982475658152,
+        "ray2": 0.3902988438757477
+      }
+    },
+    "incumbent": {
+      "selected_pc": 3.54375,
+      "mean_regret": 0.40625,
+      "pair_accuracy": 0.5925925925925926,
+      "wan_share": 0.38125,
+      "spearman": {
+        "wan": 0.18157982475658152,
+        "ray2": 0.3902988438757477
+      }
+    },
+    "random": {
+      "selected_pc": 3.44375,
+      "mean_regret": 0.50625,
+      "pair_accuracy": 0.5,
+      "wan_share": 0.5,
+      "spearman": {
+        "wan": null,
+        "ray2": null
+      }
+    },
+    "historical": {
+      "selected_pc": 3.49375,
+      "mean_regret": 0.45625,
+      "pair_accuracy": 0.5370370370370371,
+      "wan_share": 1.0,
+      "spearman": {
+        "wan": null,
+        "ray2": null
+      }
+    },
+    "bias_videophy2": {
+      "selected_pc": 3.4875,
+      "mean_regret": 0.4625,
+      "pair_accuracy": 0.5277777777777778,
+      "wan_share": 0.84375,
+      "spearman": {
+        "wan": 0.19199695480319448,
+        "ray2": 0.38039688007915967
+      }
+    },
+    "constant_videophy2": {
+      "selected_pc": 3.39375,
+      "mean_regret": 0.55625,
+      "pair_accuracy": 0.46296296296296297,
+      "wan_share": 0.0,
+      "spearman": {
+        "wan": null,
+        "ray2": null
+      }
+    },
+    "bias_phyprobe": {
+      "selected_pc": 3.4875,
+      "mean_regret": 0.4625,
+      "pair_accuracy": 0.5555555555555556,
+      "wan_share": 0.46875,
+      "spearman": {
+        "wan": 0.10352139667675432,
+        "ray2": 0.27573617809865647
+      }
+    },
+    "constant_phyprobe": {
+      "selected_pc": 3.39375,
+      "mean_regret": 0.55625,
+      "pair_accuracy": 0.46296296296296297,
+      "wan_share": 0.0,
+      "spearman": {
+        "wan": null,
+        "ray2": null
+      }
+    },
+    "bias_blend": {
+      "selected_pc": 3.5625,
+      "mean_regret": 0.3875,
+      "pair_accuracy": 0.5925925925925926,
+      "wan_share": 0.54375,
+      "spearman": {
+        "wan": 0.18157982475658152,
+        "ray2": 0.3902988438757477
+      }
+    },
+    "constant_blend": {
+      "selected_pc": 3.39375,
+      "mean_regret": 0.55625,
+      "pair_accuracy": 0.46296296296296297,
+      "wan_share": 0.0,
+      "spearman": {
+        "wan": null,
+        "ray2": null
+      }
+    },
+    "ordinal": {
+      "selected_pc": 3.5375,
+      "mean_regret": 0.4125,
+      "pair_accuracy": 0.5833333333333334,
+      "wan_share": 0.64375,
+      "spearman": {
+        "wan": 0.11706167876651812,
+        "ray2": 0.305002139929005
+      }
+    },
+    "binary": {
+      "selected_pc": 3.51875,
+      "mean_regret": 0.43125,
+      "pair_accuracy": 0.5555555555555556,
+      "wan_share": 0.75,
+      "spearman": {
+        "wan": 0.23221151061391215,
+        "ray2": 0.45915463104134857
+      }
+    },
+    "ternary": {
+      "selected_pc": 3.49375,
+      "mean_regret": 0.45625,
+      "pair_accuracy": 0.5555555555555556,
+      "wan_share": 0.7875,
+      "spearman": {
+        "wan": 0.20003426151994583,
+        "ray2": 0.35759108521947797
+      }
+    },
+    "teacher_videophy2": {
+      "selected_pc": 3.51875,
+      "mean_regret": 0.43125,
+      "pair_accuracy": 0.5555555555555556,
+      "wan_share": 0.5875,
+      "spearman": {
+        "wan": 0.1789960777267858,
+        "ray2": 0.44391849584656523
+      }
+    },
+    "teacher_phyprobe": {
+      "selected_pc": 3.5125,
+      "mean_regret": 0.4375,
+      "pair_accuracy": 0.5648148148148148,
+      "wan_share": 0.34375,
+      "spearman": {
+        "wan": 0.10495960909163453,
+        "ray2": 0.2781167287870376
+      }
+    },
+    "teacher_blend": {
+      "selected_pc": 3.54375,
+      "mean_regret": 0.40625,
+      "pair_accuracy": 0.5925925925925926,
+      "wan_share": 0.38125,
+      "spearman": {
+        "wan": 0.1834051271649634,
+        "ray2": 0.3929023326016552
+      }
+    },
+    "score_only": {
+      "selected_pc": 3.51875,
+      "mean_regret": 0.43125,
+      "pair_accuracy": 0.5462962962962963,
+      "wan_share": 0.61875,
+      "spearman": {
+        "wan": 0.23879204050344058,
+        "ray2": 0.42420527622693677
+      }
+    },
+    "without_id": {
+      "selected_pc": 3.55625,
+      "mean_regret": 0.39375,
+      "pair_accuracy": 0.6018518518518519,
+      "wan_share": 0.51875,
+      "spearman": {
+        "wan": 0.11005786754263217,
+        "ray2": 0.3072361012228482
+      }
+    },
+    "residual": {
+      "selected_pc": 3.5375,
+      "mean_regret": 0.4125,
+      "pair_accuracy": 0.5833333333333334,
+      "wan_share": 0.64375,
+      "spearman": {
+        "wan": 0.11890114300393054,
+        "ray2": 0.30661920418750127
+      }
+    },
+    "pairwise": {
+      "selected_pc": 3.49375,
+      "mean_regret": 0.45625,
+      "pair_accuracy": 0.5555555555555556,
+      "wan_share": 0.65
+    },
+    "shuffle": {
+      "selected_pc": 3.4694374999999993,
+      "mean_regret": 0.4805625,
+      "pair_accuracy": 0.520462962962963,
+      "wan_share": 0.7794375
+    }
+  },
+  "ordinal_gain": {
+    "wan": {
+      "selected_pc": [
+        0.04375,
+        -0.08125,
+        0.16875
+      ],
+      "pair_accuracy": [
+        0.046296296296296294,
+        -0.06780072404146782,
+        0.15789473684210525
+      ]
+    },
+    "ray2": {
+      "selected_pc": [
+        0.14375,
+        -0.025,
+        0.3125
+      ],
+      "pair_accuracy": [
+        0.12037037037037036,
+        -0.029133352370074243,
+        0.26851851851851855
+      ]
+    },
+    "videophy2": {
+      "selected_pc": [
+        0.046875,
+        -0.06257812499999997,
+        0.153125
+      ],
+      "pair_accuracy": [
+        0.05092592592592592,
+        -0.04412090057261843,
+        0.14423076923076922
+      ]
+    },
+    "phyprobe": {
+      "selected_pc": [
+        0.03125,
+        -0.08125,
+        0.15
+      ],
+      "pair_accuracy": [
+        0.027777777777777776,
+        -0.08333333333333333,
+        0.14288740920096807
+      ]
+    },
+    "blend": {
+      "selected_pc": [
+        -0.00625,
+        -0.11875,
+        0.1125
+      ],
+      "pair_accuracy": [
+        -0.009259259259259259,
+        -0.11538461538461539,
+        0.10377358490566038
+      ]
+    },
+    "incumbent": {
+      "selected_pc": [
+        -0.00625,
+        -0.11875,
+        0.1125
+      ],
+      "pair_accuracy": [
+        -0.009259259259259259,
+        -0.11538461538461539,
+        0.10377358490566038
+      ]
+    },
+    "random": {
+      "selected_pc": [
+        0.09375,
+        -0.009375,
+        0.2
+      ],
+      "pair_accuracy": [
+        0.08333333333333333,
+        -0.009259259259259259,
+        0.17567567567567569
+      ]
+    },
+    "historical": {
+      "selected_pc": [
+        0.04375,
+        -0.08125,
+        0.16875
+      ],
+      "pair_accuracy": [
+        0.046296296296296294,
+        -0.06780072404146782,
+        0.15789473684210525
+      ]
+    },
+    "bias_videophy2": {
+      "selected_pc": [
+        0.05,
+        -0.075,
+        0.16875
+      ],
+      "pair_accuracy": [
+        0.05555555555555555,
+        -0.05263157894736842,
+        0.16517584097859273
+      ]
+    },
+    "constant_videophy2": {
+      "selected_pc": [
+        0.14375,
+        -0.025,
+        0.3125
+      ],
+      "pair_accuracy": [
+        0.12037037037037036,
+        -0.029133352370074243,
+        0.26851851851851855
+      ]
+    },
+    "bias_phyprobe": {
+      "selected_pc": [
+        0.05,
+        -0.06875,
+        0.175
+      ],
+      "pair_accuracy": [
+        0.027777777777777776,
+        -0.08035714285714286,
+        0.1388949275362318
+      ]
+    },
+    "constant_phyprobe": {
+      "selected_pc": [
+        0.14375,
+        -0.025,
+        0.3125
+      ],
+      "pair_accuracy": [
+        0.12037037037037036,
+        -0.029133352370074243,
+        0.26851851851851855
+      ]
+    },
+    "bias_blend": {
+      "selected_pc": [
+        -0.025,
+        -0.14375,
+        0.09375
+      ],
+      "pair_accuracy": [
+        -0.009259259259259259,
+        -0.11926605504587157,
+        0.10435817805383008
+      ]
+    },
+    "constant_blend": {
+      "selected_pc": [
+        0.14375,
+        -0.025,
+        0.3125
+      ],
+      "pair_accuracy": [
+        0.12037037037037036,
+        -0.029133352370074243,
+        0.26851851851851855
+      ]
+    },
+    "binary": {
+      "selected_pc": [
+        0.01875,
+        -0.0875,
+        0.125
+      ],
+      "pair_accuracy": [
+        0.027777777777777776,
+        -0.07447554185722807,
+        0.1320754716981132
+      ]
+    },
+    "ternary": {
+      "selected_pc": [
+        0.04375,
+        -0.04375,
+        0.1375
+      ],
+      "pair_accuracy": [
+        0.027777777777777776,
+        -0.05504587155963303,
+        0.11206896551724138
+      ]
+    },
+    "teacher_videophy2": {
+      "selected_pc": [
+        0.01875,
+        -0.10625,
+        0.14375
+      ],
+      "pair_accuracy": [
+        0.027777777777777776,
+        -0.08411214953271028,
+        0.14285714285714285
+      ]
+    },
+    "teacher_phyprobe": {
+      "selected_pc": [
+        0.025,
+        -0.0875,
+        0.14375
+      ],
+      "pair_accuracy": [
+        0.018518518518518517,
+        -0.09174545965175061,
+        0.13334821428571406
+      ]
+    },
+    "teacher_blend": {
+      "selected_pc": [
+        -0.00625,
+        -0.11875,
+        0.1125
+      ],
+      "pair_accuracy": [
+        -0.009259259259259259,
+        -0.11538461538461539,
+        0.10377358490566038
+      ]
+    },
+    "score_only": {
+      "selected_pc": [
+        0.01875,
+        -0.09375,
+        0.1375
+      ],
+      "pair_accuracy": [
+        0.037037037037037035,
+        -0.07407407407407407,
+        0.14814814814814814
+      ]
+    },
+    "without_id": {
+      "selected_pc": [
+        -0.01875,
+        -0.0875,
+        0.05
+      ],
+      "pair_accuracy": [
+        -0.018518518518518517,
+        -0.08035714285714286,
+        0.044652911840411695
+      ]
+    },
+    "residual": {
+      "selected_pc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pair_accuracy": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "pairwise": {
+      "selected_pc": [
+        0.04375,
+        -0.05,
+        0.14375
+      ],
+      "pair_accuracy": [
+        0.027777777777777776,
+        -0.04903174140943506,
+        0.10714285714285714
+      ]
+    },
+    "shuffle": {
+      "selected_pc": [
+        0.06806250000000001,
+        -0.040499999999999974,
+        0.1751343749999999
+      ],
+      "pair_accuracy": [
+        0.06287037037037038,
+        -0.03571565934065934,
+        0.15816895309954554
+      ]
+    }
+  },
+  "versus_blend": {
+    "residual": {
+      "selected_pc": [
+        -0.00625,
+        -0.11875,
+        0.1125
+      ],
+      "pair_accuracy": [
+        -0.009259259259259259,
+        -0.11538461538461539,
+        0.10377358490566038
+      ]
+    },
+    "bias_blend": {
+      "selected_pc": [
+        0.01875,
+        -0.05625,
+        0.09375
+      ],
+      "pair_accuracy": [
+        0.0,
+        -0.0673076923076923,
+        0.0673076923076923
+      ]
+    },
+    "without_id": {
+      "selected_pc": [
+        0.0125,
+        -0.0875,
+        0.11875
+      ],
+      "pair_accuracy": [
+        0.009259259259259259,
+        -0.0970873786407767,
+        0.11818181818181818
+      ]
+    },
+    "binary": {
+      "selected_pc": [
+        -0.025,
+        -0.15,
+        0.1
+      ],
+      "pair_accuracy": [
+        -0.037037037037037035,
+        -0.1523809523809524,
+        0.08035714285714286
+      ]
+    },
+    "ternary": {
+      "selected_pc": [
+        -0.05,
+        -0.19375,
+        0.0875
+      ],
+      "pair_accuracy": [
+        -0.037037037037037035,
+        -0.15842740816137688,
+        0.08928571428571429
+      ]
+    }
+  },
+  "ratings": {
+    "videophy2": {
+      "mae": 0.753125,
+      "rounded_accuracy": 0.39375,
+      "binary_agreement": 0.609375
+    },
+    "phyprobe": {
+      "mae": 0.9629346495261416,
+      "rounded_accuracy": 0.25625,
+      "binary_agreement": 0.509375
+    },
+    "blend": {
+      "mae": 0.833224079979118,
+      "rounded_accuracy": 0.325,
+      "binary_agreement": 0.553125
+    },
+    "ordinal": {
+      "mae": 0.9024496736232626,
+      "rounded_accuracy": 0.3125,
+      "binary_agreement": 0.540625
+    },
+    "score_only": {
+      "mae": 0.7782444760233617,
+      "rounded_accuracy": 0.384375,
+      "binary_agreement": 0.60625
+    }
+  },
+  "rho_delta": {
+    "videophy2": {
+      "wan": [
+        -0.07493527603667637,
+        -0.21798005092142467,
+        0.06546518848956698
+      ],
+      "ray2": [
+        -0.07539474015015468,
+        -0.22045165002657507,
+        0.06874303732006729
+      ]
+    },
+    "phyprobe": {
+      "wan": [
+        0.013540282089763794,
+        -0.1612884613550696,
+        0.18701398470854189
+      ],
+      "ray2": [
+        0.02926596183034852,
+        -0.1620496135529266,
+        0.22289263462178063
+      ]
+    },
+    "blend": {
+      "wan": [
+        -0.0645181459900634,
+        -0.20835224892155366,
+        0.0782255162359293
+      ],
+      "ray2": [
+        -0.08529670394674271,
+        -0.24272782485229147,
+        0.07192449074943326
+      ]
+    }
+  },
+  "strict": {
+    "wan": {
+      "strict_accuracy": 0.5370370370370371,
+      "predicted_ties": 0
+    },
+    "ray2": {
+      "strict_accuracy": 0.46296296296296297,
+      "predicted_ties": 0
+    },
+    "videophy2": {
+      "strict_accuracy": 0.19444444444444445,
+      "predicted_ties": 73
+    },
+    "phyprobe": {
+      "strict_accuracy": 0.5555555555555556,
+      "predicted_ties": 0
+    },
+    "blend": {
+      "strict_accuracy": 0.5925925925925926,
+      "predicted_ties": 0
+    },
+    "incumbent": {
+      "strict_accuracy": 0.5925925925925926,
+      "predicted_ties": 0
+    },
+    "historical": {
+      "strict_accuracy": 0.5370370370370371,
+      "predicted_ties": 0
+    },
+    "bias_videophy2": {
+      "strict_accuracy": 0.5277777777777778,
+      "predicted_ties": 0
+    },
+    "constant_videophy2": {
+      "strict_accuracy": 0.46296296296296297,
+      "predicted_ties": 0
+    },
+    "bias_phyprobe": {
+      "strict_accuracy": 0.5555555555555556,
+      "predicted_ties": 0
+    },
+    "constant_phyprobe": {
+      "strict_accuracy": 0.46296296296296297,
+      "predicted_ties": 0
+    },
+    "bias_blend": {
+      "strict_accuracy": 0.5925925925925926,
+      "predicted_ties": 0
+    },
+    "constant_blend": {
+      "strict_accuracy": 0.46296296296296297,
+      "predicted_ties": 0
+    },
+    "ordinal": {
+      "strict_accuracy": 0.5833333333333334,
+      "predicted_ties": 0
+    },
+    "binary": {
+      "strict_accuracy": 0.5555555555555556,
+      "predicted_ties": 0
+    },
+    "ternary": {
+      "strict_accuracy": 0.5555555555555556,
+      "predicted_ties": 0
+    },
+    "teacher_videophy2": {
+      "strict_accuracy": 0.5555555555555556,
+      "predicted_ties": 0
+    },
+    "teacher_phyprobe": {
+      "strict_accuracy": 0.5648148148148148,
+      "predicted_ties": 0
+    },
+    "teacher_blend": {
+      "strict_accuracy": 0.5925925925925926,
+      "predicted_ties": 0
+    },
+    "score_only": {
+      "strict_accuracy": 0.5462962962962963,
+      "predicted_ties": 0
+    },
+    "without_id": {
+      "strict_accuracy": 0.6018518518518519,
+      "predicted_ties": 0
+    },
+    "residual": {
+      "strict_accuracy": 0.5833333333333334,
+      "predicted_ties": 0
+    },
+    "pairwise": {
+      "strict_accuracy": 0.5555555555555556,
+      "predicted_ties": 0
+    }
+  },
+  "two_stage_intervals": {
+    "wan": [
+      -0.11875,
+      0.175
+    ],
+    "ray2": [
+      -0.06265625,
+      0.3190624999999997
+    ],
+    "videophy2": [
+      -0.109375,
+      0.13757812499999994
+    ],
+    "phyprobe": [
+      -0.1375,
+      0.15640624999999986
+    ],
+    "blend": [
+      -0.17531249999999998,
+      0.11875
+    ],
+    "incumbent": [
+      -0.13796874999999997,
+      0.12515624999999986
+    ],
+    "random": [
+      -0.062578125,
+      0.20320312499999993
+    ],
+    "historical": [
+      -0.10320312499999999,
+      0.2125
+    ],
+    "bias_videophy2": [
+      -0.09375,
+      0.15625
+    ],
+    "constant_videophy2": [
+      -0.100078125,
+      0.29390624999999987
+    ],
+    "bias_phyprobe": [
+      -0.14406249999999998,
+      0.14375
+    ],
+    "constant_phyprobe": [
+      -0.07515625,
+      0.3190624999999997
+    ],
+    "bias_blend": [
+      -0.18125,
+      0.075
+    ],
+    "constant_blend": [
+      -0.06890625,
+      0.3190624999999997
+    ],
+    "ordinal": [
+      0.0,
+      0.0
+    ],
+    "binary": [
+      -0.1375,
+      0.1125
+    ],
+    "ternary": [
+      -0.09421874999999998,
+      0.125
+    ],
+    "teacher_videophy2": [
+      -0.16265625,
+      0.11890624999999985
+    ],
+    "teacher_phyprobe": [
+      -0.13765625,
+      0.15625
+    ],
+    "teacher_blend": [
+      -0.1690625,
+      0.11890624999999985
+    ]
+  },
+  "unseen_actions": {
+    "count": 131,
+    "policies": {
+      "wan": {
+        "selected_pc": 3.50381679389313,
+        "mean_regret": 0.44274809160305345,
+        "pair_accuracy": 0.5348837209302325,
+        "wan_share": 1.0
+      },
+      "ray2": {
+        "selected_pc": 3.3740458015267176,
+        "mean_regret": 0.5725190839694656,
+        "pair_accuracy": 0.46511627906976744,
+        "wan_share": 0.0
+      },
+      "videophy2": {
+        "selected_pc": 3.4732824427480917,
+        "mean_regret": 0.4732824427480916,
+        "pair_accuracy": 0.5232558139534884,
+        "wan_share": 0.5114503816793893
+      },
+      "phyprobe": {
+        "selected_pc": 3.5114503816793894,
+        "mean_regret": 0.4351145038167939,
+        "pair_accuracy": 0.5697674418604651,
+        "wan_share": 0.35877862595419846
+      },
+      "blend": {
+        "selected_pc": 3.549618320610687,
+        "mean_regret": 0.3969465648854962,
+        "pair_accuracy": 0.6046511627906976,
+        "wan_share": 0.40458015267175573
+      },
+      "incumbent": {
+        "selected_pc": 3.549618320610687,
+        "mean_regret": 0.3969465648854962,
+        "pair_accuracy": 0.6046511627906976,
+        "wan_share": 0.40458015267175573
+      },
+      "random": {
+        "selected_pc": 3.4389312977099236,
+        "mean_regret": 0.5076335877862596,
+        "pair_accuracy": 0.5,
+        "wan_share": 0.5
+      },
+      "historical": {
+        "selected_pc": 3.50381679389313,
+        "mean_regret": 0.44274809160305345,
+        "pair_accuracy": 0.5348837209302325,
+        "wan_share": 1.0
+      },
+      "bias_videophy2": {
+        "selected_pc": 3.4656488549618323,
+        "mean_regret": 0.48091603053435117,
+        "pair_accuracy": 0.5,
+        "wan_share": 0.8244274809160306
+      },
+      "constant_videophy2": {
+        "selected_pc": 3.3740458015267176,
+        "mean_regret": 0.5725190839694656,
+        "pair_accuracy": 0.46511627906976744,
+        "wan_share": 0.0
+      },
+      "bias_phyprobe": {
+        "selected_pc": 3.5114503816793894,
+        "mean_regret": 0.4351145038167939,
+        "pair_accuracy": 0.5813953488372093,
+        "wan_share": 0.4732824427480916
+      },
+      "constant_phyprobe": {
+        "selected_pc": 3.3740458015267176,
+        "mean_regret": 0.5725190839694656,
+        "pair_accuracy": 0.46511627906976744,
+        "wan_share": 0.0
+      },
+      "bias_blend": {
+        "selected_pc": 3.5572519083969465,
+        "mean_regret": 0.3893129770992366,
+        "pair_accuracy": 0.5930232558139535,
+        "wan_share": 0.5343511450381679
+      },
+      "constant_blend": {
+        "selected_pc": 3.3740458015267176,
+        "mean_regret": 0.5725190839694656,
+        "pair_accuracy": 0.46511627906976744,
+        "wan_share": 0.0
+      },
+      "ordinal": {
+        "selected_pc": 3.5343511450381677,
+        "mean_regret": 0.4122137404580153,
+        "pair_accuracy": 0.5813953488372093,
+        "wan_share": 0.6641221374045801
+      },
+      "binary": {
+        "selected_pc": 3.4885496183206106,
+        "mean_regret": 0.4580152671755725,
+        "pair_accuracy": 0.5232558139534884,
+        "wan_share": 0.732824427480916
+      },
+      "ternary": {
+        "selected_pc": 3.4580152671755724,
+        "mean_regret": 0.48854961832061067,
+        "pair_accuracy": 0.5232558139534884,
+        "wan_share": 0.7862595419847328
+      },
+      "teacher_videophy2": {
+        "selected_pc": 3.4885496183206106,
+        "mean_regret": 0.4580152671755725,
+        "pair_accuracy": 0.5232558139534884,
+        "wan_share": 0.5877862595419847
+      },
+      "teacher_phyprobe": {
+        "selected_pc": 3.5114503816793894,
+        "mean_regret": 0.4351145038167939,
+        "pair_accuracy": 0.5697674418604651,
+        "wan_share": 0.35877862595419846
+      },
+      "teacher_blend": {
+        "selected_pc": 3.549618320610687,
+        "mean_regret": 0.3969465648854962,
+        "pair_accuracy": 0.6046511627906976,
+        "wan_share": 0.40458015267175573
+      },
+      "score_only": {
+        "selected_pc": 3.50381679389313,
+        "mean_regret": 0.44274809160305345,
+        "pair_accuracy": 0.5348837209302325,
+        "wan_share": 0.6030534351145038
+      },
+      "without_id": {
+        "selected_pc": 3.564885496183206,
+        "mean_regret": 0.3816793893129771,
+        "pair_accuracy": 0.6162790697674418,
+        "wan_share": 0.5267175572519084
+      },
+      "residual": {
+        "selected_pc": 3.5343511450381677,
+        "mean_regret": 0.4122137404580153,
+        "pair_accuracy": 0.5813953488372093,
+        "wan_share": 0.6641221374045801
+      },
+      "pairwise": {
+        "selected_pc": 3.480916030534351,
+        "mean_regret": 0.46564885496183206,
+        "pair_accuracy": 0.5581395348837209,
+        "wan_share": 0.6641221374045801
+      },
+      "shuffle": {
+        "selected_pc": 3.468702290076336,
+        "mean_regret": 0.4778625954198473,
+        "pair_accuracy": 0.5156976744186047,
+        "wan_share": 0.7701526717557253
+      }
+    }
+  }
+}

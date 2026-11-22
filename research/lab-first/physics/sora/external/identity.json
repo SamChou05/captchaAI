@@ -1,0 +1,48 @@
+{
+  "alignment": {
+    "matched_filename_and_prompt": 198,
+    "matched_preview_url": 198,
+    "mp4_hash_matches": 198,
+    "hash_disagreements": []
+  },
+  "style": {
+    "matched_filename_and_prompt": 198,
+    "matched_preview_url": 198,
+    "mp4_hash_matches": 196,
+    "hash_disagreements": [
+      "150_20250114_sora.mp4",
+      "151_20250114_sora.mp4"
+    ]
+  },
+  "time": {
+    "matched_filename_and_prompt": 198,
+    "matched_preview_url": 198,
+    "mp4_hash_matches": 0,
+    "hash_disagreements": []
+  },
+  "aligned": {
+    "matched_filename_and_prompt": 48,
+    "matched_preview_url": 0,
+    "mp4_hash_matches": 48,
+    "hash_disagreements": [],
+    "responses": 1546,
+    "single_word": 1109,
+    "zero_words": 0
+  },
+  "pairs": {
+    "rows": 47164,
+    "prompts": 79,
+    "shared_prompts": 0,
+    "shared_filenames": 0
+  },
+  "weighted_physics_rho": {
+    "alignment": 0.042659774818042624,
+    "style": 0.20270970785981257
+  },
+  "strict_vote_totals": {
+    "physics": 5436,
+    "alignment": 5470,
+    "style": 5445,
+    "time": 3420
+  }
+}

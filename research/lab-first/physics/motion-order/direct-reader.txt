@@ -1,0 +1,5 @@
+Please use only /private/tmp/lab-first/physics/vbench/direct/01.jpg through 50.jpg, via view_image. Each numbered task shows a prompt and four generated videos A–D as nine-frame strips in temporal order. For each pair, which video better shows the two requested actions in the order described? Consider whether both actions actually occur and whether the first happens before the second. Choose a tie for equally good or equally poor fulfillment. The target is the requested sequence, independent of production quality. Each sheet has two tasks except the last.
+
+For each task answer all six matchups in exactly this order:
+AB AC AD BC BD CD
+Give six characters with no spaces. Use L for the first listed candidate, R for the second, and T for a tie. For example LLLTTT means A beats B, C and D, and those three all tie one another. Save 99 lines (one per task in displayed order), in /private/tmp/lab-first/physics/vbench/direct/answers.txt. Read only the displayed sheets and these instructions, without consulting source labels, other files, mappings or model identities. Use the best available estimate from the strips.

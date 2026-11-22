@@ -1,0 +1,122 @@
+{
+  "phyworld_github": {
+    "commit": "38a61a08be5d2841dbd17d3406c6a9687352af2c",
+    "files": 359,
+    "branches": [
+      "init-phyworld-site",
+      "main"
+    ],
+    "tags": [],
+    "releases": [],
+    "history": {
+      "38a61a08be5d2841dbd17d3406c6a9687352af2c": {
+        "size": 359,
+        "matches": []
+      },
+      "06aa1f6d70955e2e39f1208d222c2510586d2832": {
+        "size": 89,
+        "matches": []
+      },
+      "68ef2e6ba56e6a6bbd41c91a2822f802d3b0e337": {
+        "size": 89,
+        "matches": []
+      },
+      "b125794cef97ad583327bae76b5e72ff2c3a8823": {
+        "size": 87,
+        "matches": []
+      },
+      "51ca0d861b6e4d0566917a5e54ff56761bc67adb": {
+        "size": 89,
+        "matches": []
+      },
+      "8d34781410d2f137efa01bd0e7cf5c5ba3ff59b1": {
+        "size": 87,
+        "matches": []
+      },
+      "b0b7a6f48493e8f00e38d16b0f92e554085746ac": {
+        "size": 84,
+        "matches": []
+      },
+      "a61b026ae65cbf8e853de9b36c336682eb885857": {
+        "size": 83,
+        "matches": []
+      },
+      "94c6f9172fb6e1dbe76d72712facdd26076030cf": {
+        "size": 83,
+        "matches": []
+      },
+      "e3e87210bf3822a3b35743aa6cf7cfa36ebbaf50": {
+        "size": 82,
+        "matches": []
+      },
+      "850791e134b81cd79acfc37cc1cd58ec1e22b20f": {
+        "size": 82,
+        "matches": []
+      },
+      "471d08e8075f14e1aeed201c8ae1645b7f390b56": {
+        "size": 82,
+        "matches": []
+      },
+      "a0f83a40df6a15f3bd84f84bf32e3ee5ee9e9e97": {
+        "size": 82,
+        "matches": []
+      },
+      "ff7b90a7b2c9e7977f5709e1d4d52adc6aade14e": {
+        "size": 1,
+        "matches": []
+      }
+    }
+  },
+  "phyworld_hub": {
+    "commit": "888b77522ae2de7a5f204c6966fdef6ec9ae701b",
+    "files": [
+      ".gitattributes",
+      "README.md",
+      "Wan2.1_VAE.pth",
+      "assets/comp_effic.png",
+      "assets/logo.png",
+      "assets/moe_2.png",
+      "assets/moe_arch.png",
+      "assets/performance.png",
+      "assets/vae.png",
+      "configuration.json",
+      "examples/i2v_input.JPG",
+      "file_sha.cache.json",
+      "google/umt5-xxl/special_tokens_map.json",
+      "google/umt5-xxl/spiece.model",
+      "google/umt5-xxl/tokenizer.json",
+      "google/umt5-xxl/tokenizer_config.json",
+      "high_noise_model/config.json",
+      "high_noise_model/diffusion.safetensors",
+      "low_noise_model/config.json",
+      "low_noise_model/diffusion.safetensors",
+      "models_t5_umt5-xxl-enc-bf16.pth",
+      "nohup.out"
+    ],
+    "n_commits": 5
+  },
+  "phyground": {
+    "commit": "daafe35165db3c3f6832d92039c9ae8d6808274a",
+    "github": "c46e151acf5cadf85810e49bbeb556e2774cf729",
+    "folders": {
+      ".gitattributes": 1,
+      "LICENSE": 1,
+      "README.md": 1,
+      "annotations": 353,
+      "first_images": 250,
+      "prompts": 1,
+      "videos": 2500
+    },
+    "all_first_image_names_match": 250,
+    "verified_annotation_files": 352
+  },
+  "anonymous": {
+    "dataset": "c1e273ede5234476eebb0df7f4990c8dc921930c",
+    "code": "4949db973b4c915c8dd9b23294c9200727520aea",
+    "annotation_tree_identical": true,
+    "alias_prompt_changes": [
+      158
+    ]
+  },
+  "source_note": "No recorded pair manifests located. Public annotation metadata + published score and pairing rules permit proxy reconstruction. All 14 PhyWorld trees lack paths matching manifest, pair, DPO, heldout, trainset, subset, or CSV/JSONL/JSON/Parquet/DB/ZIP."
+}

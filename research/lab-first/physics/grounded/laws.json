@@ -1,0 +1,2132 @@
+{
+  "boundary_interaction": {
+    "n": 20,
+    "prompts": 20,
+    "mean": {
+      "human": {
+        "ordinal_mse": 2.8,
+        "ordinal_mae": 1.36667,
+        "binary_brier": 0.63333,
+        "binary_accuracy": 0.36667
+      },
+      "teacher": {
+        "ordinal_mse": 1.6707,
+        "ordinal_mae": 1.08369,
+        "binary_brier": 0.27659,
+        "binary_accuracy": 0.56667
+      },
+      "specialist": {
+        "ordinal_mse": 1.7738,
+        "ordinal_mae": 1.09815,
+        "binary_brier": 0.27995,
+        "binary_accuracy": 0.51667
+      },
+      "specialist_human": {
+        "ordinal_mse": 1.75727,
+        "ordinal_mae": 1.10969,
+        "binary_brier": 0.28352,
+        "binary_accuracy": 0.40833
+      },
+      "specialist_bit": {
+        "ordinal_mse": 1.79688,
+        "ordinal_mae": 1.13106,
+        "binary_brier": 0.28993,
+        "binary_accuracy": 0.40833
+      },
+      "full": {
+        "ordinal_mse": 1.81455,
+        "ordinal_mae": 1.12939,
+        "binary_brier": 0.30274,
+        "binary_accuracy": 0.51667
+      },
+      "full_human": {
+        "ordinal_mse": 1.80427,
+        "ordinal_mae": 1.13087,
+        "binary_brier": 0.303,
+        "binary_accuracy": 0.51667
+      },
+      "full_bit": {
+        "ordinal_mse": 1.8101,
+        "ordinal_mae": 1.14337,
+        "binary_brier": 0.30654,
+        "binary_accuracy": 0.49167
+      }
+    },
+    "human_minus_teacher": {
+      "ordinal_mse": [
+        1.1293,
+        -0.15756,
+        2.12909
+      ],
+      "ordinal_mae": [
+        0.28298,
+        -0.22776,
+        0.69453
+      ],
+      "binary_brier": [
+        0.35675,
+        0.14658,
+        0.53826
+      ],
+      "binary_accuracy": [
+        -0.2,
+        -0.36667,
+        0.01667
+      ]
+    },
+    "full_human_minus_full": {
+      "ordinal_mse": [
+        -0.01028,
+        -0.05247,
+        0.02142
+      ],
+      "ordinal_mae": [
+        0.00148,
+        -0.01054,
+        0.01367
+      ],
+      "binary_brier": [
+        0.00026,
+        -0.0143,
+        0.01157
+      ],
+      "binary_accuracy": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "full_bit_minus_full": {
+      "ordinal_mse": [
+        -0.00445,
+        -0.10523,
+        0.07367
+      ],
+      "ordinal_mae": [
+        0.01398,
+        -0.01382,
+        0.03962
+      ],
+      "binary_brier": [
+        0.00381,
+        -0.00959,
+        0.01538
+      ],
+      "binary_accuracy": [
+        -0.025,
+        -0.075,
+        0.0
+      ]
+    },
+    "specialist_human_minus_specialist": {
+      "ordinal_mse": [
+        -0.01654,
+        -0.12382,
+        0.06187
+      ],
+      "ordinal_mae": [
+        0.01154,
+        -0.01834,
+        0.03741
+      ],
+      "binary_brier": [
+        0.00357,
+        -0.01723,
+        0.02041
+      ],
+      "binary_accuracy": [
+        -0.10833,
+        -0.2,
+        -0.025
+      ]
+    }
+  },
+  "buoyancy": {
+    "n": 12,
+    "prompts": 12,
+    "mean": {
+      "human": {
+        "ordinal_mse": 2.5,
+        "ordinal_mae": 1.11111,
+        "binary_brier": 0.44444,
+        "binary_accuracy": 0.55556
+      },
+      "teacher": {
+        "ordinal_mse": 1.35414,
+        "ordinal_mae": 0.99804,
+        "binary_brier": 0.24706,
+        "binary_accuracy": 0.5
+      },
+      "specialist": {
+        "ordinal_mse": 1.35132,
+        "ordinal_mae": 1.0148,
+        "binary_brier": 0.29668,
+        "binary_accuracy": 0.33333
+      },
+      "specialist_human": {
+        "ordinal_mse": 1.34215,
+        "ordinal_mae": 1.01018,
+        "binary_brier": 0.29176,
+        "binary_accuracy": 0.375
+      },
+      "specialist_bit": {
+        "ordinal_mse": 1.3231,
+        "ordinal_mae": 0.99661,
+        "binary_brier": 0.286,
+        "binary_accuracy": 0.375
+      },
+      "full": {
+        "ordinal_mse": 1.23026,
+        "ordinal_mae": 0.95135,
+        "binary_brier": 0.25299,
+        "binary_accuracy": 0.58333
+      },
+      "full_human": {
+        "ordinal_mse": 1.24301,
+        "ordinal_mae": 0.9578,
+        "binary_brier": 0.25537,
+        "binary_accuracy": 0.58333
+      },
+      "full_bit": {
+        "ordinal_mse": 1.24582,
+        "ordinal_mae": 0.95882,
+        "binary_brier": 0.2535,
+        "binary_accuracy": 0.58333
+      }
+    },
+    "human_minus_teacher": {
+      "ordinal_mse": [
+        1.14586,
+        -0.25173,
+        3.28329
+      ],
+      "ordinal_mae": [
+        0.11307,
+        -0.29821,
+        0.57862
+      ],
+      "binary_brier": [
+        0.19738,
+        -0.06458,
+        0.44721
+      ],
+      "binary_accuracy": [
+        0.05556,
+        -0.25,
+        0.41667
+      ]
+    },
+    "full_human_minus_full": {
+      "ordinal_mse": [
+        0.01275,
+        -0.00632,
+        0.03587
+      ],
+      "ordinal_mae": [
+        0.00644,
+        -0.00282,
+        0.01614
+      ],
+      "binary_brier": [
+        0.00238,
+        -0.00987,
+        0.01488
+      ],
+      "binary_accuracy": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "full_bit_minus_full": {
+      "ordinal_mse": [
+        0.01556,
+        -0.06568,
+        0.09672
+      ],
+      "ordinal_mae": [
+        0.00747,
+        -0.02705,
+        0.04161
+      ],
+      "binary_brier": [
+        0.0005,
+        -0.01583,
+        0.01623
+      ],
+      "binary_accuracy": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "specialist_human_minus_specialist": {
+      "ordinal_mse": [
+        -0.00917,
+        -0.07803,
+        0.06182
+      ],
+      "ordinal_mae": [
+        -0.00462,
+        -0.03176,
+        0.02137
+      ],
+      "binary_brier": [
+        -0.00491,
+        -0.02572,
+        0.01488
+      ],
+      "binary_accuracy": [
+        0.04167,
+        -0.125,
+        0.25
+      ]
+    }
+  },
+  "collision": {
+    "n": 62,
+    "prompts": 62,
+    "mean": {
+      "human": {
+        "ordinal_mse": 2.69892,
+        "ordinal_mae": 1.26882,
+        "binary_brier": 0.34409,
+        "binary_accuracy": 0.65591
+      },
+      "teacher": {
+        "ordinal_mse": 1.57186,
+        "ordinal_mae": 1.04562,
+        "binary_brier": 0.24567,
+        "binary_accuracy": 0.59677
+      },
+      "specialist": {
+        "ordinal_mse": 1.54794,
+        "ordinal_mae": 1.03956,
+        "binary_brier": 0.23619,
+        "binary_accuracy": 0.6129
+      },
+      "specialist_human": {
+        "ordinal_mse": 1.53561,
+        "ordinal_mae": 1.03478,
+        "binary_brier": 0.22999,
+        "binary_accuracy": 0.62097
+      },
+      "specialist_bit": {
+        "ordinal_mse": 1.50725,
+        "ordinal_mae": 1.0266,
+        "binary_brier": 0.2268,
+        "binary_accuracy": 0.62097
+      },
+      "full": {
+        "ordinal_mse": 1.62375,
+        "ordinal_mae": 1.07621,
+        "binary_brier": 0.25013,
+        "binary_accuracy": 0.56989
+      },
+      "full_human": {
+        "ordinal_mse": 1.62505,
+        "ordinal_mae": 1.07544,
+        "binary_brier": 0.24564,
+        "binary_accuracy": 0.56183
+      },
+      "full_bit": {
+        "ordinal_mse": 1.59481,
+        "ordinal_mae": 1.0629,
+        "binary_brier": 0.24314,
+        "binary_accuracy": 0.56989
+      }
+    },
+    "human_minus_teacher": {
+      "ordinal_mse": [
+        1.12706,
+        0.39353,
+        1.93085
+      ],
+      "ordinal_mae": [
+        0.2232,
+        0.02225,
+        0.42185
+      ],
+      "binary_brier": [
+        0.09842,
+        -0.00381,
+        0.20138
+      ],
+      "binary_accuracy": [
+        0.05914,
+        -0.0672,
+        0.19355
+      ]
+    },
+    "full_human_minus_full": {
+      "ordinal_mse": [
+        0.0013,
+        -0.02294,
+        0.02804
+      ],
+      "ordinal_mae": [
+        -0.00078,
+        -0.01103,
+        0.00893
+      ],
+      "binary_brier": [
+        -0.00449,
+        -0.01049,
+        0.0015
+      ],
+      "binary_accuracy": [
+        -0.00806,
+        -0.02419,
+        0.0
+      ]
+    },
+    "full_bit_minus_full": {
+      "ordinal_mse": [
+        -0.02894,
+        -0.0673,
+        0.0091
+      ],
+      "ordinal_mae": [
+        -0.01332,
+        -0.02918,
+        0.00211
+      ],
+      "binary_brier": [
+        -0.007,
+        -0.01427,
+        -0.00015
+      ],
+      "binary_accuracy": [
+        0.0,
+        -0.03226,
+        0.04032
+      ]
+    },
+    "specialist_human_minus_specialist": {
+      "ordinal_mse": [
+        -0.01232,
+        -0.06128,
+        0.04037
+      ],
+      "ordinal_mae": [
+        -0.00478,
+        -0.02312,
+        0.01329
+      ],
+      "binary_brier": [
+        -0.0062,
+        -0.01561,
+        0.00327
+      ],
+      "binary_accuracy": [
+        0.00806,
+        -0.02419,
+        0.04839
+      ]
+    }
+  },
+  "displacement": {
+    "n": 20,
+    "prompts": 20,
+    "mean": {
+      "human": {
+        "ordinal_mse": 2.60833,
+        "ordinal_mae": 1.24167,
+        "binary_brier": 0.41667,
+        "binary_accuracy": 0.58333
+      },
+      "teacher": {
+        "ordinal_mse": 1.39509,
+        "ordinal_mae": 1.01493,
+        "binary_brier": 0.24036,
+        "binary_accuracy": 0.55
+      },
+      "specialist": {
+        "ordinal_mse": 1.46096,
+        "ordinal_mae": 1.0573,
+        "binary_brier": 0.27521,
+        "binary_accuracy": 0.35
+      },
+      "specialist_human": {
+        "ordinal_mse": 1.44383,
+        "ordinal_mae": 1.0475,
+        "binary_brier": 0.26964,
+        "binary_accuracy": 0.45
+      },
+      "specialist_bit": {
+        "ordinal_mse": 1.42573,
+        "ordinal_mae": 1.03734,
+        "binary_brier": 0.26642,
+        "binary_accuracy": 0.50833
+      },
+      "full": {
+        "ordinal_mse": 1.36134,
+        "ordinal_mae": 1.0054,
+        "binary_brier": 0.25853,
+        "binary_accuracy": 0.35
+      },
+      "full_human": {
+        "ordinal_mse": 1.35257,
+        "ordinal_mae": 1.00096,
+        "binary_brier": 0.25568,
+        "binary_accuracy": 0.46667
+      },
+      "full_bit": {
+        "ordinal_mse": 1.34289,
+        "ordinal_mae": 0.99568,
+        "binary_brier": 0.2542,
+        "binary_accuracy": 0.45
+      }
+    },
+    "human_minus_teacher": {
+      "ordinal_mse": [
+        1.21325,
+        0.27157,
+        2.31339
+      ],
+      "ordinal_mae": [
+        0.22673,
+        -0.09645,
+        0.5339
+      ],
+      "binary_brier": [
+        0.17631,
+        -0.00366,
+        0.35838
+      ],
+      "binary_accuracy": [
+        0.03333,
+        -0.18333,
+        0.26667
+      ]
+    },
+    "full_human_minus_full": {
+      "ordinal_mse": [
+        -0.00877,
+        -0.02547,
+        0.00813
+      ],
+      "ordinal_mae": [
+        -0.00444,
+        -0.01334,
+        0.00405
+      ],
+      "binary_brier": [
+        -0.00284,
+        -0.01044,
+        0.00468
+      ],
+      "binary_accuracy": [
+        0.11667,
+        0.0,
+        0.26667
+      ]
+    },
+    "full_bit_minus_full": {
+      "ordinal_mse": [
+        -0.01845,
+        -0.06948,
+        0.03136
+      ],
+      "ordinal_mae": [
+        -0.00971,
+        -0.03094,
+        0.01151
+      ],
+      "binary_brier": [
+        -0.00433,
+        -0.01351,
+        0.00469
+      ],
+      "binary_accuracy": [
+        0.1,
+        0.0,
+        0.25
+      ]
+    },
+    "specialist_human_minus_specialist": {
+      "ordinal_mse": [
+        -0.01713,
+        -0.07659,
+        0.04317
+      ],
+      "ordinal_mae": [
+        -0.0098,
+        -0.03365,
+        0.01501
+      ],
+      "binary_brier": [
+        -0.00557,
+        -0.02008,
+        0.00946
+      ],
+      "binary_accuracy": [
+        0.1,
+        -0.025,
+        0.25
+      ]
+    }
+  },
+  "flow_dynamics": {
+    "n": 21,
+    "prompts": 21,
+    "mean": {
+      "human": {
+        "ordinal_mse": 2.3254,
+        "ordinal_mae": 1.10317,
+        "binary_brier": 0.45238,
+        "binary_accuracy": 0.54762
+      },
+      "teacher": {
+        "ordinal_mse": 1.26783,
+        "ordinal_mae": 0.95931,
+        "binary_brier": 0.22038,
+        "binary_accuracy": 0.68651
+      },
+      "specialist": {
+        "ordinal_mse": 1.36919,
+        "ordinal_mae": 1.00161,
+        "binary_brier": 0.24451,
+        "binary_accuracy": 0.51984
+      },
+      "specialist_human": {
+        "ordinal_mse": 1.34496,
+        "ordinal_mae": 0.99302,
+        "binary_brier": 0.23968,
+        "binary_accuracy": 0.62698
+      },
+      "specialist_bit": {
+        "ordinal_mse": 1.33888,
+        "ordinal_mae": 0.99005,
+        "binary_brier": 0.24055,
+        "binary_accuracy": 0.60317
+      },
+      "full": {
+        "ordinal_mse": 1.44114,
+        "ordinal_mae": 1.04164,
+        "binary_brier": 0.25207,
+        "binary_accuracy": 0.4881
+      },
+      "full_human": {
+        "ordinal_mse": 1.43823,
+        "ordinal_mae": 1.03956,
+        "binary_brier": 0.24912,
+        "binary_accuracy": 0.53571
+      },
+      "full_bit": {
+        "ordinal_mse": 1.42201,
+        "ordinal_mae": 1.03552,
+        "binary_brier": 0.24969,
+        "binary_accuracy": 0.53571
+      }
+    },
+    "human_minus_teacher": {
+      "ordinal_mse": [
+        1.05757,
+        0.06445,
+        2.14953
+      ],
+      "ordinal_mae": [
+        0.14387,
+        -0.24117,
+        0.49359
+      ],
+      "binary_brier": [
+        0.232,
+        0.06874,
+        0.3964
+      ],
+      "binary_accuracy": [
+        -0.13889,
+        -0.27381,
+        0.01587
+      ]
+    },
+    "full_human_minus_full": {
+      "ordinal_mse": [
+        -0.00291,
+        -0.02009,
+        0.0163
+      ],
+      "ordinal_mae": [
+        -0.00208,
+        -0.00789,
+        0.0043
+      ],
+      "binary_brier": [
+        -0.00295,
+        -0.01002,
+        0.00416
+      ],
+      "binary_accuracy": [
+        0.04762,
+        0.0,
+        0.14286
+      ]
+    },
+    "full_bit_minus_full": {
+      "ordinal_mse": [
+        -0.01913,
+        -0.06635,
+        0.02746
+      ],
+      "ordinal_mae": [
+        -0.00612,
+        -0.02566,
+        0.01334
+      ],
+      "binary_brier": [
+        -0.00238,
+        -0.01133,
+        0.00647
+      ],
+      "binary_accuracy": [
+        0.04762,
+        0.0,
+        0.14286
+      ]
+    },
+    "specialist_human_minus_specialist": {
+      "ordinal_mse": [
+        -0.02423,
+        -0.07922,
+        0.02879
+      ],
+      "ordinal_mae": [
+        -0.00859,
+        -0.03173,
+        0.01391
+      ],
+      "binary_brier": [
+        -0.00484,
+        -0.01839,
+        0.00846
+      ],
+      "binary_accuracy": [
+        0.10714,
+        -0.05952,
+        0.30952
+      ]
+    }
+  },
+  "fluid_continuity": {
+    "n": 17,
+    "prompts": 17,
+    "mean": {
+      "human": {
+        "ordinal_mse": 3.0098,
+        "ordinal_mae": 1.32353,
+        "binary_brier": 0.37255,
+        "binary_accuracy": 0.62745
+      },
+      "teacher": {
+        "ordinal_mse": 1.91924,
+        "ordinal_mae": 1.14581,
+        "binary_brier": 0.22653,
+        "binary_accuracy": 0.67647
+      },
+      "specialist": {
+        "ordinal_mse": 2.04925,
+        "ordinal_mae": 1.21249,
+        "binary_brier": 0.25513,
+        "binary_accuracy": 0.42157
+      },
+      "specialist_human": {
+        "ordinal_mse": 2.01644,
+        "ordinal_mae": 1.20026,
+        "binary_brier": 0.24565,
+        "binary_accuracy": 0.60784
+      },
+      "specialist_bit": {
+        "ordinal_mse": 1.98038,
+        "ordinal_mae": 1.1861,
+        "binary_brier": 0.24422,
+        "binary_accuracy": 0.63725
+      },
+      "full": {
+        "ordinal_mse": 2.14054,
+        "ordinal_mae": 1.23344,
+        "binary_brier": 0.25549,
+        "binary_accuracy": 0.59804
+      },
+      "full_human": {
+        "ordinal_mse": 2.15777,
+        "ordinal_mae": 1.23793,
+        "binary_brier": 0.25177,
+        "binary_accuracy": 0.54902
+      },
+      "full_bit": {
+        "ordinal_mse": 2.11322,
+        "ordinal_mae": 1.22565,
+        "binary_brier": 0.25011,
+        "binary_accuracy": 0.54902
+      }
+    },
+    "human_minus_teacher": {
+      "ordinal_mse": [
+        1.09057,
+        -0.10612,
+        2.41285
+      ],
+      "ordinal_mae": [
+        0.17772,
+        -0.17884,
+        0.50403
+      ],
+      "binary_brier": [
+        0.14602,
+        -0.03665,
+        0.33232
+      ],
+      "binary_accuracy": [
+        -0.04902,
+        -0.23529,
+        0.17647
+      ]
+    },
+    "full_human_minus_full": {
+      "ordinal_mse": [
+        0.01723,
+        -0.01715,
+        0.0587
+      ],
+      "ordinal_mae": [
+        0.00449,
+        -0.00542,
+        0.01581
+      ],
+      "binary_brier": [
+        -0.00372,
+        -0.01354,
+        0.00632
+      ],
+      "binary_accuracy": [
+        -0.04902,
+        -0.11765,
+        0.0
+      ]
+    },
+    "full_bit_minus_full": {
+      "ordinal_mse": [
+        -0.02732,
+        -0.09111,
+        0.03698
+      ],
+      "ordinal_mae": [
+        -0.00779,
+        -0.02939,
+        0.01332
+      ],
+      "binary_brier": [
+        -0.00538,
+        -0.01373,
+        0.0033
+      ],
+      "binary_accuracy": [
+        -0.04902,
+        -0.11765,
+        0.0
+      ]
+    },
+    "specialist_human_minus_specialist": {
+      "ordinal_mse": [
+        -0.03281,
+        -0.12757,
+        0.06198
+      ],
+      "ordinal_mae": [
+        -0.01224,
+        -0.04323,
+        0.02039
+      ],
+      "binary_brier": [
+        -0.00948,
+        -0.02766,
+        0.00874
+      ],
+      "binary_accuracy": [
+        0.18627,
+        0.02941,
+        0.38235
+      ]
+    }
+  },
+  "gravity": {
+    "n": 62,
+    "prompts": 62,
+    "mean": {
+      "human": {
+        "ordinal_mse": 2.82957,
+        "ordinal_mae": 1.29839,
+        "binary_brier": 0.39516,
+        "binary_accuracy": 0.60484
+      },
+      "teacher": {
+        "ordinal_mse": 1.59082,
+        "ordinal_mae": 1.06099,
+        "binary_brier": 0.25338,
+        "binary_accuracy": 0.5578
+      },
+      "specialist": {
+        "ordinal_mse": 1.62133,
+        "ordinal_mae": 1.06305,
+        "binary_brier": 0.26352,
+        "binary_accuracy": 0.4879
+      },
+      "specialist_human": {
+        "ordinal_mse": 1.62826,
+        "ordinal_mae": 1.06467,
+        "binary_brier": 0.25939,
+        "binary_accuracy": 0.47984
+      },
+      "specialist_bit": {
+        "ordinal_mse": 1.59301,
+        "ordinal_mae": 1.05848,
+        "binary_brier": 0.25539,
+        "binary_accuracy": 0.48253
+      },
+      "full": {
+        "ordinal_mse": 1.70497,
+        "ordinal_mae": 1.08016,
+        "binary_brier": 0.28391,
+        "binary_accuracy": 0.47715
+      },
+      "full_human": {
+        "ordinal_mse": 1.72306,
+        "ordinal_mae": 1.08611,
+        "binary_brier": 0.28138,
+        "binary_accuracy": 0.43414
+      },
+      "full_bit": {
+        "ordinal_mse": 1.68704,
+        "ordinal_mae": 1.07255,
+        "binary_brier": 0.2783,
+        "binary_accuracy": 0.47446
+      }
+    },
+    "human_minus_teacher": {
+      "ordinal_mse": [
+        1.23875,
+        0.5806,
+        2.0148
+      ],
+      "ordinal_mae": [
+        0.2374,
+        0.02423,
+        0.45125
+      ],
+      "binary_brier": [
+        0.14178,
+        0.03464,
+        0.2502
+      ],
+      "binary_accuracy": [
+        0.04704,
+        -0.0793,
+        0.1828
+      ]
+    },
+    "full_human_minus_full": {
+      "ordinal_mse": [
+        0.01808,
+        -0.01187,
+        0.05425
+      ],
+      "ordinal_mae": [
+        0.00595,
+        -0.00413,
+        0.01705
+      ],
+      "binary_brier": [
+        -0.00253,
+        -0.00963,
+        0.005
+      ],
+      "binary_accuracy": [
+        -0.04301,
+        -0.0914,
+        0.00538
+      ]
+    },
+    "full_bit_minus_full": {
+      "ordinal_mse": [
+        -0.01794,
+        -0.06364,
+        0.02972
+      ],
+      "ordinal_mae": [
+        -0.00761,
+        -0.02506,
+        0.00976
+      ],
+      "binary_brier": [
+        -0.0056,
+        -0.014,
+        0.00273
+      ],
+      "binary_accuracy": [
+        -0.00269,
+        -0.07527,
+        0.07527
+      ]
+    },
+    "specialist_human_minus_specialist": {
+      "ordinal_mse": [
+        0.00693,
+        -0.04699,
+        0.07111
+      ],
+      "ordinal_mae": [
+        0.00161,
+        -0.01781,
+        0.02256
+      ],
+      "binary_brier": [
+        -0.00412,
+        -0.01494,
+        0.00718
+      ],
+      "binary_accuracy": [
+        -0.00806,
+        -0.07796,
+        0.06989
+      ]
+    }
+  },
+  "impenetrability": {
+    "n": 48,
+    "prompts": 48,
+    "mean": {
+      "human": {
+        "ordinal_mse": 3.44444,
+        "ordinal_mae": 1.54167,
+        "binary_brier": 0.44792,
+        "binary_accuracy": 0.55208
+      },
+      "teacher": {
+        "ordinal_mse": 1.77097,
+        "ordinal_mae": 1.13903,
+        "binary_brier": 0.25185,
+        "binary_accuracy": 0.59896
+      },
+      "specialist": {
+        "ordinal_mse": 1.94704,
+        "ordinal_mae": 1.19703,
+        "binary_brier": 0.2691,
+        "binary_accuracy": 0.4809
+      },
+      "specialist_human": {
+        "ordinal_mse": 1.92326,
+        "ordinal_mae": 1.18265,
+        "binary_brier": 0.26178,
+        "binary_accuracy": 0.46354
+      },
+      "specialist_bit": {
+        "ordinal_mse": 1.89595,
+        "ordinal_mae": 1.17783,
+        "binary_brier": 0.26254,
+        "binary_accuracy": 0.47917
+      },
+      "full": {
+        "ordinal_mse": 1.84829,
+        "ordinal_mae": 1.16001,
+        "binary_brier": 0.25432,
+        "binary_accuracy": 0.55382
+      },
+      "full_human": {
+        "ordinal_mse": 1.84968,
+        "ordinal_mae": 1.16025,
+        "binary_brier": 0.25185,
+        "binary_accuracy": 0.63021
+      },
+      "full_bit": {
+        "ordinal_mse": 1.83087,
+        "ordinal_mae": 1.15518,
+        "binary_brier": 0.25199,
+        "binary_accuracy": 0.61285
+      }
+    },
+    "human_minus_teacher": {
+      "ordinal_mse": [
+        1.67347,
+        0.97701,
+        2.40402
+      ],
+      "ordinal_mae": [
+        0.40264,
+        0.19739,
+        0.6028
+      ],
+      "binary_brier": [
+        0.19607,
+        0.08423,
+        0.30932
+      ],
+      "binary_accuracy": [
+        -0.04687,
+        -0.17014,
+        0.09032
+      ]
+    },
+    "full_human_minus_full": {
+      "ordinal_mse": [
+        0.00139,
+        -0.01697,
+        0.02108
+      ],
+      "ordinal_mae": [
+        0.00024,
+        -0.00935,
+        0.0095
+      ],
+      "binary_brier": [
+        -0.00247,
+        -0.00795,
+        0.00313
+      ],
+      "binary_accuracy": [
+        0.07639,
+        0.00694,
+        0.16667
+      ]
+    },
+    "full_bit_minus_full": {
+      "ordinal_mse": [
+        -0.01742,
+        -0.05303,
+        0.01899
+      ],
+      "ordinal_mae": [
+        -0.00483,
+        -0.02002,
+        0.01
+      ],
+      "binary_brier": [
+        -0.00233,
+        -0.00902,
+        0.00435
+      ],
+      "binary_accuracy": [
+        0.05903,
+        -0.01736,
+        0.15278
+      ]
+    },
+    "specialist_human_minus_specialist": {
+      "ordinal_mse": [
+        -0.02378,
+        -0.07689,
+        0.02844
+      ],
+      "ordinal_mae": [
+        -0.01438,
+        -0.03415,
+        0.00529
+      ],
+      "binary_brier": [
+        -0.00732,
+        -0.01815,
+        0.00362
+      ],
+      "binary_accuracy": [
+        -0.01736,
+        -0.08333,
+        0.05208
+      ]
+    }
+  },
+  "inertia": {
+    "n": 29,
+    "prompts": 29,
+    "mean": {
+      "human": {
+        "ordinal_mse": 3.77701,
+        "ordinal_mae": 1.53563,
+        "binary_brier": 0.53448,
+        "binary_accuracy": 0.46552
+      },
+      "teacher": {
+        "ordinal_mse": 1.77746,
+        "ordinal_mae": 1.13071,
+        "binary_brier": 0.27408,
+        "binary_accuracy": 0.56609
+      },
+      "specialist": {
+        "ordinal_mse": 1.75615,
+        "ordinal_mae": 1.11895,
+        "binary_brier": 0.24844,
+        "binary_accuracy": 0.53736
+      },
+      "specialist_human": {
+        "ordinal_mse": 1.78771,
+        "ordinal_mae": 1.13232,
+        "binary_brier": 0.25714,
+        "binary_accuracy": 0.52011
+      },
+      "specialist_bit": {
+        "ordinal_mse": 1.81038,
+        "ordinal_mae": 1.13706,
+        "binary_brier": 0.25454,
+        "binary_accuracy": 0.47989
+      },
+      "full": {
+        "ordinal_mse": 1.98513,
+        "ordinal_mae": 1.19939,
+        "binary_brier": 0.30117,
+        "binary_accuracy": 0.4454
+      },
+      "full_human": {
+        "ordinal_mse": 2.00188,
+        "ordinal_mae": 1.20429,
+        "binary_brier": 0.30225,
+        "binary_accuracy": 0.4454
+      },
+      "full_bit": {
+        "ordinal_mse": 1.99081,
+        "ordinal_mae": 1.20038,
+        "binary_brier": 0.29794,
+        "binary_accuracy": 0.4454
+      }
+    },
+    "human_minus_teacher": {
+      "ordinal_mse": [
+        1.99955,
+        0.66813,
+        3.42206
+      ],
+      "ordinal_mae": [
+        0.40492,
+        0.03642,
+        0.75256
+      ],
+      "binary_brier": [
+        0.2604,
+        0.10642,
+        0.41672
+      ],
+      "binary_accuracy": [
+        -0.10057,
+        -0.25575,
+        0.06897
+      ]
+    },
+    "full_human_minus_full": {
+      "ordinal_mse": [
+        0.01675,
+        -0.0189,
+        0.06314
+      ],
+      "ordinal_mae": [
+        0.00489,
+        -0.00737,
+        0.01838
+      ],
+      "binary_brier": [
+        0.00108,
+        -0.01005,
+        0.01216
+      ],
+      "binary_accuracy": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "full_bit_minus_full": {
+      "ordinal_mse": [
+        0.00568,
+        -0.06662,
+        0.07681
+      ],
+      "ordinal_mae": [
+        0.00099,
+        -0.0249,
+        0.02703
+      ],
+      "binary_brier": [
+        -0.00323,
+        -0.01635,
+        0.0094
+      ],
+      "binary_accuracy": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "specialist_human_minus_specialist": {
+      "ordinal_mse": [
+        0.03156,
+        -0.07724,
+        0.13457
+      ],
+      "ordinal_mae": [
+        0.01336,
+        -0.01611,
+        0.04267
+      ],
+      "binary_brier": [
+        0.0087,
+        -0.00852,
+        0.02545
+      ],
+      "binary_accuracy": [
+        -0.01724,
+        -0.10345,
+        0.08621
+      ]
+    }
+  },
+  "material": {
+    "n": 39,
+    "prompts": 39,
+    "mean": {
+      "human": {
+        "ordinal_mse": 2.61111,
+        "ordinal_mae": 1.26068,
+        "binary_brier": 0.38462,
+        "binary_accuracy": 0.61538
+      },
+      "teacher": {
+        "ordinal_mse": 1.60193,
+        "ordinal_mae": 1.08388,
+        "binary_brier": 0.25196,
+        "binary_accuracy": 0.57692
+      },
+      "specialist": {
+        "ordinal_mse": 1.72504,
+        "ordinal_mae": 1.10719,
+        "binary_brier": 0.2577,
+        "binary_accuracy": 0.57692
+      },
+      "specialist_human": {
+        "ordinal_mse": 1.6906,
+        "ordinal_mae": 1.09446,
+        "binary_brier": 0.24871,
+        "binary_accuracy": 0.61966
+      },
+      "specialist_bit": {
+        "ordinal_mse": 1.66466,
+        "ordinal_mae": 1.08656,
+        "binary_brier": 0.2479,
+        "binary_accuracy": 0.60256
+      },
+      "full": {
+        "ordinal_mse": 1.84955,
+        "ordinal_mae": 1.13023,
+        "binary_brier": 0.27656,
+        "binary_accuracy": 0.49145
+      },
+      "full_human": {
+        "ordinal_mse": 1.85046,
+        "ordinal_mae": 1.13101,
+        "binary_brier": 0.27054,
+        "binary_accuracy": 0.49145
+      },
+      "full_bit": {
+        "ordinal_mse": 1.80894,
+        "ordinal_mae": 1.11987,
+        "binary_brier": 0.26921,
+        "binary_accuracy": 0.47863
+      }
+    },
+    "human_minus_teacher": {
+      "ordinal_mse": [
+        1.00919,
+        0.13209,
+        2.0403
+      ],
+      "ordinal_mae": [
+        0.17681,
+        -0.09554,
+        0.46013
+      ],
+      "binary_brier": [
+        0.13266,
+        -0.00387,
+        0.2774
+      ],
+      "binary_accuracy": [
+        0.03846,
+        -0.13675,
+        0.21378
+      ]
+    },
+    "full_human_minus_full": {
+      "ordinal_mse": [
+        0.00092,
+        -0.02288,
+        0.02455
+      ],
+      "ordinal_mae": [
+        0.00079,
+        -0.00855,
+        0.01012
+      ],
+      "binary_brier": [
+        -0.00602,
+        -0.01368,
+        0.00115
+      ],
+      "binary_accuracy": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "full_bit_minus_full": {
+      "ordinal_mse": [
+        -0.04061,
+        -0.09252,
+        0.00726
+      ],
+      "ordinal_mae": [
+        -0.01035,
+        -0.02739,
+        0.00739
+      ],
+      "binary_brier": [
+        -0.00735,
+        -0.01644,
+        0.00122
+      ],
+      "binary_accuracy": [
+        -0.01282,
+        -0.03846,
+        0.0
+      ]
+    },
+    "specialist_human_minus_specialist": {
+      "ordinal_mse": [
+        -0.03444,
+        -0.09333,
+        0.02593
+      ],
+      "ordinal_mae": [
+        -0.01274,
+        -0.03336,
+        0.00801
+      ],
+      "binary_brier": [
+        -0.009,
+        -0.02174,
+        0.00384
+      ],
+      "binary_accuracy": [
+        0.04274,
+        -0.05128,
+        0.14103
+      ]
+    }
+  },
+  "momentum": {
+    "n": 48,
+    "prompts": 48,
+    "mean": {
+      "human": {
+        "ordinal_mse": 2.89931,
+        "ordinal_mae": 1.35764,
+        "binary_brier": 0.38542,
+        "binary_accuracy": 0.61458
+      },
+      "teacher": {
+        "ordinal_mse": 1.61235,
+        "ordinal_mae": 1.05984,
+        "binary_brier": 0.21878,
+        "binary_accuracy": 0.67535
+      },
+      "specialist": {
+        "ordinal_mse": 1.60891,
+        "ordinal_mae": 1.09724,
+        "binary_brier": 0.21898,
+        "binary_accuracy": 0.68229
+      },
+      "specialist_human": {
+        "ordinal_mse": 1.63246,
+        "ordinal_mae": 1.10221,
+        "binary_brier": 0.22115,
+        "binary_accuracy": 0.67188
+      },
+      "specialist_bit": {
+        "ordinal_mse": 1.61939,
+        "ordinal_mae": 1.09706,
+        "binary_brier": 0.22117,
+        "binary_accuracy": 0.67188
+      },
+      "full": {
+        "ordinal_mse": 1.60271,
+        "ordinal_mae": 1.09311,
+        "binary_brier": 0.22843,
+        "binary_accuracy": 0.64757
+      },
+      "full_human": {
+        "ordinal_mse": 1.63557,
+        "ordinal_mae": 1.10219,
+        "binary_brier": 0.23134,
+        "binary_accuracy": 0.68924
+      },
+      "full_bit": {
+        "ordinal_mse": 1.62201,
+        "ordinal_mae": 1.09735,
+        "binary_brier": 0.2312,
+        "binary_accuracy": 0.68924
+      }
+    },
+    "human_minus_teacher": {
+      "ordinal_mse": [
+        1.28696,
+        0.49771,
+        2.12732
+      ],
+      "ordinal_mae": [
+        0.2978,
+        0.06761,
+        0.51416
+      ],
+      "binary_brier": [
+        0.16664,
+        0.05325,
+        0.27967
+      ],
+      "binary_accuracy": [
+        -0.06076,
+        -0.17535,
+        0.06254
+      ]
+    },
+    "full_human_minus_full": {
+      "ordinal_mse": [
+        0.03286,
+        0.00415,
+        0.06606
+      ],
+      "ordinal_mae": [
+        0.00908,
+        -0.00246,
+        0.02094
+      ],
+      "binary_brier": [
+        0.00291,
+        -0.00282,
+        0.00887
+      ],
+      "binary_accuracy": [
+        0.04167,
+        0.0,
+        0.10417
+      ]
+    },
+    "full_bit_minus_full": {
+      "ordinal_mse": [
+        0.0193,
+        -0.01722,
+        0.05728
+      ],
+      "ordinal_mae": [
+        0.00424,
+        -0.01124,
+        0.0194
+      ],
+      "binary_brier": [
+        0.00277,
+        -0.00307,
+        0.00869
+      ],
+      "binary_accuracy": [
+        0.04167,
+        0.0,
+        0.10417
+      ]
+    },
+    "specialist_human_minus_specialist": {
+      "ordinal_mse": [
+        0.02355,
+        -0.03261,
+        0.08407
+      ],
+      "ordinal_mae": [
+        0.00497,
+        -0.01754,
+        0.0269
+      ],
+      "binary_brier": [
+        0.00217,
+        -0.00756,
+        0.01197
+      ],
+      "binary_accuracy": [
+        -0.01042,
+        -0.03125,
+        0.0
+      ]
+    }
+  },
+  "reflection": {
+    "n": 11,
+    "prompts": 11,
+    "mean": {
+      "human": {
+        "ordinal_mse": 1.43636,
+        "ordinal_mae": 0.86667,
+        "binary_brier": 0.29091,
+        "binary_accuracy": 0.70909
+      },
+      "teacher": {
+        "ordinal_mse": 1.64846,
+        "ordinal_mae": 1.10247,
+        "binary_brier": 0.23534,
+        "binary_accuracy": 0.54545
+      },
+      "specialist": {
+        "ordinal_mse": 1.84089,
+        "ordinal_mae": 1.16212,
+        "binary_brier": 0.25219,
+        "binary_accuracy": 0.57576
+      },
+      "specialist_human": {
+        "ordinal_mse": 1.67163,
+        "ordinal_mae": 1.12469,
+        "binary_brier": 0.2263,
+        "binary_accuracy": 0.63636
+      },
+      "specialist_bit": {
+        "ordinal_mse": 1.67237,
+        "ordinal_mae": 1.12862,
+        "binary_brier": 0.23323,
+        "binary_accuracy": 0.66667
+      },
+      "full": {
+        "ordinal_mse": 1.89848,
+        "ordinal_mae": 1.18111,
+        "binary_brier": 0.27517,
+        "binary_accuracy": 0.57576
+      },
+      "full_human": {
+        "ordinal_mse": 1.84763,
+        "ordinal_mae": 1.17468,
+        "binary_brier": 0.26118,
+        "binary_accuracy": 0.57576
+      },
+      "full_bit": {
+        "ordinal_mse": 1.80905,
+        "ordinal_mae": 1.16832,
+        "binary_brier": 0.26517,
+        "binary_accuracy": 0.5303
+      }
+    },
+    "human_minus_teacher": {
+      "ordinal_mse": [
+        -0.2121,
+        -1.58185,
+        1.00906
+      ],
+      "ordinal_mae": [
+        -0.23581,
+        -0.75321,
+        0.22941
+      ],
+      "binary_brier": [
+        0.05557,
+        -0.17508,
+        0.29969
+      ],
+      "binary_accuracy": [
+        0.16364,
+        -0.13659,
+        0.50023
+      ]
+    },
+    "full_human_minus_full": {
+      "ordinal_mse": [
+        -0.05084,
+        -0.1934,
+        0.04368
+      ],
+      "ordinal_mae": [
+        -0.00642,
+        -0.04159,
+        0.018
+      ],
+      "binary_brier": [
+        -0.01399,
+        -0.03612,
+        0.00295
+      ],
+      "binary_accuracy": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "full_bit_minus_full": {
+      "ordinal_mse": [
+        -0.08943,
+        -0.23401,
+        0.02173
+      ],
+      "ordinal_mae": [
+        -0.01279,
+        -0.05403,
+        0.0246
+      ],
+      "binary_brier": [
+        -0.01,
+        -0.02863,
+        0.00713
+      ],
+      "binary_accuracy": [
+        -0.04545,
+        -0.13636,
+        0.0
+      ]
+    },
+    "specialist_human_minus_specialist": {
+      "ordinal_mse": [
+        -0.16926,
+        -0.44697,
+        0.0035
+      ],
+      "ordinal_mae": [
+        -0.03743,
+        -0.10178,
+        0.01076
+      ],
+      "binary_brier": [
+        -0.02589,
+        -0.06478,
+        0.00319
+      ],
+      "binary_accuracy": [
+        0.06061,
+        0.0,
+        0.18182
+      ]
+    }
+  },
+  "shadow": {
+    "n": 14,
+    "prompts": 14,
+    "mean": {
+      "human": {
+        "ordinal_mse": 2.46429,
+        "ordinal_mae": 1.27381,
+        "binary_brier": 0.40476,
+        "binary_accuracy": 0.59524
+      },
+      "teacher": {
+        "ordinal_mse": 1.54148,
+        "ordinal_mae": 1.05369,
+        "binary_brier": 0.26553,
+        "binary_accuracy": 0.53571
+      },
+      "specialist": {
+        "ordinal_mse": 1.31098,
+        "ordinal_mae": 0.90515,
+        "binary_brier": 0.21367,
+        "binary_accuracy": 0.72619
+      },
+      "specialist_human": {
+        "ordinal_mse": 1.26675,
+        "ordinal_mae": 0.89918,
+        "binary_brier": 0.20853,
+        "binary_accuracy": 0.72619
+      },
+      "specialist_bit": {
+        "ordinal_mse": 1.27985,
+        "ordinal_mae": 0.91292,
+        "binary_brier": 0.20966,
+        "binary_accuracy": 0.69048
+      },
+      "full": {
+        "ordinal_mse": 1.2936,
+        "ordinal_mae": 0.9322,
+        "binary_brier": 0.22909,
+        "binary_accuracy": 0.70238
+      },
+      "full_human": {
+        "ordinal_mse": 1.26455,
+        "ordinal_mae": 0.9242,
+        "binary_brier": 0.22406,
+        "binary_accuracy": 0.70238
+      },
+      "full_bit": {
+        "ordinal_mse": 1.26334,
+        "ordinal_mae": 0.92081,
+        "binary_brier": 0.22276,
+        "binary_accuracy": 0.66667
+      }
+    },
+    "human_minus_teacher": {
+      "ordinal_mse": [
+        0.92281,
+        -0.27156,
+        2.36463
+      ],
+      "ordinal_mae": [
+        0.22012,
+        -0.12582,
+        0.57226
+      ],
+      "binary_brier": [
+        0.13923,
+        -0.07585,
+        0.35009
+      ],
+      "binary_accuracy": [
+        0.05952,
+        -0.19048,
+        0.35714
+      ]
+    },
+    "full_human_minus_full": {
+      "ordinal_mse": [
+        -0.02905,
+        -0.10268,
+        0.01465
+      ],
+      "ordinal_mae": [
+        -0.008,
+        -0.03172,
+        0.00835
+      ],
+      "binary_brier": [
+        -0.00502,
+        -0.02105,
+        0.00711
+      ],
+      "binary_accuracy": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "full_bit_minus_full": {
+      "ordinal_mse": [
+        -0.03027,
+        -0.13391,
+        0.04756
+      ],
+      "ordinal_mae": [
+        -0.01139,
+        -0.04685,
+        0.02001
+      ],
+      "binary_brier": [
+        -0.00632,
+        -0.02198,
+        0.00681
+      ],
+      "binary_accuracy": [
+        -0.03571,
+        -0.10714,
+        0.0
+      ]
+    },
+    "specialist_human_minus_specialist": {
+      "ordinal_mse": [
+        -0.04423,
+        -0.23236,
+        0.07337
+      ],
+      "ordinal_mae": [
+        -0.00597,
+        -0.05671,
+        0.03058
+      ],
+      "binary_brier": [
+        -0.00514,
+        -0.03648,
+        0.01613
+      ],
+      "binary_accuracy": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "all": {
+    "n": 403,
+    "prompts": 116,
+    "mean": {
+      "human": {
+        "ordinal_mse": 2.8464,
+        "ordinal_mae": 1.31654,
+        "binary_brier": 0.4153,
+        "binary_accuracy": 0.5847
+      },
+      "teacher": {
+        "ordinal_mse": 1.61052,
+        "ordinal_mae": 1.07114,
+        "binary_brier": 0.24664,
+        "binary_accuracy": 0.59409
+      },
+      "specialist": {
+        "ordinal_mse": 1.65878,
+        "ordinal_mae": 1.0881,
+        "binary_brier": 0.25203,
+        "binary_accuracy": 0.54115
+      },
+      "specialist_human": {
+        "ordinal_mse": 1.64612,
+        "ordinal_mae": 1.08398,
+        "binary_brier": 0.2478,
+        "binary_accuracy": 0.55666
+      },
+      "specialist_bit": {
+        "ordinal_mse": 1.62978,
+        "ordinal_mae": 1.08015,
+        "binary_brier": 0.24672,
+        "binary_accuracy": 0.55687
+      },
+      "full": {
+        "ordinal_mse": 1.70138,
+        "ordinal_mae": 1.101,
+        "binary_brier": 0.26286,
+        "binary_accuracy": 0.53495
+      },
+      "full_human": {
+        "ordinal_mse": 1.70735,
+        "ordinal_mae": 1.10301,
+        "binary_brier": 0.26041,
+        "binary_accuracy": 0.54735
+      },
+      "full_bit": {
+        "ordinal_mse": 1.68456,
+        "ordinal_mae": 1.09582,
+        "binary_brier": 0.25918,
+        "binary_accuracy": 0.54694
+      }
+    },
+    "human_minus_teacher": {
+      "ordinal_mse": [
+        1.23589,
+        0.86078,
+        1.65661
+      ],
+      "ordinal_mae": [
+        0.2454,
+        0.13886,
+        0.35509
+      ],
+      "binary_brier": [
+        0.16867,
+        0.11916,
+        0.22112
+      ],
+      "binary_accuracy": [
+        -0.00939,
+        -0.06817,
+        0.05049
+      ]
+    },
+    "full_human_minus_full": {
+      "ordinal_mse": [
+        0.00597,
+        -0.00805,
+        0.02216
+      ],
+      "ordinal_mae": [
+        0.00201,
+        -0.00261,
+        0.00694
+      ],
+      "binary_brier": [
+        -0.00246,
+        -0.00573,
+        0.0009
+      ],
+      "binary_accuracy": [
+        0.01241,
+        -0.00374,
+        0.0312
+      ]
+    },
+    "full_bit_minus_full": {
+      "ordinal_mse": [
+        -0.01682,
+        -0.03822,
+        0.00497
+      ],
+      "ordinal_mae": [
+        -0.00518,
+        -0.01284,
+        0.00276
+      ],
+      "binary_brier": [
+        -0.00368,
+        -0.00739,
+        9e-05
+      ],
+      "binary_accuracy": [
+        0.01199,
+        -0.01024,
+        0.03681
+      ]
+    },
+    "specialist_human_minus_specialist": {
+      "ordinal_mse": [
+        -0.01267,
+        -0.04194,
+        0.01913
+      ],
+      "ordinal_mae": [
+        -0.00412,
+        -0.01325,
+        0.0055
+      ],
+      "binary_brier": [
+        -0.00423,
+        -0.00947,
+        0.00121
+      ],
+      "binary_accuracy": [
+        0.01551,
+        -0.01229,
+        0.04536
+      ]
+    }
+  },
+  "highest_agreement": {
+    "n": 116,
+    "prompts": 116,
+    "mean": {
+      "human": {
+        "ordinal_mse": 2.91523,
+        "ordinal_mae": 1.35776,
+        "binary_brier": 0.41954,
+        "binary_accuracy": 0.58046
+      },
+      "teacher": {
+        "ordinal_mse": 1.5983,
+        "ordinal_mae": 1.05221,
+        "binary_brier": 0.23846,
+        "binary_accuracy": 0.62356
+      },
+      "specialist": {
+        "ordinal_mse": 1.63419,
+        "ordinal_mae": 1.06032,
+        "binary_brier": 0.24291,
+        "binary_accuracy": 0.58621
+      },
+      "specialist_human": {
+        "ordinal_mse": 1.62,
+        "ordinal_mae": 1.05926,
+        "binary_brier": 0.23945,
+        "binary_accuracy": 0.61494
+      },
+      "specialist_bit": {
+        "ordinal_mse": 1.61044,
+        "ordinal_mae": 1.05802,
+        "binary_brier": 0.23789,
+        "binary_accuracy": 0.62213
+      },
+      "full": {
+        "ordinal_mse": 1.71413,
+        "ordinal_mae": 1.09259,
+        "binary_brier": 0.26092,
+        "binary_accuracy": 0.54598
+      },
+      "full_human": {
+        "ordinal_mse": 1.71858,
+        "ordinal_mae": 1.09409,
+        "binary_brier": 0.25851,
+        "binary_accuracy": 0.54454
+      },
+      "full_bit": {
+        "ordinal_mse": 1.69791,
+        "ordinal_mae": 1.08645,
+        "binary_brier": 0.25651,
+        "binary_accuracy": 0.55747
+      }
+    },
+    "human_minus_teacher": {
+      "ordinal_mse": [
+        1.31693,
+        0.81848,
+        1.87649
+      ],
+      "ordinal_mae": [
+        0.30554,
+        0.16495,
+        0.44665
+      ],
+      "binary_brier": [
+        0.18108,
+        0.10486,
+        0.25759
+      ],
+      "binary_accuracy": [
+        -0.0431,
+        -0.12647,
+        0.04745
+      ]
+    },
+    "full_human_minus_full": {
+      "ordinal_mse": [
+        0.00445,
+        -0.01617,
+        0.02464
+      ],
+      "ordinal_mae": [
+        0.0015,
+        -0.0054,
+        0.00843
+      ],
+      "binary_brier": [
+        -0.00241,
+        -0.00687,
+        0.00226
+      ],
+      "binary_accuracy": [
+        -0.00144,
+        -0.02155,
+        0.02011
+      ]
+    },
+    "full_bit_minus_full": {
+      "ordinal_mse": [
+        -0.01622,
+        -0.04515,
+        0.01396
+      ],
+      "ordinal_mae": [
+        -0.00614,
+        -0.0168,
+        0.00486
+      ],
+      "binary_brier": [
+        -0.00442,
+        -0.00953,
+        0.00066
+      ],
+      "binary_accuracy": [
+        0.01149,
+        -0.02443,
+        0.0546
+      ]
+    },
+    "specialist_human_minus_specialist": {
+      "ordinal_mse": [
+        -0.01419,
+        -0.05487,
+        0.02511
+      ],
+      "ordinal_mae": [
+        -0.00106,
+        -0.01463,
+        0.0122
+      ],
+      "binary_brier": [
+        -0.00345,
+        -0.01064,
+        0.00386
+      ],
+      "binary_accuracy": [
+        0.02874,
+        -0.00287,
+        0.06322
+      ]
+    }
+  }
+}

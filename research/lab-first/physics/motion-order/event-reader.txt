@@ -1,0 +1,10 @@
+Read the event sheets in order. For each numbered set, read the actions X and Y. The order of their names is randomized. Four complete clips are shown as nine-frame strips taken at regular intervals, with time moving from left to right. For each clip choose one label from the following six possible outcomes.
+
+A = both occurred, X then Y
+B = both occurred, Y then X
+C = only X
+D = only Y
+E = both, with simultaneous or unclear order
+F = neither is clearly shown
+
+Each row of answers should give four letters in the order of videos A, B, C and D. Include all 99 rows. The purpose is to identify what actually happened in the generated clips. Estimate the best answer given the observations. The original human comparison and requested order remain hidden. The investigator saw the original prompt list before scoring; the randomized names limit cues from the displayed order.

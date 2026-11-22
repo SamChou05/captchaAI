@@ -1,0 +1,364 @@
+{
+  "test": {
+    "n": 192,
+    "classes": "YN?",
+    "actual_by_predicted": [
+      [
+        159,
+        9,
+        2
+      ],
+      [
+        15,
+        3,
+        1
+      ],
+      [
+        2,
+        0,
+        1
+      ]
+    ],
+    "accuracy": 0.8489583333333334,
+    "yes_auc": 0.7077540106951872,
+    "always_yes": 0.8854166666666666,
+    "rule_brier": 0.22528840427338306,
+    "rule_log_loss": 0.41184345731431543,
+    "pc_mae": 0.7440701552441169,
+    "pc_rho": 0.32117996808598875,
+    "pc_pearson": 0.34186851358896553,
+    "pc_mode_pearson": 0.3435020773319853,
+    "pc_mode_rho": 0.3327175504187042,
+    "pc_mode_accuracy": 0.4635416666666667,
+    "answer_mass": {
+      "rule_mass": {
+        "mean": 0.9998739811902245,
+        "min": 0.9909228682518005
+      },
+      "pc_mass": {
+        "mean": 0.9963952902083596,
+        "min": 0.8074619174003601
+      }
+    },
+    "published_rho": 0.3012692971446394,
+    "matches_published": 179,
+    "max_difference_published": 1,
+    "exact_rule_prior_accuracy": 0.8645833333333334
+  },
+  "pairs": {
+    "identical_predicted_classes": 94,
+    "mean_abs_yes_gap": 0.05424330662935972,
+    "same_rule_swapped_auc": 0.6909090909090909,
+    "actual_minus_swapped_acc": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "actual_minus_swapped_brier": [
+      -0.004791429678637841,
+      -0.02012531146198549,
+      0.009326345285808203
+    ],
+    "actual_minus_always_yes": [
+      -0.036458333333333336,
+      -0.08854166666666667,
+      0.010416666666666666
+    ],
+    "yes_from_rule_score": {
+      "pairs": 96,
+      "different": 14,
+      "wins": 7,
+      "ties_on_different": 0,
+      "random": 0.8854166666666666,
+      "selected": 0.8854166666666666,
+      "oracle": 0.9583333333333334,
+      "gain": [
+        0.0,
+        -0.036458333333333336,
+        0.036458333333333336
+      ]
+    },
+    "yes_from_pc_score": {
+      "pairs": 96,
+      "different": 14,
+      "wins": 7,
+      "ties_on_different": 0,
+      "random": 0.8854166666666666,
+      "selected": 0.8854166666666666,
+      "oracle": 0.9583333333333334,
+      "gain": [
+        0.0,
+        -0.036458333333333336,
+        0.036458333333333336
+      ]
+    },
+    "pc_from_pc_score": {
+      "pairs": 96,
+      "different": 56,
+      "wins": 30,
+      "ties_on_different": 0,
+      "random": 3.8125,
+      "selected": 3.84375,
+      "oracle": 4.1875,
+      "gain": [
+        0.03125,
+        -0.078125,
+        0.140625
+      ]
+    },
+    "pc_from_rule_score": {
+      "pairs": 96,
+      "different": 56,
+      "wins": 26,
+      "ties_on_different": 2,
+      "random": 3.8125,
+      "selected": 3.7708333333333335,
+      "oracle": 4.1875,
+      "gain": [
+        -0.041666666666666664,
+        -0.15104166666666666,
+        0.0625
+      ]
+    },
+    "pc_from_published": {
+      "pairs": 96,
+      "different": 56,
+      "wins": 14,
+      "ties_on_different": 35,
+      "random": 3.8125,
+      "selected": 3.859375,
+      "oracle": 4.1875,
+      "gain": [
+        0.046875,
+        -0.015625,
+        0.109375
+      ]
+    }
+  },
+  "rule_seen_True": {
+    "n": 84,
+    "classes": "YN?",
+    "actual_by_predicted": [
+      [
+        65,
+        6,
+        0
+      ],
+      [
+        8,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        1
+      ]
+    ],
+    "accuracy": 0.8095238095238095,
+    "yes_auc": 0.7540628385698809,
+    "always_yes": 0.8452380952380952,
+    "rule_brier": 0.2602948254109999,
+    "rule_log_loss": 0.45066523509286893,
+    "pc_mae": 0.7784331581801996,
+    "pc_rho": 0.25267670957794225,
+    "pc_pearson": 0.2889368861043925,
+    "pc_mode_pearson": 0.28613490650617546,
+    "pc_mode_rho": 0.266389632000321,
+    "pc_mode_accuracy": 0.4642857142857143,
+    "answer_mass": {
+      "rule_mass": {
+        "mean": 0.9999150484800339,
+        "min": 0.9989982843399048
+      },
+      "pc_mass": {
+        "mean": 0.994748727906318,
+        "min": 0.8091632127761841
+      }
+    },
+    "published_rho": 0.20672350014444812,
+    "matches_published": 76,
+    "max_difference_published": 1,
+    "exact_rule_prior_accuracy": 0.7976190476190477
+  },
+  "rule_seen_False": {
+    "n": 108,
+    "classes": "YN?",
+    "actual_by_predicted": [
+      [
+        94,
+        3,
+        2
+      ],
+      [
+        7,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    "accuracy": 0.8796296296296297,
+    "yes_auc": 0.6689113355780022,
+    "always_yes": 0.9166666666666666,
+    "rule_brier": 0.19806118783301446,
+    "rule_log_loss": 0.38164874126432935,
+    "pc_mae": 0.7173433751827192,
+    "pc_rho": 0.36824811589270373,
+    "pc_pearson": 0.38053182113932793,
+    "pc_mode_pearson": 0.3845158793173003,
+    "pc_mode_rho": 0.3768491651161864,
+    "pc_mode_accuracy": 0.46296296296296297,
+    "answer_mass": {
+      "rule_mass": {
+        "mean": 0.9998420399648172,
+        "min": 0.9909228682518005
+      },
+      "pc_mass": {
+        "mean": 0.9976759497766141,
+        "min": 0.8074619174003601
+      }
+    },
+    "published_rho": 0.3649054653771877,
+    "matches_published": 103,
+    "max_difference_published": 1,
+    "exact_rule_prior_accuracy": 0.9166666666666666
+  },
+  "generator_seen_True": {
+    "n": 101,
+    "classes": "YN?",
+    "actual_by_predicted": [
+      [
+        89,
+        5,
+        0
+      ],
+      [
+        5,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    "accuracy": 0.8811881188118812,
+    "yes_auc": 0.6595744680851063,
+    "always_yes": 0.9306930693069307,
+    "rule_brier": 0.18907198424974256,
+    "rule_log_loss": 0.3595465236392121,
+    "pc_mae": 0.6886773050329326,
+    "pc_rho": 0.25793093372178866,
+    "pc_pearson": 0.2973161112242713,
+    "pc_mode_pearson": 0.28454586337084975,
+    "pc_mode_rho": 0.2875166711079047,
+    "pc_mode_accuracy": 0.5148514851485149,
+    "answer_mass": {
+      "rule_mass": {
+        "mean": 0.9999247783481484,
+        "min": 0.9989982843399048
+      },
+      "pc_mass": {
+        "mean": 0.9956044607823438,
+        "min": 0.8091632127761841
+      }
+    },
+    "published_rho": 0.2571354705669562,
+    "matches_published": 98,
+    "max_difference_published": 1,
+    "exact_rule_prior_accuracy": 0.900990099009901
+  },
+  "generator_seen_False": {
+    "n": 91,
+    "classes": "YN?",
+    "actual_by_predicted": [
+      [
+        70,
+        4,
+        2
+      ],
+      [
+        10,
+        3,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ]
+    ],
+    "accuracy": 0.8131868131868132,
+    "yes_auc": 0.737719298245614,
+    "always_yes": 0.8351648351648352,
+    "rule_brier": 0.26548465067324795,
+    "rule_log_loss": 0.4698873067778916,
+    "pc_mae": 0.8055501318521348,
+    "pc_rho": 0.35229725915094223,
+    "pc_pearson": 0.3650821597076877,
+    "pc_mode_pearson": 0.39680238776290483,
+    "pc_mode_rho": 0.3733159113019546,
+    "pc_mode_accuracy": 0.4065934065934066,
+    "answer_mass": {
+      "rule_mass": {
+        "mean": 0.9998176019270342,
+        "min": 0.9909228682518005
+      },
+      "pc_mass": {
+        "mean": 0.9972730239669045,
+        "min": 0.8074619174003601
+      }
+    },
+    "published_rho": 0.331175069405077,
+    "matches_published": 81,
+    "max_difference_published": 1,
+    "exact_rule_prior_accuracy": 0.8241758241758241
+  },
+  "train_exposed": {
+    "n": 128,
+    "classes": "YN?",
+    "actual_by_predicted": [
+      [
+        88,
+        1,
+        3
+      ],
+      [
+        16,
+        10,
+        1
+      ],
+      [
+        3,
+        1,
+        5
+      ]
+    ],
+    "accuracy": 0.8046875,
+    "yes_auc": 0.9012681159420289,
+    "always_yes": 0.71875,
+    "rule_brier": 0.25855939744623235,
+    "rule_log_loss": 0.4416426365799887,
+    "pc_mae": 0.7069707006967292,
+    "pc_rho": 0.5600669737478634,
+    "pc_pearson": 0.5696809297370283,
+    "pc_mode_pearson": 0.47256532286830094,
+    "pc_mode_rho": 0.4563262603947857,
+    "pc_mode_accuracy": 0.421875,
+    "answer_mass": {
+      "rule_mass": {
+        "mean": 0.999828620813787,
+        "min": 0.9896880388259888
+      },
+      "pc_mass": {
+        "mean": 0.9996544104069471,
+        "min": 0.9979745149612427
+      }
+    }
+  }
+}

@@ -1,0 +1,4259 @@
+[
+  {
+    "case": 0,
+    "prompt": "A bird is pecking at the ground, then it suddenly flies into the tree.",
+    "actions": [
+      "pecking",
+      "flying"
+    ],
+    "clips": [
+      {
+        "key": "000_0",
+        "media": "CogVideo/Motion_Order_Understanding/A bird is pecking at the ground, then it suddenly flies into the tree.-0.mp4",
+        "local": "videos/000_0.mp4",
+        "sha256": "0dfec7206c173c2ae4ececb63af94cb7784a011bbd5c158fa029bff09a806103"
+      },
+      {
+        "key": "000_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A bird is pecking at the ground, then it suddenly flies into the tree.-0.mp4",
+        "local": "videos/000_1.mp4",
+        "sha256": "24afe3308365e87fe8829115facb70834f2b0169ca0e6527d45e339c70d01bfd"
+      },
+      {
+        "key": "000_2",
+        "media": "Kling/Motion_Order_Understanding/A bird is pecking at the ground, then it suddenly flies into the tree.-0.mp4",
+        "local": "videos/000_2.mp4",
+        "sha256": "bb5d3b64b81901e4cdd2ef5dac4218683d5e220067e5dce02b72e7e063d39265"
+      },
+      {
+        "key": "000_3",
+        "media": "Sora/Motion_Order_Understanding/A bird is pecking at the ground, then it suddenly flies into the tree.-0.mp4",
+        "local": "videos/000_3.mp4",
+        "sha256": "9fbff5d0180697575f0bbd1cc5d457ef9f8fcd248d733cb22bd62185903a61b0"
+      }
+    ],
+    "seed": 0,
+    "human": [
+      0,
+      0,
+      0,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "case": 1,
+    "prompt": "A bird is perched on a branch, then it suddenly flies down to the ground.",
+    "actions": [
+      "perched on a branch",
+      "flying down to the ground"
+    ],
+    "clips": [
+      {
+        "key": "001_0",
+        "media": "CogVideo/Motion_Order_Understanding/A bird is perched on a branch, then it suddenly flies down to the ground.-1.mp4",
+        "local": "videos/001_0.mp4",
+        "sha256": "909bb80f47400f7449999848fc6bebffc69c8fb1e8ed949656d9a37d8c53e682"
+      },
+      {
+        "key": "001_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A bird is perched on a branch, then it suddenly flies down to the ground.-1.mp4",
+        "local": "videos/001_1.mp4",
+        "sha256": "959c23986e9389f711d1f9ce06fad76d45a3509354eb2d40cedd5860dd147fb3"
+      },
+      {
+        "key": "001_2",
+        "media": "Kling/Motion_Order_Understanding/A bird is perched on a branch, then it suddenly flies down to the ground.-1.mp4",
+        "local": "videos/001_2.mp4",
+        "sha256": "ec8d374aa47bbeabfbcb8d91885f09773e47d288aa58e286f259c48f54f0c56a"
+      },
+      {
+        "key": "001_3",
+        "media": "Sora/Motion_Order_Understanding/A bird is perched on a branch, then it suddenly flies down to the ground.-1.mp4",
+        "local": "videos/001_3.mp4",
+        "sha256": "938f33f0d760494d6c898c227c75d9730a0d803927bff0533cc252761b624742"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      0.5,
+      0,
+      0.5,
+      0,
+      0.5,
+      1
+    ]
+  },
+  {
+    "case": 2,
+    "prompt": "A bird is perched on a fence, then it suddenly flies off to the tree.",
+    "actions": [
+      "perched",
+      "flying off to the tree"
+    ],
+    "clips": [
+      {
+        "key": "002_0",
+        "media": "CogVideo/Motion_Order_Understanding/A bird is perched on a fence, then it suddenly flies off to the tree.-0.mp4",
+        "local": "videos/002_0.mp4",
+        "sha256": "24c427e7160b4514cc9eee2e0fa8d2b6063d94c4ffe76186aa5566fd3aeb3bf1"
+      },
+      {
+        "key": "002_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A bird is perched on a fence, then it suddenly flies off to the tree.-0.mp4",
+        "local": "videos/002_1.mp4",
+        "sha256": "706c49e8f65bcc6b85711b316e1e18d0b2fee36d488fa51ae4a1b71ec3f99785"
+      },
+      {
+        "key": "002_2",
+        "media": "Kling/Motion_Order_Understanding/A bird is perched on a fence, then it suddenly flies off to the tree.-0.mp4",
+        "local": "videos/002_2.mp4",
+        "sha256": "ff5f0994c06c81041a33d6cd1ff540d3df73d2f41b200e9e67d1808dbfa2e6ac"
+      },
+      {
+        "key": "002_3",
+        "media": "Sora/Motion_Order_Understanding/A bird is perched on a fence, then it suddenly flies off to the tree.-0.mp4",
+        "local": "videos/002_3.mp4",
+        "sha256": "6f240f9161296a7a11ec17fb2f0fc04d7c3fed996d8ba01d8004cdb322d21689"
+      }
+    ],
+    "seed": 0,
+    "human": [
+      0.5,
+      0.5,
+      0,
+      0.5,
+      0,
+      0
+    ]
+  },
+  {
+    "case": 3,
+    "prompt": "A bird is resting in its nest, then it suddenly flies out to catch insects.",
+    "actions": [
+      "resting in its nest",
+      "flying out and catching insects"
+    ],
+    "clips": [
+      {
+        "key": "003_0",
+        "media": "CogVideo/Motion_Order_Understanding/A bird is resting in its nest, then it suddenly flies out to catch insects.-0.mp4",
+        "local": "videos/003_0.mp4",
+        "sha256": "fb16a992eb259bb6019893f5951b55e9b0d0ac88be8cd200f91dbc8c26c12ca1"
+      },
+      {
+        "key": "003_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A bird is resting in its nest, then it suddenly flies out to catch insects.-0.mp4",
+        "local": "videos/003_1.mp4",
+        "sha256": "84a1fc97998d19a3087b2780b6070c5d20bed3673731510091f2cbbc1deed9a9"
+      },
+      {
+        "key": "003_2",
+        "media": "Kling/Motion_Order_Understanding/A bird is resting in its nest, then it suddenly flies out to catch insects.-0.mp4",
+        "local": "videos/003_2.mp4",
+        "sha256": "b8410efe070f11648f812e9d2da188b30662ebee7a2e950829763501eb339c56"
+      },
+      {
+        "key": "003_3",
+        "media": "Sora/Motion_Order_Understanding/A bird is resting in its nest, then it suddenly flies out to catch insects.-0.mp4",
+        "local": "videos/003_3.mp4",
+        "sha256": "816162bca79d1f87e5487c196fdff217494711731648f4624736962c6d83f0c5"
+      }
+    ],
+    "seed": 0,
+    "human": [
+      1,
+      0.5,
+      0.5,
+      0,
+      0,
+      0.5
+    ]
+  },
+  {
+    "case": 4,
+    "prompt": "A cat is chasing a laser pointer, then it suddenly sits down and starts licking its paws.",
+    "actions": [
+      "chasing",
+      "sit down and lick paws"
+    ],
+    "clips": [
+      {
+        "key": "004_0",
+        "media": "CogVideo/Motion_Order_Understanding/A cat is chasing a laser pointer, then it suddenly sits down and starts licking its paws.-2.mp4",
+        "local": "videos/004_0.mp4",
+        "sha256": "2dd95e08c7d12635a133ceff0f96df61e634947322aa23610da1a883dac8aea8"
+      },
+      {
+        "key": "004_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A cat is chasing a laser pointer, then it suddenly sits down and starts licking its paws.-2.mp4",
+        "local": "videos/004_1.mp4",
+        "sha256": "a92f7402725de8d6d0ddd0d458dcaf69af8f0e2120ca5ce6d3d861483dbdeac4"
+      },
+      {
+        "key": "004_2",
+        "media": "Kling/Motion_Order_Understanding/A cat is chasing a laser pointer, then it suddenly sits down and starts licking its paws.-2.mp4",
+        "local": "videos/004_2.mp4",
+        "sha256": "3b78d90c8d5734d61f5be64be3628cdb3c11f6794d34231172296d0f88355cd4"
+      },
+      {
+        "key": "004_3",
+        "media": "Sora/Motion_Order_Understanding/A cat is chasing a laser pointer, then it suddenly sits down and starts licking its paws.-2.mp4",
+        "local": "videos/004_3.mp4",
+        "sha256": "333522f9ca4c5db305d9067e423f4225386573d96a3d8d39a36a425a27ad00fd"
+      }
+    ],
+    "seed": 2,
+    "human": [
+      1,
+      1,
+      1,
+      0.5,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 5,
+    "prompt": "A cat is curled up on the couch, then it suddenly jumps to the window sill.",
+    "actions": [
+      "curled up on the couch",
+      "jumping to the window sill"
+    ],
+    "clips": [
+      {
+        "key": "005_0",
+        "media": "CogVideo/Motion_Order_Understanding/A cat is curled up on the couch, then it suddenly jumps to the window sill.-1.mp4",
+        "local": "videos/005_0.mp4",
+        "sha256": "d54f59f2502d578ec76c0127a3dd8fa9108809011d4860e1d47e99a3b24d1a87"
+      },
+      {
+        "key": "005_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A cat is curled up on the couch, then it suddenly jumps to the window sill.-1.mp4",
+        "local": "videos/005_1.mp4",
+        "sha256": "2816620a81afb5c016a0edc7dbda68dd7b116820989180ca6d99af8ed4c71e5d"
+      },
+      {
+        "key": "005_2",
+        "media": "Kling/Motion_Order_Understanding/A cat is curled up on the couch, then it suddenly jumps to the window sill.-1.mp4",
+        "local": "videos/005_2.mp4",
+        "sha256": "36798c6d77a43886aa4d9f31432389781f7a38e4fe7c7183f0b304e788eb39b0"
+      },
+      {
+        "key": "005_3",
+        "media": "Sora/Motion_Order_Understanding/A cat is curled up on the couch, then it suddenly jumps to the window sill.-1.mp4",
+        "local": "videos/005_3.mp4",
+        "sha256": "c57e79697c72022a1f330c68f82bb8b56eeaee3b9ecadf0de37bb9a6de61dd87"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      0,
+      0.5,
+      0.5,
+      1,
+      1,
+      0.5
+    ]
+  },
+  {
+    "case": 6,
+    "prompt": "A cat is grooming itself, then it suddenly starts chasing a bug.",
+    "actions": [
+      "grooming itself",
+      "chasing a bug"
+    ],
+    "clips": [
+      {
+        "key": "006_0",
+        "media": "CogVideo/Motion_Order_Understanding/A cat is grooming itself, then it suddenly starts chasing a bug.-2.mp4",
+        "local": "videos/006_0.mp4",
+        "sha256": "47946106d31a65f97fa85e49d3ceabb9738fe95ac3209c6c956c2e7d58d2609c"
+      },
+      {
+        "key": "006_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A cat is grooming itself, then it suddenly starts chasing a bug.-2.mp4",
+        "local": "videos/006_1.mp4",
+        "sha256": "39d83448f57474d7b3b87a29b4f6ae8876e01d621b178f258f8992bd91c591ae"
+      },
+      {
+        "key": "006_2",
+        "media": "Kling/Motion_Order_Understanding/A cat is grooming itself, then it suddenly starts chasing a bug.-2.mp4",
+        "local": "videos/006_2.mp4",
+        "sha256": "f3da5c729ece8cb10f8323f491e5499b3d97152a1f22d82061f885b7b9e76986"
+      },
+      {
+        "key": "006_3",
+        "media": "Sora/Motion_Order_Understanding/A cat is grooming itself, then it suddenly starts chasing a bug.-2.mp4",
+        "local": "videos/006_3.mp4",
+        "sha256": "c453044cb8ccc8df1c187c47d665cce44e0adda62f407a06273e28d4a102971e"
+      }
+    ],
+    "seed": 2,
+    "human": [
+      0.5,
+      0,
+      0.5,
+      0,
+      0.5,
+      1
+    ]
+  },
+  {
+    "case": 7,
+    "prompt": "A cat is hiding under the table, then it suddenly jumps out and starts scratching the furniture.",
+    "actions": [
+      "hiding",
+      "jumping out and scratching furniture"
+    ],
+    "clips": [
+      {
+        "key": "007_0",
+        "media": "CogVideo/Motion_Order_Understanding/A cat is hiding under the table, then it suddenly jumps out and starts scratching the furniture.-0.mp4",
+        "local": "videos/007_0.mp4",
+        "sha256": "5a238ef2ccc335f8abc3a55ce44ca6e16b44ef46367a245edb2e2f566dde234c"
+      },
+      {
+        "key": "007_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A cat is hiding under the table, then it suddenly jumps out and starts scratching the furniture.-0.mp4",
+        "local": "videos/007_1.mp4",
+        "sha256": "81a914e0b8a4deb3581f9757e3148f5b686ef6ea51ad4090687ec7cce74c61fd"
+      },
+      {
+        "key": "007_2",
+        "media": "Kling/Motion_Order_Understanding/A cat is hiding under the table, then it suddenly jumps out and starts scratching the furniture.-0.mp4",
+        "local": "videos/007_2.mp4",
+        "sha256": "208737e113b5b2662008d8aad00709b035048291c7040d22dcf6dd395d220a87"
+      },
+      {
+        "key": "007_3",
+        "media": "Sora/Motion_Order_Understanding/A cat is hiding under the table, then it suddenly jumps out and starts scratching the furniture.-0.mp4",
+        "local": "videos/007_3.mp4",
+        "sha256": "46402fdc8dba4f98ee0eea06f4695457e0c839c5a0a9f5b157de3b62a17676c5"
+      }
+    ],
+    "seed": 0,
+    "human": [
+      1,
+      0.5,
+      1,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 8,
+    "prompt": "A cat is lying in the sun, then it suddenly starts chasing its tail.",
+    "actions": [
+      "lying in the sun",
+      "chasing its tail"
+    ],
+    "clips": [
+      {
+        "key": "008_0",
+        "media": "CogVideo/Motion_Order_Understanding/A cat is lying in the sun, then it suddenly starts chasing its tail.-0.mp4",
+        "local": "videos/008_0.mp4",
+        "sha256": "bce609fb135ced9fe7dd29fa0a75ed32dafaa6c3c95453a217f7a3b38740d462"
+      },
+      {
+        "key": "008_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A cat is lying in the sun, then it suddenly starts chasing its tail.-0.mp4",
+        "local": "videos/008_1.mp4",
+        "sha256": "1d36cf5f85762edc83a31f725f7dabb743c916e6d4c8d43a546f7cd72b3457d9"
+      },
+      {
+        "key": "008_2",
+        "media": "Kling/Motion_Order_Understanding/A cat is lying in the sun, then it suddenly starts chasing its tail.-0.mp4",
+        "local": "videos/008_2.mp4",
+        "sha256": "2a5465108cd4fb22ff77058182651d6b899ecf43c16225a4d51bc7bf228b3674"
+      },
+      {
+        "key": "008_3",
+        "media": "Sora/Motion_Order_Understanding/A cat is lying in the sun, then it suddenly starts chasing its tail.-0.mp4",
+        "local": "videos/008_3.mp4",
+        "sha256": "37f4766050bd686dd92c5281732ed88668317cbb4218e94df4983c25226247eb"
+      }
+    ],
+    "seed": 0,
+    "human": [
+      1,
+      1,
+      0.5,
+      0.5,
+      0,
+      0
+    ]
+  },
+  {
+    "case": 9,
+    "prompt": "A cat is playing with a ball of yarn, then it suddenly starts lying down to rest.",
+    "actions": [
+      "playing with a ball of yarn",
+      "lying down to rest"
+    ],
+    "clips": [
+      {
+        "key": "009_0",
+        "media": "CogVideo/Motion_Order_Understanding/A cat is playing with a ball of yarn, then it suddenly starts lying down to rest.-0.mp4",
+        "local": "videos/009_0.mp4",
+        "sha256": "e58dcbe5ace80ff36d093605e2aaa01c2d0e79e2d3be72b0c1fd79bb01d21be8"
+      },
+      {
+        "key": "009_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A cat is playing with a ball of yarn, then it suddenly starts lying down to rest.-0.mp4",
+        "local": "videos/009_1.mp4",
+        "sha256": "a47ae978e970cc6f6822ce882759cc46548f1818183af01e2f481d8576e20508"
+      },
+      {
+        "key": "009_2",
+        "media": "Kling/Motion_Order_Understanding/A cat is playing with a ball of yarn, then it suddenly starts lying down to rest.-0.mp4",
+        "local": "videos/009_2.mp4",
+        "sha256": "eba0207e4e69bdaab41bf8be03edb626c48f527c57ab2a4134f2bcf8f69ae8e3"
+      },
+      {
+        "key": "009_3",
+        "media": "Sora/Motion_Order_Understanding/A cat is playing with a ball of yarn, then it suddenly starts lying down to rest.-0.mp4",
+        "local": "videos/009_3.mp4",
+        "sha256": "f9fa84011617730db1627daa3a94625ec328cc1e9c8f8b4e9b0db9dc8ab5435e"
+      }
+    ],
+    "seed": 0,
+    "human": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "case": 10,
+    "prompt": "A cat is playing with a toy mouse, then it suddenly starts running up the stairs.",
+    "actions": [
+      "playing with a toy mouse",
+      "running up the stairs"
+    ],
+    "clips": [
+      {
+        "key": "010_0",
+        "media": "CogVideo/Motion_Order_Understanding/A cat is playing with a toy mouse, then it suddenly starts running up the stairs.-1.mp4",
+        "local": "videos/010_0.mp4",
+        "sha256": "02fcbfec4d08b06526a08a075571ecc9dcbb2c9c188f75d5130c67f22e33c9b3"
+      },
+      {
+        "key": "010_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A cat is playing with a toy mouse, then it suddenly starts running up the stairs.-1.mp4",
+        "local": "videos/010_1.mp4",
+        "sha256": "af7cf2b0ef88201dc7e0d144500f7102fca0f5851188b0d2d3aee7470cafdee4"
+      },
+      {
+        "key": "010_2",
+        "media": "Kling/Motion_Order_Understanding/A cat is playing with a toy mouse, then it suddenly starts running up the stairs.-1.mp4",
+        "local": "videos/010_2.mp4",
+        "sha256": "2848b85a8c60546ddc8eb3cddfc363c9bacfba632ee493247d5cffdf3b2913a9"
+      },
+      {
+        "key": "010_3",
+        "media": "Sora/Motion_Order_Understanding/A cat is playing with a toy mouse, then it suddenly starts running up the stairs.-1.mp4",
+        "local": "videos/010_3.mp4",
+        "sha256": "d8f569ff6b856760283dd9d6c2fc4f95044f4861da1f478a22440ca92b5dcbcf"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      0.5,
+      0,
+      0.5,
+      0,
+      0.5,
+      1
+    ]
+  },
+  {
+    "case": 11,
+    "prompt": "A cat is playing with a toy, then it suddenly jumps onto a shelf.",
+    "actions": [
+      "playing with a toy",
+      "jumping onto a shelf"
+    ],
+    "clips": [
+      {
+        "key": "011_0",
+        "media": "CogVideo/Motion_Order_Understanding/A cat is playing with a toy, then it suddenly jumps onto a shelf.-1.mp4",
+        "local": "videos/011_0.mp4",
+        "sha256": "91bedfc860f8a0ed0b92d27e2a31f121ed265aeb43bf89eb05d3694f611fcdf3"
+      },
+      {
+        "key": "011_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A cat is playing with a toy, then it suddenly jumps onto a shelf.-1.mp4",
+        "local": "videos/011_1.mp4",
+        "sha256": "45e32e8a0e53da1496a8a14b9fdf99effda636dc3c5c90a51b506bfd1e621401"
+      },
+      {
+        "key": "011_2",
+        "media": "Kling/Motion_Order_Understanding/A cat is playing with a toy, then it suddenly jumps onto a shelf.-1.mp4",
+        "local": "videos/011_2.mp4",
+        "sha256": "fc872c7a73aefaff91e847a93ee4723447233ee84fd890c2fa76559ad5966530"
+      },
+      {
+        "key": "011_3",
+        "media": "Sora/Motion_Order_Understanding/A cat is playing with a toy, then it suddenly jumps onto a shelf.-1.mp4",
+        "local": "videos/011_3.mp4",
+        "sha256": "8dbea93322073feeffc9b89a8c1239b11497ee104c88e928a73bc854c540201a"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "case": 12,
+    "prompt": "A cat is sitting by the door, then it suddenly starts chasing a fly.",
+    "actions": [
+      "sitting by the door",
+      "chasing a fly"
+    ],
+    "clips": [
+      {
+        "key": "012_0",
+        "media": "CogVideo/Motion_Order_Understanding/A cat is sitting by the door, then it suddenly starts chasing a fly.-1.mp4",
+        "local": "videos/012_0.mp4",
+        "sha256": "01d334e4a4d472a1d1e33c40ab372b23a8ea7b9d6e8a9484253797c307651246"
+      },
+      {
+        "key": "012_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A cat is sitting by the door, then it suddenly starts chasing a fly.-1.mp4",
+        "local": "videos/012_1.mp4",
+        "sha256": "b420c749deea331c3b9dfa131d2ad7a646c10b3fe34ca2be405e868427178de9"
+      },
+      {
+        "key": "012_2",
+        "media": "Kling/Motion_Order_Understanding/A cat is sitting by the door, then it suddenly starts chasing a fly.-1.mp4",
+        "local": "videos/012_2.mp4",
+        "sha256": "44e34aeaccb29782ed128a8f61066ad08c22d2457b6f57dcc09199fa5841bf20"
+      },
+      {
+        "key": "012_3",
+        "media": "Sora/Motion_Order_Understanding/A cat is sitting by the door, then it suddenly starts chasing a fly.-1.mp4",
+        "local": "videos/012_3.mp4",
+        "sha256": "1945212abcc173ebbaa18b91a89f4b92dd97ed96f69517c9d55e1251c94e2ffa"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      0.5,
+      0.5,
+      1,
+      0.5,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 13,
+    "prompt": "A cat is sitting on a chair, then it suddenly starts playing with a feather toy.",
+    "actions": [
+      "sitting on a chair",
+      "playing with a feather toy"
+    ],
+    "clips": [
+      {
+        "key": "013_0",
+        "media": "CogVideo/Motion_Order_Understanding/A cat is sitting on a chair, then it suddenly starts playing with a feather toy.-0.mp4",
+        "local": "videos/013_0.mp4",
+        "sha256": "b3ccb22d71b6af8964780528b1a3387c45dc13e71b407905526efea48f1533ee"
+      },
+      {
+        "key": "013_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A cat is sitting on a chair, then it suddenly starts playing with a feather toy.-0.mp4",
+        "local": "videos/013_1.mp4",
+        "sha256": "d37142d8e62fbd5f2f7796b4aeb3d7944ac0d6f0599dcd622e1af78e676e8ba4"
+      },
+      {
+        "key": "013_2",
+        "media": "Kling/Motion_Order_Understanding/A cat is sitting on a chair, then it suddenly starts playing with a feather toy.-0.mp4",
+        "local": "videos/013_2.mp4",
+        "sha256": "12dbc1eb76535731004368e29195e1a0f50e51d3f7163bb2df251d880d41f4e3"
+      },
+      {
+        "key": "013_3",
+        "media": "Sora/Motion_Order_Understanding/A cat is sitting on a chair, then it suddenly starts playing with a feather toy.-0.mp4",
+        "local": "videos/013_3.mp4",
+        "sha256": "1131b187088ede730a578aeaed48230f02c4490b3975bf069f2fe0cb64893e7e"
+      }
+    ],
+    "seed": 0,
+    "human": [
+      0.5,
+      0.5,
+      0,
+      0.5,
+      0,
+      0
+    ]
+  },
+  {
+    "case": 14,
+    "prompt": "A cat is sitting on the windowsill, then it suddenly jumps down and starts exploring the room.",
+    "actions": [
+      "sitting on the windowsill",
+      "jumps down and explore the room"
+    ],
+    "clips": [
+      {
+        "key": "014_0",
+        "media": "CogVideo/Motion_Order_Understanding/A cat is sitting on the windowsill, then it suddenly jumps down and starts exploring the room.-2.mp4",
+        "local": "videos/014_0.mp4",
+        "sha256": "ad8ad051ee0e59f97169aae0bb8d3c365448193988b2a2f0a18b4b46a79d7df9"
+      },
+      {
+        "key": "014_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A cat is sitting on the windowsill, then it suddenly jumps down and starts exploring the room.-2.mp4",
+        "local": "videos/014_1.mp4",
+        "sha256": "28a3413cc320a8747e4aebe61be5870894ae58ae708c6798e7ffeb81efc2f628"
+      },
+      {
+        "key": "014_2",
+        "media": "Kling/Motion_Order_Understanding/A cat is sitting on the windowsill, then it suddenly jumps down and starts exploring the room.-2.mp4",
+        "local": "videos/014_2.mp4",
+        "sha256": "5eef7e4f808d1a66ffbba781ab742dd8f590e3103f31e47b70e1897c271cd5db"
+      },
+      {
+        "key": "014_3",
+        "media": "Sora/Motion_Order_Understanding/A cat is sitting on the windowsill, then it suddenly jumps down and starts exploring the room.-2.mp4",
+        "local": "videos/014_3.mp4",
+        "sha256": "6579f159881148df880284cb8bc7e5a6966c19f9b3fc29b2f2d05e7c782656fa"
+      }
+    ],
+    "seed": 2,
+    "human": [
+      0.5,
+      0.5,
+      1,
+      0.5,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 15,
+    "prompt": "A cat is watching birds through the window, then it suddenly starts grooming itself.",
+    "actions": [
+      "watching",
+      "grooming itself"
+    ],
+    "clips": [
+      {
+        "key": "015_0",
+        "media": "CogVideo/Motion_Order_Understanding/A cat is watching birds through the window, then it suddenly starts grooming itself.-1.mp4",
+        "local": "videos/015_0.mp4",
+        "sha256": "7919abb81ffe93ae807ea9760c9695020803d6ea4ebc948796ed4408758b0023"
+      },
+      {
+        "key": "015_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A cat is watching birds through the window, then it suddenly starts grooming itself.-1.mp4",
+        "local": "videos/015_1.mp4",
+        "sha256": "a53fc9145fe6f5c3e7b645a278765bf85dd320ff640cbb84beb66961010ce3df"
+      },
+      {
+        "key": "015_2",
+        "media": "Kling/Motion_Order_Understanding/A cat is watching birds through the window, then it suddenly starts grooming itself.-1.mp4",
+        "local": "videos/015_2.mp4",
+        "sha256": "cc4114835d9da2b185a0e5cc87f7376aba7b3914f5c0fed952e8f82ddc8a223f"
+      },
+      {
+        "key": "015_3",
+        "media": "Sora/Motion_Order_Understanding/A cat is watching birds through the window, then it suddenly starts grooming itself.-1.mp4",
+        "local": "videos/015_3.mp4",
+        "sha256": "4f6908e3491f1078aa48ea242b243e89e94758cc1307e197e0951131e003760b"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      0,
+      0,
+      0,
+      1,
+      0.5,
+      0
+    ]
+  },
+  {
+    "case": 16,
+    "prompt": "A cat is watching outside, then it suddenly starts stretching.",
+    "actions": [
+      "watching outside",
+      "stretching"
+    ],
+    "clips": [
+      {
+        "key": "016_0",
+        "media": "CogVideo/Motion_Order_Understanding/A cat is watching outside, then it suddenly starts stretching.-1.mp4",
+        "local": "videos/016_0.mp4",
+        "sha256": "f6f13dd0348964571f5ef43ed53968c5719ab2c09cda2a0b9efc9cc08e336a8f"
+      },
+      {
+        "key": "016_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A cat is watching outside, then it suddenly starts stretching.-1.mp4",
+        "local": "videos/016_1.mp4",
+        "sha256": "2ef21366af558525ff59623bca723fab6c803caa148c93fba251b05af19743c1"
+      },
+      {
+        "key": "016_2",
+        "media": "Kling/Motion_Order_Understanding/A cat is watching outside, then it suddenly starts stretching.-1.mp4",
+        "local": "videos/016_2.mp4",
+        "sha256": "cf9f6dc9aee540d155411479291d92550982c92f386671911c91841616077586"
+      },
+      {
+        "key": "016_3",
+        "media": "Sora/Motion_Order_Understanding/A cat is watching outside, then it suddenly starts stretching.-1.mp4",
+        "local": "videos/016_3.mp4",
+        "sha256": "6454dd4039b01cc4b6de7ce081bf745f71bd45ee7811973b32bbed19fb8336f1"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      0.5,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 17,
+    "prompt": "A dog is barking at a bird, then it suddenly stops and starts sitting quietly.",
+    "actions": [
+      "barking at a bird",
+      "sitting quietly"
+    ],
+    "clips": [
+      {
+        "key": "017_0",
+        "media": "CogVideo/Motion_Order_Understanding/A dog is barking at a bird, then it suddenly stops and starts sitting quietly.-2.mp4",
+        "local": "videos/017_0.mp4",
+        "sha256": "202dda7c8d0b164c46a307da93ab2aa656d3efcf73bcca346130fe18fa6785a4"
+      },
+      {
+        "key": "017_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A dog is barking at a bird, then it suddenly stops and starts sitting quietly.-2.mp4",
+        "local": "videos/017_1.mp4",
+        "sha256": "7be67a5452024fc71a9c3d06513c2a1ee24d050cfb2540868e24fa7e61fa3891"
+      },
+      {
+        "key": "017_2",
+        "media": "Kling/Motion_Order_Understanding/A dog is barking at a bird, then it suddenly stops and starts sitting quietly.-2.mp4",
+        "local": "videos/017_2.mp4",
+        "sha256": "be5fac02ff3aac1da4017cf1f89a9c921d2146070a157fab63b2d03b759b5de2"
+      },
+      {
+        "key": "017_3",
+        "media": "Sora/Motion_Order_Understanding/A dog is barking at a bird, then it suddenly stops and starts sitting quietly.-2.mp4",
+        "local": "videos/017_3.mp4",
+        "sha256": "a8911f65bee09af824747db0e5a1cfa640c201dee7b92b7a2d9e909c74982a3e"
+      }
+    ],
+    "seed": 2,
+    "human": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "case": 18,
+    "prompt": "A dog is barking at a stranger, then it suddenly starts wagging its tail.",
+    "actions": [
+      "barking at a stranger",
+      "wagging its tail"
+    ],
+    "clips": [
+      {
+        "key": "018_0",
+        "media": "CogVideo/Motion_Order_Understanding/A dog is barking at a stranger, then it suddenly starts wagging its tail.-0.mp4",
+        "local": "videos/018_0.mp4",
+        "sha256": "9b7dcf86331917c992f43fe27ae1ea80aaaca8b337468b66f4111eae225d310e"
+      },
+      {
+        "key": "018_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A dog is barking at a stranger, then it suddenly starts wagging its tail.-0.mp4",
+        "local": "videos/018_1.mp4",
+        "sha256": "bb54b7e2b19a067d99a7732fb061a10c4ba360b9816b923f3c2ebc3cad87517d"
+      },
+      {
+        "key": "018_2",
+        "media": "Kling/Motion_Order_Understanding/A dog is barking at a stranger, then it suddenly starts wagging its tail.-0.mp4",
+        "local": "videos/018_2.mp4",
+        "sha256": "ef43cd426df3e0cbd58972cc1251984989295991ce6e2c1adc1cb6a0b3c59451"
+      },
+      {
+        "key": "018_3",
+        "media": "Sora/Motion_Order_Understanding/A dog is barking at a stranger, then it suddenly starts wagging its tail.-0.mp4",
+        "local": "videos/018_3.mp4",
+        "sha256": "09ae7d2da2287cea199016908912c6b9e0dad8894c8d74a96b21ace92c1ff919"
+      }
+    ],
+    "seed": 0,
+    "human": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "case": 19,
+    "prompt": "A dog is barking at the mailman, then it suddenly starts lying down on the mat.",
+    "actions": [
+      "barking at the mailman",
+      "lying down on the mat"
+    ],
+    "clips": [
+      {
+        "key": "019_0",
+        "media": "CogVideo/Motion_Order_Understanding/A dog is barking at the mailman, then it suddenly starts lying down on the mat.-1.mp4",
+        "local": "videos/019_0.mp4",
+        "sha256": "b14cb89578f6b18b34ea627d505d816f332d4bf342e5a90bf4671b2c2d86b8ff"
+      },
+      {
+        "key": "019_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A dog is barking at the mailman, then it suddenly starts lying down on the mat.-1.mp4",
+        "local": "videos/019_1.mp4",
+        "sha256": "b4b85bb3a7731227eed8b2a5f5a8718163b8a4354a4fe51db028de08360ee8e5"
+      },
+      {
+        "key": "019_2",
+        "media": "Kling/Motion_Order_Understanding/A dog is barking at the mailman, then it suddenly starts lying down on the mat.-1.mp4",
+        "local": "videos/019_2.mp4",
+        "sha256": "fda441e70a77d1801ccd0e6c57bb61c9e4e881928c573f82550b66435608da25"
+      },
+      {
+        "key": "019_3",
+        "media": "Sora/Motion_Order_Understanding/A dog is barking at the mailman, then it suddenly starts lying down on the mat.-1.mp4",
+        "local": "videos/019_3.mp4",
+        "sha256": "e4e3e8e6f2127d1958723f322953a7339e95b2d4a14b5cca5da7b400f2279586"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      0.5,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 20,
+    "prompt": "A dog is chasing a ball, then it suddenly stops and lies down to rest.",
+    "actions": [
+      "chasing a ball",
+      "lying down to rest"
+    ],
+    "clips": [
+      {
+        "key": "020_0",
+        "media": "CogVideo/Motion_Order_Understanding/A dog is chasing a ball, then it suddenly stops and lies down to rest.-0.mp4",
+        "local": "videos/020_0.mp4",
+        "sha256": "dad3f3ca90baa8795ea7a967ff2b31098aad16fd76fadb2d98de57092e6c28d0"
+      },
+      {
+        "key": "020_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A dog is chasing a ball, then it suddenly stops and lies down to rest.-0.mp4",
+        "local": "videos/020_1.mp4",
+        "sha256": "f4cb84e9dc730da225f5c98068374bd147d460a34f9873ea43e6dd44ba3359fb"
+      },
+      {
+        "key": "020_2",
+        "media": "Kling/Motion_Order_Understanding/A dog is chasing a ball, then it suddenly stops and lies down to rest.-0.mp4",
+        "local": "videos/020_2.mp4",
+        "sha256": "cd40439b26d558c6dc0d5ba75b98d66801e374dcbd5a9508096a56820129defb"
+      },
+      {
+        "key": "020_3",
+        "media": "Sora/Motion_Order_Understanding/A dog is chasing a ball, then it suddenly stops and lies down to rest.-0.mp4",
+        "local": "videos/020_3.mp4",
+        "sha256": "d0aa0c801929926e57274d48d874ab381dfeb3ca954f6d1f54b4e7438059d8d0"
+      }
+    ],
+    "seed": 0,
+    "human": [
+      0.5,
+      1,
+      0.5,
+      1,
+      0.5,
+      0
+    ]
+  },
+  {
+    "case": 21,
+    "prompt": "A dog is digging a hole in the yard, then it suddenly stops and starts licking its paw.",
+    "actions": [
+      "digging a hole in the yard",
+      "licking its paw"
+    ],
+    "clips": [
+      {
+        "key": "021_0",
+        "media": "CogVideo/Motion_Order_Understanding/A dog is digging a hole in the yard, then it suddenly stops and starts licking its paw.-2.mp4",
+        "local": "videos/021_0.mp4",
+        "sha256": "8a1c03a19119eb6c14b33b828c3e7e1ef80b99e3ba28086a120123ec9d2a40dc"
+      },
+      {
+        "key": "021_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A dog is digging a hole in the yard, then it suddenly stops and starts licking its paw.-2.mp4",
+        "local": "videos/021_1.mp4",
+        "sha256": "38e01433e4c6192f6f84f06f842cfe1b2985335b2821d4c943b9cccc6acd20c7"
+      },
+      {
+        "key": "021_2",
+        "media": "Kling/Motion_Order_Understanding/A dog is digging a hole in the yard, then it suddenly stops and starts licking its paw.-2.mp4",
+        "local": "videos/021_2.mp4",
+        "sha256": "8521fe3d3cb0d4e3cdd552dd5496ce0a9287d662ef95bf2a6751a4c5fb10ba65"
+      },
+      {
+        "key": "021_3",
+        "media": "Sora/Motion_Order_Understanding/A dog is digging a hole in the yard, then it suddenly stops and starts licking its paw.-2.mp4",
+        "local": "videos/021_3.mp4",
+        "sha256": "bd416563425f769fb1154aad3c6cf83b118e7103e0115366f45ecfcf1f5b662c"
+      }
+    ],
+    "seed": 2,
+    "human": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 22,
+    "prompt": "A dog is lying in the sun, then it suddenly jumps up and starts playing with its owner.",
+    "actions": [
+      "lying in the sun",
+      "jumping up and playing with its owner"
+    ],
+    "clips": [
+      {
+        "key": "022_0",
+        "media": "CogVideo/Motion_Order_Understanding/A dog is lying in the sun, then it suddenly jumps up and starts playing with its owner.-2.mp4",
+        "local": "videos/022_0.mp4",
+        "sha256": "facb4b500679235222be8c357f94af050cfcca377a58ddaddcd54beb516b1856"
+      },
+      {
+        "key": "022_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A dog is lying in the sun, then it suddenly jumps up and starts playing with its owner.-2.mp4",
+        "local": "videos/022_1.mp4",
+        "sha256": "6d317fedd1184b11cb2890cc0b55bcb735dea84adc92d5893b0aa859b2c894f9"
+      },
+      {
+        "key": "022_2",
+        "media": "Kling/Motion_Order_Understanding/A dog is lying in the sun, then it suddenly jumps up and starts playing with its owner.-2.mp4",
+        "local": "videos/022_2.mp4",
+        "sha256": "dd82251a668a008f19d0f5648e1940caabb9743e932f789204b4834855b6e390"
+      },
+      {
+        "key": "022_3",
+        "media": "Sora/Motion_Order_Understanding/A dog is lying in the sun, then it suddenly jumps up and starts playing with its owner.-2.mp4",
+        "local": "videos/022_3.mp4",
+        "sha256": "250c77d171a0af29b618519bbe331b7d0bc1e545c79b9bcb4e6e1de5c9a8fce5"
+      }
+    ],
+    "seed": 2,
+    "human": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "case": 23,
+    "prompt": "A dog is lying on the couch, then it suddenly jumps off and starts running around.",
+    "actions": [
+      "lying on the couch",
+      "jumping off and running around"
+    ],
+    "clips": [
+      {
+        "key": "023_0",
+        "media": "CogVideo/Motion_Order_Understanding/A dog is lying on the couch, then it suddenly jumps off and starts running around.-1.mp4",
+        "local": "videos/023_0.mp4",
+        "sha256": "fc019e696732b8aca774e4120a37802c41ffb356b650f02b2af51e2fdbff1253"
+      },
+      {
+        "key": "023_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A dog is lying on the couch, then it suddenly jumps off and starts running around.-1.mp4",
+        "local": "videos/023_1.mp4",
+        "sha256": "4b87b6514291a91433ea5d556b571288d59bea6ae4c030bebc9227a0d2ad3af2"
+      },
+      {
+        "key": "023_2",
+        "media": "Kling/Motion_Order_Understanding/A dog is lying on the couch, then it suddenly jumps off and starts running around.-1.mp4",
+        "local": "videos/023_2.mp4",
+        "sha256": "a71c36c58a5ef4aafad47b4eb79af11a91d610435c0373fe1cd19c0a1cdf992a"
+      },
+      {
+        "key": "023_3",
+        "media": "Sora/Motion_Order_Understanding/A dog is lying on the couch, then it suddenly jumps off and starts running around.-1.mp4",
+        "local": "videos/023_3.mp4",
+        "sha256": "b0428be2c683f2602eefdff986e754425dc202a636f1a6a1fbb0d1c87a660c18"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      1,
+      0.5,
+      1,
+      0,
+      0.5,
+      1
+    ]
+  },
+  {
+    "case": 24,
+    "prompt": "A dog is playing in the yard, then it suddenly starts laying on the porch.",
+    "actions": [
+      "playing in the yard",
+      "laying on the porch"
+    ],
+    "clips": [
+      {
+        "key": "024_0",
+        "media": "CogVideo/Motion_Order_Understanding/A dog is playing in the yard, then it suddenly starts laying on the porch.-2.mp4",
+        "local": "videos/024_0.mp4",
+        "sha256": "cedf5429063ae0611ce2f281a5fd62069b7bb531a40439da39628839dc93482d"
+      },
+      {
+        "key": "024_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A dog is playing in the yard, then it suddenly starts laying on the porch.-2.mp4",
+        "local": "videos/024_1.mp4",
+        "sha256": "ac06047ab9c08b33db7f5fe4c9cd60313e3efc6c2808d427db1ed1be2711269b"
+      },
+      {
+        "key": "024_2",
+        "media": "Kling/Motion_Order_Understanding/A dog is playing in the yard, then it suddenly starts laying on the porch.-2.mp4",
+        "local": "videos/024_2.mp4",
+        "sha256": "04c89a6eceecaed548be7bd9afce24204d659932254bed1556456209dcfd72ec"
+      },
+      {
+        "key": "024_3",
+        "media": "Sora/Motion_Order_Understanding/A dog is playing in the yard, then it suddenly starts laying on the porch.-2.mp4",
+        "local": "videos/024_3.mp4",
+        "sha256": "c613bfd8a2b40a2e4d1f8170c1a7f9a62306c86f117445c9e3b130061709eea1"
+      }
+    ],
+    "seed": 2,
+    "human": [
+      0.5,
+      0.5,
+      1,
+      0.5,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 25,
+    "prompt": "A dog is playing with a ball, then it suddenly starts lying down on the carpet.",
+    "actions": [
+      "playing with a ball",
+      "lying down"
+    ],
+    "clips": [
+      {
+        "key": "025_0",
+        "media": "CogVideo/Motion_Order_Understanding/A dog is playing with a ball, then it suddenly starts lying down on the carpet.-1.mp4",
+        "local": "videos/025_0.mp4",
+        "sha256": "3f45537dbd36197c21e96ce364ad3688d0969f1b4ba65c559312dfe936640027"
+      },
+      {
+        "key": "025_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A dog is playing with a ball, then it suddenly starts lying down on the carpet.-1.mp4",
+        "local": "videos/025_1.mp4",
+        "sha256": "956105ab5ee73cceae2345e754a6e8cb3de0f443a92ac5b6013552b728cc795b"
+      },
+      {
+        "key": "025_2",
+        "media": "Kling/Motion_Order_Understanding/A dog is playing with a ball, then it suddenly starts lying down on the carpet.-1.mp4",
+        "local": "videos/025_2.mp4",
+        "sha256": "3f540c60178c6cdd57d502eb9dabe0f0f83bcd7f58513cd1da513001cf1b25b2"
+      },
+      {
+        "key": "025_3",
+        "media": "Sora/Motion_Order_Understanding/A dog is playing with a ball, then it suddenly starts lying down on the carpet.-1.mp4",
+        "local": "videos/025_3.mp4",
+        "sha256": "19cd2f9ebcfd7669091eacf6c3729f799798a56b95fa358fa4238acec5c3122c"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "case": 26,
+    "prompt": "A dog is playing with a stick, then it suddenly starts digging a hole.",
+    "actions": [
+      "playing with a stick",
+      "digging a hole"
+    ],
+    "clips": [
+      {
+        "key": "026_0",
+        "media": "CogVideo/Motion_Order_Understanding/A dog is playing with a stick, then it suddenly starts digging a hole.-1.mp4",
+        "local": "videos/026_0.mp4",
+        "sha256": "8d146f7f8afff81eaaeb44a42fbb2a88f9bfe56a63c52cbd1f04482aeda3bb69"
+      },
+      {
+        "key": "026_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A dog is playing with a stick, then it suddenly starts digging a hole.-1.mp4",
+        "local": "videos/026_1.mp4",
+        "sha256": "e34db18cc3ca93e66cb121af1526ac3221adcb63b5cbb3980dfbf5f00449936b"
+      },
+      {
+        "key": "026_2",
+        "media": "Kling/Motion_Order_Understanding/A dog is playing with a stick, then it suddenly starts digging a hole.-1.mp4",
+        "local": "videos/026_2.mp4",
+        "sha256": "4d8fd53e390b86f973a1cd82305a476d7fca04f37504fe41280861357c17eafa"
+      },
+      {
+        "key": "026_3",
+        "media": "Sora/Motion_Order_Understanding/A dog is playing with a stick, then it suddenly starts digging a hole.-1.mp4",
+        "local": "videos/026_3.mp4",
+        "sha256": "dfca019abf90c6180aae2178756f8d282b96b3b9606e54cc6d49b3f79f60fe4c"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      0.5,
+      0.5,
+      1,
+      0.5,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 27,
+    "prompt": "A dog is resting on the bed, then it suddenly gets up and starts playing with a toy.",
+    "actions": [
+      "resting on the bed",
+      "gets up and play with a toy"
+    ],
+    "clips": [
+      {
+        "key": "027_0",
+        "media": "CogVideo/Motion_Order_Understanding/A dog is resting on the bed, then it suddenly gets up and starts playing with a toy.-2.mp4",
+        "local": "videos/027_0.mp4",
+        "sha256": "19e606c1180a931360db0b3811d21b12381599b569229747afc80ea14420384d"
+      },
+      {
+        "key": "027_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A dog is resting on the bed, then it suddenly gets up and starts playing with a toy.-2.mp4",
+        "local": "videos/027_1.mp4",
+        "sha256": "3e31979cd59414e583c0abe199768bd08ceb80cf4fd35abf8d1cc1ce2c65f1e8"
+      },
+      {
+        "key": "027_2",
+        "media": "Kling/Motion_Order_Understanding/A dog is resting on the bed, then it suddenly gets up and starts playing with a toy.-2.mp4",
+        "local": "videos/027_2.mp4",
+        "sha256": "4d04bb982316f1cb39076cb3f11996e697181efe41ea44da4ade007e32f6ec34"
+      },
+      {
+        "key": "027_3",
+        "media": "Sora/Motion_Order_Understanding/A dog is resting on the bed, then it suddenly gets up and starts playing with a toy.-2.mp4",
+        "local": "videos/027_3.mp4",
+        "sha256": "3e4ecfba176a8b2fa269e35899171b001da44c5c948fe38734fe643b2538e1a0"
+      }
+    ],
+    "seed": 2,
+    "human": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "case": 28,
+    "prompt": "A dog is running around the yard, then it suddenly stops and lies down in the shade.",
+    "actions": [
+      "running",
+      "lying down in the shade"
+    ],
+    "clips": [
+      {
+        "key": "028_0",
+        "media": "CogVideo/Motion_Order_Understanding/A dog is running around the yard, then it suddenly stops and lies down in the shade.-1.mp4",
+        "local": "videos/028_0.mp4",
+        "sha256": "84e44a2aaac8593b15618b0be11e328f33e37ee78bfa25a4c5a57a2bfb339136"
+      },
+      {
+        "key": "028_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A dog is running around the yard, then it suddenly stops and lies down in the shade.-1.mp4",
+        "local": "videos/028_1.mp4",
+        "sha256": "cb2b464f805ecd5e28d202de4dba06d96a8a863a9cb68098a2399530fb5e38fa"
+      },
+      {
+        "key": "028_2",
+        "media": "Kling/Motion_Order_Understanding/A dog is running around the yard, then it suddenly stops and lies down in the shade.-1.mp4",
+        "local": "videos/028_2.mp4",
+        "sha256": "6adc230d313850f5022076dfa813648b0befc95c2074588bff14c6cf6b1cb7a0"
+      },
+      {
+        "key": "028_3",
+        "media": "Sora/Motion_Order_Understanding/A dog is running around the yard, then it suddenly stops and lies down in the shade.-1.mp4",
+        "local": "videos/028_3.mp4",
+        "sha256": "10a904e3142fa6cd9dbe43ba2d673aff08e6b8ba71a2805546ba541b9ded16af"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      1,
+      0.5,
+      1,
+      0,
+      0.5,
+      1
+    ]
+  },
+  {
+    "case": 29,
+    "prompt": "A dog is running in the yard, then it suddenly starts sitting under a tree.",
+    "actions": [
+      "running in the yard",
+      "sitting under a tree"
+    ],
+    "clips": [
+      {
+        "key": "029_0",
+        "media": "CogVideo/Motion_Order_Understanding/A dog is running in the yard, then it suddenly starts sitting under a tree.-2.mp4",
+        "local": "videos/029_0.mp4",
+        "sha256": "336bbbd267ed742ce6ca166f1a91d776e6415d997723877593c95d004839e8d8"
+      },
+      {
+        "key": "029_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A dog is running in the yard, then it suddenly starts sitting under a tree.-2.mp4",
+        "local": "videos/029_1.mp4",
+        "sha256": "e74c4b32e827f7f2003a96ee42605aac2e0fe88bd823831be182013595813a15"
+      },
+      {
+        "key": "029_2",
+        "media": "Kling/Motion_Order_Understanding/A dog is running in the yard, then it suddenly starts sitting under a tree.-2.mp4",
+        "local": "videos/029_2.mp4",
+        "sha256": "d1bf7c20e1547df2e2d21ee09ace7a8b2fb1d26ae3a732bd377b7a32fae3afd1"
+      },
+      {
+        "key": "029_3",
+        "media": "Sora/Motion_Order_Understanding/A dog is running in the yard, then it suddenly starts sitting under a tree.-2.mp4",
+        "local": "videos/029_3.mp4",
+        "sha256": "9292d98bcb0e2b271a44eab0d6a7ff806d063c0ed8180268a5c48d5e92ea93c3"
+      }
+    ],
+    "seed": 2,
+    "human": [
+      0.5,
+      0.5,
+      1,
+      0.5,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 30,
+    "prompt": "A dog is running through the house, then it suddenly jumps onto the couch.",
+    "actions": [
+      "running through the house",
+      "jumping onto the couch"
+    ],
+    "clips": [
+      {
+        "key": "030_0",
+        "media": "CogVideo/Motion_Order_Understanding/A dog is running through the house, then it suddenly jumps onto the couch.-2.mp4",
+        "local": "videos/030_0.mp4",
+        "sha256": "20abbed44c654b14d4bfa90ad2db67ffa5d4c1ab5f69d65ab8b5d488fb6e8e62"
+      },
+      {
+        "key": "030_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A dog is running through the house, then it suddenly jumps onto the couch.-2.mp4",
+        "local": "videos/030_1.mp4",
+        "sha256": "0c3edf8bc2673b2375f5a7dd4880e6562320a2c8032f108e385874f9e3159cdf"
+      },
+      {
+        "key": "030_2",
+        "media": "Kling/Motion_Order_Understanding/A dog is running through the house, then it suddenly jumps onto the couch.-2.mp4",
+        "local": "videos/030_2.mp4",
+        "sha256": "fd61395c6d21908309ace26b2c540958548c10aac21dc4d76378f6e599fecb4a"
+      },
+      {
+        "key": "030_3",
+        "media": "Sora/Motion_Order_Understanding/A dog is running through the house, then it suddenly jumps onto the couch.-2.mp4",
+        "local": "videos/030_3.mp4",
+        "sha256": "42f4659854761db9abcc60854a0140815614c2aa45aab4ae190a8ab2fb4597f3"
+      }
+    ],
+    "seed": 2,
+    "human": [
+      1,
+      0.5,
+      1,
+      0,
+      0.5,
+      1
+    ]
+  },
+  {
+    "case": 31,
+    "prompt": "A dog is running through the park, then it suddenly starts jumping over logs.",
+    "actions": [
+      "running through the park",
+      "jumping over logs"
+    ],
+    "clips": [
+      {
+        "key": "031_0",
+        "media": "CogVideo/Motion_Order_Understanding/A dog is running through the park, then it suddenly starts jumping over logs.-2.mp4",
+        "local": "videos/031_0.mp4",
+        "sha256": "f1b56010152c44ed596294db2ba1a32f297fcaf0256b5b68e2a28fdf4a36e7ab"
+      },
+      {
+        "key": "031_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A dog is running through the park, then it suddenly starts jumping over logs.-2.mp4",
+        "local": "videos/031_1.mp4",
+        "sha256": "b982490ffdc0f7075eab1164f4fae9538322eafc716e382c4e62aa71b2943669"
+      },
+      {
+        "key": "031_2",
+        "media": "Kling/Motion_Order_Understanding/A dog is running through the park, then it suddenly starts jumping over logs.-2.mp4",
+        "local": "videos/031_2.mp4",
+        "sha256": "157b05c68f78ae078a22edc4dbc92bc5c77d7a663e0cf507b4c2842fe015c3c6"
+      },
+      {
+        "key": "031_3",
+        "media": "Sora/Motion_Order_Understanding/A dog is running through the park, then it suddenly starts jumping over logs.-2.mp4",
+        "local": "videos/031_3.mp4",
+        "sha256": "54f5af0f5fbda6527cfe02e0824df17d84a9d4a5892758924df6ea0238a33dc5"
+      }
+    ],
+    "seed": 2,
+    "human": [
+      0,
+      0,
+      0,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "case": 32,
+    "prompt": "A dog is sitting by the door, then it suddenly starts running in circles.",
+    "actions": [
+      "sitting",
+      "running in circles"
+    ],
+    "clips": [
+      {
+        "key": "032_0",
+        "media": "CogVideo/Motion_Order_Understanding/A dog is sitting by the door, then it suddenly starts running in circles.-0.mp4",
+        "local": "videos/032_0.mp4",
+        "sha256": "06a7a95ad1ab01835bc59edd18a364c2809fc77226da299781992fcd7381cf13"
+      },
+      {
+        "key": "032_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A dog is sitting by the door, then it suddenly starts running in circles.-0.mp4",
+        "local": "videos/032_1.mp4",
+        "sha256": "078ca1998543a62e1179302f83450f1bef50916266a826f9264f03b99a2e9082"
+      },
+      {
+        "key": "032_2",
+        "media": "Kling/Motion_Order_Understanding/A dog is sitting by the door, then it suddenly starts running in circles.-0.mp4",
+        "local": "videos/032_2.mp4",
+        "sha256": "bcfb96c3cfb5fc6b516dab68f78385bf04570dc112f9e687751db27c8db28db6"
+      },
+      {
+        "key": "032_3",
+        "media": "Sora/Motion_Order_Understanding/A dog is sitting by the door, then it suddenly starts running in circles.-0.mp4",
+        "local": "videos/032_3.mp4",
+        "sha256": "7108b382eb316654fb1b55e2f05c3bc7fa99cf026511fee9875314a0ae98791c"
+      }
+    ],
+    "seed": 0,
+    "human": [
+      1,
+      0.5,
+      0.5,
+      0,
+      0,
+      0.5
+    ]
+  },
+  {
+    "case": 33,
+    "prompt": "A dog is sitting in the yard, then it suddenly starts running in circles.",
+    "actions": [
+      "sitting in the yard",
+      "running in circles"
+    ],
+    "clips": [
+      {
+        "key": "033_0",
+        "media": "CogVideo/Motion_Order_Understanding/A dog is sitting in the yard, then it suddenly starts running in circles.-2.mp4",
+        "local": "videos/033_0.mp4",
+        "sha256": "d9ac16f5060e499e5d694d93f03fd68d766411868a61f338f1674c6292dd1453"
+      },
+      {
+        "key": "033_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A dog is sitting in the yard, then it suddenly starts running in circles.-2.mp4",
+        "local": "videos/033_1.mp4",
+        "sha256": "c3534ef243dbecf5d91a29a9c670b8fe69b5394cf0c91173ef27186c70a8dfcd"
+      },
+      {
+        "key": "033_2",
+        "media": "Kling/Motion_Order_Understanding/A dog is sitting in the yard, then it suddenly starts running in circles.-2.mp4",
+        "local": "videos/033_2.mp4",
+        "sha256": "b6dd54730b67cef269edf4129edf1a107a1592e02f1ef3ce95a31b9932731b26"
+      },
+      {
+        "key": "033_3",
+        "media": "Sora/Motion_Order_Understanding/A dog is sitting in the yard, then it suddenly starts running in circles.-2.mp4",
+        "local": "videos/033_3.mp4",
+        "sha256": "bf3f1c1f9c2c7105a54a09d8a2e00164f3b54947bfbf4ced8680359406f5ceb9"
+      }
+    ],
+    "seed": 2,
+    "human": [
+      0.5,
+      0,
+      0,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "case": 34,
+    "prompt": "A dog is sleeping on the couch, then it suddenly gets up and starts wagging its tail.",
+    "actions": [
+      "sleeping",
+      "get up and wag tail"
+    ],
+    "clips": [
+      {
+        "key": "034_0",
+        "media": "CogVideo/Motion_Order_Understanding/A dog is sleeping on the couch, then it suddenly gets up and starts wagging its tail.-1.mp4",
+        "local": "videos/034_0.mp4",
+        "sha256": "390d94563bcbca1abc2986d5bd55e9abd467ac95c5ac3e338894dc6284eba5f4"
+      },
+      {
+        "key": "034_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A dog is sleeping on the couch, then it suddenly gets up and starts wagging its tail.-1.mp4",
+        "local": "videos/034_1.mp4",
+        "sha256": "b8a250729df7481dac3b346638cc2f8199cc0e4b071da5a158faa4533d63d56b"
+      },
+      {
+        "key": "034_2",
+        "media": "Kling/Motion_Order_Understanding/A dog is sleeping on the couch, then it suddenly gets up and starts wagging its tail.-1.mp4",
+        "local": "videos/034_2.mp4",
+        "sha256": "0a3290144c10479d30608a62b3bfbe1a470f19f703e84960355ec58c0330c28d"
+      },
+      {
+        "key": "034_3",
+        "media": "Sora/Motion_Order_Understanding/A dog is sleeping on the couch, then it suddenly gets up and starts wagging its tail.-1.mp4",
+        "local": "videos/034_3.mp4",
+        "sha256": "b70e35c7cd6b34361c70044123d62dbe4d055dc82a9bac041130f53a1b1c506b"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      0.5,
+      0.5,
+      1,
+      0.5,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 35,
+    "prompt": "A horse is eating grass, then it suddenly starts trotting around in a circle.",
+    "actions": [
+      "eating grass",
+      "trotting around in a circle"
+    ],
+    "clips": [
+      {
+        "key": "035_0",
+        "media": "CogVideo/Motion_Order_Understanding/A horse is eating grass, then it suddenly starts trotting around in a circle.-2.mp4",
+        "local": "videos/035_0.mp4",
+        "sha256": "3d28318b75559a9bb08d890f9f361d215cb5037e10c30521e5bb18c4911a451c"
+      },
+      {
+        "key": "035_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A horse is eating grass, then it suddenly starts trotting around in a circle.-2.mp4",
+        "local": "videos/035_1.mp4",
+        "sha256": "bbf591c12b8c9c8d1dedbe5bf3c878194f58a142d7c7c6111d8de2e5a85e3498"
+      },
+      {
+        "key": "035_2",
+        "media": "Kling/Motion_Order_Understanding/A horse is eating grass, then it suddenly starts trotting around in a circle.-2.mp4",
+        "local": "videos/035_2.mp4",
+        "sha256": "7301aa386148da61455ba5e888cfb376473566f7f12976d9e09f2c2d320e77c0"
+      },
+      {
+        "key": "035_3",
+        "media": "Sora/Motion_Order_Understanding/A horse is eating grass, then it suddenly starts trotting around in a circle.-2.mp4",
+        "local": "videos/035_3.mp4",
+        "sha256": "01989212e02eb06e04ad27b5ab27a851b630a0c86c4b40e0ea8e4fb5bd77c051"
+      }
+    ],
+    "seed": 2,
+    "human": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "case": 36,
+    "prompt": "A horse is grazing in the field, then it suddenly starts running across the meadow.",
+    "actions": [
+      "grazing in the field",
+      "running across the meadow"
+    ],
+    "clips": [
+      {
+        "key": "036_0",
+        "media": "CogVideo/Motion_Order_Understanding/A horse is grazing in the field, then it suddenly starts running across the meadow.-0.mp4",
+        "local": "videos/036_0.mp4",
+        "sha256": "2ed1818ab32124df6f447e9078b4708e01e73cb21418d67e4788b86ece72bea2"
+      },
+      {
+        "key": "036_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A horse is grazing in the field, then it suddenly starts running across the meadow.-0.mp4",
+        "local": "videos/036_1.mp4",
+        "sha256": "82966964b35973265a21d8560c7bcf6b4aaff8afb3a20f627c473b53a6abb4be"
+      },
+      {
+        "key": "036_2",
+        "media": "Kling/Motion_Order_Understanding/A horse is grazing in the field, then it suddenly starts running across the meadow.-0.mp4",
+        "local": "videos/036_2.mp4",
+        "sha256": "a10f323d952b8366b1a0b556036d57c9545b7a5e1e326536942bf6038853c46a"
+      },
+      {
+        "key": "036_3",
+        "media": "Sora/Motion_Order_Understanding/A horse is grazing in the field, then it suddenly starts running across the meadow.-0.mp4",
+        "local": "videos/036_3.mp4",
+        "sha256": "9f06ecfc31143d55c157a11c793e0084e15dd52000bd30c292ead66c212e1731"
+      }
+    ],
+    "seed": 0,
+    "human": [
+      1,
+      0,
+      0.5,
+      0,
+      0,
+      0.5
+    ]
+  },
+  {
+    "case": 37,
+    "prompt": "A horse is grazing near a fence, then it suddenly starts running across the field.",
+    "actions": [
+      "grazing near a fence",
+      "running across the field"
+    ],
+    "clips": [
+      {
+        "key": "037_0",
+        "media": "CogVideo/Motion_Order_Understanding/A horse is grazing near a fence, then it suddenly starts running across the field.-1.mp4",
+        "local": "videos/037_0.mp4",
+        "sha256": "11b66b7c16d6f5bdbe056df77759b8fad23c6d480acebaf00e5c101a354f6404"
+      },
+      {
+        "key": "037_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A horse is grazing near a fence, then it suddenly starts running across the field.-1.mp4",
+        "local": "videos/037_1.mp4",
+        "sha256": "83a0387cb333fd682bdcb776b2c041217f680a4bfe795ffc7f3ec8ad876fb2c0"
+      },
+      {
+        "key": "037_2",
+        "media": "Kling/Motion_Order_Understanding/A horse is grazing near a fence, then it suddenly starts running across the field.-1.mp4",
+        "local": "videos/037_2.mp4",
+        "sha256": "487db79ca30a893eb752b1979b432586bcfd8e24c8062525f81bb1ab6c5aa80f"
+      },
+      {
+        "key": "037_3",
+        "media": "Sora/Motion_Order_Understanding/A horse is grazing near a fence, then it suddenly starts running across the field.-1.mp4",
+        "local": "videos/037_3.mp4",
+        "sha256": "5acf958e088e0790eb6db2415b4d743749a8b121b39a1906a9c2782529036137"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      0,
+      0.5,
+      0,
+      1,
+      0.5,
+      0
+    ]
+  },
+  {
+    "case": 38,
+    "prompt": "A horse is grazing on grass, then it suddenly starts trotting to the barn.",
+    "actions": [
+      "grazing on grass",
+      "trotting to the barn"
+    ],
+    "clips": [
+      {
+        "key": "038_0",
+        "media": "CogVideo/Motion_Order_Understanding/A horse is grazing on grass, then it suddenly starts trotting to the barn.-1.mp4",
+        "local": "videos/038_0.mp4",
+        "sha256": "19a6f95b8d3fe7c9aacd8dcb65dda341151e788b17736b665c316c1432c4f696"
+      },
+      {
+        "key": "038_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A horse is grazing on grass, then it suddenly starts trotting to the barn.-1.mp4",
+        "local": "videos/038_1.mp4",
+        "sha256": "00021ebc3703750c613c86ff8e92475c137bf703b9a7b31430ca428606d7f23d"
+      },
+      {
+        "key": "038_2",
+        "media": "Kling/Motion_Order_Understanding/A horse is grazing on grass, then it suddenly starts trotting to the barn.-1.mp4",
+        "local": "videos/038_2.mp4",
+        "sha256": "0a14778195045fbd5f63b27866863ee7b11dc29d3b0a1611fd6cbebf61730210"
+      },
+      {
+        "key": "038_3",
+        "media": "Sora/Motion_Order_Understanding/A horse is grazing on grass, then it suddenly starts trotting to the barn.-1.mp4",
+        "local": "videos/038_3.mp4",
+        "sha256": "04f4fa125c7a3fc39e67967eb1238c0ae9211bb2f0132e9e178877f3bd66d7b8"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      0.5,
+      1,
+      1,
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "case": 39,
+    "prompt": "A horse is running along the beach, then it suddenly stops and starts grazing.",
+    "actions": [
+      "running along the beach",
+      "grazing"
+    ],
+    "clips": [
+      {
+        "key": "039_0",
+        "media": "CogVideo/Motion_Order_Understanding/A horse is running along the beach, then it suddenly stops and starts grazing.-0.mp4",
+        "local": "videos/039_0.mp4",
+        "sha256": "adc2c8d743603b70d7a7b26f08a88685af43c51192492b9ed58b23ee722e7890"
+      },
+      {
+        "key": "039_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A horse is running along the beach, then it suddenly stops and starts grazing.-0.mp4",
+        "local": "videos/039_1.mp4",
+        "sha256": "4bf7220dd1b2f4e3c954f71581fb1c5f6e73da83e01a1e92c1dd1cc2e2a024d6"
+      },
+      {
+        "key": "039_2",
+        "media": "Kling/Motion_Order_Understanding/A horse is running along the beach, then it suddenly stops and starts grazing.-0.mp4",
+        "local": "videos/039_2.mp4",
+        "sha256": "87fa790de9134344c4b2c4dee7baafb169364ffd5922eb5b8d86c1ada9d861dd"
+      },
+      {
+        "key": "039_3",
+        "media": "Sora/Motion_Order_Understanding/A horse is running along the beach, then it suddenly stops and starts grazing.-0.mp4",
+        "local": "videos/039_3.mp4",
+        "sha256": "b9c00dda21c8dc0da904d6af15e3294b1fa8f3987d7beb89de9995c60140495d"
+      }
+    ],
+    "seed": 0,
+    "human": [
+      0.5,
+      0,
+      0.5,
+      0,
+      0.5,
+      1
+    ]
+  },
+  {
+    "case": 40,
+    "prompt": "A horse is running in the field, then it suddenly starts walking calmly.",
+    "actions": [
+      "running",
+      "walking calmly"
+    ],
+    "clips": [
+      {
+        "key": "040_0",
+        "media": "CogVideo/Motion_Order_Understanding/A horse is running in the field, then it suddenly starts walking calmly.-0.mp4",
+        "local": "videos/040_0.mp4",
+        "sha256": "9cabd7efe9620a8c4c50a3e72b74b1455b2a1c99e5f2cd47e0c6728c2cc77e50"
+      },
+      {
+        "key": "040_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A horse is running in the field, then it suddenly starts walking calmly.-0.mp4",
+        "local": "videos/040_1.mp4",
+        "sha256": "e42c02ecfa025190ec0fb7e5f1155edfe5538e84988b5238f99e9432deb2dc61"
+      },
+      {
+        "key": "040_2",
+        "media": "Kling/Motion_Order_Understanding/A horse is running in the field, then it suddenly starts walking calmly.-0.mp4",
+        "local": "videos/040_2.mp4",
+        "sha256": "439037d7147f30af528e0a6cabbd411e9215fd369c8a4e4a14f6ad4d38e9449b"
+      },
+      {
+        "key": "040_3",
+        "media": "Sora/Motion_Order_Understanding/A horse is running in the field, then it suddenly starts walking calmly.-0.mp4",
+        "local": "videos/040_3.mp4",
+        "sha256": "6a2eeb8883cd76d7d5539f1eeb143521e0e14bc1f4e6dfae012e6fccca968d86"
+      }
+    ],
+    "seed": 0,
+    "human": [
+      0.5,
+      0,
+      0.5,
+      0,
+      0.5,
+      1
+    ]
+  },
+  {
+    "case": 41,
+    "prompt": "A horse is standing by the fence, then it suddenly starts walking to the barn.",
+    "actions": [
+      "standing by the fence",
+      "walking to the barn"
+    ],
+    "clips": [
+      {
+        "key": "041_0",
+        "media": "CogVideo/Motion_Order_Understanding/A horse is standing by the fence, then it suddenly starts walking to the barn.-1.mp4",
+        "local": "videos/041_0.mp4",
+        "sha256": "6c3cf7dfdebdc1dd3b28070828469fc672eb26c3b4456045279191a2b318638e"
+      },
+      {
+        "key": "041_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A horse is standing by the fence, then it suddenly starts walking to the barn.-1.mp4",
+        "local": "videos/041_1.mp4",
+        "sha256": "de17c246e306668ce7709753ecaae837bd8ee3700b94e8e3db3792308e208389"
+      },
+      {
+        "key": "041_2",
+        "media": "Kling/Motion_Order_Understanding/A horse is standing by the fence, then it suddenly starts walking to the barn.-1.mp4",
+        "local": "videos/041_2.mp4",
+        "sha256": "cfac781a23541466ea8b885c632a232b5b278fa0de9180c41b07aa4a7a783c46"
+      },
+      {
+        "key": "041_3",
+        "media": "Sora/Motion_Order_Understanding/A horse is standing by the fence, then it suddenly starts walking to the barn.-1.mp4",
+        "local": "videos/041_3.mp4",
+        "sha256": "611b648c9e9941e1a72058da7aebe7204902cfe6015d30c2d7f509a75626ce39"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      0.5,
+      0,
+      0.5,
+      0,
+      0.5,
+      1
+    ]
+  },
+  {
+    "case": 42,
+    "prompt": "A horse is standing in the barn, then it suddenly starts shaking its mane.",
+    "actions": [
+      "standing in the barn",
+      "shaking its mane"
+    ],
+    "clips": [
+      {
+        "key": "042_0",
+        "media": "CogVideo/Motion_Order_Understanding/A horse is standing in the barn, then it suddenly starts shaking its mane.-2.mp4",
+        "local": "videos/042_0.mp4",
+        "sha256": "d628983ddf804250a5075a161730a25beb7ecc3c5f575b07d7fb7a1cd932c3d3"
+      },
+      {
+        "key": "042_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A horse is standing in the barn, then it suddenly starts shaking its mane.-2.mp4",
+        "local": "videos/042_1.mp4",
+        "sha256": "7a69f318386239b1092f3c17ec2349e420b36f4e858d15fd09f78ba27e376aa5"
+      },
+      {
+        "key": "042_2",
+        "media": "Kling/Motion_Order_Understanding/A horse is standing in the barn, then it suddenly starts shaking its mane.-2.mp4",
+        "local": "videos/042_2.mp4",
+        "sha256": "7b4609e026f8ff901d6706cdf147f0bbddae549b990b2777b3224007d3eecd7d"
+      },
+      {
+        "key": "042_3",
+        "media": "Sora/Motion_Order_Understanding/A horse is standing in the barn, then it suddenly starts shaking its mane.-2.mp4",
+        "local": "videos/042_3.mp4",
+        "sha256": "126a9fbc1271814646cb5fe0d09276caf2dce0951abdcb15f68fe7fc01e15d91"
+      }
+    ],
+    "seed": 2,
+    "human": [
+      1,
+      0.5,
+      1,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 43,
+    "prompt": "A horse is standing in the stable, then it suddenly starts chewing hay.",
+    "actions": [
+      "standing",
+      "chewing hay"
+    ],
+    "clips": [
+      {
+        "key": "043_0",
+        "media": "CogVideo/Motion_Order_Understanding/A horse is standing in the stable, then it suddenly starts chewing hay.-2.mp4",
+        "local": "videos/043_0.mp4",
+        "sha256": "a963f118ecc32b5bd77897456117755f9d1a70f45469a2d59c9e94e49a27ce0a"
+      },
+      {
+        "key": "043_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A horse is standing in the stable, then it suddenly starts chewing hay.-2.mp4",
+        "local": "videos/043_1.mp4",
+        "sha256": "721eea3fc7ab6dd5b477176f0c4b8f2cc7a37805fe7831e15017f83ed23f0735"
+      },
+      {
+        "key": "043_2",
+        "media": "Kling/Motion_Order_Understanding/A horse is standing in the stable, then it suddenly starts chewing hay.-2.mp4",
+        "local": "videos/043_2.mp4",
+        "sha256": "cc9133599a3f8cd008c65427a7a19048d705f053731840a88b8e2a701a1831b0"
+      },
+      {
+        "key": "043_3",
+        "media": "Sora/Motion_Order_Understanding/A horse is standing in the stable, then it suddenly starts chewing hay.-2.mp4",
+        "local": "videos/043_3.mp4",
+        "sha256": "9ac997a7d47a57f49027440d6d46a8100c94bd9637d0366b50ba287131828f64"
+      }
+    ],
+    "seed": 2,
+    "human": [
+      0.5,
+      0.5,
+      0,
+      0.5,
+      0,
+      0
+    ]
+  },
+  {
+    "case": 44,
+    "prompt": "A horse is standing still, then it suddenly starts trotting around in a circle.",
+    "actions": [
+      "standing still",
+      "trotting around in a circle"
+    ],
+    "clips": [
+      {
+        "key": "044_0",
+        "media": "CogVideo/Motion_Order_Understanding/A horse is standing still, then it suddenly starts trotting around in a circle.-1.mp4",
+        "local": "videos/044_0.mp4",
+        "sha256": "edf99828cd5aacf1e11d7df7b61e0987b855a3b8566e4a89f96980963869ee35"
+      },
+      {
+        "key": "044_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A horse is standing still, then it suddenly starts trotting around in a circle.-1.mp4",
+        "local": "videos/044_1.mp4",
+        "sha256": "b317a9c501d81d228abea61042b5f0a442843d032da5aae8f6c29cd78012f1c0"
+      },
+      {
+        "key": "044_2",
+        "media": "Kling/Motion_Order_Understanding/A horse is standing still, then it suddenly starts trotting around in a circle.-1.mp4",
+        "local": "videos/044_2.mp4",
+        "sha256": "e3c930a12522f60ae7be9c18fa21aca6060c5e4ce9a0010683d393e807b217aa"
+      },
+      {
+        "key": "044_3",
+        "media": "Sora/Motion_Order_Understanding/A horse is standing still, then it suddenly starts trotting around in a circle.-1.mp4",
+        "local": "videos/044_3.mp4",
+        "sha256": "77098ed28466feacde1aab692e1bd889bed6e2022ed901c494aaa8cee82899c5"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0.5
+    ]
+  },
+  {
+    "case": 45,
+    "prompt": "A horse is trotting around a stable, then it suddenly stops to drink water.",
+    "actions": [
+      "trotting around a stable",
+      "drinking water"
+    ],
+    "clips": [
+      {
+        "key": "045_0",
+        "media": "CogVideo/Motion_Order_Understanding/A horse is trotting around a stable, then it suddenly stops to drink water.-0.mp4",
+        "local": "videos/045_0.mp4",
+        "sha256": "c7739b44665d4775028229b6917f708b211802c984fbb3a6507511bc214e28ab"
+      },
+      {
+        "key": "045_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A horse is trotting around a stable, then it suddenly stops to drink water.-0.mp4",
+        "local": "videos/045_1.mp4",
+        "sha256": "5974b2f1ee98d444fc816df21b7a3b8be2a200d5ac564915ef0027c094eba1a1"
+      },
+      {
+        "key": "045_2",
+        "media": "Kling/Motion_Order_Understanding/A horse is trotting around a stable, then it suddenly stops to drink water.-0.mp4",
+        "local": "videos/045_2.mp4",
+        "sha256": "1e2887de99beff29dd6a23c7627e17ff601da0497c423ee5d0fe8e59b3824be9"
+      },
+      {
+        "key": "045_3",
+        "media": "Sora/Motion_Order_Understanding/A horse is trotting around a stable, then it suddenly stops to drink water.-0.mp4",
+        "local": "videos/045_3.mp4",
+        "sha256": "7a6bc6b159352b2c3965c4f568d049df0c2e52db4004e59c8ca83c8587eab298"
+      }
+    ],
+    "seed": 0,
+    "human": [
+      0,
+      0,
+      0,
+      0,
+      0.5,
+      1
+    ]
+  },
+  {
+    "case": 46,
+    "prompt": "A horse is trotting in the field, then it suddenly starts drinking from a stream.",
+    "actions": [
+      "trotting in the field",
+      "drinking from a stream"
+    ],
+    "clips": [
+      {
+        "key": "046_0",
+        "media": "CogVideo/Motion_Order_Understanding/A horse is trotting in the field, then it suddenly starts drinking from a stream.-1.mp4",
+        "local": "videos/046_0.mp4",
+        "sha256": "e244c8808593c9dc5adeb47309b32f1b1b50c8bba70c6491eb3a6e09f4837d1a"
+      },
+      {
+        "key": "046_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A horse is trotting in the field, then it suddenly starts drinking from a stream.-1.mp4",
+        "local": "videos/046_1.mp4",
+        "sha256": "3dbd402c8b4160a0c15a6cbc7f3bb86e06fbef88e6437c5480952225292cd486"
+      },
+      {
+        "key": "046_2",
+        "media": "Kling/Motion_Order_Understanding/A horse is trotting in the field, then it suddenly starts drinking from a stream.-1.mp4",
+        "local": "videos/046_2.mp4",
+        "sha256": "4a0ae50f75cba3741d887acf1798851967be578e8f5a9e3de110252fc0bd6e2a"
+      },
+      {
+        "key": "046_3",
+        "media": "Sora/Motion_Order_Understanding/A horse is trotting in the field, then it suddenly starts drinking from a stream.-1.mp4",
+        "local": "videos/046_3.mp4",
+        "sha256": "d1bf6273cba30042c0a808c2cf45cf818ad5d283ae0a9a618fdac6ebbad33599"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      0,
+      0.5,
+      0,
+      1,
+      0.5,
+      0
+    ]
+  },
+  {
+    "case": 47,
+    "prompt": "A horse is walking along a trail, then it suddenly starts galloping.",
+    "actions": [
+      "walking along a trail",
+      "galloping"
+    ],
+    "clips": [
+      {
+        "key": "047_0",
+        "media": "CogVideo/Motion_Order_Understanding/A horse is walking along a trail, then it suddenly starts galloping.-0.mp4",
+        "local": "videos/047_0.mp4",
+        "sha256": "f4127cfe387ea643bafe85d180c840770d6265069455a6aa4b3a2b2b3e695a4d"
+      },
+      {
+        "key": "047_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A horse is walking along a trail, then it suddenly starts galloping.-0.mp4",
+        "local": "videos/047_1.mp4",
+        "sha256": "1a268ade23d3a52f214a411df45709442e9bcd6c1a3c6a7912dca463e7c3dea9"
+      },
+      {
+        "key": "047_2",
+        "media": "Kling/Motion_Order_Understanding/A horse is walking along a trail, then it suddenly starts galloping.-0.mp4",
+        "local": "videos/047_2.mp4",
+        "sha256": "8dad7f54258a83177212ccfd4ea59db33db812572582e31dd889ae0761450254"
+      },
+      {
+        "key": "047_3",
+        "media": "Sora/Motion_Order_Understanding/A horse is walking along a trail, then it suddenly starts galloping.-0.mp4",
+        "local": "videos/047_3.mp4",
+        "sha256": "9ba6bc05016c307ea8b464c9d77759f0d34b78b855df5372d73c53c055cfc515"
+      }
+    ],
+    "seed": 0,
+    "human": [
+      0,
+      0.5,
+      0.5,
+      1,
+      1,
+      0.5
+    ]
+  },
+  {
+    "case": 48,
+    "prompt": "A horse is walking in the field, then it suddenly starts galloping in the distance.",
+    "actions": [
+      "walking in the field",
+      "galloping in the distance"
+    ],
+    "clips": [
+      {
+        "key": "048_0",
+        "media": "CogVideo/Motion_Order_Understanding/A horse is walking in the field, then it suddenly starts galloping in the distance.-2.mp4",
+        "local": "videos/048_0.mp4",
+        "sha256": "8ebc4315bea57c616f91f69ca2c29504d4146dab5680537f7e0771dd527e289d"
+      },
+      {
+        "key": "048_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A horse is walking in the field, then it suddenly starts galloping in the distance.-2.mp4",
+        "local": "videos/048_1.mp4",
+        "sha256": "e0cb5f4d89375066294faa9f0387411440e0355851b19cb64537c20cc9617a1b"
+      },
+      {
+        "key": "048_2",
+        "media": "Kling/Motion_Order_Understanding/A horse is walking in the field, then it suddenly starts galloping in the distance.-2.mp4",
+        "local": "videos/048_2.mp4",
+        "sha256": "7db0afb6809def5525e2427630008dde3d2e73ebdff608e88b970baf653ada40"
+      },
+      {
+        "key": "048_3",
+        "media": "Sora/Motion_Order_Understanding/A horse is walking in the field, then it suddenly starts galloping in the distance.-2.mp4",
+        "local": "videos/048_3.mp4",
+        "sha256": "675a494c651466c9deb9a3936da24be7625930bea97f6f2b90c04ec0fa29f49d"
+      }
+    ],
+    "seed": 2,
+    "human": [
+      0,
+      0,
+      0,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "case": 49,
+    "prompt": "A horse is walking slowly, then it suddenly starts trotting.",
+    "actions": [
+      "walking slowly",
+      "trotting"
+    ],
+    "clips": [
+      {
+        "key": "049_0",
+        "media": "CogVideo/Motion_Order_Understanding/A horse is walking slowly, then it suddenly starts trotting.-2.mp4",
+        "local": "videos/049_0.mp4",
+        "sha256": "ab2d0c3110fea2c016166fceb2ee5d97cbd8550eabb1f98454430473a86a55d9"
+      },
+      {
+        "key": "049_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A horse is walking slowly, then it suddenly starts trotting.-2.mp4",
+        "local": "videos/049_1.mp4",
+        "sha256": "7e76eea55d8c65845736b2ac7299e671ddd1ccb0b2cc8ab38b91f974c437f032"
+      },
+      {
+        "key": "049_2",
+        "media": "Kling/Motion_Order_Understanding/A horse is walking slowly, then it suddenly starts trotting.-2.mp4",
+        "local": "videos/049_2.mp4",
+        "sha256": "5070346cccefe1d7287e9b22d665545f054491e1f30d5e856ca67ff05d0309c2"
+      },
+      {
+        "key": "049_3",
+        "media": "Sora/Motion_Order_Understanding/A horse is walking slowly, then it suddenly starts trotting.-2.mp4",
+        "local": "videos/049_3.mp4",
+        "sha256": "93c16670b78526ad344b9d597c4c0408b34938b8cb03a89040f0868437d3b8d8"
+      }
+    ],
+    "seed": 2,
+    "human": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "case": 50,
+    "prompt": "A person is brushing their teeth, then they suddenly start making breakfast.",
+    "actions": [
+      "brushing teeth",
+      "making breakfast"
+    ],
+    "clips": [
+      {
+        "key": "050_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is brushing their teeth, then they suddenly start making breakfast.-1.mp4",
+        "local": "videos/050_0.mp4",
+        "sha256": "a8e8bce40e7a8e500936c4992b30419cf7dcc27beba2a80c183f8c36800f89b5"
+      },
+      {
+        "key": "050_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is brushing their teeth, then they suddenly start making breakfast.-1.mp4",
+        "local": "videos/050_1.mp4",
+        "sha256": "9072c069acf2a8da1b92257a7644769c301608f978ac471f81c5fa631faf2c52"
+      },
+      {
+        "key": "050_2",
+        "media": "Kling/Motion_Order_Understanding/A person is brushing their teeth, then they suddenly start making breakfast.-1.mp4",
+        "local": "videos/050_2.mp4",
+        "sha256": "2d0bdb12992f1f150593f84d5e5627968f8e17f3b2f0361d2fb58ec3c1baf12f"
+      },
+      {
+        "key": "050_3",
+        "media": "Sora/Motion_Order_Understanding/A person is brushing their teeth, then they suddenly start making breakfast.-1.mp4",
+        "local": "videos/050_3.mp4",
+        "sha256": "a9e229def5288ac1b94a610f5409586e60504161586706f59759fdfcfd2d8d20"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      0.5,
+      0,
+      1,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 51,
+    "prompt": "A person is checking their calendar, then they suddenly get up and start folding clothes.",
+    "actions": [
+      "checking their calendar",
+      "get up and fold clothes"
+    ],
+    "clips": [
+      {
+        "key": "051_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is checking their calendar, then they suddenly get up and start folding clothes.-1.mp4",
+        "local": "videos/051_0.mp4",
+        "sha256": "ece5936ce7865b8be86f81212cc7e353ef0bc22dcbe2fd5a1c167fc5de1e3161"
+      },
+      {
+        "key": "051_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is checking their calendar, then they suddenly get up and start folding clothes.-1.mp4",
+        "local": "videos/051_1.mp4",
+        "sha256": "56e735fb319759217a5d323847bc8ee7246fe6a878585593bac6586f56d90ce9"
+      },
+      {
+        "key": "051_2",
+        "media": "Kling/Motion_Order_Understanding/A person is checking their calendar, then they suddenly get up and start folding clothes.-1.mp4",
+        "local": "videos/051_2.mp4",
+        "sha256": "2417758ba826e5aced068001922b7847f7a61a7d4626a95a405751caf27a7c96"
+      },
+      {
+        "key": "051_3",
+        "media": "Sora/Motion_Order_Understanding/A person is checking their calendar, then they suddenly get up and start folding clothes.-1.mp4",
+        "local": "videos/051_3.mp4",
+        "sha256": "f86579ed9a96738d9ed4a943bed4d94698efa82a56fb65d7a6f952bd77256d1f"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      1,
+      1,
+      1,
+      0.5,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 52,
+    "prompt": "A person is checking their email, then they suddenly start making a phone call.",
+    "actions": [
+      "checking their email",
+      "making a phone call"
+    ],
+    "clips": [
+      {
+        "key": "052_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is checking their email, then they suddenly start making a phone call.-1.mp4",
+        "local": "videos/052_0.mp4",
+        "sha256": "702bac4e961af3c7f4084bfc58688f21a70ba6cc0dd5ee330bfa969d2df84310"
+      },
+      {
+        "key": "052_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is checking their email, then they suddenly start making a phone call.-1.mp4",
+        "local": "videos/052_1.mp4",
+        "sha256": "42f5f1a0f860479b3a0d3502bb9cf2ea09b4c0526540d1985f57fa336b49d243"
+      },
+      {
+        "key": "052_2",
+        "media": "Kling/Motion_Order_Understanding/A person is checking their email, then they suddenly start making a phone call.-1.mp4",
+        "local": "videos/052_2.mp4",
+        "sha256": "ccc9d60da34df3c40d4d9992d40ac7d83d3add6bb5d389c24a8684fa5eb78f79"
+      },
+      {
+        "key": "052_3",
+        "media": "Sora/Motion_Order_Understanding/A person is checking their email, then they suddenly start making a phone call.-1.mp4",
+        "local": "videos/052_3.mp4",
+        "sha256": "977a367620d31a3952f121395c6690f9f8539bc5fcd6a49f83d7cac2856864d9"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      1,
+      1,
+      1,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "case": 53,
+    "prompt": "A person is checking their phone, then they suddenly start watering the plants.",
+    "actions": [
+      "checking their phone",
+      "watering the plants"
+    ],
+    "clips": [
+      {
+        "key": "053_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is checking their phone, then they suddenly start watering the plants.-2.mp4",
+        "local": "videos/053_0.mp4",
+        "sha256": "8f00cf00db671803d0901eba86bb530ef352744df295269a0571cfb0d688ed96"
+      },
+      {
+        "key": "053_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is checking their phone, then they suddenly start watering the plants.-2.mp4",
+        "local": "videos/053_1.mp4",
+        "sha256": "ef41051838efe6701cead6c6325f82061029013251de7d8041e340965919f2e9"
+      },
+      {
+        "key": "053_2",
+        "media": "Kling/Motion_Order_Understanding/A person is checking their phone, then they suddenly start watering the plants.-2.mp4",
+        "local": "videos/053_2.mp4",
+        "sha256": "0b40992507a4222fb28b8244d245d55fe00897a9ce728a4293bdaee425a1831f"
+      },
+      {
+        "key": "053_3",
+        "media": "Sora/Motion_Order_Understanding/A person is checking their phone, then they suddenly start watering the plants.-2.mp4",
+        "local": "videos/053_3.mp4",
+        "sha256": "5b8d40014adedff258f6354ae41e9c6725ffdd72b3f058743f95b45e0cd5bc26"
+      }
+    ],
+    "seed": 2,
+    "human": [
+      0.5,
+      0.5,
+      1,
+      0.5,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 54,
+    "prompt": "A person is cleaning the kitchen, then they suddenly start mopping the floor.",
+    "actions": [
+      "cleaning the kitchen",
+      "mopping the floor"
+    ],
+    "clips": [
+      {
+        "key": "054_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is cleaning the kitchen, then they suddenly start mopping the floor.-0.mp4",
+        "local": "videos/054_0.mp4",
+        "sha256": "5c38407b5078a444116ba189272ba5b0cc2848a7a923dbd930769eed00c2381e"
+      },
+      {
+        "key": "054_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is cleaning the kitchen, then they suddenly start mopping the floor.-0.mp4",
+        "local": "videos/054_1.mp4",
+        "sha256": "3d8d1e48300c51c1e673e9db540009c8c10329db6ef0c027e24e4e55bd26a115"
+      },
+      {
+        "key": "054_2",
+        "media": "Kling/Motion_Order_Understanding/A person is cleaning the kitchen, then they suddenly start mopping the floor.-0.mp4",
+        "local": "videos/054_2.mp4",
+        "sha256": "f80b0ecdf88a96cea860c42d1333f2963266d14377f4f5811cfe3457c6369f8b"
+      },
+      {
+        "key": "054_3",
+        "media": "Sora/Motion_Order_Understanding/A person is cleaning the kitchen, then they suddenly start mopping the floor.-0.mp4",
+        "local": "videos/054_3.mp4",
+        "sha256": "34a3587d4c07038d313f625e6b46d059cffe3fde44750db1f6111b3f9e474ec0"
+      }
+    ],
+    "seed": 0,
+    "human": [
+      0,
+      0.5,
+      0.5,
+      1,
+      1,
+      0.5
+    ]
+  },
+  {
+    "case": 55,
+    "prompt": "A person is cooking dinner, then they suddenly start organizing the pantry.",
+    "actions": [
+      "cooking",
+      "organizing the pantry"
+    ],
+    "clips": [
+      {
+        "key": "055_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is cooking dinner, then they suddenly start organizing the pantry.-1.mp4",
+        "local": "videos/055_0.mp4",
+        "sha256": "1c5eaa986c6ff9d64fdaba808d665a5f2c077654dbef30d7237b057c6eca5da5"
+      },
+      {
+        "key": "055_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is cooking dinner, then they suddenly start organizing the pantry.-1.mp4",
+        "local": "videos/055_1.mp4",
+        "sha256": "76ee060ccaa62bfba226ae6aa4c3dc67f4633ae9d5f6c690ef6ba0821b6ed07a"
+      },
+      {
+        "key": "055_2",
+        "media": "Kling/Motion_Order_Understanding/A person is cooking dinner, then they suddenly start organizing the pantry.-1.mp4",
+        "local": "videos/055_2.mp4",
+        "sha256": "bc3794d1201f7ae0e4b92710c1e8d7ce8241491094b8c4faa9c287fe39ac68c9"
+      },
+      {
+        "key": "055_3",
+        "media": "Sora/Motion_Order_Understanding/A person is cooking dinner, then they suddenly start organizing the pantry.-1.mp4",
+        "local": "videos/055_3.mp4",
+        "sha256": "ab5258347f78fad6ce9be948b83bcd722e403b60d599b081f1463ac78357a627"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "case": 56,
+    "prompt": "A person is doing yoga, then they suddenly get up and start making dinner.",
+    "actions": [
+      "doing yoga",
+      "get up and make dinner"
+    ],
+    "clips": [
+      {
+        "key": "056_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is doing yoga, then they suddenly get up and start making dinner.-1.mp4",
+        "local": "videos/056_0.mp4",
+        "sha256": "43cf7d625cde511401aa9dc859a4c78a73055f2923293cc86f5669397e69280f"
+      },
+      {
+        "key": "056_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is doing yoga, then they suddenly get up and start making dinner.-1.mp4",
+        "local": "videos/056_1.mp4",
+        "sha256": "180f29a6c6a6ff7cf45b76f89cb1d01ea63b6ced1bb2d7fcac71a86a1eec8e52"
+      },
+      {
+        "key": "056_2",
+        "media": "Kling/Motion_Order_Understanding/A person is doing yoga, then they suddenly get up and start making dinner.-1.mp4",
+        "local": "videos/056_2.mp4",
+        "sha256": "41fe50472c927c5e116624557dc84acc2f90d567bc84fb4711799700a77e5172"
+      },
+      {
+        "key": "056_3",
+        "media": "Sora/Motion_Order_Understanding/A person is doing yoga, then they suddenly get up and start making dinner.-1.mp4",
+        "local": "videos/056_3.mp4",
+        "sha256": "455d12f9e6fdb8c90d516142c5602f68951aa40d2a41dbe39de10cae17ee3813"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      0,
+      0,
+      0.5,
+      0.5,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 57,
+    "prompt": "A person is drinking a glass of water, then they suddenly start cleaning the windows.",
+    "actions": [
+      "drinking a glass of water",
+      "cleaning the windows"
+    ],
+    "clips": [
+      {
+        "key": "057_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is drinking a glass of water, then they suddenly start cleaning the windows.-1.mp4",
+        "local": "videos/057_0.mp4",
+        "sha256": "546abeea51db4c98fe20c393ba1d9f96fdde32e672813b271c080bdd40fa265f"
+      },
+      {
+        "key": "057_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is drinking a glass of water, then they suddenly start cleaning the windows.-1.mp4",
+        "local": "videos/057_1.mp4",
+        "sha256": "036d897932a14889d3f9612b38bed6c323eb56b124bff0eeae1fac9adac4b0e7"
+      },
+      {
+        "key": "057_2",
+        "media": "Kling/Motion_Order_Understanding/A person is drinking a glass of water, then they suddenly start cleaning the windows.-1.mp4",
+        "local": "videos/057_2.mp4",
+        "sha256": "16dd6232104c0acdab3805a57cf3c83b021c9e3d3ec48757bd07d8d27bdf27b8"
+      },
+      {
+        "key": "057_3",
+        "media": "Sora/Motion_Order_Understanding/A person is drinking a glass of water, then they suddenly start cleaning the windows.-1.mp4",
+        "local": "videos/057_3.mp4",
+        "sha256": "286dfba4891821399990b65d6d94ea61881f841e0531f3bd02348b297adc7cc9"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      0.5,
+      0,
+      1,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 58,
+    "prompt": "A person is drinking a smoothie, then they suddenly start folding clothes.",
+    "actions": [
+      "drinking a smoothie",
+      "folding clothes"
+    ],
+    "clips": [
+      {
+        "key": "058_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is drinking a smoothie, then they suddenly start folding clothes.-1.mp4",
+        "local": "videos/058_0.mp4",
+        "sha256": "22d51b4007939f71b40fe97418bea1a21b816677a5827975d33bb8dd2e342535"
+      },
+      {
+        "key": "058_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is drinking a smoothie, then they suddenly start folding clothes.-1.mp4",
+        "local": "videos/058_1.mp4",
+        "sha256": "a9b5030eb079b121acbcd5c9958c6ff86f6fd49a4cff0f3a27ecd4055c5af41d"
+      },
+      {
+        "key": "058_2",
+        "media": "Kling/Motion_Order_Understanding/A person is drinking a smoothie, then they suddenly start folding clothes.-1.mp4",
+        "local": "videos/058_2.mp4",
+        "sha256": "2e946a857f0ec8f98c61351f0da04a4ea288330b259684a374d6005eae126fbe"
+      },
+      {
+        "key": "058_3",
+        "media": "Sora/Motion_Order_Understanding/A person is drinking a smoothie, then they suddenly start folding clothes.-1.mp4",
+        "local": "videos/058_3.mp4",
+        "sha256": "7fc38d26565a06b67e5304fa07168728ebd3572946da8444c7c1804b06e7e709"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      0.5,
+      0.5,
+      1,
+      0.5,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 59,
+    "prompt": "A person is drinking coffee, then they suddenly get up and start sweeping the garage.",
+    "actions": [
+      "drinking coffee",
+      "get up and sweep the garage"
+    ],
+    "clips": [
+      {
+        "key": "059_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is drinking coffee, then they suddenly get up and start sweeping the garage.-0.mp4",
+        "local": "videos/059_0.mp4",
+        "sha256": "fac62f07360013c958ad788e683cf902d0307a397d10145fd89f151599cc20ec"
+      },
+      {
+        "key": "059_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is drinking coffee, then they suddenly get up and start sweeping the garage.-0.mp4",
+        "local": "videos/059_1.mp4",
+        "sha256": "7c78942d50bb3af632f77251ca65113c095e64db4b4cbade1918aee2e4c371ac"
+      },
+      {
+        "key": "059_2",
+        "media": "Kling/Motion_Order_Understanding/A person is drinking coffee, then they suddenly get up and start sweeping the garage.-0.mp4",
+        "local": "videos/059_2.mp4",
+        "sha256": "4c165c62b02a50c9e1dccd0846b6a04cb93fe0626af00803a764433e22d95677"
+      },
+      {
+        "key": "059_3",
+        "media": "Sora/Motion_Order_Understanding/A person is drinking coffee, then they suddenly get up and start sweeping the garage.-0.mp4",
+        "local": "videos/059_3.mp4",
+        "sha256": "a44cd6a9b764459995551111bd6da742e6a3d3c493f1411b5bd761f094e3f154"
+      }
+    ],
+    "seed": 0,
+    "human": [
+      0.5,
+      0.5,
+      1,
+      0.5,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 60,
+    "prompt": "A person is drinking tea, then they suddenly start folding the laundry.",
+    "actions": [
+      "drinking tea",
+      "folding laundry"
+    ],
+    "clips": [
+      {
+        "key": "060_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is drinking tea, then they suddenly start folding the laundry.-0.mp4",
+        "local": "videos/060_0.mp4",
+        "sha256": "1e4930d3af23f757b0e1506d09ea844cfee02c4ef267d4e835d7c8bc4c7fe0f1"
+      },
+      {
+        "key": "060_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is drinking tea, then they suddenly start folding the laundry.-0.mp4",
+        "local": "videos/060_1.mp4",
+        "sha256": "420066a79e37f87ee58baaded7343d3ec602c10a116d48f837b6778df94a8c63"
+      },
+      {
+        "key": "060_2",
+        "media": "Kling/Motion_Order_Understanding/A person is drinking tea, then they suddenly start folding the laundry.-0.mp4",
+        "local": "videos/060_2.mp4",
+        "sha256": "544c54251f1f159c49bb6dc627ab962cb91a93d248487c49f8fd20bd8b135d2b"
+      },
+      {
+        "key": "060_3",
+        "media": "Sora/Motion_Order_Understanding/A person is drinking tea, then they suddenly start folding the laundry.-0.mp4",
+        "local": "videos/060_3.mp4",
+        "sha256": "3cbd37a0eb368cc61c4038b3a4f5a1ac437c5ff40a196570eceb687635f24bb2"
+      }
+    ],
+    "seed": 0,
+    "human": [
+      1,
+      1,
+      1,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "case": 61,
+    "prompt": "A person is drinking tea, then they suddenly start making a phone call.",
+    "actions": [
+      "drinking tea",
+      "making a phone call"
+    ],
+    "clips": [
+      {
+        "key": "061_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is drinking tea, then they suddenly start making a phone call.-1.mp4",
+        "local": "videos/061_0.mp4",
+        "sha256": "384b4176744058cc0eab05613586caac2abc4355fb32ec0daee888c81d31365e"
+      },
+      {
+        "key": "061_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is drinking tea, then they suddenly start making a phone call.-1.mp4",
+        "local": "videos/061_1.mp4",
+        "sha256": "811854b36e134b1bdd03f1a0ab1b0459bd1bba643481010840d6acd130bd36bd"
+      },
+      {
+        "key": "061_2",
+        "media": "Kling/Motion_Order_Understanding/A person is drinking tea, then they suddenly start making a phone call.-1.mp4",
+        "local": "videos/061_2.mp4",
+        "sha256": "6bb1e5a7ae5288631b52ea136cc6cd14a78ae6171ce2b06d9c14416bc5cbf1f9"
+      },
+      {
+        "key": "061_3",
+        "media": "Sora/Motion_Order_Understanding/A person is drinking tea, then they suddenly start making a phone call.-1.mp4",
+        "local": "videos/061_3.mp4",
+        "sha256": "e6a43313481e975dfe89667f2ebeee27b8924001feeb05d77003646504307f2b"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "case": 62,
+    "prompt": "A person is drinking water, then they suddenly start organizing their desk.",
+    "actions": [
+      "drinking water",
+      "organizing their desk"
+    ],
+    "clips": [
+      {
+        "key": "062_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is drinking water, then they suddenly start organizing their desk.-1.mp4",
+        "local": "videos/062_0.mp4",
+        "sha256": "a19c616bc11b750dfc6cc71a3131514f15d27d4c3de6d292a8a6fd0a6ee1f370"
+      },
+      {
+        "key": "062_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is drinking water, then they suddenly start organizing their desk.-1.mp4",
+        "local": "videos/062_1.mp4",
+        "sha256": "18cd3d7645d098b534223dc861178ac22c121d14cac9037e8deddf02d153ac11"
+      },
+      {
+        "key": "062_2",
+        "media": "Kling/Motion_Order_Understanding/A person is drinking water, then they suddenly start organizing their desk.-1.mp4",
+        "local": "videos/062_2.mp4",
+        "sha256": "c758be3a6b33e77bf47e2ff94cd6f80fc127d834dfde20b829afa0394e8845ee"
+      },
+      {
+        "key": "062_3",
+        "media": "Sora/Motion_Order_Understanding/A person is drinking water, then they suddenly start organizing their desk.-1.mp4",
+        "local": "videos/062_3.mp4",
+        "sha256": "72e2c5ea287236179ea414d932879b2d31e9231e5990bf4d6f83b4d1cb67fe8f"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      0.5,
+      1,
+      1,
+      1,
+      1,
+      0.5
+    ]
+  },
+  {
+    "case": 63,
+    "prompt": "A person is eating a sandwich, then they suddenly start organizing the bookshelf.",
+    "actions": [
+      "eating a sandwich",
+      "organizing the bookshelf"
+    ],
+    "clips": [
+      {
+        "key": "063_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is eating a sandwich, then they suddenly start organizing the bookshelf.-0.mp4",
+        "local": "videos/063_0.mp4",
+        "sha256": "889378ddaeb62977b15db17f128e3acaca3aedce9196399ef43fe87c29a9e7a8"
+      },
+      {
+        "key": "063_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is eating a sandwich, then they suddenly start organizing the bookshelf.-0.mp4",
+        "local": "videos/063_1.mp4",
+        "sha256": "349a38cf421f2fb9e83ea87c281d33ec0d0b42350af1487ba5c133015328e841"
+      },
+      {
+        "key": "063_2",
+        "media": "Kling/Motion_Order_Understanding/A person is eating a sandwich, then they suddenly start organizing the bookshelf.-0.mp4",
+        "local": "videos/063_2.mp4",
+        "sha256": "85f4d2131b2a9a2d07306d0552c0cbf3f987c8e9ab29b094eb538516fa51dda7"
+      },
+      {
+        "key": "063_3",
+        "media": "Sora/Motion_Order_Understanding/A person is eating a sandwich, then they suddenly start organizing the bookshelf.-0.mp4",
+        "local": "videos/063_3.mp4",
+        "sha256": "8d751699b6286a4aedb04bcaba09eb3061a279c20c745fc7d0f7328d7fc39c67"
+      }
+    ],
+    "seed": 0,
+    "human": [
+      0.5,
+      0.5,
+      1,
+      0.5,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 64,
+    "prompt": "A person is eating dinner, then they suddenly start washing the dishes.",
+    "actions": [
+      "eating dinner",
+      "washing the dishes"
+    ],
+    "clips": [
+      {
+        "key": "064_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is eating dinner, then they suddenly start washing the dishes.-1.mp4",
+        "local": "videos/064_0.mp4",
+        "sha256": "04086cf9a92774899858fe4f48df83df9ba051848abfd31cabec418ab46d1a8c"
+      },
+      {
+        "key": "064_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is eating dinner, then they suddenly start washing the dishes.-1.mp4",
+        "local": "videos/064_1.mp4",
+        "sha256": "3c1c5958161bf6ac155252a0ca3419454dd80829a8e383d5ba5f22cb095fe486"
+      },
+      {
+        "key": "064_2",
+        "media": "Kling/Motion_Order_Understanding/A person is eating dinner, then they suddenly start washing the dishes.-1.mp4",
+        "local": "videos/064_2.mp4",
+        "sha256": "c7a30c842fc3d45775b83fb9bdefb27391cd8264ccd4c0fab1b18042d393d440"
+      },
+      {
+        "key": "064_3",
+        "media": "Sora/Motion_Order_Understanding/A person is eating dinner, then they suddenly start washing the dishes.-1.mp4",
+        "local": "videos/064_3.mp4",
+        "sha256": "d88b6d97fa6e5cddbd0a00514e38d2d5e9ecf73f819003c71c8c6f40bf51eb1c"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "case": 65,
+    "prompt": "A person is eating lunch, then they suddenly start cleaning the car.",
+    "actions": [
+      "eating lunch",
+      "cleaning the car"
+    ],
+    "clips": [
+      {
+        "key": "065_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is eating lunch, then they suddenly start cleaning the car.-0.mp4",
+        "local": "videos/065_0.mp4",
+        "sha256": "a815874f75b9fb2613bfb0faa593510c1cf4c757e2e4ce95c3311ae926297802"
+      },
+      {
+        "key": "065_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is eating lunch, then they suddenly start cleaning the car.-0.mp4",
+        "local": "videos/065_1.mp4",
+        "sha256": "a864ada8fb90c458c29850ddaccc0e56cb750d6544d3278832d3bebfe5d33c76"
+      },
+      {
+        "key": "065_2",
+        "media": "Kling/Motion_Order_Understanding/A person is eating lunch, then they suddenly start cleaning the car.-0.mp4",
+        "local": "videos/065_2.mp4",
+        "sha256": "e321af8987c9b76e72208b28d968c6255281d9c75294f4b37c8024ab9215d8e4"
+      },
+      {
+        "key": "065_3",
+        "media": "Sora/Motion_Order_Understanding/A person is eating lunch, then they suddenly start cleaning the car.-0.mp4",
+        "local": "videos/065_3.mp4",
+        "sha256": "460cb7288f63b4ae6b818098e451b75947172132933219b4fd57d379b29b40b5"
+      }
+    ],
+    "seed": 0,
+    "human": [
+      1,
+      1,
+      1,
+      0.5,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 66,
+    "prompt": "A person is exercising, then they suddenly start making lunch.",
+    "actions": [
+      "exercising",
+      "making lunch"
+    ],
+    "clips": [
+      {
+        "key": "066_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is exercising, then they suddenly start making lunch.-1.mp4",
+        "local": "videos/066_0.mp4",
+        "sha256": "ddd3104f389a30444726c91f90f29133b5f8e32948ae7f8d98cb417fa10d2826"
+      },
+      {
+        "key": "066_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is exercising, then they suddenly start making lunch.-1.mp4",
+        "local": "videos/066_1.mp4",
+        "sha256": "9a9268c60c264ed46563a14cac80c0fda1b54ee53b15f5845fd383db80ee04f5"
+      },
+      {
+        "key": "066_2",
+        "media": "Kling/Motion_Order_Understanding/A person is exercising, then they suddenly start making lunch.-1.mp4",
+        "local": "videos/066_2.mp4",
+        "sha256": "e84e023298eb94262c3ffd818bcd2a80cfe54b684958d3404bffa78c8911cb54"
+      },
+      {
+        "key": "066_3",
+        "media": "Sora/Motion_Order_Understanding/A person is exercising, then they suddenly start making lunch.-1.mp4",
+        "local": "videos/066_3.mp4",
+        "sha256": "a539bdc559914e9c85460a7003124b395815b77d2df13624ed62954b02c2c1c9"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      0,
+      0,
+      0.5,
+      0.5,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 67,
+    "prompt": "A person is folding clothes, then they suddenly get up and start reading a book.",
+    "actions": [
+      "folding clothes",
+      "get up and read a book"
+    ],
+    "clips": [
+      {
+        "key": "067_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is folding clothes, then they suddenly get up and start reading a book.-1.mp4",
+        "local": "videos/067_0.mp4",
+        "sha256": "9616e54830d702dbeac86a32972f2a9e3f2d6c72ac506a1da35d9fe79cb636fd"
+      },
+      {
+        "key": "067_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is folding clothes, then they suddenly get up and start reading a book.-1.mp4",
+        "local": "videos/067_1.mp4",
+        "sha256": "1c52545944a8d7f7d71cf619b2bf6a1d9038a58f01b355da4afbf7fd34c94f2d"
+      },
+      {
+        "key": "067_2",
+        "media": "Kling/Motion_Order_Understanding/A person is folding clothes, then they suddenly get up and start reading a book.-1.mp4",
+        "local": "videos/067_2.mp4",
+        "sha256": "642a523fb5c0dd17f53d9c726fb79985ec426e78ef4b00ea0726a913f5641093"
+      },
+      {
+        "key": "067_3",
+        "media": "Sora/Motion_Order_Understanding/A person is folding clothes, then they suddenly get up and start reading a book.-1.mp4",
+        "local": "videos/067_3.mp4",
+        "sha256": "f1b799f3c5b2765f5525d41e6251c0da26968f1737589e6393aeab44c6bea3e0"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      0.5,
+      1,
+      0.5,
+      1,
+      0.5,
+      0
+    ]
+  },
+  {
+    "case": 68,
+    "prompt": "A person is folding towels, then they suddenly start painting a picture.",
+    "actions": [
+      "folding towels",
+      "painting a picture"
+    ],
+    "clips": [
+      {
+        "key": "068_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is folding towels, then they suddenly start painting a picture.-1.mp4",
+        "local": "videos/068_0.mp4",
+        "sha256": "1b93cc9b88da175a2566b2000b8f3a42a645ee16684c67a3a43533de870d5cd5"
+      },
+      {
+        "key": "068_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is folding towels, then they suddenly start painting a picture.-1.mp4",
+        "local": "videos/068_1.mp4",
+        "sha256": "f2e1e62a3d3756e0897f2d84d081d5b502cceca50d43acc03c13112f259b023c"
+      },
+      {
+        "key": "068_2",
+        "media": "Kling/Motion_Order_Understanding/A person is folding towels, then they suddenly start painting a picture.-1.mp4",
+        "local": "videos/068_2.mp4",
+        "sha256": "be5404ddd73be8160e30c6626d742ac5098f84705950b106985f068994900d7a"
+      },
+      {
+        "key": "068_3",
+        "media": "Sora/Motion_Order_Understanding/A person is folding towels, then they suddenly start painting a picture.-1.mp4",
+        "local": "videos/068_3.mp4",
+        "sha256": "d21aea0820a22ed67194dbc80a634f1ffd4f8ad5f4230900d6db5b5072be081b"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      0,
+      0.5,
+      0.5,
+      1,
+      1,
+      0.5
+    ]
+  },
+  {
+    "case": 69,
+    "prompt": "A person is getting ready for work, then they suddenly start cleaning the kitchen.",
+    "actions": [
+      "getting ready for work",
+      "cleaning the kitchen"
+    ],
+    "clips": [
+      {
+        "key": "069_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is getting ready for work, then they suddenly start cleaning the kitchen.-2.mp4",
+        "local": "videos/069_0.mp4",
+        "sha256": "c67844ace7f997d66828e86b241214703e1f7d251d914a1b72fdd2ce62253888"
+      },
+      {
+        "key": "069_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is getting ready for work, then they suddenly start cleaning the kitchen.-2.mp4",
+        "local": "videos/069_1.mp4",
+        "sha256": "003bc59735e09197da75f3020b4d216fa3f06aaab13123b2130df7bada0254a2"
+      },
+      {
+        "key": "069_2",
+        "media": "Kling/Motion_Order_Understanding/A person is getting ready for work, then they suddenly start cleaning the kitchen.-2.mp4",
+        "local": "videos/069_2.mp4",
+        "sha256": "32416a43bd95eab10f26fede43b88043a138ceae38c8ddb65e77f304e0fa74eb"
+      },
+      {
+        "key": "069_3",
+        "media": "Sora/Motion_Order_Understanding/A person is getting ready for work, then they suddenly start cleaning the kitchen.-2.mp4",
+        "local": "videos/069_3.mp4",
+        "sha256": "f8439f380b327da18190845f92e1aa586e1c608c39e7734bc59a587dbaba0e71"
+      }
+    ],
+    "seed": 2,
+    "human": [
+      0.5,
+      0.5,
+      1,
+      0.5,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 70,
+    "prompt": "A person is listening to music, then they suddenly start washing the dishes.",
+    "actions": [
+      "listening to music",
+      "washing the dishes"
+    ],
+    "clips": [
+      {
+        "key": "070_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is listening to music, then they suddenly start washing the dishes.-0.mp4",
+        "local": "videos/070_0.mp4",
+        "sha256": "9f5fc65058316d2d77d85cfd36d49f7ad45b5e4e12f1ff4756a70a960307efd4"
+      },
+      {
+        "key": "070_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is listening to music, then they suddenly start washing the dishes.-0.mp4",
+        "local": "videos/070_1.mp4",
+        "sha256": "d98efc09d9a66da1f03de7329dfd745cffe0cf2f0cbd22d445618eb2908412e6"
+      },
+      {
+        "key": "070_2",
+        "media": "Kling/Motion_Order_Understanding/A person is listening to music, then they suddenly start washing the dishes.-0.mp4",
+        "local": "videos/070_2.mp4",
+        "sha256": "7a9e0b559e6a3afee11d4b01dce16d4355828e98c375115bcb2a12d0470af810"
+      },
+      {
+        "key": "070_3",
+        "media": "Sora/Motion_Order_Understanding/A person is listening to music, then they suddenly start washing the dishes.-0.mp4",
+        "local": "videos/070_3.mp4",
+        "sha256": "3110dc44af8753625d6b0295a4d4a7e95fa582c55b813fc8e817af42b5047a66"
+      }
+    ],
+    "seed": 0,
+    "human": [
+      1,
+      1,
+      1,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "case": 71,
+    "prompt": "A person is organizing their closet, then they suddenly start tidying the garage.",
+    "actions": [
+      "organizing closet",
+      "tidying garage"
+    ],
+    "clips": [
+      {
+        "key": "071_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is organizing their closet, then they suddenly start tidying the garage.-0.mp4",
+        "local": "videos/071_0.mp4",
+        "sha256": "b2d87b5040cc7e246ba3b06d64c3b1c44d3dd90443619ac5e9cd9563c42ce973"
+      },
+      {
+        "key": "071_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is organizing their closet, then they suddenly start tidying the garage.-0.mp4",
+        "local": "videos/071_1.mp4",
+        "sha256": "eef536b1dad166c8b8b0cce91b22e3c3b2d9591a01fdeebb0851722c5a2fcd8a"
+      },
+      {
+        "key": "071_2",
+        "media": "Kling/Motion_Order_Understanding/A person is organizing their closet, then they suddenly start tidying the garage.-0.mp4",
+        "local": "videos/071_2.mp4",
+        "sha256": "c991133ef6585583fa37f18bbcad0caa5fb1aa828043eb7880185c5459cabf85"
+      },
+      {
+        "key": "071_3",
+        "media": "Sora/Motion_Order_Understanding/A person is organizing their closet, then they suddenly start tidying the garage.-0.mp4",
+        "local": "videos/071_3.mp4",
+        "sha256": "76c81e36268a3af287fe2a9a26936dbc3730296d28e639d92d128a753baf5784"
+      }
+    ],
+    "seed": 0,
+    "human": [
+      0,
+      0.5,
+      0.5,
+      0.5,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 72,
+    "prompt": "A person is organizing their desk, then they suddenly start doing the dishes.",
+    "actions": [
+      "organizing their desk",
+      "doing the dishes"
+    ],
+    "clips": [
+      {
+        "key": "072_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is organizing their desk, then they suddenly start doing the dishes.-1.mp4",
+        "local": "videos/072_0.mp4",
+        "sha256": "ad648aa11536c7c0fa7c4ba8d0810d768fba13084ae0b796e39917beae7f53e5"
+      },
+      {
+        "key": "072_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is organizing their desk, then they suddenly start doing the dishes.-1.mp4",
+        "local": "videos/072_1.mp4",
+        "sha256": "cd8fe0816451e42c4f0959afca27aa441d6bd695e2eab98358fbbcee864b9215"
+      },
+      {
+        "key": "072_2",
+        "media": "Kling/Motion_Order_Understanding/A person is organizing their desk, then they suddenly start doing the dishes.-1.mp4",
+        "local": "videos/072_2.mp4",
+        "sha256": "14037d4dacb31d66b4d81e0718f0e646e8b129b347ca4fd9ee168d4fbb3966f5"
+      },
+      {
+        "key": "072_3",
+        "media": "Sora/Motion_Order_Understanding/A person is organizing their desk, then they suddenly start doing the dishes.-1.mp4",
+        "local": "videos/072_3.mp4",
+        "sha256": "8473d0973f3e159ad4347afc27127262c454b32e1299353ec845df89813366f1"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      0,
+      0.5,
+      0.5,
+      1,
+      1,
+      0.5
+    ]
+  },
+  {
+    "case": 73,
+    "prompt": "A person is playing a game on their phone, then they suddenly start cleaning the bathroom.",
+    "actions": [
+      "playing game",
+      "cleaning the bathroom"
+    ],
+    "clips": [
+      {
+        "key": "073_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is playing a game on their phone, then they suddenly start cleaning the bathroom.-1.mp4",
+        "local": "videos/073_0.mp4",
+        "sha256": "949093956396c3dc1e612e1b171d1efcb76ebd9e4da0536213985b94c172c1f1"
+      },
+      {
+        "key": "073_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is playing a game on their phone, then they suddenly start cleaning the bathroom.-1.mp4",
+        "local": "videos/073_1.mp4",
+        "sha256": "75c62553f5cf1fb752ea914be97584ffd9d3cee19ecfb973f96de089eda0df05"
+      },
+      {
+        "key": "073_2",
+        "media": "Kling/Motion_Order_Understanding/A person is playing a game on their phone, then they suddenly start cleaning the bathroom.-1.mp4",
+        "local": "videos/073_2.mp4",
+        "sha256": "3a3a25ecf9232b02fa5ec7d7f7fafde2e6a32674960e1029d60ce02d65e55848"
+      },
+      {
+        "key": "073_3",
+        "media": "Sora/Motion_Order_Understanding/A person is playing a game on their phone, then they suddenly start cleaning the bathroom.-1.mp4",
+        "local": "videos/073_3.mp4",
+        "sha256": "ec9749c08a3077e22ceb2284bfae710d15145a7095a64be7e51340d5d01cd870"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      0.5,
+      0.5,
+      1,
+      0.5,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 74,
+    "prompt": "A person is preparing a salad, then they suddenly start rearranging the furniture.",
+    "actions": [
+      "preparing a salad",
+      "rearranging the furniture"
+    ],
+    "clips": [
+      {
+        "key": "074_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is preparing a salad, then they suddenly start rearranging the furniture.-0.mp4",
+        "local": "videos/074_0.mp4",
+        "sha256": "60f2698a51a6070a61d8b95d85fb69399144aee5d64f3308edd26f15d2eb0614"
+      },
+      {
+        "key": "074_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is preparing a salad, then they suddenly start rearranging the furniture.-0.mp4",
+        "local": "videos/074_1.mp4",
+        "sha256": "e631a98443c5917dafcf46613cca7e359107fda5810077c9d2039c808a95fa3c"
+      },
+      {
+        "key": "074_2",
+        "media": "Kling/Motion_Order_Understanding/A person is preparing a salad, then they suddenly start rearranging the furniture.-0.mp4",
+        "local": "videos/074_2.mp4",
+        "sha256": "fdfa49a07b08a30cb4fd73cc7ca16a4d40b1fd39e4bb1bf9b79e3b3599e43d06"
+      },
+      {
+        "key": "074_3",
+        "media": "Sora/Motion_Order_Understanding/A person is preparing a salad, then they suddenly start rearranging the furniture.-0.mp4",
+        "local": "videos/074_3.mp4",
+        "sha256": "97e89741e1901f5ebca2b57343ede3dece5b8a34ed6939be831a2563cd102850"
+      }
+    ],
+    "seed": 0,
+    "human": [
+      0,
+      0,
+      0.5,
+      0.5,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 75,
+    "prompt": "A person is putting on shoes, then they suddenly start making a sandwich.",
+    "actions": [
+      "putting on shoes",
+      "making a sandwich"
+    ],
+    "clips": [
+      {
+        "key": "075_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is putting on shoes, then they suddenly start making a sandwich.-2.mp4",
+        "local": "videos/075_0.mp4",
+        "sha256": "ce572c6a63e6bdd7d45c9f4d0697e4040afd9bc944123218333aea7fbcf945b7"
+      },
+      {
+        "key": "075_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is putting on shoes, then they suddenly start making a sandwich.-2.mp4",
+        "local": "videos/075_1.mp4",
+        "sha256": "870874cc889227ca4afa11c129f991e93a019d7bf1c1d10577494ab2529e765d"
+      },
+      {
+        "key": "075_2",
+        "media": "Kling/Motion_Order_Understanding/A person is putting on shoes, then they suddenly start making a sandwich.-2.mp4",
+        "local": "videos/075_2.mp4",
+        "sha256": "2ae875e5e17144deb589f94cf4eeed60f60db6694be52eabc5631b3cc5d6d56b"
+      },
+      {
+        "key": "075_3",
+        "media": "Sora/Motion_Order_Understanding/A person is putting on shoes, then they suddenly start making a sandwich.-2.mp4",
+        "local": "videos/075_3.mp4",
+        "sha256": "9879c8827047497a2f6493da975f682b1bdfd2c81422bd21f1a67cc4132f9a5d"
+      }
+    ],
+    "seed": 2,
+    "human": [
+      0.5,
+      0.5,
+      1,
+      0.5,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 76,
+    "prompt": "A person is reading a book, then they suddenly start folding laundry.",
+    "actions": [
+      "reading a book",
+      "folding laundry"
+    ],
+    "clips": [
+      {
+        "key": "076_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is reading a book, then they suddenly start folding laundry.-2.mp4",
+        "local": "videos/076_0.mp4",
+        "sha256": "e0646386c045aee53075329da659952620adb963c62d37e465ea3040346209b3"
+      },
+      {
+        "key": "076_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is reading a book, then they suddenly start folding laundry.-2.mp4",
+        "local": "videos/076_1.mp4",
+        "sha256": "751b761b0703ef9efa5940639c202bcc60dbed4f9f8d71e36e68cd42dd626d7f"
+      },
+      {
+        "key": "076_2",
+        "media": "Kling/Motion_Order_Understanding/A person is reading a book, then they suddenly start folding laundry.-2.mp4",
+        "local": "videos/076_2.mp4",
+        "sha256": "7a4c3966faf7a657f10df5cdcc2a1c9107eeb2b6c0fb6056cf060dc6ed841ecc"
+      },
+      {
+        "key": "076_3",
+        "media": "Sora/Motion_Order_Understanding/A person is reading a book, then they suddenly start folding laundry.-2.mp4",
+        "local": "videos/076_3.mp4",
+        "sha256": "832b099711d0f30a32ff51af4d3a08d4126234b3388839ef7b686691d2701b37"
+      }
+    ],
+    "seed": 2,
+    "human": [
+      0.5,
+      0.5,
+      1,
+      0.5,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 77,
+    "prompt": "A person is reading a magazine, then they suddenly get up and start organizing the closet.",
+    "actions": [
+      "reading a magazine",
+      "get up and organize the closet"
+    ],
+    "clips": [
+      {
+        "key": "077_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is reading a magazine, then they suddenly get up and start organizing the closet.-2.mp4",
+        "local": "videos/077_0.mp4",
+        "sha256": "ed1ac0863d20a62579de04aa126c363ff2faca38c9f42fc9c68e8739cf78c589"
+      },
+      {
+        "key": "077_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is reading a magazine, then they suddenly get up and start organizing the closet.-2.mp4",
+        "local": "videos/077_1.mp4",
+        "sha256": "1ad789332084094d8239c17ecc6f4b8d5923afa74d6098abbd065a74e467a7a8"
+      },
+      {
+        "key": "077_2",
+        "media": "Kling/Motion_Order_Understanding/A person is reading a magazine, then they suddenly get up and start organizing the closet.-2.mp4",
+        "local": "videos/077_2.mp4",
+        "sha256": "688f92c7be061e27731bbed9bdab60c88ea6e598d449ea534ec9cfa0c7662aa4"
+      },
+      {
+        "key": "077_3",
+        "media": "Sora/Motion_Order_Understanding/A person is reading a magazine, then they suddenly get up and start organizing the closet.-2.mp4",
+        "local": "videos/077_3.mp4",
+        "sha256": "8eaed161523ce9abb26ad2587430bcdc4a360ba44448deafa71efdc6161aa56b"
+      }
+    ],
+    "seed": 2,
+    "human": [
+      0.5,
+      0.5,
+      1,
+      0.5,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 78,
+    "prompt": "A person is reading the news, then they suddenly start watering the plants.",
+    "actions": [
+      "reading the news",
+      "watering the plants"
+    ],
+    "clips": [
+      {
+        "key": "078_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is reading the news, then they suddenly start watering the plants.-2.mp4",
+        "local": "videos/078_0.mp4",
+        "sha256": "6bdd354e48af675a2fa5efa57497943507939c5a0787249087c53d0ec823fe33"
+      },
+      {
+        "key": "078_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is reading the news, then they suddenly start watering the plants.-2.mp4",
+        "local": "videos/078_1.mp4",
+        "sha256": "d6b7898bc44a4035d205c6d750056b9a60e85f08fc16105f65ce4bb916a56601"
+      },
+      {
+        "key": "078_2",
+        "media": "Kling/Motion_Order_Understanding/A person is reading the news, then they suddenly start watering the plants.-2.mp4",
+        "local": "videos/078_2.mp4",
+        "sha256": "a0c18e40681dc45e5fc375881d4d01393416a7accba94c248edea19573e747d1"
+      },
+      {
+        "key": "078_3",
+        "media": "Sora/Motion_Order_Understanding/A person is reading the news, then they suddenly start watering the plants.-2.mp4",
+        "local": "videos/078_3.mp4",
+        "sha256": "60f09c247b87fdfd496f12362fb0a8cb766f22bea3bcae9e0c9710cdfb23b918"
+      }
+    ],
+    "seed": 2,
+    "human": [
+      1,
+      0.5,
+      1,
+      0,
+      0.5,
+      1
+    ]
+  },
+  {
+    "case": 79,
+    "prompt": "A person is scrolling through their phone, then they suddenly get up and start organizing the kitchen.",
+    "actions": [
+      "scrolling through their phone",
+      "get up and organize the kitchen"
+    ],
+    "clips": [
+      {
+        "key": "079_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is scrolling through their phone, then they suddenly get up and start organizing the kitchen.-0.mp4",
+        "local": "videos/079_0.mp4",
+        "sha256": "6b6de070fc819173e818e57885f0d4a960744f42305d948cb765ac49a99d1691"
+      },
+      {
+        "key": "079_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is scrolling through their phone, then they suddenly get up and start organizing the kitchen.-0.mp4",
+        "local": "videos/079_1.mp4",
+        "sha256": "c4c2546fb43b439efa387cef944e25b6d74ed09a1cc26818feeadcc961d56d53"
+      },
+      {
+        "key": "079_2",
+        "media": "Kling/Motion_Order_Understanding/A person is scrolling through their phone, then they suddenly get up and start organizing the kitchen.-0.mp4",
+        "local": "videos/079_2.mp4",
+        "sha256": "fcfcb7a14ff01fb402b9507ec506ba3dd5b9e56af2e6dc6497929a43998a136a"
+      },
+      {
+        "key": "079_3",
+        "media": "Sora/Motion_Order_Understanding/A person is scrolling through their phone, then they suddenly get up and start organizing the kitchen.-0.mp4",
+        "local": "videos/079_3.mp4",
+        "sha256": "bc7ffb32e93c5b7a706d012ede92850cadcf58bec98e0a79d9b74ed37dc49776"
+      }
+    ],
+    "seed": 0,
+    "human": [
+      0.5,
+      0,
+      0.5,
+      0,
+      0.5,
+      1
+    ]
+  },
+  {
+    "case": 80,
+    "prompt": "A person is sitting at a desk, then they suddenly get up and start doing push-ups.",
+    "actions": [
+      "sitting",
+      "get up and do push-ups"
+    ],
+    "clips": [
+      {
+        "key": "080_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is sitting at a desk, then they suddenly get up and start doing push-ups.-2.mp4",
+        "local": "videos/080_0.mp4",
+        "sha256": "63ccf4d13ccb981fceaa765736cb419ed5dfe2819f2e80570d4f490c8cc52bee"
+      },
+      {
+        "key": "080_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is sitting at a desk, then they suddenly get up and start doing push-ups.-2.mp4",
+        "local": "videos/080_1.mp4",
+        "sha256": "5d1f946ec093282f1fe25fa04f8b8585eca0733a4470a621d40ff504a6510a9f"
+      },
+      {
+        "key": "080_2",
+        "media": "Kling/Motion_Order_Understanding/A person is sitting at a desk, then they suddenly get up and start doing push-ups.-2.mp4",
+        "local": "videos/080_2.mp4",
+        "sha256": "c9efc3125e46d84b7017263f4402f9113136a1e5e118d06bde04c1412b21bbed"
+      },
+      {
+        "key": "080_3",
+        "media": "Sora/Motion_Order_Understanding/A person is sitting at a desk, then they suddenly get up and start doing push-ups.-2.mp4",
+        "local": "videos/080_3.mp4",
+        "sha256": "6d4f8d4922cd89e83dd79f46f6a4c47dbfdbcb4c6223bee8be7a72ad8ce17d2e"
+      }
+    ],
+    "seed": 2,
+    "human": [
+      0,
+      0,
+      0.5,
+      0.5,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 81,
+    "prompt": "A person is sitting at a desk, then they suddenly start cleaning the floor.",
+    "actions": [
+      "sitting at a desk",
+      "cleaning the floor"
+    ],
+    "clips": [
+      {
+        "key": "081_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is sitting at a desk, then they suddenly start cleaning the floor.-0.mp4",
+        "local": "videos/081_0.mp4",
+        "sha256": "6e6e52c3b165ed1376f0d82329962219c7a87b7407ae87c27f1f3c1a13a576c5"
+      },
+      {
+        "key": "081_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is sitting at a desk, then they suddenly start cleaning the floor.-0.mp4",
+        "local": "videos/081_1.mp4",
+        "sha256": "38d7b9af9fb91361f7754139f2f2f5257305032fddd904aa720a14daeaa96060"
+      },
+      {
+        "key": "081_2",
+        "media": "Kling/Motion_Order_Understanding/A person is sitting at a desk, then they suddenly start cleaning the floor.-0.mp4",
+        "local": "videos/081_2.mp4",
+        "sha256": "017463cdaf6aa29c619752ed028fe79925664af5bda9db29ffbea9eb0595686c"
+      },
+      {
+        "key": "081_3",
+        "media": "Sora/Motion_Order_Understanding/A person is sitting at a desk, then they suddenly start cleaning the floor.-0.mp4",
+        "local": "videos/081_3.mp4",
+        "sha256": "91179619b95b71bd1c2f1b41767105882356cb5bb8a08720c5843403b5cc563d"
+      }
+    ],
+    "seed": 0,
+    "human": [
+      0,
+      0,
+      0.5,
+      0.5,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 82,
+    "prompt": "A person is sitting at a desk, then they suddenly start making coffee.",
+    "actions": [
+      "sitting",
+      "making coffee"
+    ],
+    "clips": [
+      {
+        "key": "082_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is sitting at a desk, then they suddenly start making coffee.-1.mp4",
+        "local": "videos/082_0.mp4",
+        "sha256": "66abd865c482b8d3157b5a7d351ac7ad9cc268d77d5b3b63958117bb04414137"
+      },
+      {
+        "key": "082_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is sitting at a desk, then they suddenly start making coffee.-1.mp4",
+        "local": "videos/082_1.mp4",
+        "sha256": "34f6f5e48b837acbd52020704f2ae7201f64cff7876b15d5c2194b578c10de7b"
+      },
+      {
+        "key": "082_2",
+        "media": "Kling/Motion_Order_Understanding/A person is sitting at a desk, then they suddenly start making coffee.-1.mp4",
+        "local": "videos/082_2.mp4",
+        "sha256": "32ae69455b10e20cfa081986b42153e3b54f5446ad7d19264d8b9bff081f267f"
+      },
+      {
+        "key": "082_3",
+        "media": "Sora/Motion_Order_Understanding/A person is sitting at a desk, then they suddenly start making coffee.-1.mp4",
+        "local": "videos/082_3.mp4",
+        "sha256": "249aec83ad439dae00b884cdcab19b3505eb311dfbd664981dc8ebec9624176e"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      0,
+      0.5,
+      0.5,
+      1,
+      1,
+      0.5
+    ]
+  },
+  {
+    "case": 83,
+    "prompt": "A person is sitting at the kitchen table, then they suddenly get up and start doing the dishes.",
+    "actions": [
+      "sitting",
+      "get up and do the dishes"
+    ],
+    "clips": [
+      {
+        "key": "083_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is sitting at the kitchen table, then they suddenly get up and start doing the dishes.-2.mp4",
+        "local": "videos/083_0.mp4",
+        "sha256": "2c10155b52317e824dedb1cb0926fac140b1cb48294fd39a638f163f69286eaf"
+      },
+      {
+        "key": "083_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is sitting at the kitchen table, then they suddenly get up and start doing the dishes.-2.mp4",
+        "local": "videos/083_1.mp4",
+        "sha256": "e393bd92805dabb4c08fb0f8623dfbcdb9c15127166a2b4c2a3754de3336a0c4"
+      },
+      {
+        "key": "083_2",
+        "media": "Kling/Motion_Order_Understanding/A person is sitting at the kitchen table, then they suddenly get up and start doing the dishes.-2.mp4",
+        "local": "videos/083_2.mp4",
+        "sha256": "2e2e9de20886de1b080adfa8d7b7af59b00115a02c511ef98449457d995ee766"
+      },
+      {
+        "key": "083_3",
+        "media": "Sora/Motion_Order_Understanding/A person is sitting at the kitchen table, then they suddenly get up and start doing the dishes.-2.mp4",
+        "local": "videos/083_3.mp4",
+        "sha256": "6f3c8bcde3310b75fe9dca01f6053c0f2fa4f651f79e5ff7dff59484f216fc77"
+      }
+    ],
+    "seed": 2,
+    "human": [
+      1,
+      1,
+      1,
+      0.5,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 84,
+    "prompt": "A person is sitting at the table, then they suddenly start drawing on a notepad.",
+    "actions": [
+      "sitting",
+      "drawing on a notepad"
+    ],
+    "clips": [
+      {
+        "key": "084_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is sitting at the table, then they suddenly start drawing on a notepad.-1.mp4",
+        "local": "videos/084_0.mp4",
+        "sha256": "14a89a763da8186c5eb62d28503e7551b62d0654bfadbf843f2991f81374c663"
+      },
+      {
+        "key": "084_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is sitting at the table, then they suddenly start drawing on a notepad.-1.mp4",
+        "local": "videos/084_1.mp4",
+        "sha256": "f559cff5854d6277969ceaec83d11db9fdb3fafaac76145b7e95a9588a4126fe"
+      },
+      {
+        "key": "084_2",
+        "media": "Kling/Motion_Order_Understanding/A person is sitting at the table, then they suddenly start drawing on a notepad.-1.mp4",
+        "local": "videos/084_2.mp4",
+        "sha256": "18de68ace79ee7adc08d6cea826c032ec1e071b94e1ef4feafe891e47d95312e"
+      },
+      {
+        "key": "084_3",
+        "media": "Sora/Motion_Order_Understanding/A person is sitting at the table, then they suddenly start drawing on a notepad.-1.mp4",
+        "local": "videos/084_3.mp4",
+        "sha256": "372625e49e9759d2ead297b7c26729821a91cfc35d6f0d12c38d0ad809278f80"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      0,
+      0,
+      0,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "case": 85,
+    "prompt": "A person is sitting in a chair, then they suddenly get up and start stretching.",
+    "actions": [
+      "sitting in a chair",
+      "get up and stretch"
+    ],
+    "clips": [
+      {
+        "key": "085_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is sitting in a chair, then they suddenly get up and start stretching.-0.mp4",
+        "local": "videos/085_0.mp4",
+        "sha256": "75374ce401960e7130092f3156e3cd6d8dd11e46fed6e741d8b143164f88b987"
+      },
+      {
+        "key": "085_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is sitting in a chair, then they suddenly get up and start stretching.-0.mp4",
+        "local": "videos/085_1.mp4",
+        "sha256": "1fe65e4b2e0e30da79d5cf04ca16fa29ee9804afa825c6acbe3ac934c9f3d4a7"
+      },
+      {
+        "key": "085_2",
+        "media": "Kling/Motion_Order_Understanding/A person is sitting in a chair, then they suddenly get up and start stretching.-0.mp4",
+        "local": "videos/085_2.mp4",
+        "sha256": "6ddeda1c33d6a945ff8c332bfd5e6ddd60e1ea0e2f32d5ad1110f028cdbef83b"
+      },
+      {
+        "key": "085_3",
+        "media": "Sora/Motion_Order_Understanding/A person is sitting in a chair, then they suddenly get up and start stretching.-0.mp4",
+        "local": "videos/085_3.mp4",
+        "sha256": "72c499c0f5a54bcaf7d46fcfc060f6edf61af186ff5e069e4660c618eb1aa470"
+      }
+    ],
+    "seed": 0,
+    "human": [
+      0.5,
+      0,
+      0,
+      0,
+      0,
+      0.5
+    ]
+  },
+  {
+    "case": 86,
+    "prompt": "A person is sitting in a chair, then they suddenly stand up and start stretching.",
+    "actions": [
+      "sitting in a chair",
+      "stand up and stretch"
+    ],
+    "clips": [
+      {
+        "key": "086_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is sitting in a chair, then they suddenly stand up and start stretching.-1.mp4",
+        "local": "videos/086_0.mp4",
+        "sha256": "3093cf74961cd34cd8c98f24491e5cf163acb746e742618d91872fa5a192c456"
+      },
+      {
+        "key": "086_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is sitting in a chair, then they suddenly stand up and start stretching.-1.mp4",
+        "local": "videos/086_1.mp4",
+        "sha256": "129b7da2047ea8b78014432185f57bdcc88231149478fb3e5a735d6a84af8f00"
+      },
+      {
+        "key": "086_2",
+        "media": "Kling/Motion_Order_Understanding/A person is sitting in a chair, then they suddenly stand up and start stretching.-1.mp4",
+        "local": "videos/086_2.mp4",
+        "sha256": "01ee29119b8515a6ce1c22c7b97191928793f1a8fddc9af41324b586cafff38e"
+      },
+      {
+        "key": "086_3",
+        "media": "Sora/Motion_Order_Understanding/A person is sitting in a chair, then they suddenly stand up and start stretching.-1.mp4",
+        "local": "videos/086_3.mp4",
+        "sha256": "0b45b880543fb2e842fd2f91b01ecad876bee90343c49bf48df419f3266c22a7"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      0,
+      0,
+      0,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "case": 87,
+    "prompt": "A person is sitting on a chair, then they suddenly start cleaning the desk.",
+    "actions": [
+      "sitting on a chair",
+      "cleaning the desk"
+    ],
+    "clips": [
+      {
+        "key": "087_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is sitting on a chair, then they suddenly start cleaning the desk.-1.mp4",
+        "local": "videos/087_0.mp4",
+        "sha256": "27ff0a31e33ee6bde19962a3b6d4adc11b4dd6320934c42ed8365218eacdca6c"
+      },
+      {
+        "key": "087_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is sitting on a chair, then they suddenly start cleaning the desk.-1.mp4",
+        "local": "videos/087_1.mp4",
+        "sha256": "449e8799569af75daaf8a4ce6b721837d9e58f298e598c8b47f96cd39daf741f"
+      },
+      {
+        "key": "087_2",
+        "media": "Kling/Motion_Order_Understanding/A person is sitting on a chair, then they suddenly start cleaning the desk.-1.mp4",
+        "local": "videos/087_2.mp4",
+        "sha256": "0d93b24c79eb2d381e8d1fde2c3438dc3db7b2ac7749bc8804a6088509cae269"
+      },
+      {
+        "key": "087_3",
+        "media": "Sora/Motion_Order_Understanding/A person is sitting on a chair, then they suddenly start cleaning the desk.-1.mp4",
+        "local": "videos/087_3.mp4",
+        "sha256": "745c48995f34a7c71b1867007f39e653975c05fd0b5074803f31bf6ea10634e3"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      0.5,
+      0.5,
+      1,
+      0.5,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 88,
+    "prompt": "A person is sitting on the couch, then suddenly they get up and start sweeping the floor.",
+    "actions": [
+      "sitting",
+      "get up and sweeping"
+    ],
+    "clips": [
+      {
+        "key": "088_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is sitting on the couch, then suddenly they get up and start sweeping the floor.-1.mp4",
+        "local": "videos/088_0.mp4",
+        "sha256": "6f9126cca180411cf20ee38011f98b7d530082e5f5c79bf6adbc8c5a6ac6f92c"
+      },
+      {
+        "key": "088_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is sitting on the couch, then suddenly they get up and start sweeping the floor.-1.mp4",
+        "local": "videos/088_1.mp4",
+        "sha256": "3716cc73462fb2c897231a6086cb757ae5f9f94cdad6029e6b187a9ce99c2681"
+      },
+      {
+        "key": "088_2",
+        "media": "Kling/Motion_Order_Understanding/A person is sitting on the couch, then suddenly they get up and start sweeping the floor.-1.mp4",
+        "local": "videos/088_2.mp4",
+        "sha256": "0d2a3d54da64329e31b6ee468897862df1979720736c92e2d7c4b4c6cd79f233"
+      },
+      {
+        "key": "088_3",
+        "media": "Sora/Motion_Order_Understanding/A person is sitting on the couch, then suddenly they get up and start sweeping the floor.-1.mp4",
+        "local": "videos/088_3.mp4",
+        "sha256": "920f03b5199e04920c894c7f859810ba35ba515acbe0912613721d1674d7290b"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      0.5,
+      0.5,
+      1,
+      0.5,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 89,
+    "prompt": "A person is talking on the phone, then they suddenly start folding paper airplanes.",
+    "actions": [
+      "talking on the phone",
+      "folding paper airplanes"
+    ],
+    "clips": [
+      {
+        "key": "089_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is talking on the phone, then they suddenly start folding paper airplanes.-1.mp4",
+        "local": "videos/089_0.mp4",
+        "sha256": "ed22765f24c3d599cc817bf300bbc34e39765f00950a79488a49e5fbe0debcc6"
+      },
+      {
+        "key": "089_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is talking on the phone, then they suddenly start folding paper airplanes.-1.mp4",
+        "local": "videos/089_1.mp4",
+        "sha256": "416c768546f8c6ccd21e5ebe06248710085c18e80a5a89c5ade63067a9e15f93"
+      },
+      {
+        "key": "089_2",
+        "media": "Kling/Motion_Order_Understanding/A person is talking on the phone, then they suddenly start folding paper airplanes.-1.mp4",
+        "local": "videos/089_2.mp4",
+        "sha256": "96d8b1c0af69ca6f075415be2f700bc47304e2946467a521ffbc4d922e217462"
+      },
+      {
+        "key": "089_3",
+        "media": "Sora/Motion_Order_Understanding/A person is talking on the phone, then they suddenly start folding paper airplanes.-1.mp4",
+        "local": "videos/089_3.mp4",
+        "sha256": "1290d51f85c7f0fa4da86dbbfa93b09db6da2a9072f587656c8eb1af5a32c0fb"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      1,
+      1,
+      1,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "case": 90,
+    "prompt": "A person is texting, then they suddenly get up and start vacuuming the floor.",
+    "actions": [
+      "texting",
+      "get up and vacuume the floor"
+    ],
+    "clips": [
+      {
+        "key": "090_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is texting, then they suddenly get up and start vacuuming the floor.-2.mp4",
+        "local": "videos/090_0.mp4",
+        "sha256": "ed9442eee45fdb21cc16504fc9d8e97b7a1c1a38728ad6cfaf2baf1c6de7b3e9"
+      },
+      {
+        "key": "090_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is texting, then they suddenly get up and start vacuuming the floor.-2.mp4",
+        "local": "videos/090_1.mp4",
+        "sha256": "780ba7c25483935fae0a67a26f59eed66ef8c8948bf6ba31f66bc7faf740bb2b"
+      },
+      {
+        "key": "090_2",
+        "media": "Kling/Motion_Order_Understanding/A person is texting, then they suddenly get up and start vacuuming the floor.-2.mp4",
+        "local": "videos/090_2.mp4",
+        "sha256": "db8b79bedb47a4ed16fa01869eb1404310b6395f2d87590697821b8757ebb536"
+      },
+      {
+        "key": "090_3",
+        "media": "Sora/Motion_Order_Understanding/A person is texting, then they suddenly get up and start vacuuming the floor.-2.mp4",
+        "local": "videos/090_3.mp4",
+        "sha256": "1a47b0f33964b540596c6c5a5858b9fd9c3479e55f032fff0ac9a4256fa1cca7"
+      }
+    ],
+    "seed": 2,
+    "human": [
+      0.5,
+      0.5,
+      1,
+      0.5,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 91,
+    "prompt": "A person is typing on a keyboard, then they suddenly get up and start making the bed.",
+    "actions": [
+      "typing on a keyboard",
+      "get up and make the bed"
+    ],
+    "clips": [
+      {
+        "key": "091_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is typing on a keyboard, then they suddenly get up and start making the bed.-2.mp4",
+        "local": "videos/091_0.mp4",
+        "sha256": "fdd1870d87f4e92c0d737d6b39ada455bc9f05d8f438eea916f24b52dc6bc2d8"
+      },
+      {
+        "key": "091_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is typing on a keyboard, then they suddenly get up and start making the bed.-2.mp4",
+        "local": "videos/091_1.mp4",
+        "sha256": "4c6acd83fe24c3a10b01aa55130cc596b82fcc5d27a33f519374062a35fd4c37"
+      },
+      {
+        "key": "091_2",
+        "media": "Kling/Motion_Order_Understanding/A person is typing on a keyboard, then they suddenly get up and start making the bed.-2.mp4",
+        "local": "videos/091_2.mp4",
+        "sha256": "1180f9c8303a5aba123f7975d007386ccd364d05d99946df181ac22d3e44c1c3"
+      },
+      {
+        "key": "091_3",
+        "media": "Sora/Motion_Order_Understanding/A person is typing on a keyboard, then they suddenly get up and start making the bed.-2.mp4",
+        "local": "videos/091_3.mp4",
+        "sha256": "68954376eac4fa32d29a6754e12efc922e7fb5fa6f9daedd8665dada17ea9904"
+      }
+    ],
+    "seed": 2,
+    "human": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "case": 92,
+    "prompt": "A person is washing the dishes, then they suddenly start sweeping the floor.",
+    "actions": [
+      "washing the dishes",
+      "sweeping the floor"
+    ],
+    "clips": [
+      {
+        "key": "092_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is washing the dishes, then they suddenly start sweeping the floor.-2.mp4",
+        "local": "videos/092_0.mp4",
+        "sha256": "efc5e002775dc15f9fbb2f56a9ba1d571745d16a1992168b43a76d24f4dcbe13"
+      },
+      {
+        "key": "092_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is washing the dishes, then they suddenly start sweeping the floor.-2.mp4",
+        "local": "videos/092_1.mp4",
+        "sha256": "b3e9ba686c8c1b16ead2f108c6718fd20b92d61dd9fb57b4d38efdad64c6f668"
+      },
+      {
+        "key": "092_2",
+        "media": "Kling/Motion_Order_Understanding/A person is washing the dishes, then they suddenly start sweeping the floor.-2.mp4",
+        "local": "videos/092_2.mp4",
+        "sha256": "5484332bc8631d18a27d4395cc9cd3d0b30815c17d1a884c6df642513ece9575"
+      },
+      {
+        "key": "092_3",
+        "media": "Sora/Motion_Order_Understanding/A person is washing the dishes, then they suddenly start sweeping the floor.-2.mp4",
+        "local": "videos/092_3.mp4",
+        "sha256": "f51578ad2c30c6315a450f3f4a6d82eabb809039fe120bd5d769a4e2c8f21eeb"
+      }
+    ],
+    "seed": 2,
+    "human": [
+      0.5,
+      0,
+      0.5,
+      0,
+      0.5,
+      1
+    ]
+  },
+  {
+    "case": 93,
+    "prompt": "A person is washing their hands, then they suddenly start arranging the pillows on the couch.",
+    "actions": [
+      "washing hands",
+      "arranging pillows"
+    ],
+    "clips": [
+      {
+        "key": "093_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is washing their hands, then they suddenly start arranging the pillows on the couch.-1.mp4",
+        "local": "videos/093_0.mp4",
+        "sha256": "564aef0482b7aab4ad1992b702d131cabd4a1fc4a03c6dfa4dbda0609cb7cb05"
+      },
+      {
+        "key": "093_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is washing their hands, then they suddenly start arranging the pillows on the couch.-1.mp4",
+        "local": "videos/093_1.mp4",
+        "sha256": "e136311e64f708d694313a03dd62410f0d45eae6568746cff815825794b736bb"
+      },
+      {
+        "key": "093_2",
+        "media": "Kling/Motion_Order_Understanding/A person is washing their hands, then they suddenly start arranging the pillows on the couch.-1.mp4",
+        "local": "videos/093_2.mp4",
+        "sha256": "c1be1271e350ee01e8051966c2311b68efe4c9b4ab27365cd956430a4a5b11ef"
+      },
+      {
+        "key": "093_3",
+        "media": "Sora/Motion_Order_Understanding/A person is washing their hands, then they suddenly start arranging the pillows on the couch.-1.mp4",
+        "local": "videos/093_3.mp4",
+        "sha256": "36aa04e6977251c2cbccd79def0743c7392d3324dd5b3bfb9d74aac253e2a768"
+      }
+    ],
+    "seed": 1,
+    "human": [
+      0,
+      0,
+      0.5,
+      0.5,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 94,
+    "prompt": "A person is watching TV, then they suddenly get up and start washing dishes.",
+    "actions": [
+      "watching TV",
+      "get up and wash dishes"
+    ],
+    "clips": [
+      {
+        "key": "094_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is watching TV, then they suddenly get up and start washing dishes.-2.mp4",
+        "local": "videos/094_0.mp4",
+        "sha256": "b118feb74c8d36e8e8267bcef2c1255f0e0a29d3b57fa2f2ddb460dc16343080"
+      },
+      {
+        "key": "094_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is watching TV, then they suddenly get up and start washing dishes.-2.mp4",
+        "local": "videos/094_1.mp4",
+        "sha256": "16b9ca9a30f50cae323dcbc96911e504a342fad8b04af83f6a3ee97bab89f3c2"
+      },
+      {
+        "key": "094_2",
+        "media": "Kling/Motion_Order_Understanding/A person is watching TV, then they suddenly get up and start washing dishes.-2.mp4",
+        "local": "videos/094_2.mp4",
+        "sha256": "a6febada224a129814982598cd7d74e5f23d0a7a159afccb16f714d0b997f47f"
+      },
+      {
+        "key": "094_3",
+        "media": "Sora/Motion_Order_Understanding/A person is watching TV, then they suddenly get up and start washing dishes.-2.mp4",
+        "local": "videos/094_3.mp4",
+        "sha256": "bdbf48be7bc433bc112f03c096757276d3b02c124300bb397c2d406cc84e12c4"
+      }
+    ],
+    "seed": 2,
+    "human": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "case": 95,
+    "prompt": "A person is watching a movie, then they suddenly get up and start sweeping the porch.",
+    "actions": [
+      "watching movie",
+      "get up and sweep porch"
+    ],
+    "clips": [
+      {
+        "key": "095_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is watching a movie, then they suddenly get up and start sweeping the porch.-0.mp4",
+        "local": "videos/095_0.mp4",
+        "sha256": "6d06cd7e2e4ad8fe0d597a8135272bde2a6586e693d9aab582728bf3b1cc480c"
+      },
+      {
+        "key": "095_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is watching a movie, then they suddenly get up and start sweeping the porch.-0.mp4",
+        "local": "videos/095_1.mp4",
+        "sha256": "8831c22cc59dfc8b8aa51e9643109fffbd6d07043d244b64c10adfe0c0e15b34"
+      },
+      {
+        "key": "095_2",
+        "media": "Kling/Motion_Order_Understanding/A person is watching a movie, then they suddenly get up and start sweeping the porch.-0.mp4",
+        "local": "videos/095_2.mp4",
+        "sha256": "ab34b2ff84aa4d8d959a7f708f6ecef2ce34cb7941760c296f9de780136cc811"
+      },
+      {
+        "key": "095_3",
+        "media": "Sora/Motion_Order_Understanding/A person is watching a movie, then they suddenly get up and start sweeping the porch.-0.mp4",
+        "local": "videos/095_3.mp4",
+        "sha256": "d0e97f062f63dbd1ff1aac57eb30d50deff9a534a511de6133d711f45af35532"
+      }
+    ],
+    "seed": 0,
+    "human": [
+      0,
+      0,
+      0.5,
+      0.5,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 96,
+    "prompt": "A person is watching a video, then they suddenly get up and start sweeping the yard.",
+    "actions": [
+      "watching a video",
+      "get up and sweep the yard"
+    ],
+    "clips": [
+      {
+        "key": "096_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is watching a video, then they suddenly get up and start sweeping the yard.-2.mp4",
+        "local": "videos/096_0.mp4",
+        "sha256": "096c3d35f870de38f2ebbe54b466cfcd0ad340c576ecca66686924c742b9456a"
+      },
+      {
+        "key": "096_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is watching a video, then they suddenly get up and start sweeping the yard.-2.mp4",
+        "local": "videos/096_1.mp4",
+        "sha256": "67a225363a1f4e8ba490bd75157918bc160fbcd694aa269dc84daa8be212166c"
+      },
+      {
+        "key": "096_2",
+        "media": "Kling/Motion_Order_Understanding/A person is watching a video, then they suddenly get up and start sweeping the yard.-2.mp4",
+        "local": "videos/096_2.mp4",
+        "sha256": "f75e6d046229926227ae3f119ab5aeba0bcac257b6a1681524723979097ab4c2"
+      },
+      {
+        "key": "096_3",
+        "media": "Sora/Motion_Order_Understanding/A person is watching a video, then they suddenly get up and start sweeping the yard.-2.mp4",
+        "local": "videos/096_3.mp4",
+        "sha256": "6f1d522709d0ee781d5d8bbe3ea5ab8abeeb66113c065e8c20f9f471ac956e4c"
+      }
+    ],
+    "seed": 2,
+    "human": [
+      0.5,
+      0.5,
+      1,
+      0.5,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 97,
+    "prompt": "A person is working on a project, then they suddenly start cooking dinner.",
+    "actions": [
+      "working on a project",
+      "cooking dinner"
+    ],
+    "clips": [
+      {
+        "key": "097_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is working on a project, then they suddenly start cooking dinner.-0.mp4",
+        "local": "videos/097_0.mp4",
+        "sha256": "467f4bcd84b95d3823737f776bae94c003e4b8566a7f9edfe0ab8bf340f2f446"
+      },
+      {
+        "key": "097_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is working on a project, then they suddenly start cooking dinner.-0.mp4",
+        "local": "videos/097_1.mp4",
+        "sha256": "59c919f09515b5758367cdf4fcdb51a8f08c3760c453e9015a73fc6243f29ee6"
+      },
+      {
+        "key": "097_2",
+        "media": "Kling/Motion_Order_Understanding/A person is working on a project, then they suddenly start cooking dinner.-0.mp4",
+        "local": "videos/097_2.mp4",
+        "sha256": "03a19ed02e4a307b17348a6a6958b54653df71a9ab5cc9b7108532140b73257f"
+      },
+      {
+        "key": "097_3",
+        "media": "Sora/Motion_Order_Understanding/A person is working on a project, then they suddenly start cooking dinner.-0.mp4",
+        "local": "videos/097_3.mp4",
+        "sha256": "cdce01b1044018ef5cf7d2506c847e0c3f22d1e1f71e79ab04c63e98d9e667d3"
+      }
+    ],
+    "seed": 0,
+    "human": [
+      0.5,
+      0.5,
+      1,
+      0.5,
+      1,
+      1
+    ]
+  },
+  {
+    "case": 98,
+    "prompt": "A person is writing an email, then they suddenly get up and start baking cookies.",
+    "actions": [
+      "writing an email",
+      "get up and bake cookies"
+    ],
+    "clips": [
+      {
+        "key": "098_0",
+        "media": "CogVideo/Motion_Order_Understanding/A person is writing an email, then they suddenly get up and start baking cookies.-0.mp4",
+        "local": "videos/098_0.mp4",
+        "sha256": "8f9c9a0bb0d585bf2e783374cb9950b9de774be6eeeef8436a0ba3c25c1ff60d"
+      },
+      {
+        "key": "098_1",
+        "media": "HunyuanVideo/Motion_Order_Understanding/A person is writing an email, then they suddenly get up and start baking cookies.-0.mp4",
+        "local": "videos/098_1.mp4",
+        "sha256": "670c4073a7f74e14e4a8713b4ac3d506019b387be087530eacd319dc13b50c0d"
+      },
+      {
+        "key": "098_2",
+        "media": "Kling/Motion_Order_Understanding/A person is writing an email, then they suddenly get up and start baking cookies.-0.mp4",
+        "local": "videos/098_2.mp4",
+        "sha256": "3d26e328b24d91c300ca3b9a79750cf08c5070a17f6bd14fd0864aff020f0e88"
+      },
+      {
+        "key": "098_3",
+        "media": "Sora/Motion_Order_Understanding/A person is writing an email, then they suddenly get up and start baking cookies.-0.mp4",
+        "local": "videos/098_3.mp4",
+        "sha256": "34ca7827261b55e9bcd5dbe57a3d552eddb7e086f4d08cad8d8ee67075326a66"
+      }
+    ],
+    "seed": 0,
+    "human": [
+      0,
+      0,
+      0.5,
+      0.5,
+      1,
+      1
+    ]
+  }
+]

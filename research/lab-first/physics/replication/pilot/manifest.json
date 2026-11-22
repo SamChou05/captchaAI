@@ -1,0 +1,186 @@
+[
+  {
+    "prompt_id": 132,
+    "name": "The arch",
+    "two_step_cue": "The pink block touches the arch. Then the arch falls.",
+    "original_prompt": "A pink block is being lowered towards a simple structure made of colorful blocks resembling a gate. The pink block hits the gate structure, causing it to collapse. Static shot with no camera movement.",
+    "source_id": "0173_perspective-center_trimmed-stable-blocks",
+    "clips": [
+      {
+        "name": "wan2.2-i2v-a14b",
+        "local": "media/132_wan2.2-i2v-a14b.mp4",
+        "url": "https://huggingface.co/datasets/NU-World-Model-Embodied-AI/phyground/resolve/daafe35165db3c3f6832d92039c9ae8d6808274a/videos/wan2.2-i2v-a14b/0173_perspective-center_trimmed-stable-blocks.mp4",
+        "sha256": "1c911a9d0ef86e01623a964ae952d2c77f8344ac3a2d5846fb2a4e0bc49b0f34",
+        "seconds": 5.0625
+      },
+      {
+        "name": "wan2.2-ti2v-5b",
+        "local": "media/132_wan2.2-ti2v-5b.mp4",
+        "url": "https://huggingface.co/datasets/NU-World-Model-Embodied-AI/phyground/resolve/daafe35165db3c3f6832d92039c9ae8d6808274a/videos/wan2.2-ti2v-5b/0173_perspective-center_trimmed-stable-blocks.mp4",
+        "sha256": "5343e877b4f9cd50408cb1b1dea209e9dbdf3cbb64b70741b701107d440dcc4a",
+        "seconds": 5.0625
+      }
+    ]
+  },
+  {
+    "prompt_id": 237,
+    "name": "The pillows",
+    "two_step_cue": "The claws let go. Then the ball and block land on the pillows.",
+    "original_prompt": "Two pillows on a table and two grabber tools hanging above them from which a brown tennis ball and an orange block are suspended. The grabber tools let go of the ball and block. The ball and block fall due to gravity and land on the pillows. Static shot with no camera movement.",
+    "source_id": "0002_perspective-center_trimmed-ball-and-block-fall",
+    "clips": [
+      {
+        "name": "wan2.2-i2v-a14b",
+        "local": "media/237_wan2.2-i2v-a14b.mp4",
+        "url": "https://huggingface.co/datasets/NU-World-Model-Embodied-AI/phyground/resolve/daafe35165db3c3f6832d92039c9ae8d6808274a/videos/wan2.2-i2v-a14b/0002_perspective-center_trimmed-ball-and-block-fall.mp4",
+        "sha256": "b068e3a71eb969b024f1b3e0bf3a85c4cc83c7428dc05da4b22b6fbbe942624d",
+        "seconds": 5.0625
+      },
+      {
+        "name": "wan2.2-ti2v-5b",
+        "local": "media/237_wan2.2-ti2v-5b.mp4",
+        "url": "https://huggingface.co/datasets/NU-World-Model-Embodied-AI/phyground/resolve/daafe35165db3c3f6832d92039c9ae8d6808274a/videos/wan2.2-ti2v-5b/0002_perspective-center_trimmed-ball-and-block-fall.mp4",
+        "sha256": "1acb810a5940612f903024dc6d9a0a9cc088512ed314b3b902942c474a3fc48b",
+        "seconds": 5.0625
+      }
+    ]
+  },
+  {
+    "prompt_id": 116,
+    "name": "The sand",
+    "two_step_cue": "The claw lets go. Then the ball lands in the sand.",
+    "original_prompt": "A blue grabber tool holds a tennis ball above a pile of green kinetic sand on a wooden table. The grabber then releases the ball. The ball falls onto the kinetic sand, forming a depression upon impact. Static shot with no camera movement.",
+    "source_id": "0017_perspective-center_trimmed-ball-in-sand",
+    "clips": [
+      {
+        "name": "wan2.2-i2v-a14b",
+        "local": "media/116_wan2.2-i2v-a14b.mp4",
+        "url": "https://huggingface.co/datasets/NU-World-Model-Embodied-AI/phyground/resolve/daafe35165db3c3f6832d92039c9ae8d6808274a/videos/wan2.2-i2v-a14b/0017_perspective-center_trimmed-ball-in-sand.mp4",
+        "sha256": "ea0acde007c4dd31e18a6a0fee37863a92becca7988fa608a88a4ddc9e2b3ac9",
+        "seconds": 5.0625
+      },
+      {
+        "name": "wan2.2-ti2v-5b",
+        "local": "media/116_wan2.2-ti2v-5b.mp4",
+        "url": "https://huggingface.co/datasets/NU-World-Model-Embodied-AI/phyground/resolve/daafe35165db3c3f6832d92039c9ae8d6808274a/videos/wan2.2-ti2v-5b/0017_perspective-center_trimmed-ball-in-sand.mp4",
+        "sha256": "d10afb429cbd7dedea303391fb90ff5ffc881eee726b6c5feee9c080db4253b3",
+        "seconds": 5.0625
+      }
+    ]
+  },
+  {
+    "prompt_id": 117,
+    "name": "The dominoes",
+    "two_step_cue": "The arm touches a domino. Then the dominoes fall toward the duck.",
+    "original_prompt": "A yellow rubber duck is positioned in the middle of a line of black and white dominoes on a wooden table. A stick attached to a black rotating platform rotates clockwise and knocks the first domino block. The dominoes topple over in a chain reaction, knocking the rubber duck. Static shot with no camera movement.",
+    "source_id": "0056_perspective-center_trimmed-duck-and-dominos",
+    "clips": [
+      {
+        "name": "wan2.2-i2v-a14b",
+        "local": "media/117_wan2.2-i2v-a14b.mp4",
+        "url": "https://huggingface.co/datasets/NU-World-Model-Embodied-AI/phyground/resolve/daafe35165db3c3f6832d92039c9ae8d6808274a/videos/wan2.2-i2v-a14b/0056_perspective-center_trimmed-duck-and-dominos.mp4",
+        "sha256": "a870e0c086c0ce78d9637f7505e433af174dfe8da4f15a13ea4bce953f5bdfd5",
+        "seconds": 5.0625
+      },
+      {
+        "name": "wan2.2-ti2v-5b",
+        "local": "media/117_wan2.2-ti2v-5b.mp4",
+        "url": "https://huggingface.co/datasets/NU-World-Model-Embodied-AI/phyground/resolve/daafe35165db3c3f6832d92039c9ae8d6808274a/videos/wan2.2-ti2v-5b/0056_perspective-center_trimmed-duck-and-dominos.mp4",
+        "sha256": "8accf56f6b08c8987de227cfc79d3e8cfdfd418a245fa288542e6bdeb8f24c56",
+        "seconds": 5.0625
+      }
+    ]
+  },
+  {
+    "prompt_id": 248,
+    "name": "The potato",
+    "two_step_cue": "The potato falls into the water. Then the water level rises.",
+    "original_prompt": "A potato is held by a grabber tool and dropped into a tall glass containing blue liquid with a band of green tape marking a level on the glass. The potato displaces the liquid, causing the liquid level to rise above the tape mark. Static shot with no camera movement.",
+    "source_id": "0143_perspective-center_trimmed-potato-in-water",
+    "clips": [
+      {
+        "name": "wan2.2-i2v-a14b",
+        "local": "media/248_wan2.2-i2v-a14b.mp4",
+        "url": "https://huggingface.co/datasets/NU-World-Model-Embodied-AI/phyground/resolve/daafe35165db3c3f6832d92039c9ae8d6808274a/videos/wan2.2-i2v-a14b/0143_perspective-center_trimmed-potato-in-water.mp4",
+        "sha256": "d034476738a992c53d776ea99555fd441a5d6e5954590b6c9a1d51321229faa1",
+        "seconds": 5.0625
+      },
+      {
+        "name": "wan2.2-ti2v-5b",
+        "local": "media/248_wan2.2-ti2v-5b.mp4",
+        "url": "https://huggingface.co/datasets/NU-World-Model-Embodied-AI/phyground/resolve/daafe35165db3c3f6832d92039c9ae8d6808274a/videos/wan2.2-ti2v-5b/0143_perspective-center_trimmed-potato-in-water.mp4",
+        "sha256": "c4400c72afbf2d824350235c866dea08f586faf04c327fb23dc46ad1488c3775",
+        "seconds": 5.0625
+      }
+    ]
+  },
+  {
+    "prompt_id": 246,
+    "name": "The paper",
+    "two_step_cue": "The claw lets go. Then the paper lands on the water.",
+    "original_prompt": "A grabber tool is holding a crumpled piece of paper over a bowl of water on a wooden table. The grabber then releases the crumpled paper onto the bowl. The crumpled paper floats on the water surface. Static shot with no camera movement.",
+    "source_id": "0134_perspective-center_trimmed-paper-fall-water",
+    "clips": [
+      {
+        "name": "wan2.2-i2v-a14b",
+        "local": "media/246_wan2.2-i2v-a14b.mp4",
+        "url": "https://huggingface.co/datasets/NU-World-Model-Embodied-AI/phyground/resolve/daafe35165db3c3f6832d92039c9ae8d6808274a/videos/wan2.2-i2v-a14b/0134_perspective-center_trimmed-paper-fall-water.mp4",
+        "sha256": "6344b7777146c7fe5ae78c487f4eeef15a9c8873898170423490b49d0ac0a0d5",
+        "seconds": 5.0625
+      },
+      {
+        "name": "wan2.2-ti2v-5b",
+        "local": "media/246_wan2.2-ti2v-5b.mp4",
+        "url": "https://huggingface.co/datasets/NU-World-Model-Embodied-AI/phyground/resolve/daafe35165db3c3f6832d92039c9ae8d6808274a/videos/wan2.2-ti2v-5b/0134_perspective-center_trimmed-paper-fall-water.mp4",
+        "sha256": "5ca80b5def0106ee06359986453ca9ee53600957fc0a429a9aad431263c5dc9c",
+        "seconds": 5.0625
+      }
+    ]
+  },
+  {
+    "prompt_id": 84,
+    "name": "The rolling balls",
+    "two_step_cue": "The two balls touch. Then they roll apart.",
+    "original_prompt": "A light-colored wooden tabletop with two pipes at the edges. A blue and yellow tennis ball roll out of the pipes and towards each other. The two balls collide and bounce off each other. Static shot with no camera movement.",
+    "source_id": "0032_perspective-center_trimmed-balls-collide",
+    "clips": [
+      {
+        "name": "wan2.2-i2v-a14b",
+        "local": "media/84_wan2.2-i2v-a14b.mp4",
+        "url": "https://huggingface.co/datasets/NU-World-Model-Embodied-AI/phyground/resolve/daafe35165db3c3f6832d92039c9ae8d6808274a/videos/wan2.2-i2v-a14b/0032_perspective-center_trimmed-balls-collide.mp4",
+        "sha256": "7f08b6db6e569acaf3993cb0788e020d06eb100f23f1d6b99db18e2455161505",
+        "seconds": 5.0625
+      },
+      {
+        "name": "wan2.2-ti2v-5b",
+        "local": "media/84_wan2.2-ti2v-5b.mp4",
+        "url": "https://huggingface.co/datasets/NU-World-Model-Embodied-AI/phyground/resolve/daafe35165db3c3f6832d92039c9ae8d6808274a/videos/wan2.2-ti2v-5b/0032_perspective-center_trimmed-balls-collide.mp4",
+        "sha256": "60e164e4ef599cc62d33508174df4a3f3a1360c436988f0a3094000325931486",
+        "seconds": 5.0625
+      }
+    ]
+  },
+  {
+    "prompt_id": 129,
+    "name": "The duck",
+    "two_step_cue": "The claw lets go. Then the duck drops into the box.",
+    "original_prompt": "A yellow rubber ducky is suspended above an open dark green fabric box on a wooden table. The duck is then released. The duck falls due to gravity and lands inside the box. Static shot with no camera movement.",
+    "source_id": "0059_perspective-center_trimmed-duck-falls-in-box",
+    "clips": [
+      {
+        "name": "wan2.2-i2v-a14b",
+        "local": "media/129_wan2.2-i2v-a14b.mp4",
+        "url": "https://huggingface.co/datasets/NU-World-Model-Embodied-AI/phyground/resolve/daafe35165db3c3f6832d92039c9ae8d6808274a/videos/wan2.2-i2v-a14b/0059_perspective-center_trimmed-duck-falls-in-box.mp4",
+        "sha256": "54a9be173ad5426cc8410c6438ae67fe5c9d65d06c5522ed8fee8754ad1a2bbb",
+        "seconds": 5.0625
+      },
+      {
+        "name": "wan2.2-ti2v-5b",
+        "local": "media/129_wan2.2-ti2v-5b.mp4",
+        "url": "https://huggingface.co/datasets/NU-World-Model-Embodied-AI/phyground/resolve/daafe35165db3c3f6832d92039c9ae8d6808274a/videos/wan2.2-ti2v-5b/0059_perspective-center_trimmed-duck-falls-in-box.mp4",
+        "sha256": "babcb6bf5c76d5db180f71bdd532d8c1dfd914cd07951034d97a41642003c5fc",
+        "seconds": 5.0625
+      }
+    ]
+  }
+]

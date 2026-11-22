@@ -1,0 +1,1938 @@
+{
+  "PTV": {
+    "all": {
+      "n": 116,
+      "mean": {
+        "constant": {
+          "ordinal_mse": 1.73744,
+          "ordinal_mae": 1.11661,
+          "binary_brier": 0.25434,
+          "binary_accuracy": 0.47557
+        },
+        "human": {
+          "ordinal_mse": 2.42443,
+          "ordinal_mae": 1.21466,
+          "binary_brier": 0.36667,
+          "binary_accuracy": 0.63333
+        },
+        "phyjudge": {
+          "ordinal_mse": 1.52761,
+          "ordinal_mae": 1.03262,
+          "binary_brier": 0.23294,
+          "binary_accuracy": 0.61638
+        },
+        "qwen": {
+          "ordinal_mse": 1.91334,
+          "ordinal_mae": 1.16052,
+          "binary_brier": 0.26444,
+          "binary_accuracy": 0.56753
+        },
+        "codex": {
+          "ordinal_mse": 1.69468,
+          "ordinal_mae": 1.06897,
+          "binary_brier": 0.31897,
+          "binary_accuracy": 0.58621
+        },
+        "answers": {
+          "ordinal_mse": 1.94756,
+          "ordinal_mae": 1.13003,
+          "binary_brier": 0.43247,
+          "binary_accuracy": 0.56753
+        },
+        "replicate": {
+          "ordinal_mse": 1.91164,
+          "ordinal_mae": 1.05388,
+          "binary_brier": 0.39511,
+          "binary_accuracy": 0.60489
+        },
+        "calibrated_human": {
+          "ordinal_mse": 1.60741,
+          "ordinal_mae": 1.06887,
+          "binary_brier": 0.2352,
+          "binary_accuracy": 0.61466
+        },
+        "all": {
+          "ordinal_mse": 1.55513,
+          "ordinal_mae": 1.04678,
+          "binary_brier": 0.24297,
+          "binary_accuracy": 0.58621
+        },
+        "all_vote": {
+          "ordinal_mse": 1.50977,
+          "ordinal_mae": 1.02478,
+          "binary_brier": 0.23428,
+          "binary_accuracy": 0.61034
+        },
+        "all_bit": {
+          "ordinal_mse": 1.50087,
+          "ordinal_mae": 1.01841,
+          "binary_brier": 0.23578,
+          "binary_accuracy": 0.62184
+        },
+        "ensemble": {
+          "ordinal_mse": 1.58379,
+          "ordinal_mae": 1.0575,
+          "binary_brier": 0.24888,
+          "binary_accuracy": 0.58477
+        },
+        "ensemble_vote": {
+          "ordinal_mse": 1.5242,
+          "ordinal_mae": 1.03491,
+          "binary_brier": 0.23799,
+          "binary_accuracy": 0.61767
+        },
+        "ensemble_bit": {
+          "ordinal_mse": 1.51692,
+          "ordinal_mae": 1.02444,
+          "binary_brier": 0.23958,
+          "binary_accuracy": 0.60273
+        },
+        "single": {
+          "ordinal_mse": 1.57244,
+          "ordinal_mae": 1.05419,
+          "binary_brier": 0.23844,
+          "binary_accuracy": 0.60201
+        },
+        "single_vote": {
+          "ordinal_mse": 1.5117,
+          "ordinal_mae": 1.03389,
+          "binary_brier": 0.2283,
+          "binary_accuracy": 0.64224
+        },
+        "single_bit": {
+          "ordinal_mse": 1.50936,
+          "ordinal_mae": 1.02553,
+          "binary_brier": 0.23013,
+          "binary_accuracy": 0.64152
+        },
+        "probe": {
+          "ordinal_mse": 1.64054,
+          "ordinal_mae": 1.08203,
+          "binary_brier": 0.2478,
+          "binary_accuracy": 0.5704
+        },
+        "probe_vote": {
+          "ordinal_mse": 1.55223,
+          "ordinal_mae": 1.04687,
+          "binary_brier": 0.23322,
+          "binary_accuracy": 0.61135
+        },
+        "probe_bit": {
+          "ordinal_mse": 1.54785,
+          "ordinal_mae": 1.0417,
+          "binary_brier": 0.23625,
+          "binary_accuracy": 0.60057
+        },
+        "ensemble_automatic": {
+          "ordinal_mse": 1.5796,
+          "ordinal_mae": 1.05614,
+          "binary_brier": 0.2493,
+          "binary_accuracy": 0.57615
+        }
+      },
+      "all_vote_minus_all": {
+        "ordinal_mse": [
+          -0.04536,
+          -0.09946,
+          0.01106
+        ],
+        "ordinal_mae": [
+          -0.022,
+          -0.04307,
+          -0.00084
+        ],
+        "binary_brier": [
+          -0.00869,
+          -0.01757,
+          3e-05
+        ],
+        "binary_accuracy": [
+          0.02414,
+          -0.02155,
+          0.07443
+        ]
+      },
+      "all_bit_minus_all": {
+        "ordinal_mse": [
+          -0.05426,
+          -0.11428,
+          0.00583
+        ],
+        "ordinal_mae": [
+          -0.02837,
+          -0.05293,
+          -0.0031
+        ],
+        "binary_brier": [
+          -0.00719,
+          -0.01544,
+          0.00131
+        ],
+        "binary_accuracy": [
+          0.03563,
+          -0.01753,
+          0.09598
+        ]
+      },
+      "ensemble_vote_minus_ensemble": {
+        "ordinal_mse": [
+          -0.05958,
+          -0.12956,
+          0.01118
+        ],
+        "ordinal_mae": [
+          -0.02259,
+          -0.04917,
+          0.00464
+        ],
+        "binary_brier": [
+          -0.01089,
+          -0.02183,
+          2e-05
+        ],
+        "binary_accuracy": [
+          0.0329,
+          -0.01796,
+          0.08836
+        ]
+      },
+      "ensemble_bit_minus_ensemble": {
+        "ordinal_mse": [
+          -0.06687,
+          -0.14036,
+          0.00707
+        ],
+        "ordinal_mae": [
+          -0.03306,
+          -0.06412,
+          -0.0018
+        ],
+        "binary_brier": [
+          -0.0093,
+          -0.02122,
+          0.00288
+        ],
+        "binary_accuracy": [
+          0.01796,
+          -0.04023,
+          0.0819
+        ]
+      },
+      "single_vote_minus_single": {
+        "ordinal_mse": [
+          -0.06073,
+          -0.14871,
+          0.02771
+        ],
+        "ordinal_mae": [
+          -0.02029,
+          -0.05257,
+          0.01334
+        ],
+        "binary_brier": [
+          -0.01014,
+          -0.02244,
+          0.00263
+        ],
+        "binary_accuracy": [
+          0.04023,
+          -0.02299,
+          0.10776
+        ]
+      },
+      "single_bit_minus_single": {
+        "ordinal_mse": [
+          -0.06307,
+          -0.14625,
+          0.02381
+        ],
+        "ordinal_mae": [
+          -0.02866,
+          -0.06548,
+          0.00799
+        ],
+        "binary_brier": [
+          -0.00831,
+          -0.02175,
+          0.00548
+        ],
+        "binary_accuracy": [
+          0.03951,
+          -0.03807,
+          0.12356
+        ]
+      },
+      "probe_vote_minus_probe": {
+        "ordinal_mse": [
+          -0.08832,
+          -0.18132,
+          0.0056
+        ],
+        "ordinal_mae": [
+          -0.03516,
+          -0.07136,
+          0.0024
+        ],
+        "binary_brier": [
+          -0.01459,
+          -0.02863,
+          0.0001
+        ],
+        "binary_accuracy": [
+          0.04095,
+          -0.02945,
+          0.11351
+        ]
+      },
+      "probe_bit_minus_probe": {
+        "ordinal_mse": [
+          -0.09269,
+          -0.18974,
+          0.00619
+        ],
+        "ordinal_mae": [
+          -0.04033,
+          -0.08066,
+          0.0002
+        ],
+        "binary_brier": [
+          -0.01155,
+          -0.02671,
+          0.00375
+        ],
+        "binary_accuracy": [
+          0.03017,
+          -0.05029,
+          0.11135
+        ]
+      },
+      "ensemble_vote_minus_ensemble_automatic": {
+        "ordinal_mse": [
+          -0.0554,
+          -0.12556,
+          0.01625
+        ],
+        "ordinal_mae": [
+          -0.02123,
+          -0.04783,
+          0.00599
+        ],
+        "binary_brier": [
+          -0.01131,
+          -0.02235,
+          -0.00022
+        ],
+        "binary_accuracy": [
+          0.04152,
+          -0.01149,
+          0.099
+        ]
+      },
+      "ensemble_bit_minus_ensemble_vote": {
+        "ordinal_mse": [
+          -0.00728,
+          -0.04479,
+          0.03201
+        ],
+        "ordinal_mae": [
+          -0.01047,
+          -0.0281,
+          0.00635
+        ],
+        "binary_brier": [
+          0.00159,
+          -0.00428,
+          0.00713
+        ],
+        "binary_accuracy": [
+          -0.01494,
+          -0.0523,
+          0.02299
+        ]
+      },
+      "human_minus_phyjudge": {
+        "ordinal_mse": [
+          0.89681,
+          0.48174,
+          1.33268
+        ],
+        "ordinal_mae": [
+          0.18204,
+          0.03776,
+          0.33063
+        ],
+        "binary_brier": [
+          0.13373,
+          0.06138,
+          0.20873
+        ],
+        "binary_accuracy": [
+          0.01695,
+          -0.07184,
+          0.1056
+        ]
+      },
+      "human_minus_ensemble": {
+        "ordinal_mse": [
+          0.84064,
+          0.41252,
+          1.28671
+        ],
+        "ordinal_mae": [
+          0.15716,
+          0.01012,
+          0.30309
+        ],
+        "binary_brier": [
+          0.11779,
+          0.04181,
+          0.19651
+        ],
+        "binary_accuracy": [
+          0.04856,
+          -0.04411,
+          0.14383
+        ]
+      },
+      "human_minus_codex": {
+        "ordinal_mse": [
+          0.72974,
+          0.27193,
+          1.1967
+        ],
+        "ordinal_mae": [
+          0.14569,
+          -0.0069,
+          0.29655
+        ],
+        "binary_brier": [
+          0.0477,
+          -0.03235,
+          0.13147
+        ],
+        "binary_accuracy": [
+          0.04713,
+          -0.03649,
+          0.13046
+        ]
+      },
+      "human_minus_all": {
+        "ordinal_mse": [
+          0.86929,
+          0.44637,
+          1.3132
+        ],
+        "ordinal_mae": [
+          0.16788,
+          0.02361,
+          0.31153
+        ],
+        "binary_brier": [
+          0.12369,
+          0.05016,
+          0.20083
+        ],
+        "binary_accuracy": [
+          0.04713,
+          -0.04268,
+          0.13879
+        ]
+      },
+      "all_vote_minus_phyjudge": {
+        "ordinal_mse": [
+          -0.01784,
+          -0.13564,
+          0.09105
+        ],
+        "ordinal_mae": [
+          -0.00784,
+          -0.05574,
+          0.03809
+        ],
+        "binary_brier": [
+          0.00134,
+          -0.01788,
+          0.02014
+        ],
+        "binary_accuracy": [
+          -0.00603,
+          -0.07357,
+          0.05891
+        ]
+      },
+      "ensemble_vote_minus_single": {
+        "ordinal_mse": [
+          -0.04823,
+          -0.14154,
+          0.044
+        ],
+        "ordinal_mae": [
+          -0.01928,
+          -0.0565,
+          0.01703
+        ],
+        "binary_brier": [
+          -0.00045,
+          -0.01402,
+          0.01305
+        ],
+        "binary_accuracy": [
+          0.01566,
+          -0.04756,
+          0.08103
+        ]
+      }
+    },
+    "models_disagree": {
+      "n": 38,
+      "mean": {
+        "constant": {
+          "ordinal_mse": 1.72722,
+          "ordinal_mae": 1.09064,
+          "binary_brier": 0.2509,
+          "binary_accuracy": 0.52193
+        },
+        "human": {
+          "ordinal_mse": 2.64211,
+          "ordinal_mae": 1.26491,
+          "binary_brier": 0.39123,
+          "binary_accuracy": 0.60877
+        },
+        "phyjudge": {
+          "ordinal_mse": 1.62271,
+          "ordinal_mae": 1.05881,
+          "binary_brier": 0.24034,
+          "binary_accuracy": 0.57456
+        },
+        "qwen": {
+          "ordinal_mse": 2.1995,
+          "ordinal_mae": 1.23189,
+          "binary_brier": 0.29871,
+          "binary_accuracy": 0.42544
+        },
+        "codex": {
+          "ordinal_mse": 1.87719,
+          "ordinal_mae": 1.10088,
+          "binary_brier": 0.31579,
+          "binary_accuracy": 0.60526
+        },
+        "answers": {
+          "ordinal_mse": 2.0614,
+          "ordinal_mae": 1.16228,
+          "binary_brier": 0.42544,
+          "binary_accuracy": 0.57456
+        },
+        "replicate": {
+          "ordinal_mse": 2.0614,
+          "ordinal_mae": 1.10965,
+          "binary_brier": 0.36404,
+          "binary_accuracy": 0.63596
+        },
+        "calibrated_human": {
+          "ordinal_mse": 1.63765,
+          "ordinal_mae": 1.0551,
+          "binary_brier": 0.23916,
+          "binary_accuracy": 0.58246
+        },
+        "all": {
+          "ordinal_mse": 1.5908,
+          "ordinal_mae": 1.03341,
+          "binary_brier": 0.23178,
+          "binary_accuracy": 0.59211
+        },
+        "all_vote": {
+          "ordinal_mse": 1.56474,
+          "ordinal_mae": 1.01492,
+          "binary_brier": 0.2282,
+          "binary_accuracy": 0.56053
+        },
+        "all_bit": {
+          "ordinal_mse": 1.56922,
+          "ordinal_mae": 1.0186,
+          "binary_brier": 0.22895,
+          "binary_accuracy": 0.55175
+        },
+        "ensemble": {
+          "ordinal_mse": 1.64401,
+          "ordinal_mae": 1.0553,
+          "binary_brier": 0.24752,
+          "binary_accuracy": 0.55702
+        },
+        "ensemble_vote": {
+          "ordinal_mse": 1.60129,
+          "ordinal_mae": 1.03478,
+          "binary_brier": 0.24113,
+          "binary_accuracy": 0.62456
+        },
+        "ensemble_bit": {
+          "ordinal_mse": 1.60772,
+          "ordinal_mae": 1.03304,
+          "binary_brier": 0.2422,
+          "binary_accuracy": 0.60965
+        },
+        "single": {
+          "ordinal_mse": 1.64923,
+          "ordinal_mae": 1.05765,
+          "binary_brier": 0.24401,
+          "binary_accuracy": 0.62719
+        },
+        "single_vote": {
+          "ordinal_mse": 1.59011,
+          "ordinal_mae": 1.04185,
+          "binary_brier": 0.23636,
+          "binary_accuracy": 0.63158
+        },
+        "single_bit": {
+          "ordinal_mse": 1.60273,
+          "ordinal_mae": 1.04758,
+          "binary_brier": 0.23786,
+          "binary_accuracy": 0.64474
+        },
+        "probe": {
+          "ordinal_mse": 1.64732,
+          "ordinal_mae": 1.04252,
+          "binary_brier": 0.23774,
+          "binary_accuracy": 0.60965
+        },
+        "probe_vote": {
+          "ordinal_mse": 1.60201,
+          "ordinal_mae": 1.03122,
+          "binary_brier": 0.23286,
+          "binary_accuracy": 0.61404
+        },
+        "probe_bit": {
+          "ordinal_mse": 1.61839,
+          "ordinal_mae": 1.03102,
+          "binary_brier": 0.23534,
+          "binary_accuracy": 0.61404
+        },
+        "ensemble_automatic": {
+          "ordinal_mse": 1.64478,
+          "ordinal_mae": 1.05559,
+          "binary_brier": 0.24869,
+          "binary_accuracy": 0.55702
+        }
+      },
+      "all_vote_minus_all": {
+        "ordinal_mse": [
+          -0.02607,
+          -0.13884,
+          0.09099
+        ],
+        "ordinal_mae": [
+          -0.01849,
+          -0.06249,
+          0.02426
+        ],
+        "binary_brier": [
+          -0.00358,
+          -0.02012,
+          0.01322
+        ],
+        "binary_accuracy": [
+          -0.03158,
+          -0.11842,
+          0.06579
+        ]
+      },
+      "all_bit_minus_all": {
+        "ordinal_mse": [
+          -0.02158,
+          -0.13263,
+          0.08907
+        ],
+        "ordinal_mae": [
+          -0.01482,
+          -0.06204,
+          0.03254
+        ],
+        "binary_brier": [
+          -0.00283,
+          -0.01752,
+          0.01201
+        ],
+        "binary_accuracy": [
+          -0.04035,
+          -0.13158,
+          0.0614
+        ]
+      },
+      "ensemble_vote_minus_ensemble": {
+        "ordinal_mse": [
+          -0.04273,
+          -0.1869,
+          0.10105
+        ],
+        "ordinal_mae": [
+          -0.02051,
+          -0.07279,
+          0.03119
+        ],
+        "binary_brier": [
+          -0.00638,
+          -0.02755,
+          0.01404
+        ],
+        "binary_accuracy": [
+          0.06754,
+          -0.03947,
+          0.18947
+        ]
+      },
+      "ensemble_bit_minus_ensemble": {
+        "ordinal_mse": [
+          -0.03629,
+          -0.17701,
+          0.09841
+        ],
+        "ordinal_mae": [
+          -0.02225,
+          -0.08109,
+          0.03513
+        ],
+        "binary_brier": [
+          -0.00532,
+          -0.02711,
+          0.01599
+        ],
+        "binary_accuracy": [
+          0.05263,
+          -0.06579,
+          0.18421
+        ]
+      },
+      "single_vote_minus_single": {
+        "ordinal_mse": [
+          -0.05913,
+          -0.24938,
+          0.1336
+        ],
+        "ordinal_mae": [
+          -0.01581,
+          -0.0815,
+          0.04778
+        ],
+        "binary_brier": [
+          -0.00766,
+          -0.03288,
+          0.01735
+        ],
+        "binary_accuracy": [
+          0.00439,
+          -0.10526,
+          0.12719
+        ]
+      },
+      "single_bit_minus_single": {
+        "ordinal_mse": [
+          -0.0465,
+          -0.21892,
+          0.12099
+        ],
+        "ordinal_mae": [
+          -0.01007,
+          -0.08004,
+          0.05746
+        ],
+        "binary_brier": [
+          -0.00616,
+          -0.03085,
+          0.01884
+        ],
+        "binary_accuracy": [
+          0.01754,
+          -0.11404,
+          0.16239
+        ]
+      },
+      "probe_vote_minus_probe": {
+        "ordinal_mse": [
+          -0.04531,
+          -0.23384,
+          0.14884
+        ],
+        "ordinal_mae": [
+          -0.0113,
+          -0.08355,
+          0.05766
+        ],
+        "binary_brier": [
+          -0.00489,
+          -0.03061,
+          0.02103
+        ],
+        "binary_accuracy": [
+          0.00439,
+          -0.10526,
+          0.13158
+        ]
+      },
+      "probe_bit_minus_probe": {
+        "ordinal_mse": [
+          -0.02893,
+          -0.20444,
+          0.14309
+        ],
+        "ordinal_mae": [
+          -0.01151,
+          -0.08633,
+          0.06148
+        ],
+        "binary_brier": [
+          -0.0024,
+          -0.02802,
+          0.02338
+        ],
+        "binary_accuracy": [
+          0.00439,
+          -0.12719,
+          0.14912
+        ]
+      },
+      "ensemble_vote_minus_ensemble_automatic": {
+        "ordinal_mse": [
+          -0.04349,
+          -0.18794,
+          0.10184
+        ],
+        "ordinal_mae": [
+          -0.02081,
+          -0.07413,
+          0.03139
+        ],
+        "binary_brier": [
+          -0.00756,
+          -0.02888,
+          0.01314
+        ],
+        "binary_accuracy": [
+          0.06754,
+          -0.03947,
+          0.18772
+        ]
+      },
+      "ensemble_bit_minus_ensemble_vote": {
+        "ordinal_mse": [
+          0.00643,
+          -0.0722,
+          0.08748
+        ],
+        "ordinal_mae": [
+          -0.00174,
+          -0.03544,
+          0.03198
+        ],
+        "binary_brier": [
+          0.00107,
+          -0.0099,
+          0.01189
+        ],
+        "binary_accuracy": [
+          -0.01491,
+          -0.10526,
+          0.06579
+        ]
+      },
+      "human_minus_phyjudge": {
+        "ordinal_mse": [
+          1.01939,
+          0.12504,
+          1.99093
+        ],
+        "ordinal_mae": [
+          0.20611,
+          -0.09386,
+          0.48858
+        ],
+        "binary_brier": [
+          0.15088,
+          0.01247,
+          0.2873
+        ],
+        "binary_accuracy": [
+          0.03421,
+          -0.12807,
+          0.21754
+        ]
+      },
+      "human_minus_ensemble": {
+        "ordinal_mse": [
+          0.99809,
+          0.11601,
+          1.96041
+        ],
+        "ordinal_mae": [
+          0.20962,
+          -0.08243,
+          0.47832
+        ],
+        "binary_brier": [
+          0.14371,
+          0.00434,
+          0.28063
+        ],
+        "binary_accuracy": [
+          0.05175,
+          -0.10704,
+          0.22807
+        ]
+      },
+      "human_minus_codex": {
+        "ordinal_mse": [
+          0.76491,
+          -0.19213,
+          1.77154
+        ],
+        "ordinal_mae": [
+          0.16404,
+          -0.15351,
+          0.45614
+        ],
+        "binary_brier": [
+          0.07544,
+          -0.08333,
+          0.22456
+        ],
+        "binary_accuracy": [
+          0.00351,
+          -0.14035,
+          0.1614
+        ]
+      },
+      "human_minus_all": {
+        "ordinal_mse": [
+          1.0513,
+          0.22237,
+          1.9925
+        ],
+        "ordinal_mae": [
+          0.2315,
+          -0.03972,
+          0.48822
+        ],
+        "binary_brier": [
+          0.15945,
+          0.02761,
+          0.29066
+        ],
+        "binary_accuracy": [
+          0.01667,
+          -0.13246,
+          0.19298
+        ]
+      },
+      "all_vote_minus_phyjudge": {
+        "ordinal_mse": [
+          -0.05798,
+          -0.30578,
+          0.16488
+        ],
+        "ordinal_mae": [
+          -0.04388,
+          -0.14069,
+          0.04339
+        ],
+        "binary_brier": [
+          -0.01214,
+          -0.0476,
+          0.01964
+        ],
+        "binary_accuracy": [
+          -0.01404,
+          -0.17107,
+          0.14825
+        ]
+      },
+      "ensemble_vote_minus_single": {
+        "ordinal_mse": [
+          -0.04794,
+          -0.23759,
+          0.13449
+        ],
+        "ordinal_mae": [
+          -0.02287,
+          -0.09769,
+          0.04534
+        ],
+        "binary_brier": [
+          -0.00288,
+          -0.0306,
+          0.02319
+        ],
+        "binary_accuracy": [
+          -0.00263,
+          -0.12807,
+          0.13596
+        ]
+      }
+    }
+  },
+  "persistence": {
+    "all": {
+      "n": 116,
+      "mean": {
+        "constant": {
+          "ordinal_mse": 1.7103,
+          "ordinal_mae": 1.12521,
+          "binary_brier": 0.25191,
+          "binary_accuracy": 0.47773
+        },
+        "human": {
+          "ordinal_mse": 2.97069,
+          "ordinal_mae": 1.32414,
+          "binary_brier": 0.48132,
+          "binary_accuracy": 0.51868
+        },
+        "phyjudge": {
+          "ordinal_mse": 1.68641,
+          "ordinal_mae": 1.08777,
+          "binary_brier": 0.25402,
+          "binary_accuracy": 0.59555
+        },
+        "qwen": {
+          "ordinal_mse": 1.75892,
+          "ordinal_mae": 1.06627,
+          "binary_brier": 0.26963,
+          "binary_accuracy": 0.5467
+        },
+        "codex": {
+          "ordinal_mse": 1.86566,
+          "ordinal_mae": 1.09986,
+          "binary_brier": 0.38578,
+          "binary_accuracy": 0.5431
+        },
+        "answers": {
+          "ordinal_mse": 2.03017,
+          "ordinal_mae": 1.10489,
+          "binary_brier": 0.46336,
+          "binary_accuracy": 0.53664
+        },
+        "replicate": {
+          "ordinal_mse": 2.01149,
+          "ordinal_mae": 1.10632,
+          "binary_brier": 0.45043,
+          "binary_accuracy": 0.54957
+        },
+        "calibrated_human": {
+          "ordinal_mse": 1.75316,
+          "ordinal_mae": 1.1379,
+          "binary_brier": 0.25923,
+          "binary_accuracy": 0.47055
+        },
+        "all": {
+          "ordinal_mse": 1.64542,
+          "ordinal_mae": 1.0768,
+          "binary_brier": 0.25212,
+          "binary_accuracy": 0.53233
+        },
+        "all_vote": {
+          "ordinal_mse": 1.71352,
+          "ordinal_mae": 1.09872,
+          "binary_brier": 0.26193,
+          "binary_accuracy": 0.48922
+        },
+        "all_bit": {
+          "ordinal_mse": 1.71095,
+          "ordinal_mae": 1.09798,
+          "binary_brier": 0.26345,
+          "binary_accuracy": 0.49425
+        },
+        "ensemble": {
+          "ordinal_mse": 1.62752,
+          "ordinal_mae": 1.08207,
+          "binary_brier": 0.24729,
+          "binary_accuracy": 0.5467
+        },
+        "ensemble_vote": {
+          "ordinal_mse": 1.70543,
+          "ordinal_mae": 1.10526,
+          "binary_brier": 0.258,
+          "binary_accuracy": 0.53305
+        },
+        "ensemble_bit": {
+          "ordinal_mse": 1.6995,
+          "ordinal_mae": 1.10609,
+          "binary_brier": 0.25902,
+          "binary_accuracy": 0.51724
+        },
+        "single": {
+          "ordinal_mse": 1.64345,
+          "ordinal_mae": 1.09597,
+          "binary_brier": 0.2471,
+          "binary_accuracy": 0.54095
+        },
+        "single_vote": {
+          "ordinal_mse": 1.7098,
+          "ordinal_mae": 1.11528,
+          "binary_brier": 0.25617,
+          "binary_accuracy": 0.50862
+        },
+        "single_bit": {
+          "ordinal_mse": 1.70551,
+          "ordinal_mae": 1.11512,
+          "binary_brier": 0.25713,
+          "binary_accuracy": 0.49569
+        },
+        "probe": {
+          "ordinal_mse": 1.6634,
+          "ordinal_mae": 1.10375,
+          "binary_brier": 0.25069,
+          "binary_accuracy": 0.48779
+        },
+        "probe_vote": {
+          "ordinal_mse": 1.72943,
+          "ordinal_mae": 1.12425,
+          "binary_brier": 0.2606,
+          "binary_accuracy": 0.44684
+        },
+        "probe_bit": {
+          "ordinal_mse": 1.73134,
+          "ordinal_mae": 1.12455,
+          "binary_brier": 0.26196,
+          "binary_accuracy": 0.44899
+        },
+        "ensemble_automatic": {
+          "ordinal_mse": 1.62977,
+          "ordinal_mae": 1.08304,
+          "binary_brier": 0.24766,
+          "binary_accuracy": 0.53807
+        }
+      },
+      "all_vote_minus_all": {
+        "ordinal_mse": [
+          0.0681,
+          0.02002,
+          0.1206
+        ],
+        "ordinal_mae": [
+          0.02191,
+          0.00664,
+          0.03761
+        ],
+        "binary_brier": [
+          0.00981,
+          0.00341,
+          0.01665
+        ],
+        "binary_accuracy": [
+          -0.0431,
+          -0.08046,
+          -0.01221
+        ]
+      },
+      "all_bit_minus_all": {
+        "ordinal_mse": [
+          0.06552,
+          0.02297,
+          0.11051
+        ],
+        "ordinal_mae": [
+          0.02117,
+          0.00567,
+          0.03714
+        ],
+        "binary_brier": [
+          0.01134,
+          0.0031,
+          0.0201
+        ],
+        "binary_accuracy": [
+          -0.03807,
+          -0.08407,
+          0.00287
+        ]
+      },
+      "ensemble_vote_minus_ensemble": {
+        "ordinal_mse": [
+          0.07791,
+          0.02467,
+          0.1354
+        ],
+        "ordinal_mae": [
+          0.02319,
+          0.00503,
+          0.04159
+        ],
+        "binary_brier": [
+          0.01071,
+          0.00431,
+          0.01714
+        ],
+        "binary_accuracy": [
+          -0.01365,
+          -0.06609,
+          0.04023
+        ]
+      },
+      "ensemble_bit_minus_ensemble": {
+        "ordinal_mse": [
+          0.07198,
+          0.02966,
+          0.11447
+        ],
+        "ordinal_mae": [
+          0.02402,
+          0.00721,
+          0.04082
+        ],
+        "binary_brier": [
+          0.01173,
+          0.00443,
+          0.01917
+        ],
+        "binary_accuracy": [
+          -0.02945,
+          -0.09914,
+          0.03592
+        ]
+      },
+      "single_vote_minus_single": {
+        "ordinal_mse": [
+          0.06636,
+          0.01131,
+          0.12675
+        ],
+        "ordinal_mae": [
+          0.0193,
+          -0.00062,
+          0.03985
+        ],
+        "binary_brier": [
+          0.00907,
+          0.00308,
+          0.01519
+        ],
+        "binary_accuracy": [
+          -0.03233,
+          -0.07545,
+          0.01223
+        ]
+      },
+      "single_bit_minus_single": {
+        "ordinal_mse": [
+          0.06206,
+          0.02188,
+          0.10317
+        ],
+        "ordinal_mae": [
+          0.01914,
+          0.00262,
+          0.03576
+        ],
+        "binary_brier": [
+          0.01003,
+          0.00346,
+          0.01675
+        ],
+        "binary_accuracy": [
+          -0.04526,
+          -0.09698,
+          0.00431
+        ]
+      },
+      "probe_vote_minus_probe": {
+        "ordinal_mse": [
+          0.06603,
+          0.0093,
+          0.12797
+        ],
+        "ordinal_mae": [
+          0.0205,
+          0.00017,
+          0.04148
+        ],
+        "binary_brier": [
+          0.00992,
+          0.00339,
+          0.01685
+        ],
+        "binary_accuracy": [
+          -0.04095,
+          -0.10632,
+          0.02299
+        ]
+      },
+      "probe_bit_minus_probe": {
+        "ordinal_mse": [
+          0.06794,
+          0.02432,
+          0.11402
+        ],
+        "ordinal_mae": [
+          0.0208,
+          0.00258,
+          0.03914
+        ],
+        "binary_brier": [
+          0.01127,
+          0.00391,
+          0.01875
+        ],
+        "binary_accuracy": [
+          -0.03879,
+          -0.11279,
+          0.0345
+        ]
+      },
+      "ensemble_vote_minus_ensemble_automatic": {
+        "ordinal_mse": [
+          0.07567,
+          0.02203,
+          0.13366
+        ],
+        "ordinal_mae": [
+          0.02221,
+          0.00382,
+          0.04082
+        ],
+        "binary_brier": [
+          0.01033,
+          0.00395,
+          0.01682
+        ],
+        "binary_accuracy": [
+          -0.00503,
+          -0.06034,
+          0.05101
+        ]
+      },
+      "ensemble_bit_minus_ensemble_vote": {
+        "ordinal_mse": [
+          -0.00593,
+          -0.0354,
+          0.02072
+        ],
+        "ordinal_mae": [
+          0.00083,
+          -0.00893,
+          0.01035
+        ],
+        "binary_brier": [
+          0.00102,
+          -0.00275,
+          0.00489
+        ],
+        "binary_accuracy": [
+          -0.0158,
+          -0.05603,
+          0.02155
+        ]
+      },
+      "human_minus_phyjudge": {
+        "ordinal_mse": [
+          1.28428,
+          0.72672,
+          1.88822
+        ],
+        "ordinal_mae": [
+          0.23636,
+          0.06541,
+          0.40121
+        ],
+        "binary_brier": [
+          0.2273,
+          0.14903,
+          0.30563
+        ],
+        "binary_accuracy": [
+          -0.07687,
+          -0.1602,
+          0.00934
+        ]
+      },
+      "human_minus_ensemble": {
+        "ordinal_mse": [
+          1.34317,
+          0.80373,
+          1.93568
+        ],
+        "ordinal_mae": [
+          0.24207,
+          0.0744,
+          0.40484
+        ],
+        "binary_brier": [
+          0.23403,
+          0.15419,
+          0.31384
+        ],
+        "binary_accuracy": [
+          -0.02802,
+          -0.12213,
+          0.06968
+        ]
+      },
+      "human_minus_codex": {
+        "ordinal_mse": [
+          1.10503,
+          0.49007,
+          1.73003
+        ],
+        "ordinal_mae": [
+          0.22428,
+          0.03592,
+          0.40234
+        ],
+        "binary_brier": [
+          0.09555,
+          0.00429,
+          0.18463
+        ],
+        "binary_accuracy": [
+          -0.02443,
+          -0.11063,
+          0.06322
+        ]
+      },
+      "human_minus_all": {
+        "ordinal_mse": [
+          1.32526,
+          0.76762,
+          1.92199
+        ],
+        "ordinal_mae": [
+          0.24733,
+          0.0786,
+          0.41137
+        ],
+        "binary_brier": [
+          0.2292,
+          0.1484,
+          0.30923
+        ],
+        "binary_accuracy": [
+          -0.01365,
+          -0.1092,
+          0.08549
+        ]
+      },
+      "all_vote_minus_phyjudge": {
+        "ordinal_mse": [
+          0.02711,
+          -0.09453,
+          0.15064
+        ],
+        "ordinal_mae": [
+          0.01094,
+          -0.03389,
+          0.05432
+        ],
+        "binary_brier": [
+          0.0079,
+          -0.01234,
+          0.0283
+        ],
+        "binary_accuracy": [
+          -0.10632,
+          -0.17601,
+          -0.04095
+        ]
+      },
+      "ensemble_vote_minus_single": {
+        "ordinal_mse": [
+          0.06199,
+          -0.01283,
+          0.13736
+        ],
+        "ordinal_mae": [
+          0.00928,
+          -0.01979,
+          0.03827
+        ],
+        "binary_brier": [
+          0.0109,
+          0.00156,
+          0.02046
+        ],
+        "binary_accuracy": [
+          -0.0079,
+          -0.0625,
+          0.05029
+        ]
+      }
+    },
+    "models_disagree": {
+      "n": 57,
+      "mean": {
+        "constant": {
+          "ordinal_mse": 1.70389,
+          "ordinal_mae": 1.09313,
+          "binary_brier": 0.25593,
+          "binary_accuracy": 0.45614
+        },
+        "human": {
+          "ordinal_mse": 2.86842,
+          "ordinal_mae": 1.38304,
+          "binary_brier": 0.54386,
+          "binary_accuracy": 0.45614
+        },
+        "phyjudge": {
+          "ordinal_mse": 1.74091,
+          "ordinal_mae": 1.10921,
+          "binary_brier": 0.26736,
+          "binary_accuracy": 0.54971
+        },
+        "qwen": {
+          "ordinal_mse": 1.94264,
+          "ordinal_mae": 1.10241,
+          "binary_brier": 0.29772,
+          "binary_accuracy": 0.45029
+        },
+        "codex": {
+          "ordinal_mse": 1.76023,
+          "ordinal_mae": 1.07602,
+          "binary_brier": 0.42398,
+          "binary_accuracy": 0.51901
+        },
+        "answers": {
+          "ordinal_mse": 1.82895,
+          "ordinal_mae": 1.06579,
+          "binary_brier": 0.46491,
+          "binary_accuracy": 0.53509
+        },
+        "replicate": {
+          "ordinal_mse": 1.94591,
+          "ordinal_mae": 1.10965,
+          "binary_brier": 0.49708,
+          "binary_accuracy": 0.50292
+        },
+        "calibrated_human": {
+          "ordinal_mse": 1.75301,
+          "ordinal_mae": 1.11603,
+          "binary_brier": 0.26578,
+          "binary_accuracy": 0.39474
+        },
+        "all": {
+          "ordinal_mse": 1.69904,
+          "ordinal_mae": 1.09002,
+          "binary_brier": 0.26858,
+          "binary_accuracy": 0.46199
+        },
+        "all_vote": {
+          "ordinal_mse": 1.77754,
+          "ordinal_mae": 1.11712,
+          "binary_brier": 0.28111,
+          "binary_accuracy": 0.39766
+        },
+        "all_bit": {
+          "ordinal_mse": 1.78173,
+          "ordinal_mae": 1.11416,
+          "binary_brier": 0.28099,
+          "binary_accuracy": 0.41374
+        },
+        "ensemble": {
+          "ordinal_mse": 1.66379,
+          "ordinal_mae": 1.07662,
+          "binary_brier": 0.2524,
+          "binary_accuracy": 0.52047
+        },
+        "ensemble_vote": {
+          "ordinal_mse": 1.75944,
+          "ordinal_mae": 1.10894,
+          "binary_brier": 0.26664,
+          "binary_accuracy": 0.47661
+        },
+        "ensemble_bit": {
+          "ordinal_mse": 1.7588,
+          "ordinal_mae": 1.10902,
+          "binary_brier": 0.2661,
+          "binary_accuracy": 0.5
+        },
+        "single": {
+          "ordinal_mse": 1.65933,
+          "ordinal_mae": 1.08512,
+          "binary_brier": 0.25279,
+          "binary_accuracy": 0.47953
+        },
+        "single_vote": {
+          "ordinal_mse": 1.7388,
+          "ordinal_mae": 1.1132,
+          "binary_brier": 0.26489,
+          "binary_accuracy": 0.45175
+        },
+        "single_bit": {
+          "ordinal_mse": 1.74219,
+          "ordinal_mae": 1.11253,
+          "binary_brier": 0.26483,
+          "binary_accuracy": 0.4576
+        },
+        "probe": {
+          "ordinal_mse": 1.67008,
+          "ordinal_mae": 1.08367,
+          "binary_brier": 0.25623,
+          "binary_accuracy": 0.45322
+        },
+        "probe_vote": {
+          "ordinal_mse": 1.74658,
+          "ordinal_mae": 1.11469,
+          "binary_brier": 0.26908,
+          "binary_accuracy": 0.3962
+        },
+        "probe_bit": {
+          "ordinal_mse": 1.75849,
+          "ordinal_mae": 1.11401,
+          "binary_brier": 0.26954,
+          "binary_accuracy": 0.41374
+        },
+        "ensemble_automatic": {
+          "ordinal_mse": 1.66377,
+          "ordinal_mae": 1.0769,
+          "binary_brier": 0.25254,
+          "binary_accuracy": 0.50292
+        }
+      },
+      "all_vote_minus_all": {
+        "ordinal_mse": [
+          0.07851,
+          0.0103,
+          0.1541
+        ],
+        "ordinal_mae": [
+          0.0271,
+          0.00435,
+          0.04966
+        ],
+        "binary_brier": [
+          0.01253,
+          0.00198,
+          0.0239
+        ],
+        "binary_accuracy": [
+          -0.06433,
+          -0.12281,
+          -0.01608
+        ]
+      },
+      "all_bit_minus_all": {
+        "ordinal_mse": [
+          0.0827,
+          0.01249,
+          0.15759
+        ],
+        "ordinal_mae": [
+          0.02414,
+          2e-05,
+          0.04795
+        ],
+        "binary_brier": [
+          0.01241,
+          -0.00045,
+          0.02578
+        ],
+        "binary_accuracy": [
+          -0.04825,
+          -0.11111,
+          0.00585
+        ]
+      },
+      "ensemble_vote_minus_ensemble": {
+        "ordinal_mse": [
+          0.09564,
+          0.03052,
+          0.16613
+        ],
+        "ordinal_mae": [
+          0.03232,
+          0.00807,
+          0.05642
+        ],
+        "binary_brier": [
+          0.01425,
+          0.00427,
+          0.02443
+        ],
+        "binary_accuracy": [
+          -0.04386,
+          -0.12281,
+          0.03509
+        ]
+      },
+      "ensemble_bit_minus_ensemble": {
+        "ordinal_mse": [
+          0.095,
+          0.02916,
+          0.16167
+        ],
+        "ordinal_mae": [
+          0.0324,
+          0.00755,
+          0.05586
+        ],
+        "binary_brier": [
+          0.01371,
+          0.00258,
+          0.02476
+        ],
+        "binary_accuracy": [
+          -0.02047,
+          -0.10819,
+          0.06433
+        ]
+      },
+      "single_vote_minus_single": {
+        "ordinal_mse": [
+          0.07947,
+          0.01804,
+          0.14283
+        ],
+        "ordinal_mae": [
+          0.02807,
+          0.00231,
+          0.0539
+        ],
+        "binary_brier": [
+          0.0121,
+          0.00297,
+          0.02132
+        ],
+        "binary_accuracy": [
+          -0.02778,
+          -0.10819,
+          0.05702
+        ]
+      },
+      "single_bit_minus_single": {
+        "ordinal_mse": [
+          0.08286,
+          0.02231,
+          0.14397
+        ],
+        "ordinal_mae": [
+          0.02741,
+          0.00241,
+          0.05155
+        ],
+        "binary_brier": [
+          0.01204,
+          0.00201,
+          0.02215
+        ],
+        "binary_accuracy": [
+          -0.02193,
+          -0.10526,
+          0.06579
+        ]
+      },
+      "probe_vote_minus_probe": {
+        "ordinal_mse": [
+          0.0765,
+          0.01698,
+          0.13879
+        ],
+        "ordinal_mae": [
+          0.03102,
+          0.00603,
+          0.0563
+        ],
+        "binary_brier": [
+          0.01285,
+          0.00352,
+          0.02239
+        ],
+        "binary_accuracy": [
+          -0.05702,
+          -0.15205,
+          0.03947
+        ]
+      },
+      "probe_bit_minus_probe": {
+        "ordinal_mse": [
+          0.08841,
+          0.02575,
+          0.15149
+        ],
+        "ordinal_mae": [
+          0.03034,
+          0.00317,
+          0.05605
+        ],
+        "binary_brier": [
+          0.01331,
+          0.00259,
+          0.02391
+        ],
+        "binary_accuracy": [
+          -0.03947,
+          -0.14327,
+          0.0614
+        ]
+      },
+      "ensemble_vote_minus_ensemble_automatic": {
+        "ordinal_mse": [
+          0.09567,
+          0.03036,
+          0.16604
+        ],
+        "ordinal_mae": [
+          0.03204,
+          0.00796,
+          0.05616
+        ],
+        "binary_brier": [
+          0.0141,
+          0.00419,
+          0.02429
+        ],
+        "binary_accuracy": [
+          -0.02632,
+          -0.10526,
+          0.05263
+        ]
+      },
+      "ensemble_bit_minus_ensemble_vote": {
+        "ordinal_mse": [
+          -0.00064,
+          -0.02914,
+          0.0276
+        ],
+        "ordinal_mae": [
+          8e-05,
+          -0.01131,
+          0.01117
+        ],
+        "binary_brier": [
+          -0.00054,
+          -0.00537,
+          0.00424
+        ],
+        "binary_accuracy": [
+          0.02339,
+          -0.02632,
+          0.0731
+        ]
+      },
+      "human_minus_phyjudge": {
+        "ordinal_mse": [
+          1.12751,
+          0.38173,
+          1.89177
+        ],
+        "ordinal_mae": [
+          0.27383,
+          0.02742,
+          0.50323
+        ],
+        "binary_brier": [
+          0.2765,
+          0.16218,
+          0.38793
+        ],
+        "binary_accuracy": [
+          -0.09357,
+          -0.21637,
+          0.04094
+        ]
+      },
+      "human_minus_ensemble": {
+        "ordinal_mse": [
+          1.20463,
+          0.52009,
+          1.92605
+        ],
+        "ordinal_mae": [
+          0.30642,
+          0.0807,
+          0.51829
+        ],
+        "binary_brier": [
+          0.29146,
+          0.17996,
+          0.40222
+        ],
+        "binary_accuracy": [
+          -0.06433,
+          -0.19444,
+          0.07602
+        ]
+      },
+      "human_minus_codex": {
+        "ordinal_mse": [
+          1.10819,
+          0.36988,
+          1.88596
+        ],
+        "ordinal_mae": [
+          0.30702,
+          0.05117,
+          0.5424
+        ],
+        "binary_brier": [
+          0.11988,
+          -0.01462,
+          0.24561
+        ],
+        "binary_accuracy": [
+          -0.06287,
+          -0.18132,
+          0.06871
+        ]
+      },
+      "human_minus_all": {
+        "ordinal_mse": [
+          1.16939,
+          0.4912,
+          1.88149
+        ],
+        "ordinal_mae": [
+          0.29302,
+          0.06248,
+          0.51039
+        ],
+        "binary_brier": [
+          0.27528,
+          0.15797,
+          0.39072
+        ],
+        "binary_accuracy": [
+          -0.00585,
+          -0.15208,
+          0.14474
+        ]
+      },
+      "all_vote_minus_phyjudge": {
+        "ordinal_mse": [
+          0.03663,
+          -0.13779,
+          0.21567
+        ],
+        "ordinal_mae": [
+          0.00791,
+          -0.0536,
+          0.06987
+        ],
+        "binary_brier": [
+          0.01375,
+          -0.01382,
+          0.04525
+        ],
+        "binary_accuracy": [
+          -0.15205,
+          -0.26027,
+          -0.04678
+        ]
+      },
+      "ensemble_vote_minus_single": {
+        "ordinal_mse": [
+          0.10011,
+          0.00598,
+          0.20054
+        ],
+        "ordinal_mae": [
+          0.02382,
+          -0.01467,
+          0.06188
+        ],
+        "binary_brier": [
+          0.01385,
+          0.00018,
+          0.02791
+        ],
+        "binary_accuracy": [
+          -0.00292,
+          -0.09942,
+          0.09357
+        ]
+      }
+    }
+  }
+}
