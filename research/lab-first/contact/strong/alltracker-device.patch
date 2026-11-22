@@ -1,0 +1,19 @@
+--- nets/alltracker.py
++++ nets/alltracker.py
+@@ -209,5 +209,5 @@
+             if not is_training:
+                 # sometimes we need to move things to cuda here
+-                images_ = images_.cuda()
++                images_ = images_.to(next(self.parameters()).device)
+             if self.use_basicencoder:
+                 if self.full_split:
+--- nets/blocks.py
++++ nets/blocks.py
+@@ -89,5 +89,6 @@
+             batch, h1, w1, dim, h2, w2 = corr.shape
+             corr = corr.reshape(batch*h1*w1, dim, h2, w2)
+-            fmap2 = F.interpolate(fmap2, scale_factor=0.5, mode='area')
++            pool = fmap2.cpu() if any(side % 2 for side in fmap2.shape[-2:]) else fmap2
++            fmap2 = F.interpolate(pool, scale_factor=0.5, mode='area').to(fmap2.device)
+             # print('corr', corr.shape)
+             self.corr_pyramid.append(corr)
