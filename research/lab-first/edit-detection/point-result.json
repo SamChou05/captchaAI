@@ -1,0 +1,94 @@
+{
+  "warwick_n6": {
+    "trufor": {
+      "mask": [
+        "C"
+      ],
+      "largest_cell": [
+        "D"
+      ],
+      "touched_cell": [
+        "C",
+        "D"
+      ]
+    },
+    "adobe": {
+      "mask": [
+        "C"
+      ],
+      "largest_cell": [
+        "C"
+      ],
+      "touched_cell": [
+        "C"
+      ]
+    },
+    "qwen": {
+      "mask": [],
+      "largest_cell": [],
+      "touched_cell": []
+    },
+    "center": {
+      "mask": [],
+      "largest_cell": [],
+      "touched_cell": [
+        "F"
+      ]
+    },
+    "codex": {
+      "mask": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "largest_cell": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "touched_cell": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    }
+  },
+  "adobe_n64": {
+    "trufor": {
+      "mask": 62,
+      "defect": 18
+    },
+    "adobe": {
+      "mask": 61,
+      "defect": 32
+    },
+    "qwen": {
+      "mask": 10,
+      "defect": 3
+    },
+    "center": {
+      "mask": 14,
+      "defect": 5
+    }
+  },
+  "both_pass": {
+    "n": 60,
+    "adobe": 32,
+    "trufor": 18,
+    "adobe_only": 15,
+    "trufor_only": 1,
+    "difference": 0.23333333333333334,
+    "ci": [
+      0.11666666666666667,
+      0.35
+    ]
+  }
+}

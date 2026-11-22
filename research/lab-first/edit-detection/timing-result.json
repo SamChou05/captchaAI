@@ -1,0 +1,24 @@
+{
+  "uninformed": {
+    "n": 8111,
+    "detected": 6543,
+    "hits": 5664,
+    "detected_and_located": 5131,
+    "median_location_s": 7.147,
+    "median_total_s": 36.589,
+    "warmed_hit3": 890,
+    "total_hit3": 0,
+    "warmed_answer3": 989
+  },
+  "tutorial": {
+    "n": 7762,
+    "detected": 6397,
+    "hits": 5409,
+    "detected_and_located": 4968,
+    "median_location_s": 7.631,
+    "median_total_s": 41.041,
+    "warmed_hit3": 803,
+    "total_hit3": 0,
+    "warmed_answer3": 889
+  }
+}
