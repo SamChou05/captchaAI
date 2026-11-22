@@ -1,0 +1,241 @@
+{
+  "counts": {
+    "cal": {
+      "pairs": 519,
+      "artists": 65,
+      "targets": 16,
+      "yoked": {
+        "clicks": 1646,
+        "sessions": 103
+      },
+      "scrambled40": {
+        "clicks": 1812,
+        "sessions": 117
+      }
+    },
+    "test": {
+      "pairs": 520,
+      "artists": 65,
+      "targets": 16,
+      "yoked": {
+        "clicks": 1600,
+        "sessions": 100
+      },
+      "scrambled40": {
+        "clicks": 2000,
+        "sessions": 125
+      }
+    }
+  },
+  "selector": {
+    "random": {
+      "hit_pct": 69.7499999999998,
+      "delta_vs_auto_pp": -5.240384615384819,
+      "interval_pp": [
+        -9.095581557180656,
+        -1.4800152595246714
+      ]
+    },
+    "earlier": {
+      "hit_pct": 68.5673076923077,
+      "delta_vs_auto_pp": -6.42307692307692,
+      "interval_pp": [
+        -13.001141574370726,
+        0.11873146108942598
+      ]
+    },
+    "later": {
+      "hit_pct": 70.93269230769232,
+      "delta_vs_auto_pp": -4.057692307692296,
+      "interval_pp": [
+        -8.532340374976682,
+        0.39446485002804693
+      ]
+    },
+    "qwen": {
+      "hit_pct": 70.42147435897431,
+      "delta_vs_auto_pp": -4.5689102564103194,
+      "interval_pp": [
+        -9.883083617542589,
+        0.38188244520948156
+      ]
+    },
+    "specialist": {
+      "hit_pct": 74.11538461538464,
+      "delta_vs_auto_pp": -0.8749999999999813,
+      "interval_pp": [
+        -4.048089396906283,
+        2.34820777423361
+      ]
+    },
+    "auto": {
+      "hit_pct": 74.99038461538461,
+      "delta_vs_auto_pp": 0.0,
+      "interval_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "human_two_taps": {
+      "hit_pct": 71.35256410256405,
+      "delta_vs_auto_pp": -3.6378205128205776,
+      "interval_pp": [
+        -7.778747860180145,
+        0.3622192116990377
+      ]
+    },
+    "auto_one_tap": {
+      "hit_pct": 74.72622863247857,
+      "delta_vs_auto_pp": -0.2641559829060558,
+      "interval_pp": [
+        -2.6175909379924605,
+        2.078961477327622
+      ]
+    },
+    "auto_two_taps": {
+      "hit_pct": 75.18874643874656,
+      "delta_vs_auto_pp": 0.19836182336193664,
+      "interval_pp": [
+        -2.2831282914840783,
+        2.4855334559443767
+      ]
+    },
+    "auto_shuffled_taps": {
+      "hit_pct": 74.4493726354986,
+      "delta_vs_auto_pp": -0.541011979886008,
+      "interval_pp": [
+        -2.391537809251236,
+        1.2157840362532704
+      ]
+    },
+    "auto_all_taps": {
+      "hit_pct": 75.43589743589746,
+      "delta_vs_auto_pp": 0.4455128205128389,
+      "interval_pp": [
+        -2.475371392836194,
+        3.306595414369256
+      ]
+    }
+  },
+  "known_key": {
+    "all": {
+      "sketches": 1040,
+      "trials": 2000,
+      "sessions": 125,
+      "human_hits": 1399,
+      "human_pct": 69.95,
+      "median_s": 4.3235,
+      "human_correct_by_3s_pct": 14.2,
+      "human_correct_by_4s_pct": 31.5,
+      "qwen_pct": 37.85,
+      "specialist_pct": 84.45
+    },
+    "first_trial": {
+      "sketches": 65,
+      "trials": 125,
+      "sessions": 125,
+      "human_hits": 80,
+      "human_pct": 64.0,
+      "median_s": 6.931,
+      "human_correct_by_3s_pct": 0.0,
+      "human_correct_by_4s_pct": 4.0,
+      "qwen_pct": 32.0,
+      "specialist_pct": 88.0
+    },
+    "all_donors_correct": {
+      "sketches": 673,
+      "trials": 1277,
+      "sessions": 125,
+      "human_hits": 994,
+      "human_pct": 77.83868441660141,
+      "median_s": 4.087,
+      "human_correct_by_3s_pct": 18.324197337509787,
+      "human_correct_by_4s_pct": 38.60610806577917,
+      "qwen_pct": 39.70242756460454,
+      "specialist_pct": 90.13312451057165
+    },
+    "auto_forecast_90pct": {
+      "sketches": 53,
+      "trials": 92,
+      "sessions": 66,
+      "human_hits": 86,
+      "human_pct": 93.47826086956522,
+      "median_s": 3.418,
+      "human_correct_by_3s_pct": 35.869565217391305,
+      "human_correct_by_4s_pct": 67.3913043478261,
+      "qwen_pct": 52.17391304347826,
+      "specialist_pct": 100.0
+    },
+    "donors_correct_qwen_wrong": {
+      "sketches": 403,
+      "trials": 770,
+      "sessions": 125,
+      "human_hits": 580,
+      "human_pct": 75.32467532467533,
+      "median_s": 4.161,
+      "human_correct_by_3s_pct": 17.532467532467532,
+      "human_correct_by_4s_pct": 35.714285714285715,
+      "qwen_pct": 0.0,
+      "specialist_pct": 88.96103896103897
+    },
+    "donors_correct_specialist_wrong": {
+      "sketches": 70,
+      "trials": 126,
+      "sessions": 84,
+      "human_hits": 80,
+      "human_pct": 63.49206349206349,
+      "median_s": 4.2855,
+      "human_correct_by_3s_pct": 11.904761904761903,
+      "human_correct_by_4s_pct": 27.77777777777778,
+      "qwen_pct": 32.53968253968254,
+      "specialist_pct": 0.0
+    },
+    "donors_correct_both_wrong": {
+      "sketches": 44,
+      "trials": 85,
+      "sessions": 66,
+      "human_hits": 55,
+      "human_pct": 64.70588235294117,
+      "median_s": 4.622,
+      "human_correct_by_3s_pct": 7.0588235294117645,
+      "human_correct_by_4s_pct": 23.52941176470588,
+      "qwen_pct": 0.0,
+      "specialist_pct": 0.0
+    }
+  },
+  "forecast_brier": {
+    "auto": 0.19570376260623032,
+    "plus_tap": 0.19205797228736976,
+    "delta_interval": [
+      -0.008447090480739333,
+      0.0007531025628923114
+    ]
+  },
+  "gui": {
+    "designer": {
+      "human_pct": 36.9,
+      "qwen_pct": 28.39506172839506,
+      "qwen_mean_key_probability": 0.21614206112614318
+    },
+    "comprehension": {
+      "human_pct": 38.99,
+      "qwen_pct": 14.814814814814813,
+      "qwen_mean_key_probability": 0.13314153166745127
+    },
+    "balanced_low": {
+      "human_pct": 34.75,
+      "qwen_pct": 14.814814814814813,
+      "qwen_mean_key_probability": 0.11604389538431524
+    },
+    "balanced_high": {
+      "human_pct": 31.57,
+      "qwen_pct": 8.641975308641975,
+      "qwen_mean_key_probability": 0.10547453677214617
+    },
+    "identifiability": {
+      "human_pct": 28.3,
+      "qwen_pct": 20.98765432098765,
+      "qwen_mean_key_probability": 0.13837975983894357
+    }
+  }
+}
