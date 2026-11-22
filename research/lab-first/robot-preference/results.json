@@ -1,0 +1,860 @@
+{
+  "counts": {
+    "train": 128,
+    "test": 160,
+    "heldout_task_successes_per_pair": [
+      153,
+      7,
+      0
+    ],
+    "heldout_caught_per_pair": [
+      7,
+      45,
+      108
+    ],
+    "unique_resets": 24
+  },
+  "grasp_key_proxy": {
+    "cases": 45,
+    "exact_label_match": {
+      "human": 0.8222222222222222,
+      "codex": 0.9555555555555556,
+      "qwen": 0.8444444444444444,
+      "video": 0.5111111111111111,
+      "grasp_move": 1.0,
+      "ensemble": 1.0
+    }
+  },
+  "preferences": {
+    "heldout": {
+      "pairs": 160,
+      "decisive": 110,
+      "scores": {
+        "choice__qwen": {
+          "decisive_accuracy": 0.6818181818181818,
+          "mean_squared_error": 0.162443039741162
+        },
+        "choice__video": {
+          "decisive_accuracy": 0.5363636363636364,
+          "mean_squared_error": 0.16149205759128932
+        },
+        "choice__codex": {
+          "decisive_accuracy": 0.7909090909090909,
+          "mean_squared_error": 0.2125
+        },
+        "choice__grasp_move": {
+          "decisive_accuracy": 0.7772727272727272,
+          "mean_squared_error": 0.2109375
+        },
+        "choice__dense_label": {
+          "decisive_accuracy": 0.7545454545454545,
+          "mean_squared_error": 0.21875
+        },
+        "choice__sparse_label": {
+          "decisive_accuracy": 0.5,
+          "mean_squared_error": 0.171875
+        },
+        "choice__ensemble": {
+          "decisive_accuracy": 0.7727272727272727,
+          "mean_squared_error": 0.14856970919619733
+        },
+        "reward__human": {
+          "decisive_accuracy": 0.7236363636363637,
+          "mean_squared_error": 0.15832873183519033
+        },
+        "reward__codex": {
+          "decisive_accuracy": 0.7072727272727273,
+          "mean_squared_error": 0.19161404270535015
+        },
+        "reward__qwen": {
+          "decisive_accuracy": 0.6527272727272728,
+          "mean_squared_error": 0.16557684956550983
+        },
+        "reward__grasp_move": {
+          "decisive_accuracy": 0.7636363636363637,
+          "mean_squared_error": 0.16477326989592306
+        },
+        "reward__dense_label": {
+          "decisive_accuracy": 0.7563636363636363,
+          "mean_squared_error": 0.15161409871802617
+        },
+        "reward__ensemble": {
+          "decisive_accuracy": 0.7818181818181819,
+          "mean_squared_error": 0.13145103251472712
+        },
+        "reward__hybrid32": {
+          "decisive_accuracy": 0.7327272727272727,
+          "mean_squared_error": 0.14188642840333338
+        },
+        "reward__video": {
+          "decisive_accuracy": 0.6872727272727273,
+          "mean_squared_error": 0.1487136607185771
+        }
+      },
+      "human_reward_minus_control95": {
+        "reward__codex": [
+          -0.10378128609934548,
+          0.13333333333333341
+        ],
+        "reward__grasp_move": [
+          -0.1757592407592408,
+          0.10172489413188156
+        ],
+        "reward__ensemble": [
+          -0.1752808988764044,
+          0.057377808136005015
+        ],
+        "choice__codex": [
+          -0.20698089700996677,
+          0.07500573394495401
+        ],
+        "choice__ensemble": [
+          -0.17910686567164175,
+          0.08571428571428585
+        ]
+      }
+    },
+    "mh": {
+      "pairs": 60,
+      "decisive": 44,
+      "scores": {
+        "choice__qwen": {
+          "decisive_accuracy": 0.7727272727272727,
+          "mean_squared_error": 0.16797261980708292
+        },
+        "choice__video": {
+          "decisive_accuracy": 0.5454545454545454,
+          "mean_squared_error": 0.14833983323562697
+        },
+        "choice__codex": {
+          "decisive_accuracy": 0.8409090909090909,
+          "mean_squared_error": 0.18333333333333332
+        },
+        "choice__grasp_move": {
+          "decisive_accuracy": 0.8409090909090909,
+          "mean_squared_error": 0.175
+        },
+        "choice__dense_label": {
+          "decisive_accuracy": 0.7954545454545454,
+          "mean_squared_error": 0.18333333333333332
+        },
+        "choice__sparse_label": {
+          "decisive_accuracy": 0.5,
+          "mean_squared_error": 0.18333333333333332
+        },
+        "choice__ensemble": {
+          "decisive_accuracy": 0.8409090909090909,
+          "mean_squared_error": 0.1184283264856135
+        },
+        "reward__human": {
+          "decisive_accuracy": 0.8545454545454546,
+          "mean_squared_error": 0.10555875641665628
+        },
+        "reward__codex": {
+          "decisive_accuracy": 0.7818181818181817,
+          "mean_squared_error": 0.14591583672816763
+        },
+        "reward__qwen": {
+          "decisive_accuracy": 0.6636363636363636,
+          "mean_squared_error": 0.17618944346840149
+        },
+        "reward__grasp_move": {
+          "decisive_accuracy": 0.8363636363636363,
+          "mean_squared_error": 0.11701012998803612
+        },
+        "reward__dense_label": {
+          "decisive_accuracy": 0.8318181818181819,
+          "mean_squared_error": 0.12388215354602417
+        },
+        "reward__ensemble": {
+          "decisive_accuracy": 0.8409090909090909,
+          "mean_squared_error": 0.10063854965388642
+        },
+        "reward__hybrid32": {
+          "decisive_accuracy": 0.8,
+          "mean_squared_error": 0.11633556016077842
+        },
+        "reward__video": {
+          "decisive_accuracy": 0.7318181818181819,
+          "mean_squared_error": 0.15318574524561898
+        }
+      },
+      "human_reward_minus_control95": {
+        "reward__codex": [
+          -0.08571428571428574,
+          0.2562540064102563
+        ],
+        "reward__grasp_move": [
+          -0.1644509803921568,
+          0.23429064039408853
+        ],
+        "reward__ensemble": [
+          -0.14883720930232547,
+          0.1957468971631206
+        ],
+        "choice__codex": [
+          -0.21999999999999997,
+          0.26
+        ],
+        "choice__ensemble": [
+          -0.2228690476190476,
+          0.2599999999999999
+        ]
+      }
+    },
+    "ph": {
+      "pairs": 100,
+      "decisive": 66,
+      "scores": {
+        "choice__qwen": {
+          "decisive_accuracy": 0.6212121212121212,
+          "mean_squared_error": 0.1591252917016095
+        },
+        "choice__video": {
+          "decisive_accuracy": 0.5303030303030303,
+          "mean_squared_error": 0.16938339220468676
+        },
+        "choice__codex": {
+          "decisive_accuracy": 0.7575757575757576,
+          "mean_squared_error": 0.23
+        },
+        "choice__grasp_move": {
+          "decisive_accuracy": 0.7348484848484849,
+          "mean_squared_error": 0.2325
+        },
+        "choice__dense_label": {
+          "decisive_accuracy": 0.7272727272727273,
+          "mean_squared_error": 0.24
+        },
+        "choice__sparse_label": {
+          "decisive_accuracy": 0.5,
+          "mean_squared_error": 0.165
+        },
+        "choice__ensemble": {
+          "decisive_accuracy": 0.7272727272727273,
+          "mean_squared_error": 0.16665453882254766
+        },
+        "reward__human": {
+          "decisive_accuracy": 0.6363636363636364,
+          "mean_squared_error": 0.18999071708631074
+        },
+        "reward__codex": {
+          "decisive_accuracy": 0.6575757575757576,
+          "mean_squared_error": 0.21903296629165972
+        },
+        "reward__qwen": {
+          "decisive_accuracy": 0.6454545454545455,
+          "mean_squared_error": 0.15920929322377486
+        },
+        "reward__grasp_move": {
+          "decisive_accuracy": 0.7151515151515152,
+          "mean_squared_error": 0.19343115384065515
+        },
+        "reward__dense_label": {
+          "decisive_accuracy": 0.706060606060606,
+          "mean_squared_error": 0.16825326582122738
+        },
+        "reward__ensemble": {
+          "decisive_accuracy": 0.7424242424242424,
+          "mean_squared_error": 0.14993852223123152
+        },
+        "reward__hybrid32": {
+          "decisive_accuracy": 0.687878787878788,
+          "mean_squared_error": 0.15721694934886632
+        },
+        "reward__video": {
+          "decisive_accuracy": 0.6575757575757577,
+          "mean_squared_error": 0.14603041000235198
+        }
+      },
+      "human_reward_minus_control95": {
+        "reward__codex": [
+          -0.19059276018099544,
+          0.12963213213213212
+        ],
+        "reward__grasp_move": [
+          -0.2697005772005773,
+          0.10794301327088199
+        ],
+        "reward__ensemble": [
+          -0.2676923076923077,
+          0.033333333333333215
+        ],
+        "choice__codex": [
+          -0.3041110159817351,
+          0.04313990461049287
+        ],
+        "choice__ensemble": [
+          -0.2577826086956523,
+          0.059264264264264274
+        ]
+      }
+    },
+    "both_grasp": {
+      "pairs": 108,
+      "decisive": 68,
+      "scores": {
+        "choice__qwen": {
+          "decisive_accuracy": 0.6176470588235294,
+          "mean_squared_error": 0.1518923954412506
+        },
+        "choice__video": {
+          "decisive_accuracy": 0.5,
+          "mean_squared_error": 0.1563595699787108
+        },
+        "choice__codex": {
+          "decisive_accuracy": 0.7352941176470589,
+          "mean_squared_error": 0.25925925925925924
+        },
+        "choice__grasp_move": {
+          "decisive_accuracy": 0.7058823529411765,
+          "mean_squared_error": 0.2638888888888889
+        },
+        "choice__dense_label": {
+          "decisive_accuracy": 0.6838235294117647,
+          "mean_squared_error": 0.2638888888888889
+        },
+        "choice__sparse_label": {
+          "decisive_accuracy": 0.5,
+          "mean_squared_error": 0.1574074074074074
+        },
+        "choice__ensemble": {
+          "decisive_accuracy": 0.7058823529411765,
+          "mean_squared_error": 0.17719630016096133
+        },
+        "reward__human": {
+          "decisive_accuracy": 0.6529411764705884,
+          "mean_squared_error": 0.17346311603908782
+        },
+        "reward__codex": {
+          "decisive_accuracy": 0.638235294117647,
+          "mean_squared_error": 0.20984177975536256
+        },
+        "reward__qwen": {
+          "decisive_accuracy": 0.6794117647058823,
+          "mean_squared_error": 0.15058490946164935
+        },
+        "reward__grasp_move": {
+          "decisive_accuracy": 0.6911764705882353,
+          "mean_squared_error": 0.19096737448479598
+        },
+        "reward__dense_label": {
+          "decisive_accuracy": 0.6941176470588235,
+          "mean_squared_error": 0.1614058561863002
+        },
+        "reward__ensemble": {
+          "decisive_accuracy": 0.7147058823529411,
+          "mean_squared_error": 0.13855357138313626
+        },
+        "reward__hybrid32": {
+          "decisive_accuracy": 0.6764705882352942,
+          "mean_squared_error": 0.1499646384169362
+        },
+        "reward__video": {
+          "decisive_accuracy": 0.638235294117647,
+          "mean_squared_error": 0.14775596348807538
+        }
+      },
+      "human_reward_minus_control95": {
+        "reward__codex": [
+          -0.1711190476190475,
+          0.18529411764705883
+        ],
+        "reward__grasp_move": [
+          -0.24745762711864405,
+          0.1802204585537919
+        ],
+        "reward__ensemble": [
+          -0.24573809523809517,
+          0.11316228070175434
+        ],
+        "choice__codex": [
+          -0.2958400974025974,
+          0.135810185185185
+        ],
+        "choice__ensemble": [
+          -0.25971838918614476,
+          0.1531928709588285
+        ]
+      }
+    },
+    "equal_task_outcomes": {
+      "pairs": 153,
+      "decisive": 108,
+      "scores": {
+        "choice__qwen": {
+          "decisive_accuracy": 0.6759259259259259,
+          "mean_squared_error": 0.16725705323302245
+        },
+        "choice__video": {
+          "decisive_accuracy": 0.5277777777777778,
+          "mean_squared_error": 0.16722655712147266
+        },
+        "choice__codex": {
+          "decisive_accuracy": 0.7870370370370371,
+          "mean_squared_error": 0.21405228758169934
+        },
+        "choice__grasp_move": {
+          "decisive_accuracy": 0.7731481481481481,
+          "mean_squared_error": 0.21241830065359477
+        },
+        "choice__dense_label": {
+          "decisive_accuracy": 0.75,
+          "mean_squared_error": 0.2222222222222222
+        },
+        "choice__sparse_label": {
+          "decisive_accuracy": 0.5,
+          "mean_squared_error": 0.17647058823529413
+        },
+        "choice__ensemble": {
+          "decisive_accuracy": 0.7685185185185185,
+          "mean_squared_error": 0.15273334772222552
+        },
+        "reward__human": {
+          "decisive_accuracy": 0.7185185185185186,
+          "mean_squared_error": 0.16262481538287415
+        },
+        "reward__codex": {
+          "decisive_accuracy": 0.7018518518518518,
+          "mean_squared_error": 0.19763559375938244
+        },
+        "reward__qwen": {
+          "decisive_accuracy": 0.6518518518518519,
+          "mean_squared_error": 0.17009484282356105
+        },
+        "reward__grasp_move": {
+          "decisive_accuracy": 0.7592592592592593,
+          "mean_squared_error": 0.17113749528629793
+        },
+        "reward__dense_label": {
+          "decisive_accuracy": 0.7518518518518519,
+          "mean_squared_error": 0.15575608356940965
+        },
+        "reward__ensemble": {
+          "decisive_accuracy": 0.7777777777777778,
+          "mean_squared_error": 0.13645566844974727
+        },
+        "reward__hybrid32": {
+          "decisive_accuracy": 0.7277777777777779,
+          "mean_squared_error": 0.14584802700223526
+        },
+        "reward__video": {
+          "decisive_accuracy": 0.6833333333333335,
+          "mean_squared_error": 0.1522320548214798
+        }
+      },
+      "human_reward_minus_control95": {
+        "reward__codex": [
+          -0.10526937422295929,
+          0.1348318862785154
+        ],
+        "reward__grasp_move": [
+          -0.18251196808510647,
+          0.10630822311673396
+        ],
+        "reward__ensemble": [
+          -0.18158029001074114,
+          0.05715758468335779
+        ],
+        "choice__codex": [
+          -0.21474657231313585,
+          0.07327017593845718
+        ],
+        "choice__ensemble": [
+          -0.18680349257326392,
+          0.0851859903381643
+        ]
+      }
+    },
+    "visual_state_disagree": {
+      "pairs": 21,
+      "decisive": 5,
+      "scores": {
+        "choice__qwen": {
+          "decisive_accuracy": 0.4,
+          "mean_squared_error": 0.057605892189909816
+        },
+        "choice__video": {
+          "decisive_accuracy": 0.4,
+          "mean_squared_error": 0.06593272109581978
+        },
+        "choice__codex": {
+          "decisive_accuracy": 0.6,
+          "mean_squared_error": 0.2619047619047619
+        },
+        "choice__grasp_move": {
+          "decisive_accuracy": 0.3,
+          "mean_squared_error": 0.25
+        },
+        "choice__dense_label": {
+          "decisive_accuracy": 0.2,
+          "mean_squared_error": 0.2976190476190476
+        },
+        "choice__sparse_label": {
+          "decisive_accuracy": 0.5,
+          "mean_squared_error": 0.05952380952380952
+        },
+        "choice__ensemble": {
+          "decisive_accuracy": 0.2,
+          "mean_squared_error": 0.10766195534702402
+        },
+        "reward__human": {
+          "decisive_accuracy": 0.5599999999999999,
+          "mean_squared_error": 0.1359421260459127
+        },
+        "reward__codex": {
+          "decisive_accuracy": 0.48,
+          "mean_squared_error": 0.18188053022322817
+        },
+        "reward__qwen": {
+          "decisive_accuracy": 0.8,
+          "mean_squared_error": 0.05653177630466597
+        },
+        "reward__grasp_move": {
+          "decisive_accuracy": 0.48,
+          "mean_squared_error": 0.14360228242282597
+        },
+        "reward__dense_label": {
+          "decisive_accuracy": 0.4,
+          "mean_squared_error": 0.15875436449990898
+        },
+        "reward__ensemble": {
+          "decisive_accuracy": 0.4,
+          "mean_squared_error": 0.11165567753822629
+        },
+        "reward__hybrid32": {
+          "decisive_accuracy": 0.4,
+          "mean_squared_error": 0.10642794791971853
+        },
+        "reward__video": {
+          "decisive_accuracy": 0.2,
+          "mean_squared_error": 0.10280088781290314
+        }
+      },
+      "human_reward_minus_control95": {
+        "reward__codex": [
+          -1.0,
+          1.0
+        ],
+        "reward__grasp_move": [
+          -0.4,
+          1.0
+        ],
+        "reward__ensemble": [
+          -0.19999999999999996,
+          1.0
+        ],
+        "choice__codex": [
+          -1.0,
+          1.0
+        ],
+        "choice__ensemble": [
+          0.0,
+          1.0
+        ]
+      }
+    }
+  },
+  "policy": {
+    "metrics": {
+      "bc": {
+        "rate": 0.43333333333333335,
+        "successes": 52,
+        "n": 120,
+        "successes_per_seed": [
+          10,
+          8,
+          12,
+          9,
+          13
+        ],
+        "mean_steps_including_failures": 256.21666666666664
+      },
+      "sparse": {
+        "rate": 0.19166666666666668,
+        "successes": 23,
+        "n": 120,
+        "successes_per_seed": [
+          2,
+          9,
+          10,
+          1,
+          1
+        ],
+        "mean_steps_including_failures": 275.21666666666664
+      },
+      "dense": {
+        "rate": 0.38333333333333336,
+        "successes": 46,
+        "n": 120,
+        "successes_per_seed": [
+          8,
+          14,
+          11,
+          3,
+          10
+        ],
+        "mean_steps_including_failures": 240.425
+      },
+      "sparse_raw": {
+        "rate": 0.35833333333333334,
+        "successes": 43,
+        "n": 120,
+        "successes_per_seed": [
+          3,
+          9,
+          8,
+          8,
+          15
+        ],
+        "mean_steps_including_failures": 267.98333333333335
+      },
+      "dense_raw": {
+        "rate": 0.4666666666666667,
+        "successes": 56,
+        "n": 120,
+        "successes_per_seed": [
+          10,
+          15,
+          10,
+          14,
+          7
+        ],
+        "mean_steps_including_failures": 233.55833333333334
+      },
+      "human": {
+        "rate": 0.35833333333333334,
+        "successes": 43,
+        "n": 120,
+        "successes_per_seed": [
+          12,
+          2,
+          13,
+          5,
+          11
+        ],
+        "mean_steps_including_failures": 250.425
+      },
+      "codex": {
+        "rate": 0.5,
+        "successes": 60,
+        "n": 120,
+        "successes_per_seed": [
+          12,
+          9,
+          19,
+          9,
+          11
+        ],
+        "mean_steps_including_failures": 233.09166666666667
+      },
+      "qwen": {
+        "rate": 0.25,
+        "successes": 30,
+        "n": 120,
+        "successes_per_seed": [
+          9,
+          1,
+          8,
+          2,
+          10
+        ],
+        "mean_steps_including_failures": 268.95
+      },
+      "grasp_move": {
+        "rate": 0.43333333333333335,
+        "successes": 52,
+        "n": 120,
+        "successes_per_seed": [
+          13,
+          8,
+          10,
+          8,
+          13
+        ],
+        "mean_steps_including_failures": 237.28333333333333
+      },
+      "dense_label": {
+        "rate": 0.3416666666666667,
+        "successes": 41,
+        "n": 120,
+        "successes_per_seed": [
+          10,
+          6,
+          9,
+          7,
+          9
+        ],
+        "mean_steps_including_failures": 247.66666666666666
+      },
+      "ensemble": {
+        "rate": 0.4666666666666667,
+        "successes": 56,
+        "n": 120,
+        "successes_per_seed": [
+          11,
+          11,
+          11,
+          11,
+          12
+        ],
+        "mean_steps_including_failures": 231.91666666666666
+      },
+      "hybrid32": {
+        "rate": 0.49166666666666664,
+        "successes": 59,
+        "n": 120,
+        "successes_per_seed": [
+          16,
+          12,
+          14,
+          6,
+          11
+        ],
+        "mean_steps_including_failures": 230.38333333333333
+      },
+      "human_raw": {
+        "rate": 0.24166666666666667,
+        "successes": 29,
+        "n": 120,
+        "successes_per_seed": [
+          9,
+          7,
+          3,
+          3,
+          7
+        ],
+        "mean_steps_including_failures": 264.75
+      },
+      "codex_raw": {
+        "rate": 0.175,
+        "successes": 21,
+        "n": 120,
+        "successes_per_seed": [
+          4,
+          7,
+          7,
+          1,
+          2
+        ],
+        "mean_steps_including_failures": 279.35
+      },
+      "ensemble_raw": {
+        "rate": 0.35,
+        "successes": 42,
+        "n": 120,
+        "successes_per_seed": [
+          9,
+          8,
+          9,
+          8,
+          8
+        ],
+        "mean_steps_including_failures": 259.14166666666665
+      },
+      "video": {
+        "rate": 0.35,
+        "successes": 42,
+        "n": 120,
+        "successes_per_seed": [
+          14,
+          6,
+          11,
+          1,
+          10
+        ],
+        "mean_steps_including_failures": 255.4
+      }
+    },
+    "paired95": {
+      "human vs bc": [
+        -0.275,
+        0.1166666666666667
+      ],
+      "human vs sparse": [
+        -0.12499999999999997,
+        0.4166666666666667
+      ],
+      "human vs dense": [
+        -0.2833333333333333,
+        0.18333333333333335
+      ],
+      "human vs sparse_raw": [
+        -0.2585416666666665,
+        0.275
+      ],
+      "human vs dense_raw": [
+        -0.4083333333333333,
+        0.17500000000000004
+      ],
+      "human vs codex": [
+        -0.31666666666666665,
+        0.04166666666666663
+      ],
+      "human vs qwen": [
+        -0.025000000000000022,
+        0.25
+      ],
+      "human vs grasp_move": [
+        -0.25833333333333336,
+        0.10000000000000003
+      ],
+      "human vs dense_label": [
+        -0.14999999999999997,
+        0.21666666666666667
+      ],
+      "human vs ensemble": [
+        -0.32500000000000007,
+        0.125
+      ],
+      "human vs hybrid32": [
+        -0.33333333333333337,
+        0.04999999999999999
+      ],
+      "human vs codex_raw": [
+        -0.04999999999999999,
+        0.41666666666666663
+      ],
+      "human vs ensemble_raw": [
+        -0.2,
+        0.22499999999999998
+      ],
+      "human vs video": [
+        -0.16666666666666663,
+        0.18354166666666372
+      ],
+      "hybrid32 vs ensemble": [
+        -0.18333333333333335,
+        0.24166666666666664
+      ],
+      "hybrid32 vs codex": [
+        -0.18333333333333335,
+        0.1833333333333333
+      ],
+      "hybrid32 vs dense_raw": [
+        -0.21666666666666662,
+        0.27499999999999997
+      ],
+      "human_raw vs ensemble_raw": [
+        -0.2666666666666667,
+        0.05833333333333335
+      ],
+      "human_raw vs codex_raw": [
+        -0.11666666666666668,
+        0.25
+      ],
+      "human_raw vs sparse_raw": [
+        -0.3416666666666667,
+        0.13333333333333333
+      ],
+      "human_raw vs dense_raw": [
+        -0.43333333333333335,
+        -0.008125000000003003
+      ],
+      "human_raw vs human": [
+        -0.32500000000000007,
+        0.09166666666666667
+      ]
+    }
+  }
+}
