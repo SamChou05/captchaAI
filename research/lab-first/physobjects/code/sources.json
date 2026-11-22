@@ -1,0 +1,22 @@
+{
+  "physobjects.zip": {
+    "url": "https://drive.usercontent.google.com/download?id=1ThZ7p_5BnMboK_QE13m1fPKa4WGdRcfC&export=download&confirm=t",
+    "sha256": "7d9a2a859b7001c7b5aafd5611228a4ed4d2f8db0df000d74863fe8713f44b00"
+  },
+  "household.pklz": {
+    "url": "https://drive.usercontent.google.com/download?id=1R1j7Srb9kztI2MZeDktbRvZEBPRwFwYt&export=download&confirm=t",
+    "sha256": "0c2ce786477cec1832611c624e55a34e162a50adc3ffcd3e27b9fb4e26c7e4d0"
+  },
+  "predictions.txt": {
+    "url": "https://raw.githubusercontent.com/tstandley/image2mass/b61506cd4f5915339ae6a69fc0bb5b04478de197/predictions.txt",
+    "sha256": "7996dbd32b295d1c97777a636ef0c38820d645f4b2d7fe1f45cb17629472c52e"
+  },
+  "ego_objects_challenge_test.json": {
+    "url": "from Meta page",
+    "sha256": "dbb815d002974598f2cac477c343789545b8eef694517c1465046f377d86c32a"
+  },
+  "ego_objects_challenge_train.json": {
+    "url": "from Meta page",
+    "sha256": "d7facf8df2b4b24579675febd06de959f8703dd602962a78c644714c5c0d6814"
+  }
+}

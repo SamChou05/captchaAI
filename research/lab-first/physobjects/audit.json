@@ -1,0 +1,29 @@
+{
+  "mass": {
+    "test": 51,
+    "train": 64,
+    "pool": 484,
+    "within_test": 18,
+    "within_train": 13,
+    "test_categories": 39,
+    "test_instances": 88
+  },
+  "fragility": {
+    "test": 52,
+    "train": 64,
+    "pool": 490,
+    "within_test": 18,
+    "within_train": 13,
+    "test_categories": 50,
+    "test_instances": 94
+  },
+  "deformability": {
+    "test": 62,
+    "train": 64,
+    "pool": 312,
+    "within_test": 18,
+    "within_train": 13,
+    "test_categories": 49,
+    "test_instances": 109
+  }
+}
