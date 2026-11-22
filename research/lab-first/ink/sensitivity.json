@@ -1,0 +1,1874 @@
+{
+  "uji_bank_plain": {
+    "accuracy_pct": {
+      "plain": 98.97750511247445,
+      "expanded": 98.97750511247445,
+      "comer_direct": 87.11656441717791,
+      "elastic_only": 98.56850715746421,
+      "flow_only": 98.77300613496932,
+      "real1": 99.05419222903885,
+      "real5": 99.2842535787321,
+      "elastic1": 98.90593047034764,
+      "elastic5": 98.70143149284254,
+      "flow1": 98.94683026584867,
+      "flow5": 98.77300613496932,
+      "recognized_real5": 99.23824130879345,
+      "random_retained5": 99.26891615541922,
+      "same_writer2": 99.02096114519428,
+      "distinct_writer2": 99.05930470347649
+    },
+    "paired_contrasts": {
+      "real1 vs plain": {
+        "percentage_points": 0.0766871165644172,
+        "interval": [
+          -0.07546417166969427,
+          0.27948577442749994
+        ],
+        "draw_sd_pp": 0.2406124054345623
+      },
+      "real1 vs expanded": {
+        "percentage_points": 0.0766871165644172,
+        "interval": [
+          -0.07546417166969427,
+          0.27948577442749994
+        ],
+        "draw_sd_pp": 0.2406124054345623
+      },
+      "real1 vs elastic1": {
+        "percentage_points": 0.14826175869120653,
+        "interval": [
+          0.021005113945369375,
+          0.31882851418670133
+        ],
+        "draw_sd_pp": 0.2545478381289291
+      },
+      "real1 vs flow1": {
+        "percentage_points": 0.10736196319018405,
+        "interval": [
+          -0.020746887966805,
+          0.3050095755693582
+        ],
+        "draw_sd_pp": 0.26263393740370894
+      },
+      "real5 vs plain": {
+        "percentage_points": 0.3067484662576687,
+        "interval": [
+          -0.2667785179475886,
+          1.102754790940767
+        ],
+        "draw_sd_pp": 0.2781486811602347
+      },
+      "real5 vs expanded": {
+        "percentage_points": 0.3067484662576687,
+        "interval": [
+          -0.2667785179475886,
+          1.102754790940767
+        ],
+        "draw_sd_pp": 0.2781486811602347
+      },
+      "real5 vs elastic5": {
+        "percentage_points": 0.5828220858895705,
+        "interval": [
+          0.12218719920020821,
+          1.2074673131688478
+        ],
+        "draw_sd_pp": 0.38135084251475654
+      },
+      "real5 vs flow5": {
+        "percentage_points": 0.5112474437627812,
+        "interval": [
+          0.010224948875255643,
+          1.2577916962310618
+        ],
+        "draw_sd_pp": 0.2855672810586706
+      },
+      "two distinct vs same": {
+        "percentage_points": 0.038343558282208604,
+        "interval": [
+          -0.06250326200417536,
+          0.17347118424834726
+        ],
+        "draw_sd_pp": 0.13658537839869705
+      },
+      "recognized_real5 vs random_retained5": {
+        "percentage_points": -0.0306748466257669,
+        "interval": [
+          -0.08097165991902841,
+          0.0
+        ],
+        "draw_sd_pp": 0.13370855655032785
+      },
+      "recognized_real5 vs real5": {
+        "percentage_points": -0.046012269938650305,
+        "interval": [
+          -0.12145748987854252,
+          0.0
+        ],
+        "draw_sd_pp": 0.16158978148547246
+      }
+    }
+  },
+  "uji_bank_elastic": {
+    "accuracy_pct": {
+      "plain": 98.97750511247445,
+      "expanded": 98.56850715746421,
+      "comer_direct": 87.11656441717791,
+      "elastic_only": 98.56850715746421,
+      "flow_only": 98.77300613496932,
+      "real1": 98.68609406952964,
+      "real5": 99.05419222903885,
+      "elastic1": 98.53271983640082,
+      "elastic5": 98.37423312883435,
+      "flow1": 98.5480572597137,
+      "flow5": 98.45092024539878,
+      "recognized_real5": 99.0081799591002,
+      "random_retained5": 99.03885480572598,
+      "same_writer2": 98.70143149284254,
+      "distinct_writer2": 98.75766871165645
+    },
+    "paired_contrasts": {
+      "real1 vs plain": {
+        "percentage_points": -0.29141104294478526,
+        "interval": [
+          -0.9336734693877552,
+          0.18916155419222905
+        ],
+        "draw_sd_pp": 0.23265971887490153
+      },
+      "real1 vs expanded": {
+        "percentage_points": 0.11758691206543968,
+        "interval": [
+          -0.015496669832144129,
+          0.31314715985768626
+        ],
+        "draw_sd_pp": 0.23265971887490156
+      },
+      "real1 vs elastic1": {
+        "percentage_points": 0.15337423312883436,
+        "interval": [
+          0.02545824847250509,
+          0.3439471813715302
+        ],
+        "draw_sd_pp": 0.24088382391389954
+      },
+      "real1 vs flow1": {
+        "percentage_points": 0.13803680981595093,
+        "interval": [
+          0.005197505197505202,
+          0.33002393075356423
+        ],
+        "draw_sd_pp": 0.23040192922788738
+      },
+      "real5 vs plain": {
+        "percentage_points": 0.07668711656441715,
+        "interval": [
+          -0.6923347532564703,
+          0.9369212915627173
+        ],
+        "draw_sd_pp": 0.2654058763275546
+      },
+      "real5 vs expanded": {
+        "percentage_points": 0.48568507157464214,
+        "interval": [
+          -0.06172839506172839,
+          1.2271805273833671
+        ],
+        "draw_sd_pp": 0.2654058763275546
+      },
+      "real5 vs elastic5": {
+        "percentage_points": 0.6799591002044989,
+        "interval": [
+          0.1811575977604759,
+          1.3714896899061282
+        ],
+        "draw_sd_pp": 0.404855039815017
+      },
+      "real5 vs flow5": {
+        "percentage_points": 0.6032719836400817,
+        "interval": [
+          0.07216123626490178,
+          1.3340294709284577
+        ],
+        "draw_sd_pp": 0.25847085193792635
+      },
+      "two distinct vs same": {
+        "percentage_points": 0.056237218813905955,
+        "interval": [
+          -0.031186655405405366,
+          0.18221577316224458
+        ],
+        "draw_sd_pp": 0.14451220884562982
+      },
+      "recognized_real5 vs random_retained5": {
+        "percentage_points": -0.0306748466257669,
+        "interval": [
+          -0.08097165991902841,
+          0.0
+        ],
+        "draw_sd_pp": 0.13370855655032662
+      },
+      "recognized_real5 vs real5": {
+        "percentage_points": -0.046012269938650305,
+        "interval": [
+          -0.12145748987854252,
+          0.0
+        ],
+        "draw_sd_pp": 0.1615897814854705
+      }
+    }
+  },
+  "uji_bank_flow": {
+    "accuracy_pct": {
+      "plain": 98.97750511247445,
+      "expanded": 98.77300613496932,
+      "comer_direct": 87.11656441717791,
+      "elastic_only": 98.56850715746421,
+      "flow_only": 98.77300613496932,
+      "real1": 98.84458077709611,
+      "real5": 99.05419222903885,
+      "elastic1": 98.74233128834355,
+      "elastic5": 98.62985685071575,
+      "flow1": 98.75255623721881,
+      "flow5": 98.6758691206544,
+      "recognized_real5": 99.02351738241309,
+      "random_retained5": 99.0439672801636,
+      "same_writer2": 98.83946830265849,
+      "distinct_writer2": 98.88292433537832
+    },
+    "paired_contrasts": {
+      "real1 vs plain": {
+        "percentage_points": -0.1329243353783231,
+        "interval": [
+          -0.8687032360643473,
+          0.6043553719008264
+        ],
+        "draw_sd_pp": 0.15540576844141832
+      },
+      "real1 vs expanded": {
+        "percentage_points": 0.07157464212678936,
+        "interval": [
+          -0.03080082135523612,
+          0.20748987854251016
+        ],
+        "draw_sd_pp": 0.15540576844141832
+      },
+      "real1 vs elastic1": {
+        "percentage_points": 0.10224948875255627,
+        "interval": [
+          0.0,
+          0.2351738241308793
+        ],
+        "draw_sd_pp": 0.1710961199456191
+      },
+      "real1 vs flow1": {
+        "percentage_points": 0.09202453987730064,
+        "interval": [
+          -0.02061962170912496,
+          0.24403037537997704
+        ],
+        "draw_sd_pp": 0.1645549789307885
+      },
+      "real5 vs plain": {
+        "percentage_points": 0.07668711656441722,
+        "interval": [
+          -0.9445585215605747,
+          1.1946167827468235
+        ],
+        "draw_sd_pp": 0.1976749992758818
+      },
+      "real5 vs expanded": {
+        "percentage_points": 0.28118609406952966,
+        "interval": [
+          -0.12320328542094455,
+          0.8148212011884552
+        ],
+        "draw_sd_pp": 0.1976749992758818
+      },
+      "real5 vs elastic5": {
+        "percentage_points": 0.4243353783231084,
+        "interval": [
+          -0.03550973922987667,
+          0.991923350475982
+        ],
+        "draw_sd_pp": 0.2977111116879488
+      },
+      "real5 vs flow5": {
+        "percentage_points": 0.3783231083844581,
+        "interval": [
+          -0.09240721727888052,
+          1.0083632101489246
+        ],
+        "draw_sd_pp": 0.22656973216932866
+      },
+      "two distinct vs same": {
+        "percentage_points": 0.043456032719836425,
+        "interval": [
+          -0.0051334702258726715,
+          0.1124744376278119
+        ],
+        "draw_sd_pp": 0.09395693225710051
+      },
+      "recognized_real5 vs random_retained5": {
+        "percentage_points": -0.020449897750511266,
+        "interval": [
+          -0.051020408163265356,
+          0.0
+        ],
+        "draw_sd_pp": 0.08913903770021855
+      },
+      "recognized_real5 vs real5": {
+        "percentage_points": -0.03067484662576685,
+        "interval": [
+          -0.0765306122448979,
+          0.0
+        ],
+        "draw_sd_pp": 0.10772652099031467
+      }
+    }
+  },
+  "uji_public_plain": {
+    "accuracy_pct": {
+      "plain": 98.77300613496932,
+      "expanded": 98.77300613496932,
+      "comer_direct": 87.11656441717791,
+      "elastic_only": 98.3640081799591,
+      "flow_only": 99.38650306748467,
+      "real1": 98.92638036809815,
+      "real5": 99.25869120654397,
+      "elastic1": 98.72699386503068,
+      "elastic5": 98.65030674846625,
+      "flow1": 98.78834355828221,
+      "flow5": 98.87525562372188,
+      "recognized_real5": 99.21267893660531,
+      "random_retained5": 99.24335378323109,
+      "same_writer2": 98.91359918200409,
+      "distinct_writer2": 98.9877300613497
+    },
+    "paired_contrasts": {
+      "real1 vs plain": {
+        "percentage_points": 0.15337423312883436,
+        "interval": [
+          -0.015152281928597711,
+          0.36144731676195624
+        ],
+        "draw_sd_pp": 0.2616867871588922
+      },
+      "real1 vs expanded": {
+        "percentage_points": 0.15337423312883436,
+        "interval": [
+          -0.015152281928597711,
+          0.36144731676195624
+        ],
+        "draw_sd_pp": 0.2616867871588922
+      },
+      "real1 vs elastic1": {
+        "percentage_points": 0.19938650306748468,
+        "interval": [
+          0.061099796334012246,
+          0.37603540559336357
+        ],
+        "draw_sd_pp": 0.2724042291361416
+      },
+      "real1 vs flow1": {
+        "percentage_points": 0.1380368098159509,
+        "interval": [
+          0.0050913909724637,
+          0.3118869466800805
+        ],
+        "draw_sd_pp": 0.2941783717958264
+      },
+      "real5 vs plain": {
+        "percentage_points": 0.48568507157464214,
+        "interval": [
+          -0.08247422680412371,
+          1.2093495934959348
+        ],
+        "draw_sd_pp": 0.2916799964334553
+      },
+      "real5 vs expanded": {
+        "percentage_points": 0.48568507157464214,
+        "interval": [
+          -0.08247422680412371,
+          1.2093495934959348
+        ],
+        "draw_sd_pp": 0.2916799964334553
+      },
+      "real5 vs elastic5": {
+        "percentage_points": 0.6083844580777097,
+        "interval": [
+          0.1340137244919605,
+          1.2140027476663657
+        ],
+        "draw_sd_pp": 0.42279267206616294
+      },
+      "real5 vs flow5": {
+        "percentage_points": 0.38343558282208584,
+        "interval": [
+          -0.11048113022354186,
+          0.9550071138211383
+        ],
+        "draw_sd_pp": 0.3858140274995082
+      },
+      "two distinct vs same": {
+        "percentage_points": 0.07413087934560326,
+        "interval": [
+          -0.010267468586542292,
+          0.1972369769197584
+        ],
+        "draw_sd_pp": 0.14815153508018408
+      },
+      "recognized_real5 vs random_retained5": {
+        "percentage_points": -0.0306748466257669,
+        "interval": [
+          -0.08097165991902841,
+          0.0
+        ],
+        "draw_sd_pp": 0.13370855655032662
+      },
+      "recognized_real5 vs real5": {
+        "percentage_points": -0.046012269938650305,
+        "interval": [
+          -0.12145748987854252,
+          0.0
+        ],
+        "draw_sd_pp": 0.1615897814854715
+      }
+    }
+  },
+  "uji_public_elastic": {
+    "accuracy_pct": {
+      "plain": 98.77300613496932,
+      "expanded": 98.3640081799591,
+      "comer_direct": 87.11656441717791,
+      "elastic_only": 98.3640081799591,
+      "flow_only": 99.38650306748467,
+      "real1": 98.52760736196319,
+      "real5": 99.00306748466258,
+      "elastic1": 98.36912065439672,
+      "elastic5": 98.30265848670756,
+      "flow1": 98.36912065439672,
+      "flow5": 98.5122699386503,
+      "recognized_real5": 98.94171779141104,
+      "random_retained5": 98.97239263803681,
+      "same_writer2": 98.5122699386503,
+      "distinct_writer2": 98.57873210633947
+    },
+    "paired_contrasts": {
+      "real1 vs plain": {
+        "percentage_points": -0.24539877300613502,
+        "interval": [
+          -0.8091323737006458,
+          0.19547325102880658
+        ],
+        "draw_sd_pp": 0.30400958583473553
+      },
+      "real1 vs expanded": {
+        "percentage_points": 0.16359918200409,
+        "interval": [
+          0.010162086281106219,
+          0.364476386036961
+        ],
+        "draw_sd_pp": 0.30400958583473553
+      },
+      "real1 vs elastic1": {
+        "percentage_points": 0.15848670756646216,
+        "interval": [
+          0.02083117219917012,
+          0.3285522263049822
+        ],
+        "draw_sd_pp": 0.315112619759408
+      },
+      "real1 vs flow1": {
+        "percentage_points": 0.15848670756646216,
+        "interval": [
+          0.015400410677618085,
+          0.3434470474768216
+        ],
+        "draw_sd_pp": 0.3249137391704641
+      },
+      "real5 vs plain": {
+        "percentage_points": 0.23006134969325154,
+        "interval": [
+          -0.47871778393191255,
+          1.0815266090469948
+        ],
+        "draw_sd_pp": 0.3458013614128003
+      },
+      "real5 vs expanded": {
+        "percentage_points": 0.6390593047034764,
+        "interval": [
+          0.02083225051975052,
+          1.4381601094045868
+        ],
+        "draw_sd_pp": 0.3458013614128003
+      },
+      "real5 vs elastic5": {
+        "percentage_points": 0.7004089979550103,
+        "interval": [
+          0.1597855945865682,
+          1.382170509078316
+        ],
+        "draw_sd_pp": 0.4477722145122197
+      },
+      "real5 vs flow5": {
+        "percentage_points": 0.4907975460122699,
+        "interval": [
+          0.0,
+          1.1267605633802817
+        ],
+        "draw_sd_pp": 0.47034764826176134
+      },
+      "two distinct vs same": {
+        "percentage_points": 0.06646216768916155,
+        "interval": [
+          -0.007796257796257806,
+          0.16460905349794241
+        ],
+        "draw_sd_pp": 0.15599331597538205
+      },
+      "recognized_real5 vs random_retained5": {
+        "percentage_points": -0.03067484662576689,
+        "interval": [
+          -0.07266628506720003,
+          0.005175983436852994
+        ],
+        "draw_sd_pp": 0.19156435577909225
+      },
+      "recognized_real5 vs real5": {
+        "percentage_points": -0.06134969325153378,
+        "interval": [
+          -0.13292433537832313,
+          0.0
+        ],
+        "draw_sd_pp": 0.2202521393511049
+      }
+    }
+  },
+  "uji_public_flow": {
+    "accuracy_pct": {
+      "plain": 98.77300613496932,
+      "expanded": 99.38650306748467,
+      "comer_direct": 87.11656441717791,
+      "elastic_only": 98.3640081799591,
+      "flow_only": 99.38650306748467,
+      "real1": 99.38650306748467,
+      "real5": 99.36605316973414,
+      "elastic1": 99.3558282208589,
+      "elastic5": 99.3558282208589,
+      "flow1": 99.42740286298569,
+      "flow5": 99.45807770961144,
+      "recognized_real5": 99.38650306748467,
+      "random_retained5": 99.36605316973414,
+      "same_writer2": 99.41717791411044,
+      "distinct_writer2": 99.42229038854806
+    },
+    "paired_contrasts": {
+      "real1 vs plain": {
+        "percentage_points": 0.6134969325153374,
+        "interval": [
+          -0.03080082135523612,
+          1.654929577464789
+        ],
+        "draw_sd_pp": 0.0
+      },
+      "real1 vs expanded": {
+        "percentage_points": 8.513980250192918e-18,
+        "interval": [
+          -0.046106557377049155,
+          0.04545454545454545
+        ],
+        "draw_sd_pp": 0.0
+      },
+      "real1 vs elastic1": {
+        "percentage_points": 0.03067484662576689,
+        "interval": [
+          -0.03105590062111799,
+          0.10542698964873584
+        ],
+        "draw_sd_pp": 0.10772652099031504
+      },
+      "real1 vs flow1": {
+        "percentage_points": -0.04089979550102248,
+        "interval": [
+          -0.17010309278350516,
+          0.04499999999999999
+        ],
+        "draw_sd_pp": 0.08179959100204304
+      },
+      "real5 vs plain": {
+        "percentage_points": 0.5930470347648262,
+        "interval": [
+          -0.1437371663244353,
+          1.7107942973523422
+        ],
+        "draw_sd_pp": 0.06134969325153561
+      },
+      "real5 vs expanded": {
+        "percentage_points": -0.02044989775051124,
+        "interval": [
+          -0.21560574948665295,
+          0.15000751503006013
+        ],
+        "draw_sd_pp": 0.06134969325153561
+      },
+      "real5 vs elastic5": {
+        "percentage_points": 0.010224948875255655,
+        "interval": [
+          -0.1778455284552845,
+          0.15752032520325204
+        ],
+        "draw_sd_pp": 0.16455497893078966
+      },
+      "real5 vs flow5": {
+        "percentage_points": -0.09202453987730058,
+        "interval": [
+          -0.4706477732793522,
+          0.15121731427174978
+        ],
+        "draw_sd_pp": 0.13680049243619244
+      },
+      "two distinct vs same": {
+        "percentage_points": 0.005112474437627828,
+        "interval": [
+          -0.005175983436852984,
+          0.01789366053169737
+        ],
+        "draw_sd_pp": 0.022284759425055246
+      },
+      "recognized_real5 vs random_retained5": {
+        "percentage_points": 0.02044989775051124,
+        "interval": [
+          -0.15000751503006013,
+          0.21560574948665295
+        ],
+        "draw_sd_pp": 0.06134969325153561
+      },
+      "recognized_real5 vs real5": {
+        "percentage_points": 0.02044989775051124,
+        "interval": [
+          -0.15000751503006013,
+          0.21560574948665295
+        ],
+        "draw_sd_pp": 0.06134969325153561
+      }
+    }
+  },
+  "uji_stock_plain": {
+    "accuracy_pct": {
+      "plain": 99.38650306748467,
+      "expanded": 99.38650306748467,
+      "comer_direct": 87.11656441717791,
+      "elastic_only": 99.18200408997954,
+      "flow_only": 99.38650306748467,
+      "real1": 99.3762781186094,
+      "real5": 99.30981595092024,
+      "elastic1": 99.3200408997955,
+      "elastic5": 99.25869120654397,
+      "flow1": 99.34560327198363,
+      "flow5": 99.36094069529653,
+      "recognized_real5": 99.30981595092024,
+      "random_retained5": 99.30981595092024,
+      "same_writer2": 99.3558282208589,
+      "distinct_writer2": 99.32515337423314
+    },
+    "paired_contrasts": {
+      "real1 vs plain": {
+        "percentage_points": -0.010224948875255624,
+        "interval": [
+          -0.03105590062111802,
+          0.0
+        ],
+        "draw_sd_pp": 0.07853932257534453
+      },
+      "real1 vs expanded": {
+        "percentage_points": -0.010224948875255624,
+        "interval": [
+          -0.03105590062111802,
+          0.0
+        ],
+        "draw_sd_pp": 0.07853932257534453
+      },
+      "real1 vs elastic1": {
+        "percentage_points": 0.056237218813905934,
+        "interval": [
+          0.0,
+          0.17080745341614909
+        ],
+        "draw_sd_pp": 0.15157430552529466
+      },
+      "real1 vs flow1": {
+        "percentage_points": 0.03067484662576689,
+        "interval": [
+          0.0,
+          0.09316770186335409
+        ],
+        "draw_sd_pp": 0.1619936556007664
+      },
+      "real5 vs plain": {
+        "percentage_points": -0.07668711656441718,
+        "interval": [
+          -0.2329192546583851,
+          0.0
+        ],
+        "draw_sd_pp": 0.14232526489851954
+      },
+      "real5 vs expanded": {
+        "percentage_points": -0.07668711656441718,
+        "interval": [
+          -0.2329192546583851,
+          0.0
+        ],
+        "draw_sd_pp": 0.14232526489851954
+      },
+      "real5 vs elastic5": {
+        "percentage_points": 0.051124744376278126,
+        "interval": [
+          0.0,
+          0.15527950310559005
+        ],
+        "draw_sd_pp": 0.23204101672618174
+      },
+      "real5 vs flow5": {
+        "percentage_points": -0.051124744376278126,
+        "interval": [
+          -0.21472392638036808,
+          0.06160481151925367
+        ],
+        "draw_sd_pp": 0.20829804486159073
+      },
+      "two distinct vs same": {
+        "percentage_points": -0.030674846625766878,
+        "interval": [
+          -0.09316770186335405,
+          0.0
+        ],
+        "draw_sd_pp": 0.061349693251533895
+      },
+      "recognized_real5 vs random_retained5": {
+        "percentage_points": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "draw_sd_pp": 0.0
+      },
+      "recognized_real5 vs real5": {
+        "percentage_points": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "draw_sd_pp": 0.0
+      }
+    }
+  },
+  "uji_stock_elastic": {
+    "accuracy_pct": {
+      "plain": 99.38650306748467,
+      "expanded": 99.18200408997954,
+      "comer_direct": 87.11656441717791,
+      "elastic_only": 99.18200408997954,
+      "flow_only": 99.38650306748467,
+      "real1": 99.18200408997954,
+      "real5": 99.18200408997954,
+      "elastic1": 99.18200408997954,
+      "elastic5": 99.18200408997954,
+      "flow1": 99.18200408997954,
+      "flow5": 99.19734151329244,
+      "recognized_real5": 99.18200408997954,
+      "random_retained5": 99.18200408997954,
+      "same_writer2": 99.21779141104294,
+      "distinct_writer2": 99.21779141104294
+    },
+    "paired_contrasts": {
+      "real1 vs plain": {
+        "percentage_points": -0.2044989775051125,
+        "interval": [
+          -0.6211180124223602,
+          0.0
+        ],
+        "draw_sd_pp": 0.0
+      },
+      "real1 vs expanded": {
+        "percentage_points": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "draw_sd_pp": 0.0
+      },
+      "real1 vs elastic1": {
+        "percentage_points": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "draw_sd_pp": 0.0
+      },
+      "real1 vs flow1": {
+        "percentage_points": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "draw_sd_pp": 0.0
+      },
+      "real5 vs plain": {
+        "percentage_points": -0.2044989775051125,
+        "interval": [
+          -0.6211180124223602,
+          0.0
+        ],
+        "draw_sd_pp": 0.0
+      },
+      "real5 vs expanded": {
+        "percentage_points": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "draw_sd_pp": 0.0
+      },
+      "real5 vs elastic5": {
+        "percentage_points": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "draw_sd_pp": 0.0
+      },
+      "real5 vs flow5": {
+        "percentage_points": -0.015337423312883439,
+        "interval": [
+          -0.04658385093167702,
+          0.0
+        ],
+        "draw_sd_pp": 0.05386326049515879
+      },
+      "two distinct vs same": {
+        "percentage_points": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "draw_sd_pp": 0.0
+      },
+      "recognized_real5 vs random_retained5": {
+        "percentage_points": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "draw_sd_pp": 0.0
+      },
+      "recognized_real5 vs real5": {
+        "percentage_points": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "draw_sd_pp": 0.0
+      }
+    }
+  },
+  "uji_stock_flow": {
+    "accuracy_pct": {
+      "plain": 99.38650306748467,
+      "expanded": 99.38650306748467,
+      "comer_direct": 87.11656441717791,
+      "elastic_only": 99.18200408997954,
+      "flow_only": 99.38650306748467,
+      "real1": 99.36605316973414,
+      "real5": 99.27914110429448,
+      "elastic1": 99.37116564417178,
+      "elastic5": 99.31492842535788,
+      "flow1": 99.38650306748467,
+      "flow5": 99.38650306748467,
+      "recognized_real5": 99.27914110429448,
+      "random_retained5": 99.27914110429448,
+      "same_writer2": 99.3762781186094,
+      "distinct_writer2": 99.36605316973414
+    },
+    "paired_contrasts": {
+      "real1 vs plain": {
+        "percentage_points": -0.02044989775051124,
+        "interval": [
+          -0.06211180124223602,
+          0.0
+        ],
+        "draw_sd_pp": 0.06134969325153561
+      },
+      "real1 vs expanded": {
+        "percentage_points": -0.02044989775051124,
+        "interval": [
+          -0.06211180124223602,
+          0.0
+        ],
+        "draw_sd_pp": 0.06134969325153561
+      },
+      "real1 vs elastic1": {
+        "percentage_points": -0.005112474437627794,
+        "interval": [
+          -0.0308008213552361,
+          0.01533742331288345
+        ],
+        "draw_sd_pp": 0.08539515893911336
+      },
+      "real1 vs flow1": {
+        "percentage_points": -0.02044989775051124,
+        "interval": [
+          -0.06211180124223602,
+          0.0
+        ],
+        "draw_sd_pp": 0.06134969325153561
+      },
+      "real5 vs plain": {
+        "percentage_points": -0.10736196319018405,
+        "interval": [
+          -0.32608695652173914,
+          0.0
+        ],
+        "draw_sd_pp": 0.10212159690919625
+      },
+      "real5 vs expanded": {
+        "percentage_points": -0.10736196319018405,
+        "interval": [
+          -0.32608695652173914,
+          0.0
+        ],
+        "draw_sd_pp": 0.10212159690919625
+      },
+      "real5 vs elastic5": {
+        "percentage_points": -0.03578732106339469,
+        "interval": [
+          -0.1694132316779476,
+          0.06122448979591835
+        ],
+        "draw_sd_pp": 0.13632200026558067
+      },
+      "real5 vs flow5": {
+        "percentage_points": -0.10736196319018405,
+        "interval": [
+          -0.32608695652173914,
+          0.0
+        ],
+        "draw_sd_pp": 0.10212159690919625
+      },
+      "two distinct vs same": {
+        "percentage_points": -0.010224948875255633,
+        "interval": [
+          -0.03105590062111804,
+          0.0
+        ],
+        "draw_sd_pp": 0.030674846625767804
+      },
+      "recognized_real5 vs random_retained5": {
+        "percentage_points": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "draw_sd_pp": 0.0
+      },
+      "recognized_real5 vs real5": {
+        "percentage_points": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "draw_sd_pp": 0.0
+      }
+    }
+  },
+  "math_bank_plain": {
+    "accuracy_pct": {
+      "plain": 91.90231362467867,
+      "expanded": 91.90231362467867,
+      "comer_direct": 49.61439588688946,
+      "elastic_only": 92.80205655526991,
+      "flow_only": 91.00257069408741,
+      "real1": 92.33611825192803,
+      "real5": 92.91773778920309,
+      "elastic1": 91.98264781491002,
+      "elastic5": 91.76092544987146,
+      "flow1": 92.07262210796915,
+      "flow5": 92.28149100257069,
+      "recognized_real5": 92.3650385604113,
+      "random_retained5": 92.53213367609254
+    },
+    "paired_contrasts": {
+      "real1 vs plain": {
+        "percentage_points": 0.43380462724935737,
+        "interval": [
+          0.05507787600290885,
+          0.8409787504973506
+        ],
+        "draw_sd_pp": 0.33725054675292804
+      },
+      "real1 vs expanded": {
+        "percentage_points": 0.43380462724935737,
+        "interval": [
+          0.05507787600290885,
+          0.8409787504973506
+        ],
+        "draw_sd_pp": 0.33725054675292804
+      },
+      "real1 vs elastic1": {
+        "percentage_points": 0.35347043701799485,
+        "interval": [
+          0.13806464281147826,
+          0.6133438303341902
+        ],
+        "draw_sd_pp": 0.3210152633352751
+      },
+      "real1 vs flow1": {
+        "percentage_points": 0.2634961439588689,
+        "interval": [
+          0.06287769421876052,
+          0.49445901783031176
+        ],
+        "draw_sd_pp": 0.42625294084294074
+      },
+      "real5 vs plain": {
+        "percentage_points": 1.0154241645244217,
+        "interval": [
+          0.38101305952058523,
+          1.6937716013079789
+        ],
+        "draw_sd_pp": 0.4943157975071826
+      },
+      "real5 vs expanded": {
+        "percentage_points": 1.0154241645244217,
+        "interval": [
+          0.38101305952058523,
+          1.6937716013079789
+        ],
+        "draw_sd_pp": 0.4943157975071826
+      },
+      "real5 vs elastic5": {
+        "percentage_points": 1.1568123393316194,
+        "interval": [
+          0.6633992389797578,
+          1.7373565468399403
+        ],
+        "draw_sd_pp": 0.5855034433897354
+      },
+      "real5 vs flow5": {
+        "percentage_points": 0.6362467866323909,
+        "interval": [
+          0.23076810747663562,
+          1.1306756119569055
+        ],
+        "draw_sd_pp": 0.5140986488164544
+      },
+      "recognized_real5 vs random_retained5": {
+        "percentage_points": -0.16709511568123392,
+        "interval": [
+          -0.3831486298621263,
+          0.05242912698511066
+        ],
+        "draw_sd_pp": 0.3815121357238008
+      },
+      "recognized_real5 vs real5": {
+        "percentage_points": -0.5526992287917739,
+        "interval": [
+          -0.9799807402378,
+          -0.16377667132608614
+        ],
+        "draw_sd_pp": 0.4671666284160993
+      }
+    }
+  },
+  "math_bank_elastic": {
+    "accuracy_pct": {
+      "plain": 91.90231362467867,
+      "expanded": 92.80205655526991,
+      "comer_direct": 49.61439588688946,
+      "elastic_only": 92.80205655526991,
+      "flow_only": 91.00257069408741,
+      "real1": 92.95308483290489,
+      "real5": 93.37724935732648,
+      "elastic1": 92.76349614395886,
+      "elastic5": 92.68958868894602,
+      "flow1": 92.73136246786632,
+      "flow5": 92.7763496143959,
+      "recognized_real5": 93.17159383033419,
+      "random_retained5": 93.22943444730078
+    },
+    "paired_contrasts": {
+      "real1 vs plain": {
+        "percentage_points": 1.050771208226221,
+        "interval": [
+          0.15526523280010399,
+          1.8858199419058486
+        ],
+        "draw_sd_pp": 0.18151972034060057
+      },
+      "real1 vs expanded": {
+        "percentage_points": 0.1510282776349614,
+        "interval": [
+          -0.05472735935093654,
+          0.40826091294415545
+        ],
+        "draw_sd_pp": 0.18151972034060057
+      },
+      "real1 vs elastic1": {
+        "percentage_points": 0.18958868894601538,
+        "interval": [
+          0.013958071168903812,
+          0.39968758229902057
+        ],
+        "draw_sd_pp": 0.24044494185771834
+      },
+      "real1 vs flow1": {
+        "percentage_points": 0.22172236503856038,
+        "interval": [
+          0.05607080575804511,
+          0.4310417027667071
+        ],
+        "draw_sd_pp": 0.2726443476261541
+      },
+      "real5 vs plain": {
+        "percentage_points": 1.4749357326478145,
+        "interval": [
+          0.6165506564975904,
+          2.3608314154200234
+        ],
+        "draw_sd_pp": 0.39090983471032736
+      },
+      "real5 vs expanded": {
+        "percentage_points": 0.5751928020565553,
+        "interval": [
+          0.05857121394230772,
+          1.191212446351932
+        ],
+        "draw_sd_pp": 0.3909098347103273
+      },
+      "real5 vs elastic5": {
+        "percentage_points": 0.6876606683804627,
+        "interval": [
+          0.24470855639891897,
+          1.2261689330170213
+        ],
+        "draw_sd_pp": 0.5272665284310709
+      },
+      "real5 vs flow5": {
+        "percentage_points": 0.6008997429305912,
+        "interval": [
+          0.20487094427311825,
+          1.0723896290326642
+        ],
+        "draw_sd_pp": 0.44002021468934016
+      },
+      "recognized_real5 vs random_retained5": {
+        "percentage_points": -0.05784061696658096,
+        "interval": [
+          -0.274598296944032,
+          0.1394095284437352
+        ],
+        "draw_sd_pp": 0.28877431797764785
+      },
+      "recognized_real5 vs real5": {
+        "percentage_points": -0.20565552699228795,
+        "interval": [
+          -0.6048086800205446,
+          0.12440837378640782
+        ],
+        "draw_sd_pp": 0.3756205448895237
+      }
+    }
+  },
+  "math_bank_flow": {
+    "accuracy_pct": {
+      "plain": 91.90231362467867,
+      "expanded": 91.00257069408741,
+      "comer_direct": 49.61439588688946,
+      "elastic_only": 92.80205655526991,
+      "flow_only": 91.00257069408741,
+      "real1": 91.28856041131105,
+      "real5": 91.91838046272494,
+      "elastic1": 91.00899742930592,
+      "elastic5": 90.99935732647815,
+      "flow1": 91.14074550128535,
+      "flow5": 91.36568123393316,
+      "recognized_real5": 91.3271208226221,
+      "random_retained5": 91.41066838046272
+    },
+    "paired_contrasts": {
+      "real1 vs plain": {
+        "percentage_points": -0.6137532133676094,
+        "interval": [
+          -1.8076423275034115,
+          0.48732982612691883
+        ],
+        "draw_sd_pp": 0.2610354409982817
+      },
+      "real1 vs expanded": {
+        "percentage_points": 0.28598971722365035,
+        "interval": [
+          0.003086040586040596,
+          0.6278184749667374
+        ],
+        "draw_sd_pp": 0.2610354409982817
+      },
+      "real1 vs elastic1": {
+        "percentage_points": 0.27956298200514135,
+        "interval": [
+          0.08062219854508046,
+          0.5325826696239541
+        ],
+        "draw_sd_pp": 0.2843603392394322
+      },
+      "real1 vs flow1": {
+        "percentage_points": 0.14781491002570693,
+        "interval": [
+          -0.00962074049803409,
+          0.33335055096418736
+        ],
+        "draw_sd_pp": 0.3207578332511003
+      },
+      "real5 vs plain": {
+        "percentage_points": 0.01606683804627252,
+        "interval": [
+          -1.1609829075188434,
+          1.1126737775647173
+        ],
+        "draw_sd_pp": 0.3341747821226295
+      },
+      "real5 vs expanded": {
+        "percentage_points": 0.9158097686375319,
+        "interval": [
+          0.3601354934033166,
+          1.5902761521009268
+        ],
+        "draw_sd_pp": 0.33417478212262963
+      },
+      "real5 vs elastic5": {
+        "percentage_points": 0.9190231362467867,
+        "interval": [
+          0.4492727926816733,
+          1.48307350675247
+        ],
+        "draw_sd_pp": 0.4814049390758994
+      },
+      "real5 vs flow5": {
+        "percentage_points": 0.5526992287917739,
+        "interval": [
+          0.16014007044531836,
+          1.0193104319008983
+        ],
+        "draw_sd_pp": 0.43417341270062987
+      },
+      "recognized_real5 vs random_retained5": {
+        "percentage_points": -0.08354755784061695,
+        "interval": [
+          -0.27180324559572727,
+          0.10087561921983017
+        ],
+        "draw_sd_pp": 0.3233229107482078
+      },
+      "recognized_real5 vs real5": {
+        "percentage_points": -0.5912596401028277,
+        "interval": [
+          -1.0044004634478425,
+          -0.2224006955885044
+        ],
+        "draw_sd_pp": 0.3171969840424949
+      }
+    }
+  },
+  "math_public_plain": {
+    "accuracy_pct": {
+      "plain": 95.11568123393316,
+      "expanded": 95.11568123393316,
+      "comer_direct": 49.61439588688946,
+      "elastic_only": 94.85861182519281,
+      "flow_only": 95.5012853470437,
+      "real1": 95.08033419023137,
+      "real5": 95.08033419023137,
+      "elastic1": 95.12532133676092,
+      "elastic5": 95.1478149100257,
+      "flow1": 95.09640102827763,
+      "flow5": 95.14138817480719,
+      "recognized_real5": 95.11568123393316,
+      "random_retained5": 95.05462724935732
+    },
+    "paired_contrasts": {
+      "real1 vs plain": {
+        "percentage_points": -0.035347043701799516,
+        "interval": [
+          -0.19560769510341638,
+          0.13398304713684092
+        ],
+        "draw_sd_pp": 0.15738942026039174
+      },
+      "real1 vs expanded": {
+        "percentage_points": -0.035347043701799516,
+        "interval": [
+          -0.19560769510341638,
+          0.13398304713684092
+        ],
+        "draw_sd_pp": 0.15738942026039174
+      },
+      "real1 vs elastic1": {
+        "percentage_points": -0.044987146529563,
+        "interval": [
+          -0.11819958137456006,
+          0.025400283258917845
+        ],
+        "draw_sd_pp": 0.18526394994086778
+      },
+      "real1 vs flow1": {
+        "percentage_points": -0.01606683804627251,
+        "interval": [
+          -0.1346556709547976,
+          0.10443525901968435
+        ],
+        "draw_sd_pp": 0.2173481564663994
+      },
+      "real5 vs plain": {
+        "percentage_points": -0.0353470437017995,
+        "interval": [
+          -0.3255075342641878,
+          0.2801517921905223
+        ],
+        "draw_sd_pp": 0.20522830786421256
+      },
+      "real5 vs expanded": {
+        "percentage_points": -0.0353470437017995,
+        "interval": [
+          -0.3255075342641878,
+          0.2801517921905223
+        ],
+        "draw_sd_pp": 0.20522830786421256
+      },
+      "real5 vs elastic5": {
+        "percentage_points": -0.06748071979434449,
+        "interval": [
+          -0.19010836191610944,
+          0.0480091301434267
+        ],
+        "draw_sd_pp": 0.252182829797345
+      },
+      "real5 vs flow5": {
+        "percentage_points": -0.06105398457583548,
+        "interval": [
+          -0.2709832419804115,
+          0.1392796046808219
+        ],
+        "draw_sd_pp": 0.27863807051082656
+      },
+      "recognized_real5 vs random_retained5": {
+        "percentage_points": 0.06105398457583551,
+        "interval": [
+          -0.021712833099579235,
+          0.1576331248706689
+        ],
+        "draw_sd_pp": 0.12189638006677689
+      },
+      "recognized_real5 vs real5": {
+        "percentage_points": 0.035347043701799516,
+        "interval": [
+          -0.11326073064606455,
+          0.17369881034088314
+        ],
+        "draw_sd_pp": 0.19701376678623808
+      }
+    }
+  },
+  "math_public_elastic": {
+    "accuracy_pct": {
+      "plain": 95.11568123393316,
+      "expanded": 94.85861182519281,
+      "comer_direct": 49.61439588688946,
+      "elastic_only": 94.85861182519281,
+      "flow_only": 95.5012853470437,
+      "real1": 94.86825192802057,
+      "real5": 94.78149100257069,
+      "elastic1": 94.86182519280206,
+      "elastic5": 94.84254498714652,
+      "flow1": 94.84254498714652,
+      "flow5": 94.89074550128535,
+      "recognized_real5": 94.95822622107968,
+      "random_retained5": 94.87146529562982
+    },
+    "paired_contrasts": {
+      "real1 vs plain": {
+        "percentage_points": -0.2474293059125964,
+        "interval": [
+          -0.8495152573815289,
+          0.32060823583487874
+        ],
+        "draw_sd_pp": 0.14764016719357498
+      },
+      "real1 vs expanded": {
+        "percentage_points": 0.00964010282776349,
+        "interval": [
+          -0.08355217033000827,
+          0.1256694475690539
+        ],
+        "draw_sd_pp": 0.14764016719357498
+      },
+      "real1 vs elastic1": {
+        "percentage_points": 0.006426735218509013,
+        "interval": [
+          -0.07384096152647004,
+          0.09585968358685606
+        ],
+        "draw_sd_pp": 0.186153577865813
+      },
+      "real1 vs flow1": {
+        "percentage_points": 0.025706940874036004,
+        "interval": [
+          -0.04288310697403873,
+          0.10601269782480308
+        ],
+        "draw_sd_pp": 0.188906663967855
+      },
+      "real5 vs plain": {
+        "percentage_points": -0.33419023136246784,
+        "interval": [
+          -0.8980628262672586,
+          0.18704217375899257
+        ],
+        "draw_sd_pp": 0.2166105340148159
+      },
+      "real5 vs expanded": {
+        "percentage_points": -0.07712082262210795,
+        "interval": [
+          -0.33469042143678446,
+          0.17976520416484187
+        ],
+        "draw_sd_pp": 0.2166105340148159
+      },
+      "real5 vs elastic5": {
+        "percentage_points": -0.06105398457583551,
+        "interval": [
+          -0.27451703201387795,
+          0.14187855732212007
+        ],
+        "draw_sd_pp": 0.1724174604793874
+      },
+      "real5 vs flow5": {
+        "percentage_points": -0.10925449871465294,
+        "interval": [
+          -0.3505403264105796,
+          0.13457985856673188
+        ],
+        "draw_sd_pp": 0.27649903296013956
+      },
+      "recognized_real5 vs random_retained5": {
+        "percentage_points": 0.08676092544987148,
+        "interval": [
+          -0.02825058817880635,
+          0.22104164418303482
+        ],
+        "draw_sd_pp": 0.1893161738001989
+      },
+      "recognized_real5 vs real5": {
+        "percentage_points": 0.17673521850899743,
+        "interval": [
+          0.015099110131553685,
+          0.3752115586135992
+        ],
+        "draw_sd_pp": 0.20663228040839
+      }
+    }
+  },
+  "math_public_flow": {
+    "accuracy_pct": {
+      "plain": 95.11568123393316,
+      "expanded": 95.5012853470437,
+      "comer_direct": 49.61439588688946,
+      "elastic_only": 94.85861182519281,
+      "flow_only": 95.5012853470437,
+      "real1": 95.54948586118252,
+      "real5": 95.43059125964011,
+      "elastic1": 95.58804627249357,
+      "elastic5": 95.56233933161954,
+      "flow1": 95.58483290488432,
+      "flow5": 95.44344473007712,
+      "recognized_real5": 95.52377892030849,
+      "random_retained5": 95.49164524421595
+    },
+    "paired_contrasts": {
+      "real1 vs plain": {
+        "percentage_points": 0.43380462724935737,
+        "interval": [
+          -0.13888888888888887,
+          1.084065570638657
+        ],
+        "draw_sd_pp": 0.15660016620836967
+      },
+      "real1 vs expanded": {
+        "percentage_points": 0.04820051413881747,
+        "interval": [
+          -0.17216969929039516,
+          0.29942555439808743
+        ],
+        "draw_sd_pp": 0.1566001662083697
+      },
+      "real1 vs elastic1": {
+        "percentage_points": -0.03856041131105402,
+        "interval": [
+          -0.1301011998945148,
+          0.0452721335084293
+        ],
+        "draw_sd_pp": 0.21546342691825351
+      },
+      "real1 vs flow1": {
+        "percentage_points": -0.0353470437017995,
+        "interval": [
+          -0.12518752531887586,
+          0.04673262266355141
+        ],
+        "draw_sd_pp": 0.18623676260722402
+      },
+      "real5 vs plain": {
+        "percentage_points": 0.3149100257069409,
+        "interval": [
+          -0.15812850366537298,
+          0.8898200512056004
+        ],
+        "draw_sd_pp": 0.2800611641324029
+      },
+      "real5 vs expanded": {
+        "percentage_points": -0.07069408740359895,
+        "interval": [
+          -0.5107596062618596,
+          0.41372776658196797
+        ],
+        "draw_sd_pp": 0.2800611641324029
+      },
+      "real5 vs elastic5": {
+        "percentage_points": -0.13174807197943444,
+        "interval": [
+          -0.2942998247033441,
+          0.021744585674540448
+        ],
+        "draw_sd_pp": 0.31417139649894393
+      },
+      "real5 vs flow5": {
+        "percentage_points": -0.012853470437017988,
+        "interval": [
+          -0.21233043652459266,
+          0.16973705029870817
+        ],
+        "draw_sd_pp": 0.3517720355630846
+      },
+      "recognized_real5 vs random_retained5": {
+        "percentage_points": 0.03213367609254496,
+        "interval": [
+          -0.14745679293254058,
+          0.19231984829329962
+        ],
+        "draw_sd_pp": 0.22216434469721782
+      },
+      "recognized_real5 vs real5": {
+        "percentage_points": 0.09318766066838043,
+        "interval": [
+          -0.15735401665166518,
+          0.32784042686523657
+        ],
+        "draw_sd_pp": 0.2472205576210596
+      }
+    }
+  },
+  "math_stock_plain": {
+    "accuracy_pct": {
+      "plain": 95.75835475578405,
+      "expanded": 95.75835475578405,
+      "comer_direct": 49.61439588688946,
+      "elastic_only": 95.37275064267352,
+      "flow_only": 95.75835475578405,
+      "real1": 95.71015424164524,
+      "real5": 95.51413881748073,
+      "elastic1": 95.71015424164524,
+      "elastic5": 95.66195372750641,
+      "flow1": 95.77763496143959,
+      "flow5": 95.71015424164524,
+      "recognized_real5": 95.68766066838046,
+      "random_retained5": 95.5719794344473
+    },
+    "paired_contrasts": {
+      "real1 vs plain": {
+        "percentage_points": -0.04820051413881748,
+        "interval": [
+          -0.20806068232662195,
+          0.10956243519074386
+        ],
+        "draw_sd_pp": 0.13384746529343475
+      },
+      "real1 vs expanded": {
+        "percentage_points": -0.04820051413881748,
+        "interval": [
+          -0.20806068232662195,
+          0.10956243519074386
+        ],
+        "draw_sd_pp": 0.13384746529343475
+      },
+      "real1 vs elastic1": {
+        "percentage_points": -2.85404376510323e-17,
+        "interval": [
+          -0.07892279382330575,
+          0.08004948516072594
+        ],
+        "draw_sd_pp": 0.21120407101741576
+      },
+      "real1 vs flow1": {
+        "percentage_points": -0.06748071979434447,
+        "interval": [
+          -0.15585349916047841,
+          0.010190217391304334
+        ],
+        "draw_sd_pp": 0.15999215018643428
+      },
+      "real5 vs plain": {
+        "percentage_points": -0.2442159383033419,
+        "interval": [
+          -0.5989064235915437,
+          0.028122857750279864
+        ],
+        "draw_sd_pp": 0.25994535239275857
+      },
+      "real5 vs expanded": {
+        "percentage_points": -0.2442159383033419,
+        "interval": [
+          -0.5989064235915437,
+          0.028122857750279864
+        ],
+        "draw_sd_pp": 0.25994535239275857
+      },
+      "real5 vs elastic5": {
+        "percentage_points": -0.14781491002570693,
+        "interval": [
+          -0.4271426172327892,
+          0.10546458857118507
+        ],
+        "draw_sd_pp": 0.25310242503232916
+      },
+      "real5 vs flow5": {
+        "percentage_points": -0.19601542416452442,
+        "interval": [
+          -0.42597689354351354,
+          -0.003737645158778773
+        ],
+        "draw_sd_pp": 0.33268831478285266
+      },
+      "recognized_real5 vs random_retained5": {
+        "percentage_points": 0.11568123393316197,
+        "interval": [
+          0.0356690707228914,
+          0.22470100605687313
+        ],
+        "draw_sd_pp": 0.17196771414215406
+      },
+      "recognized_real5 vs real5": {
+        "percentage_points": 0.17352185089974295,
+        "interval": [
+          0.03378264398001241,
+          0.36167516800467214
+        ],
+        "draw_sd_pp": 0.24981737436473975
+      }
+    }
+  },
+  "math_stock_elastic": {
+    "accuracy_pct": {
+      "plain": 95.75835475578405,
+      "expanded": 95.37275064267352,
+      "comer_direct": 49.61439588688946,
+      "elastic_only": 95.37275064267352,
+      "flow_only": 95.75835475578405,
+      "real1": 95.3598971722365,
+      "real5": 95.27313624678662,
+      "elastic1": 95.3952442159383,
+      "elastic5": 95.37596401028277,
+      "flow1": 95.36311053984576,
+      "flow5": 95.45951156812339,
+      "recognized_real5": 95.35668380462725,
+      "random_retained5": 95.3245501285347
+    },
+    "paired_contrasts": {
+      "real1 vs plain": {
+        "percentage_points": -0.3984575835475579,
+        "interval": [
+          -1.2735794979768158,
+          0.25003306878306886
+        ],
+        "draw_sd_pp": 0.1028277634961453
+      },
+      "real1 vs expanded": {
+        "percentage_points": -0.012853470437018013,
+        "interval": [
+          -0.07263240200166811,
+          0.05952973819009676
+        ],
+        "draw_sd_pp": 0.10282776349614528
+      },
+      "real1 vs elastic1": {
+        "percentage_points": -0.0353470437017995,
+        "interval": [
+          -0.11024661195457724,
+          0.04050824764118992
+        ],
+        "draw_sd_pp": 0.14367023718578606
+      },
+      "real1 vs flow1": {
+        "percentage_points": -0.003213367609254516,
+        "interval": [
+          -0.08156468133080667,
+          0.07490937774726929
+        ],
+        "draw_sd_pp": 0.14222555254711394
+      },
+      "real5 vs plain": {
+        "percentage_points": -0.4852185089974293,
+        "interval": [
+          -1.3008138143582306,
+          0.1019238767870687
+        ],
+        "draw_sd_pp": 0.244701688476812
+      },
+      "real5 vs expanded": {
+        "percentage_points": -0.09961439588688947,
+        "interval": [
+          -0.2994959717824362,
+          0.10270126850406357
+        ],
+        "draw_sd_pp": 0.244701688476812
+      },
+      "real5 vs elastic5": {
+        "percentage_points": -0.10282776349614398,
+        "interval": [
+          -0.3355184440032616,
+          0.11441729440226799
+        ],
+        "draw_sd_pp": 0.31901474668357166
+      },
+      "real5 vs flow5": {
+        "percentage_points": -0.18637532133676096,
+        "interval": [
+          -0.37320194674070806,
+          -0.015955759099616842
+        ],
+        "draw_sd_pp": 0.2815320837250596
+      },
+      "recognized_real5 vs random_retained5": {
+        "percentage_points": 0.03213367609254502,
+        "interval": [
+          -0.03964604411049771,
+          0.10224274406332456
+        ],
+        "draw_sd_pp": 0.14584583184974687
+      },
+      "recognized_real5 vs real5": {
+        "percentage_points": 0.083547557840617,
+        "interval": [
+          -0.028254217983861584,
+          0.2042422235064918
+        ],
+        "draw_sd_pp": 0.2180359312813299
+      }
+    }
+  },
+  "math_stock_flow": {
+    "accuracy_pct": {
+      "plain": 95.75835475578405,
+      "expanded": 95.75835475578405,
+      "comer_direct": 49.61439588688946,
+      "elastic_only": 95.37275064267352,
+      "flow_only": 95.75835475578405,
+      "real1": 95.74228791773778,
+      "real5": 95.6491002570694,
+      "elastic1": 95.76799485861183,
+      "elastic5": 95.77120822622108,
+      "flow1": 95.85154241645245,
+      "flow5": 95.90938303341903,
+      "recognized_real5": 95.84832904884318,
+      "random_retained5": 95.72300771208226
+    },
+    "paired_contrasts": {
+      "real1 vs plain": {
+        "percentage_points": -0.016066838046272437,
+        "interval": [
+          -0.9094363533680175,
+          0.81501546184807
+        ],
+        "draw_sd_pp": 0.15259267442909707
+      },
+      "real1 vs expanded": {
+        "percentage_points": -0.0160668380462725,
+        "interval": [
+          -0.13260609695055536,
+          0.0852281378031226
+        ],
+        "draw_sd_pp": 0.15259267442909707
+      },
+      "real1 vs elastic1": {
+        "percentage_points": -0.025706940874035984,
+        "interval": [
+          -0.09630447871156339,
+          0.03365307458592756
+        ],
+        "draw_sd_pp": 0.2192637803243175
+      },
+      "real1 vs flow1": {
+        "percentage_points": -0.10925449871465297,
+        "interval": [
+          -0.21589486858573217,
+          -0.02481659395170925
+        ],
+        "draw_sd_pp": 0.16647601345743732
+      },
+      "real5 vs plain": {
+        "percentage_points": -0.10925449871465298,
+        "interval": [
+          -1.0020326464746774,
+          0.6928472166918851
+        ],
+        "draw_sd_pp": 0.2414092541258715
+      },
+      "real5 vs expanded": {
+        "percentage_points": -0.10925449871465294,
+        "interval": [
+          -0.38798114648060567,
+          0.13615241470190192
+        ],
+        "draw_sd_pp": 0.2414092541258715
+      },
+      "real5 vs elastic5": {
+        "percentage_points": -0.12210796915167095,
+        "interval": [
+          -0.3859627276293513,
+          0.11106207950648987
+        ],
+        "draw_sd_pp": 0.2815320837250565
+      },
+      "real5 vs flow5": {
+        "percentage_points": -0.2602827763496144,
+        "interval": [
+          -0.48349100803371897,
+          -0.08973818632146813
+        ],
+        "draw_sd_pp": 0.28954207496203227
+      },
+      "recognized_real5 vs random_retained5": {
+        "percentage_points": 0.12532133676092544,
+        "interval": [
+          0.02459648679616379,
+          0.25736155405937483
+        ],
+        "draw_sd_pp": 0.16878593813199047
+      },
+      "recognized_real5 vs real5": {
+        "percentage_points": 0.19922879177377892,
+        "interval": [
+          0.04971370615271827,
+          0.390868789952085
+        ],
+        "draw_sd_pp": 0.2298400352473987
+      }
+    }
+  }
+}
