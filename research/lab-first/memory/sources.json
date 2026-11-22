@@ -1,0 +1,492 @@
+{
+  "memcat_image_data.csv": {
+    "url": "https://osf.io/download/yecnv/",
+    "bytes": 1311232,
+    "sha256": "bfe61965e0bc6536dc77142358cc82443bd18019f56afd687672cf447cec2742"
+  },
+  "memcat_raw_memory_data.csv": {
+    "url": "https://osf.io/download/4vjrx/",
+    "bytes": 295208474,
+    "sha256": "d867401b83d51731e45962dffd5122879fd14bc01362a1a2ae549f6e9d51ae6a"
+  },
+  "MemCat.zip": {
+    "url": "https://osf.io/download/mejyq/",
+    "bytes": 1494120679,
+    "sha256": "0b2d91ad7eb1fcfca233f10da3de152856e1cc3b1dc7c91e84e2b8698b8974e3"
+  },
+  "art/image (1).jpg": {
+    "url": "https://osf.io/download/68410e683d59f2588dab804c/",
+    "bytes": 1506567,
+    "sha256": "862d2d2fef5cdc6db3b15617ba83af335c588c163f9606459c092b080396efc0"
+  },
+  "art/image (2).jpg": {
+    "url": "https://osf.io/download/68410e68a1577f64c3d6a422/",
+    "bytes": 2151255,
+    "sha256": "8287917c232f2b71ccd0c4c1a3bc57d7c21945a72d97b3a8ffe6d1e7359a6488"
+  },
+  "art/image (3).jpg": {
+    "url": "https://osf.io/download/68410e6a05361836b385b35b/",
+    "bytes": 821818,
+    "sha256": "9c4e0cca0f11bb1635c72b090b84b0fb3e5992c0f005c12b56fed0578d1bebdb"
+  },
+  "art/image (4).jpg": {
+    "url": "https://osf.io/download/68410e6cd4147d9a9ad6a486/",
+    "bytes": 3165154,
+    "sha256": "90a214c7602f6753affbf3b978a23a4dc49449d1b646b5654a7cf8b49513b3f8"
+  },
+  "art/image (5).jpg": {
+    "url": "https://osf.io/download/68410e6c3102bc7046ab8086/",
+    "bytes": 1585226,
+    "sha256": "ae297480b7375a502c8cd0f1e036573b7d94a6dd2cf772eb370dde15e6ae0ecb"
+  },
+  "art/image (6).jpg": {
+    "url": "https://osf.io/download/68410e6f3102bc7046ab8088/",
+    "bytes": 4285797,
+    "sha256": "f19b8a21d959981210073c59fa7c0249bfec8ddb24a0823581d59169db53b867"
+  },
+  "art/image (7).jpg": {
+    "url": "https://osf.io/download/c6evb/",
+    "bytes": 4450007,
+    "sha256": "1db09cba648652d9e78525c0a3f751ab67d177b8470f96d12c8beee612c0fa79"
+  },
+  "art/image (8).jpg": {
+    "url": "https://osf.io/download/n6rd7/",
+    "bytes": 425474,
+    "sha256": "743f66157cc0008ecd75a1b3447356ab94bcd8b16b2025f0ea4dfcb9cbb7aacb"
+  },
+  "art/image (9).jpg": {
+    "url": "https://osf.io/download/4hwfk/",
+    "bytes": 686730,
+    "sha256": "8c952fbd7a354d6f342fdb4c31c8f2e1341064d32931bcb0fe8af883f1593976"
+  },
+  "art/image (10).jpg": {
+    "url": "https://osf.io/download/68410e7405361836b385b362/",
+    "bytes": 800010,
+    "sha256": "07a1d9923badd053e7b83e6bd25540f6a0f22e9f45207d498f16c47bfdd005f6"
+  },
+  "art/image (12).jpg": {
+    "url": "https://osf.io/download/68410e77e7c676a190a4da1a/",
+    "bytes": 840975,
+    "sha256": "368b4068aed0802db00da7db349b7f5c692bcea6d6a7d21e300f2dd9e8527a41"
+  },
+  "art/image (11).jpg": {
+    "url": "https://osf.io/download/68410e786bba49121dab8213/",
+    "bytes": 4286230,
+    "sha256": "25519431bc86dfe2755ddbcfd5c3e22807b872308e4a69c37a67e6b7858b375d"
+  },
+  "art/image (14).jpg": {
+    "url": "https://osf.io/download/68410e7ac60584ba0ca4db96/",
+    "bytes": 3986721,
+    "sha256": "d3f1533e903b1ad934a9c6acf64fda885d285aeafc4fc61fe96fb1c0abf3dc0c"
+  },
+  "art/image (13).jpg": {
+    "url": "https://osf.io/download/wu5dk/",
+    "bytes": 3937385,
+    "sha256": "089a93df97f69656a91188623e410749b0be6581dd93032b9612ad80bdabaa7a"
+  },
+  "art/image (16).jpg": {
+    "url": "https://osf.io/download/68410e7c16d6a5e446d6a3c1/",
+    "bytes": 1204189,
+    "sha256": "fe72137c50139a17a397d5204b22b49c300079f3c72ec3296b8ac2da6e5c840c"
+  },
+  "art/image (15).jpg": {
+    "url": "https://osf.io/download/s47bk/",
+    "bytes": 199916,
+    "sha256": "a2b9503209ee04e10c80042b74291e5e867c90832638ec7167306649c23a1987"
+  },
+  "art/image (18).jpg": {
+    "url": "https://osf.io/download/qa3wx/",
+    "bytes": 2626427,
+    "sha256": "5a43b246a3ded11dd127821a40b9b733bd0f1d45941ce1da4222651166a78408"
+  },
+  "art/image (17).jpg": {
+    "url": "https://osf.io/download/68410e7fd4147d9a9ad6a490/",
+    "bytes": 2878670,
+    "sha256": "1a61400adae9ee26de1196d56af3cc2918ef09d5ab6b25c41016a556bbaf7908"
+  },
+  "art/image (19).jpg": {
+    "url": "https://osf.io/download/cegjq/",
+    "bytes": 5001710,
+    "sha256": "460055d13e7d10afe64d16cc18f73b5b364bdd0ebbda0c9fe1a14a8b91277cd5"
+  },
+  "art/image (20).jpg": {
+    "url": "https://osf.io/download/vsm7c/",
+    "bytes": 297140,
+    "sha256": "caf8278d275e6a6ae37256ec25f2b4b9267d6da4210e4d7b137e109a7dc42247"
+  },
+  "art/image (21).jpg": {
+    "url": "https://osf.io/download/68410e85839df7a74b5392c8/",
+    "bytes": 3033160,
+    "sha256": "45197107b8457ce846d88c52a26087b7076471a55695a846bcb0c51b47f7ee7c"
+  },
+  "art/image (22).jpg": {
+    "url": "https://osf.io/download/prs98/",
+    "bytes": 3155400,
+    "sha256": "cc11b9c0017add4ca52c07543210a746e8132a1d4865868a3f87fffce501e27b"
+  },
+  "art/image (23).jpg": {
+    "url": "https://osf.io/download/2tyde/",
+    "bytes": 1541755,
+    "sha256": "a7d92efb27d72539dabbcb463946ffc9a4032303c8fef35172929cecc3b978c3"
+  },
+  "art/image (24).jpg": {
+    "url": "https://osf.io/download/f8nqx/",
+    "bytes": 2908223,
+    "sha256": "ee694dddc43615010283437f4d316390aac195d8efa1875ffbe16e765ff18d51"
+  },
+  "art/image (25).jpg": {
+    "url": "https://osf.io/download/68410e8ac888b1d136d6a32d/",
+    "bytes": 1467910,
+    "sha256": "9b7563c4dafe214c30af955fed0421685eafd723977ca8ed62f73d95f2710004"
+  },
+  "art/image (27).jpg": {
+    "url": "https://osf.io/download/nezay/",
+    "bytes": 436127,
+    "sha256": "b342cdfefa1beb61cbd51e12d29c8477a65c6d62ed2c77bf11137e3b5bd51af6"
+  },
+  "art/image (26).jpg": {
+    "url": "https://osf.io/download/7kmgc/",
+    "bytes": 457398,
+    "sha256": "ad2bf891ee2fd45409825c05732c585dfb9e6cb05eb27eebf41c5a339aeb3466"
+  },
+  "art/image (29).jpg": {
+    "url": "https://osf.io/download/68410e8ea1577f64c3d6a433/",
+    "bytes": 1764963,
+    "sha256": "4d87a99ba6ab48be86ae0bd8ad4ad534d207fe9349bd818b31300e91c2752965"
+  },
+  "art/image (28).jpg": {
+    "url": "https://osf.io/download/sxv85/",
+    "bytes": 3391822,
+    "sha256": "1f7cd1343b5d1ddfbdd993bc6903feeb1a5d5926a44e5f31add5c5d5a113be30"
+  },
+  "art/image (30).jpg": {
+    "url": "https://osf.io/download/pm3hv/",
+    "bytes": 1497496,
+    "sha256": "b827094462f708f9ac394d530eccd55dddd1b96d6b6cd28750e60af43e44c8b1"
+  },
+  "art/image (31).jpg": {
+    "url": "https://osf.io/download/yt48m/",
+    "bytes": 2739026,
+    "sha256": "dbf97cf107a4a48d15451b9757934b5518fec9e11423c5dee84a7d8ef1d1ac7b"
+  },
+  "art/image (32).jpg": {
+    "url": "https://osf.io/download/68410e966d04fb4360a4d9a9/",
+    "bytes": 229397,
+    "sha256": "fad20f3702cca4a9e8773c132017810f5f75862ca932888947caee8d602abf36"
+  },
+  "art/image (33).jpg": {
+    "url": "https://osf.io/download/68410e96c14be12d24a4d9a4/",
+    "bytes": 3273638,
+    "sha256": "e66c2c3ecf567a7e65fede7c5a491e5ab65d209fb0d9e96b4e6d03e543b63d7e"
+  },
+  "art/image (34).jpg": {
+    "url": "https://osf.io/download/k26wz/",
+    "bytes": 3507675,
+    "sha256": "6d7e4ef3b3c761d9e76349354929af2c7dc36cc3d637bad0ff2b15c870aff8c2"
+  },
+  "art/image (35).jpg": {
+    "url": "https://osf.io/download/68410e9b2aea2fcf05ab8153/",
+    "bytes": 961661,
+    "sha256": "2fd79f18b4e52607225a62e07e64662d9eb393513a342fed6d5bbedcdd394f5b"
+  },
+  "art/image (36).jpg": {
+    "url": "https://osf.io/download/2p3wf/",
+    "bytes": 4456866,
+    "sha256": "ca82b255212aac5b68b1bf8ab11ab17bdcd9db8240f9b2665bbe69e68e1f9fbd"
+  },
+  "art/image (37).jpg": {
+    "url": "https://osf.io/download/uwv6h/",
+    "bytes": 3621365,
+    "sha256": "32618b392760a48f822e99c7ad62863e4aa8128aa5d230ea4145df85a15ddddd"
+  },
+  "art/image (38).jpg": {
+    "url": "https://osf.io/download/8yzx6/",
+    "bytes": 4112951,
+    "sha256": "a655759bf5a2dd417fd7e018f8db459a02709b00595cc5bf1f6f463d72a464bf"
+  },
+  "art/image (39).jpg": {
+    "url": "https://osf.io/download/68410ea2269f6d8bb785b2fa/",
+    "bytes": 951648,
+    "sha256": "2dadfdde2dcad2448bfe7b8483640d2eec93574bdcd2abe8c06cfa6d0be90c77"
+  },
+  "art/image (41).jpg": {
+    "url": "https://osf.io/download/r8p9k/",
+    "bytes": 3760973,
+    "sha256": "00e573d0b5bd854246f1184c28d2684fa4cc1342c8d8d9dc2c41e8a48f9beb5e"
+  },
+  "art/image (40).jpg": {
+    "url": "https://osf.io/download/9bvcx/",
+    "bytes": 3138494,
+    "sha256": "5e4dba7742ba72db67dc84b851defb9784d70e2f26aa4d96160c7a41a6fb6d57"
+  },
+  "art/image (42).jpg": {
+    "url": "https://osf.io/download/68410eaae4c3dafad9ab807f/",
+    "bytes": 434825,
+    "sha256": "ac8af557631e0d55c9c4fa01a60e145fd93103db1506b020888e0edd1a044544"
+  },
+  "art/image (43).jpg": {
+    "url": "https://osf.io/download/68410eaad23821fa2aab8068/",
+    "bytes": 527082,
+    "sha256": "1142e2037d14809af9e34dda0a1e7dd964f8ed6becca4f5803c80e821cfba891"
+  },
+  "art/image (45).jpg": {
+    "url": "https://osf.io/download/68410ead839df7a74b5392d6/",
+    "bytes": 1601043,
+    "sha256": "2efacd5e320b950de4afb2c85f2646283e8779eb05ca420c7d9f994842b570b1"
+  },
+  "art/image (44).jpg": {
+    "url": "https://osf.io/download/ntjdv/",
+    "bytes": 2297825,
+    "sha256": "18b536794c0d6d71880d19c815ebd03940bbeab7cf6d0bd128455ecf5e31ea94"
+  },
+  "art/image (46).jpg": {
+    "url": "https://osf.io/download/68410eb00b8112e7e885b29a/",
+    "bytes": 5183235,
+    "sha256": "2ba3780fbcc6c8e35a14f58944e19da953d7eae92a458c5c42f34d7747217186"
+  },
+  "art/image (47).jpg": {
+    "url": "https://osf.io/download/hdqsf/",
+    "bytes": 3296840,
+    "sha256": "eb8a9a3b02f5f6c49340fed7f6283b1a17764a475ca981ea8b6f9326619e715c"
+  },
+  "art/image (49).jpg": {
+    "url": "https://osf.io/download/3ayxw/",
+    "bytes": 983752,
+    "sha256": "83712ea15a761ef5470bf3cf0f39fbb67cd84b05ac0bd82d9078bb8fa25001f1"
+  },
+  "art/image (48).jpg": {
+    "url": "https://osf.io/download/68410eb4fb0e2b1b565392c7/",
+    "bytes": 3832614,
+    "sha256": "948808bd9f0daca6bd3d6c8caf65e29e251a7a9230d3b10fedb4ba345c36d1ff"
+  },
+  "art/image (50).jpg": {
+    "url": "https://osf.io/download/68410eb5d4147d9a9ad6a4a2/",
+    "bytes": 3399531,
+    "sha256": "4fb4650876bbb6d0b3d08310593228ae10b45f36c579e88db5a8840af6b8b93b"
+  },
+  "art/image (51).jpg": {
+    "url": "https://osf.io/download/9xjzy/",
+    "bytes": 2297691,
+    "sha256": "117ed6e3a4d285d3bde4a4df150b94374995add90aaf4a898058bf2a6894247b"
+  },
+  "art/image (53).jpg": {
+    "url": "https://osf.io/download/68410eb905361836b385b37b/",
+    "bytes": 1514564,
+    "sha256": "afba7d59d6700969380ab064fd19bed4e474ee2c6d4891fc93015b4fcdcd1797"
+  },
+  "art/image (52).jpg": {
+    "url": "https://osf.io/download/gc56y/",
+    "bytes": 948759,
+    "sha256": "635ab68ea25373a6d31713b58afdec127c8c21bf2ea018c6554b03b6c4a5bd97"
+  },
+  "art/image (54).jpg": {
+    "url": "https://osf.io/download/j7tr2/",
+    "bytes": 1101730,
+    "sha256": "ec15148d355f88a47af8027bc2ca81fac7393b1d7dc69312343f098b03f6d639"
+  },
+  "art/image (55).jpg": {
+    "url": "https://osf.io/download/tz4hj/",
+    "bytes": 3307954,
+    "sha256": "9e18ae2cf530fdd4993ea203fc12c30b2bf9e06ebbe61404ab2281acc0013c0b"
+  },
+  "art/image (57).jpg": {
+    "url": "https://osf.io/download/68410ec3d23821fa2aab806d/",
+    "bytes": 6322019,
+    "sha256": "2022af75aed79e75f1660f1287724c807727744c7c17459c395fb1ebf80d743b"
+  },
+  "art/image (56).jpg": {
+    "url": "https://osf.io/download/2jhds/",
+    "bytes": 927047,
+    "sha256": "9a19e2e449a9985a544779bd413f3c1fe49daa2e85adb3a56fb293a8db977fa6"
+  },
+  "art/image (58).jpg": {
+    "url": "https://osf.io/download/mujre/",
+    "bytes": 255534,
+    "sha256": "0e40c67a2d452122e3ad7c756f19f0c443c26506f50db98eb0c5c1f332a1fb88"
+  },
+  "art/image (59).jpg": {
+    "url": "https://osf.io/download/uxfmp/",
+    "bytes": 201290,
+    "sha256": "397cf263b520d8ce02d1e39298b066874c6988ac8f436519a67e3d0a053bc89d"
+  },
+  "art/image (61).jpg": {
+    "url": "https://osf.io/download/68410ec90b8112e7e885b29e/",
+    "bytes": 2110155,
+    "sha256": "0d4a4c74a254d724845ea6691cbc80d9960f8ed74880dbea4c187b8c6478e5a2"
+  },
+  "art/image (60).jpg": {
+    "url": "https://osf.io/download/ckuen/",
+    "bytes": 151691,
+    "sha256": "0cc4f5f2dfa505151677934fe3b7509526104a53109334e637633d1d63d175ee"
+  },
+  "art/image (63).jpg": {
+    "url": "https://osf.io/download/68410ecca1577f64c3d6a441/",
+    "bytes": 322027,
+    "sha256": "0cc1d3682e28768eecce4ef6e5b861d27d263147e4d2621e82836a2dc841df4c"
+  },
+  "art/image (62).jpg": {
+    "url": "https://osf.io/download/68410eccf01f81943cd6a31e/",
+    "bytes": 2669652,
+    "sha256": "88b96330723c6523b9257f251c20e595821bd44198bb80ade82b1f62ca2bbbee"
+  },
+  "art/image (64).jpg": {
+    "url": "https://osf.io/download/qhwms/",
+    "bytes": 688798,
+    "sha256": "2b8f3b568edcb4692e21649788c95030d3366b805014bc16d241ea8274d6b0bf"
+  },
+  "art/image (65).jpg": {
+    "url": "https://osf.io/download/68410eced4147d9a9ad6a4ac/",
+    "bytes": 2166363,
+    "sha256": "18cbd600df2d7fb4968cde21cd4d22774f551e2e974898286787b75573269b3c"
+  },
+  "art/image (67).jpg": {
+    "url": "https://osf.io/download/x3qkd/",
+    "bytes": 3337166,
+    "sha256": "1d32ed1f5916ca4c7a7a55864891ecac48724aa85c5121b8525ff7fb86c1e192"
+  },
+  "art/image (66).jpg": {
+    "url": "https://osf.io/download/68410ed2839df7a74b5392e3/",
+    "bytes": 833597,
+    "sha256": "5d68629e15725e2078ac555a9f01fd8a669358da35df3872b66c95c0a5241452"
+  },
+  "art/image (68).jpg": {
+    "url": "https://osf.io/download/68410ed4d4147d9a9ad6a4ae/",
+    "bytes": 1884800,
+    "sha256": "d4782d298ad1eb34d3b4844ed4c4047066c5b18c085cf634ff3fd7751f7dfe81"
+  },
+  "art/image (69).jpg": {
+    "url": "https://osf.io/download/68410ed605361836b385b385/",
+    "bytes": 507836,
+    "sha256": "937e0f25248ea268078e53201bb645596d22251b30eafb6536d7603336c996b1"
+  },
+  "art/image (70).jpg": {
+    "url": "https://osf.io/download/6cvzf/",
+    "bytes": 3121472,
+    "sha256": "e42bbde41062074391e4d19abc5f03f9b8ea6eb759c77143776bffe6f7b72b71"
+  },
+  "art/image (71).jpg": {
+    "url": "https://osf.io/download/43zce/",
+    "bytes": 2317780,
+    "sha256": "df6a19e007ecdd37a481f52877301f66868bfbe4438111d787ded1f5683b080f"
+  },
+  "art/image (72).jpg": {
+    "url": "https://osf.io/download/68410eda839df7a74b5392ea/",
+    "bytes": 2417281,
+    "sha256": "885a079557598d0eb363e6e792154dea4c7982bd680fcf0c76faadd5bbb9e1f6"
+  },
+  "art/image (75).jpg": {
+    "url": "https://osf.io/download/8wvf3/",
+    "bytes": 4506376,
+    "sha256": "00a370aa7c6b425bf75574d1eb1e0a356c057b9cbd03c856c7536915e0d7d04a"
+  },
+  "art/image (74).jpg": {
+    "url": "https://osf.io/download/jq3p8/",
+    "bytes": 4503538,
+    "sha256": "0f8f1c06be802165e90077c255eecf99eb2699d6cfaf094b10357087495376b5"
+  },
+  "art/image (76).jpg": {
+    "url": "https://osf.io/download/vrwka/",
+    "bytes": 821038,
+    "sha256": "a811833bc550af60233049dbad9372ad98dcd53d59828b789c7b68b3703eea74"
+  },
+  "art/image (77).jpg": {
+    "url": "https://osf.io/download/68410ee33d59f2588dab805b/",
+    "bytes": 1712931,
+    "sha256": "2c231417edcd11ab8e53ffdc39524fad2d6bb3ab94968c0db6195718c45e7b2d"
+  },
+  "art/image (78).jpg": {
+    "url": "https://osf.io/download/68410ee53102bc7046ab80b9/",
+    "bytes": 793603,
+    "sha256": "b07f0d7f8c831f22c412c7326e4c22057b1ca93038e8ad87831232f0d1e79b4f"
+  },
+  "art/image (79).jpg": {
+    "url": "https://osf.io/download/ym6a3/",
+    "bytes": 1972885,
+    "sha256": "5c0b1f1ae55acede4026bccf11e13ffffdb69648636cc4ba9984f49e9d3dfb00"
+  },
+  "art/image (80).jpg": {
+    "url": "https://osf.io/download/68410ee8e7c676a190a4da23/",
+    "bytes": 3115807,
+    "sha256": "774041dce8bccb2c994f917e00ca72ed822be56ccdf744b5088321bd8ea6a25a"
+  },
+  "art/image (81).jpg": {
+    "url": "https://osf.io/download/zahek/",
+    "bytes": 4862027,
+    "sha256": "4c8f377f7b3bc9c3826c640774f0f519b1ac875909965e520b7863ffdfecc15b"
+  },
+  "art/image (83).jpg": {
+    "url": "https://osf.io/download/89mcb/",
+    "bytes": 740282,
+    "sha256": "4379338f8cca4e416d67e93e53a6d915a02bc90428db87f0b23fe0d96ce92ab1"
+  },
+  "art/image (82).jpg": {
+    "url": "https://osf.io/download/3c8yd/",
+    "bytes": 960847,
+    "sha256": "debc69a63a03d66fe9b3a993e94f4ae4cc62bc02d4437e2880f2afdcc0277de9"
+  },
+  "art/image (84).jpg": {
+    "url": "https://osf.io/download/68410eef3102bc7046ab80bc/",
+    "bytes": 1061058,
+    "sha256": "eb97b5aadc312d143b55e3155cbcfcf90e687de3721ecbcee3eb91a82daa2730"
+  },
+  "art/image (85).jpg": {
+    "url": "https://osf.io/download/68410ef0684e248c8da4da9e/",
+    "bytes": 2223685,
+    "sha256": "d429d2c9fbb2c153d491daff74b095cf7c85704e540ed4b5ccdeb1b23ae416ae"
+  },
+  "art/image (87).jpg": {
+    "url": "https://osf.io/download/68410ef2f01f81943cd6a323/",
+    "bytes": 3219740,
+    "sha256": "eec166c51effda14715f6137654b41e141cdd592102ae875f9c93a12be265706"
+  },
+  "art/image (86).jpg": {
+    "url": "https://osf.io/download/ekzng/",
+    "bytes": 5260250,
+    "sha256": "735a3db65e7e315618ccf5ca19bebc85f6a47e49f37895174039394cf1d857c6"
+  },
+  "art/image (88).jpg": {
+    "url": "https://osf.io/download/68410ef5a1577f64c3d6a44b/",
+    "bytes": 519912,
+    "sha256": "40a75f56cf40eaa1331bc3c646e0ed9c6a4bd9664d0bdf3e9688968d55525b04"
+  },
+  "art/image (89).jpg": {
+    "url": "https://osf.io/download/bsdqv/",
+    "bytes": 768199,
+    "sha256": "4cbc5ce8f7b4f7dbc2c5191e61afcbe4d32fd648e4ac19c52fb10aa6c819c804"
+  },
+  "art/image (90).jpg": {
+    "url": "https://osf.io/download/2m8sk/",
+    "bytes": 148004,
+    "sha256": "d581ac24dec5e70ae9c55a40b1cf3c8760522d72ef62340afd54cf374b6002f3"
+  },
+  "art/image (91).jpg": {
+    "url": "https://osf.io/download/68410efb3d59f2588dab8060/",
+    "bytes": 176976,
+    "sha256": "864f76bf4c0e1e12bc15560505450a7ce4f11e1dba6e1e5d6a849e15cc356392"
+  },
+  "art/Mastersheet_90.xlsx": {
+    "url": "https://osf.io/download/wua4k/",
+    "bytes": 39233,
+    "sha256": "4b733fcafbefbf9bd40f4735ea682772a40e42005284a17d5262583447118b6b"
+  },
+  "art/Experiment_1_data_raw.csv": {
+    "url": "https://osf.io/download/vgjqk/",
+    "bytes": 820489,
+    "sha256": "5f16eb5738643723fa088d4900dd989358f69f5c277a41fc05e0b95897ce1626"
+  },
+  "art/IP_39_withBayes.csv": {
+    "url": "https://osf.io/download/69da6581ae21fef62378363c/",
+    "bytes": 7235,
+    "sha256": "080411d1a364fc35135e5bc9f3f3d80a988e712d833626be4eca499bbf8a66ff"
+  },
+  "percept.pth": {
+    "url": "https://huggingface.co/PerceptCLIP/PerceptCLIP_Memorability/resolve/3cbd14123ef9af65d879cb67a3453b9da85688d9/perceptCLIP_Memorability.pth",
+    "bytes": 1227703237,
+    "sha256": "cd4922fe44d6e4d852fea9f559f8c73611de1917184598eb634e9fb940948e5d"
+  },
+  "clip_config.json": {
+    "url": "https://huggingface.co/openai/clip-vit-large-patch14/resolve/main/config.json",
+    "bytes": 4519,
+    "sha256": "8a09b467700c58138c29d53c605b34ebc69beaadd13274a8a2af8ad2c2f4032a"
+  }
+}
