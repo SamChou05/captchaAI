@@ -1,0 +1,197 @@
+wavname,text,early,late,sha256
+/audioldm/test/103173.wav,Metal clacking sharply several times as water drains down a pipe followed by metal rattling,Clickety-clack,Rattle,80fc94dc66d25c2527ec37e23921b1fffe3794fcc8d8416acdca43417657d914
+/audioldm/test/103359.wav,Water trickling and lightly splashing followed by an animal hooting in the distance,"Trickle, dribble",Hoot,964ea817ddf7b51eecbc3d8859ba3e37d21eaedef423393818c096946f4e6e52
+/audioldm/test/103428.wav,A stream of water trickling as plastic clanks against a metal surface followed by water pouring down a drain alongside a camera muffling,"Trickle, dribble",Pour,281c8e2a73b3732a709508c9dd80381be57a8067ca89fa8cac72b88056dd63f6
+/audioldm/test/103506.wav,Birds chirping and tweeting followed by light wood tapping,"Bird vocalization, bird call, bird song",Tap,b5c53abe9090ae78640a3a24fc075ae289dd3bca0db82497eb83a65261bfc1c7
+/audioldm/test/103707.wav,A metal clank followed by motor vibrating and rumbling,Clang,Engine,7d37e308b98ca3f8a5d27f6fa92cd8787eff4eb85938db7cc95eefe495254d3e
+/audioldm/test/103887.wav,A faucet pouring water as water fills a container followed by scrubbing on a plastic surface and water splashing,"Water tap, faucet",Rub,75cff68a9c2e62d84f29ef9e96736ba8a8b7a57848ae9e361423e8c648f6651e
+/audioldm/test/103935.wav,A few seconds of silence then a rasping sound against wood,Silence,Scrape,9a40ebd7d13d895a733acd37d8609a6d32ea01d66a3f329c9035a24b64de71a8
+/audioldm/test/104446.wav,Wind followed by splashing of water,Wind,"Splash, splatter",291feda3f9240b2d4e35f5d068468f62e5176c53af2cddc0fd77a067e95772d0
+/audioldm/test/104452.wav,Bells ring followed by clanking,Bell,Clang,5ee93c08cccfac44708eb90ee12105470da61822b945868c94952509917e6288
+/audioldm/test/104826.wav,Humming from an engine followed by loud honks of a horn,Engine,"Vehicle horn, car horn, honking",7b467ef9ef1954e7a4be4db4dc0efa31d99a57a667ec92ec1a60742cd6f9affc
+/audioldm/test/104894.wav,Clicking followed by booming engines accelerating into the distance,Clicking,"Accelerating, revving, vroom",15e694f60a27bd960a2541cecfea78413475c7f29155505bff041251342d8edd
+/audioldm/test/105433.wav,Compressed air spraying followed by a power tool buzzing,Spray,Power tool,66c9aa1da03e87452fcf876d08f8030687ca7f77891b741fdb34c56afb8db359
+/audioldm/test/105679.wav,Rustling followed by whistling,Rustle,Whistling,ab11ba0aa2a8f631e418f504334de52ecf27126f959a9586a9ccd7036c70cee5
+/audioldm/test/106026.wav,A train running on railroad tracks followed by a train horn honking,Train,Train horn,c4a242a10bb7c0a70a91dffc3bec356ee9cc57824203b399f0dc1b849b966bd7
+/audioldm/test/106188.wav,A few electronic-sounding animal noises followed by barking from a small dog,Animal,Bark,c200e7bb4eb77e3dd045065c2c73cf29c64dc6fdb883808a3e0dffd5e4833b07
+/audioldm/test/106564.wav,Rustling followed by a sewing machine running.,Rustle,Sewing machine,fd6cf4984620ec5394f731c2f374bb0522276f5e0964c38dcad2aa89761a6f56
+/audioldm/test/106993.wav,White noise followed by a musical horn honking,White noise,"Vehicle horn, car horn, honking",980ca33b40d7fa405cd7b680002eb0faf218036d78fcb5c646d16a01d211fc32
+/audioldm/test/107235.wav,Water trickles as birds chirp then drums begin to play,"Trickle, dribble",Drum,577dd057b86667dfd3bcaa0243b4e9d9218412a2f87048037043c3fae055f586
+/audioldm/test/23160.wav,A train passes by followed by a horn,Train,Train horn,d38f7a8473493b3de7a5c5c9fe307747b7bbd7c29f8152232ecb548ab47e699c
+/audioldm/test/27609.wav,Rustling and shaking followed by a horn and gusts of wind,Rustle,"Vehicle horn, car horn, honking",ccf6b37ebe3e21a9f4a26015e2cf30005f37e1e8e5a51c4d679c9d4c770a2379
+/audioldm/train/10897.wav,A rattling noise followed by a toilet flushing,Rattle,Toilet flush,dc4b24a3636760c84a397dddb068635d39141ff6a1a5aece239e1633b9d020bc
+/audioldm/train/11077.wav,"Footsteps and swooshing, then bells ring","Walk, footsteps",Bell,c48cc8e747d4180b6fcffffb68b6409381cd5edbb48dcc294de808fdf2902408
+/audioldm/train/12352.wav,Taps followed by engine starting,Tap,Engine starting,50be0f9c18fe7852085033793e1d1ef09c9519936c7865babdb1575e9b89ae57
+/audioldm/train/12552.wav,Water trickles then sprays,"Trickle, dribble",Spray,3e38e2d9933aed1b6764de905b29c7603df25a6142339ad61045bb8ce40dc617
+/audioldm/train/14243.wav,Rustling followed by sewing machine running,Rustle,Sewing machine,859b7f904505c2f167b097aa8c69f6ccc9b638c52fd67229da940b20e694168f
+/audioldm/train/17127.wav,A cat meows followed by the sounds of items clattering,Meow,Clatter,269bed9b3a3116afd6ea927fd97c965d7e98382c76ae73a85ed0523aec1610b5
+/audioldm/train/17697.wav,A handle is pulled followed by a flush of water,Clicking,Toilet flush,836f636feb9f4fdc4e194e5b9f4583293e0c3379ad5a01db286f88d826ea9b1e
+/audioldm/train/19703.wav,Piano music followed by a big splash of water,Piano,"Splash, splatter",1451e6976f7d4916ab9880e22141222bc1b3f56071106149016510b59985e23a
+/audioldm/train/21333.wav,A sewing machine clicks then is used lightly,Clicking,Sewing machine,86ed802e71850c4a3d16a08e044804b7bb959fcda478514c2d36f1defa59e495
+/audioldm/train/22760.wav,"A toilet flushes, followed by rustling sounds",Toilet flush,Rustle,5e274cdbf519a8703240b3e9694b6c2ccea3307fed507d3d6d358710265c4323
+/audioldm/train/24991.wav,A loud whoosh followed by silence,"Whoosh, swoosh, swish",Silence,fff20fa8c2f79b718e7b320fbe180e2fe0e4ced63a75ccde6316f49f5525f773
+/audioldm/train/28802.wav,A gurgling then loud engine revving sound,Gurgling,"Accelerating, revving, vroom",2ffc94a3ba5e9675d87a67f2e817bd11226f8f69f07308b700ff0f9b7103453d
+/audioldm/train/44229.wav,"A car accelerates loudly several times, followed by footsteps","Accelerating, revving, vroom","Walk, footsteps",d05809d1df0eb7bd1c0a4a18072398e95c24b877b6f05f8251235f051a56e95e
+/audioldm/train/54435.wav,A train whistle toots far away and then it starts to chug,Train whistle,Train,ea63c8de19822959d28daabee06fbcbab018d471c4f96a8c7c76745745f05d38
+/audioldm/train/55785.wav,Humming and vibrating followed by a flushing toilet,Hum,Toilet flush,7531e8fd6731414873887cb0c73de39a6ebb95395c0a586e7ff569689644d2f7
+/audioldm/train/55901.wav,Vibration occurs then an engine accelerates,Vibration,"Accelerating, revving, vroom",168e5b1a7d48ac7876be90ad06c064736fc93260627399808a8cefa90d369455
+/audioldm/train/57661.wav,Rustling followed by a toilet flushing,Rustle,Toilet flush,ba07e7fdb1a87b13897877d6b04b154014e9cdf99da1bbd40b2642794db46707
+/audioldm/train/60230.wav,A hammering sound then a clunking sound,Hammer,Thunk,21f74604770fd4e57d05330ecb644db07bb2ca5fa458a73a862bc1ac1773b20f
+/audioldm/train/63393.wav,A vehicle idles and then honks loudly several times,Idling,"Vehicle horn, car horn, honking",d6c4a3bfa9953775661cf37c354ecf16528d9898fee9695663bf8e02439c999b
+/audioldm/train/6480.wav,Bell ringing followed by silence,Bell,Silence,73020f9026e65bf56f24aca049e583c75baa549659f44b3713f578718addc931
+/audioldm/train/68657.wav,Dripping water followed by brief silence,Drip,Silence,bc94de81e470058c9ac1bc2dccbe5eeb46e87d6285a636cf4d2f8cc41598e479
+/audioldm/train/72750.wav,Wind blows followed by leaves being stepped on,Wind,"Walk, footsteps",33dd575c7d076f441fae1bf2dca5d297d127a5189a179456e8e3acc8efadaf04
+/audioldm/train/73546.wav,Clicking followed by rustling and a goat bleating,Clicking,Bleat,101b9dd645a72c111d75eac59186ac73ec088623bc6f15bf7916a5fe0c8f3265
+/audioldm/train/75632.wav,Plastic camera muffling followed by a toilet flushing as birds chirp in the background,Rustle,Toilet flush,bef25076df61ae13637d568534b6b2e2739a9ef0e41ae04edaaaaa565efa01b0
+/audioldm/train/86616.wav,A door opened and closed followed by a crackling sound,Door,Crackle,5a72685bc193c1392cb35712dc2fa020b5b60be85d91809bea538de07cd47cf3
+/audioldm/train/91745.wav,Continuous rustling and chirping followed by rapid rustling,"Chirp, tweet",Rustle,de65079814202bd96d450b7604d48efcc5b2452b259bdb78baa7d2d9a71dfbe4
+/audioldm2/test/102971.wav,A loud engine roars followed by four loud beeps.,Engine,"Beep, bleep",3a8f86572b6a5b609f5ebf275e164129624963096b07b0ab1874ae0495690364
+/audioldm2/test/103136.wav,Clicking and sputtering then eventual revving of an idling engine,Clicking,"Accelerating, revving, vroom",512b48aab613309f6c6d1828dee18ae66530e43884adb9e5b889f49ee25d355d
+/audioldm2/test/103435.wav,A small motor rumbling followed by a cat meowing,Engine,Meow,f14eabc92b3022e5be3e0a866f5eb5d83a2674b4fd6c89fa68d0c43df5d252b7
+/audioldm2/test/103527.wav,A sewing machine lightly operating after a couple of metal clacks,Clickety-clack,Sewing machine,df368772995ac1fa629018a36ad577bee36223cd799fdead16f2ef75ae49752f
+/audioldm2/test/103546.wav,"An engine rumbles loudly, then an air horn honk three times",Engine,"Air horn, truck horn",d337ceb973070e0509c418ae3cf350ad7af700c943b548d89d101303392ad5e1
+/audioldm2/test/103558.wav,A muffled train running on railroad tracks followed by a train horn honking,Train,Train horn,945fe4eb36f18714a95daaa087b4a86d15252263ae1fea71775ea9a705c94d20
+/audioldm2/test/103731.wav,A car engine idles and then the horn blows,Idling,"Vehicle horn, car horn, honking",349ead01db77d2750fcf0bee87a2d17cb014e8ed021505a2713d963031922365
+/audioldm2/test/104448.wav,A power tool drill operating followed by compressed air releasing and steam hissing,Drill,Hiss,f477aa88ff49e0d4db2d29dab270ad85d1a5839080ddca519781186590b8d008
+/audioldm2/test/104658.wav,A telephone dialing tone followed by a plastic switch flipping on and off,"Telephone dialing, DTMF",Clicking,092644dc395fe2fd6c245808c97e4e300d6c5ab1cdcedb2ca065ae72309c9258
+/audioldm2/test/104683.wav,A bus engine accelerating followed by a bus horn honking while plastic clacks,"Accelerating, revving, vroom","Vehicle horn, car horn, honking",e02d2a2f51bb3a1fc3678e7794a3c5e7bae3d3e585b55f4f8c5561190162b1be
+/audioldm2/test/105422.wav,A motorboat driving by as water splashes followed by wind blowing into a microphone,"Motorboat, speedboat",Wind noise (microphone),f33d7c8b0a54a617e7aa122f8bb250f28eeab971b0780079ea7d9fd52b26846e
+/audioldm2/test/105730.wav,Water running and gurgling followed by some spring,Gurgling,Boing,5bbf4494223e25e3a3ee2730c39fe15d1345a0f2c0fb33278f2d45ed093133f7
+/audioldm2/test/105988.wav,A vehicle horn is repeatedly tooting followed by a passing engine rumble,"Vehicle horn, car horn, honking",Engine,6fb7bd988d89ff508c1e8ad1291de7ec4db996425ececf3c9cbe74d08cef42fe
+/audioldm2/test/106325.wav,White noise while music is playing in the background followed by a series of plastic clicking,White noise,Clicking,24416814020ef295f3c17d002eede322326a60ea9d7f1615740293a70ac42560
+/audioldm2/test/106353.wav,A radio playing in the background followed by a vehicle engine accelerating,Radio,"Accelerating, revving, vroom",9f1cfb7e6ad0d01aa667b85d0e6795c995e4844a16cdc1ec0fba70e72ae67a1d
+/audioldm2/test/106479.wav,A train horn honking followed by a train running on railroad tracks,Train horn,Train,5c90ab97ae4bba0f932c7aacbfe4b2b6b7f54e88869925547e9d14e2d9d06e95
+/audioldm2/test/106666.wav,A series of electronic beeps followed by static,"Beep, bleep",Static,33b274da96f5625020c2a234a094f841a1e53bc78e7584f89b0fe950feba119d
+/audioldm2/test/106821.wav,"Rapid filing and scraping of wood occurs, followed by brushing and a thump",Scrape,"Thump, thud",96b1853b7f564805af5ccbe9a94704d5e5f9b510b6af99e75b90b9644396157c
+/audioldm2/test/107237.wav,A duck quacking followed by plastic camera muffling,Quack,Rustle,d7207d37a3d4816f6546c485ae260de9b95410f58d0530c8e84ff0f922a9e98f
+/audioldm2/test/17422.wav,Dog panting followed by footsteps,Pant,"Walk, footsteps",53cde1e669423d1e8181282f9a3abd3b1cb3ad812c2a46150cf6bfb80af1481a
+/audioldm2/train/11168.wav,Something is being tapped on then a small dog barks sharply,Tap,Bark,c9d9c036334ca1a5bb89a17f5ee31448893156492d98721325bdbc41b594ef0c
+/audioldm2/train/12614.wav,Low frequency car engine running followed by honking,Engine,"Vehicle horn, car horn, honking",39bd0e9483f705a76c67ae5ffc37a38dd71b0b4733c31d69ea9cc4c5f017eb3f
+/audioldm2/train/14649.wav,"Wind blows, some scraping then a large splash",Wind,"Splash, splatter",5c78b4e7c6389130f944838d19c3286b6e1860f91cf240200f52ab99edc7ac7f
+/audioldm2/train/15649.wav,"Birds are chattering, chirping followed by a gush of water dripping out","Bird vocalization, bird call, bird song",Drip,1f05a040e8e2084fe98f7fe54213a3aed603ede10d3008e1459ebf07d3f10272
+/audioldm2/train/21382.wav,"A wind chime is blowing in the wind followed by birds making beautiful chirping, and tweeting sounds",Wind chime,"Bird vocalization, bird call, bird song",4335a1fe3a63f287639caf60f56f4f132495ff6557916eaaf68c190ce5dcc439
+/audioldm2/train/22714.wav,Sander grinding then a small object falling,Sanding,"Thump, thud",7e8d2f4b1ac9a4e15c2375e8b4614c2381a2a143cae6119daf5b6a9cfb5c8f80
+/audioldm2/train/22899.wav,"A tolling signal bell, then a vehicle honking",Bell,"Vehicle horn, car horn, honking",1e973126b9f8d728be7d712ad933e5b56efb9407fb80f5a7231e9ff0190ec210
+/audioldm2/train/26950.wav,Repeative scraping followed by clanking,Scrape,Clang,a2fb83f29063b9644c72ee21ad3aea31afb3b076a9c7e03a9383546a5bc8c2df
+/audioldm2/train/27844.wav,Tick-tock of a clock followed by a long mechanical beep,Tick-tock,"Beep, bleep",7c53215a50d6776b1c54858cd8711a0e841f96fe6a8989046ee33629afef377b
+/audioldm2/train/30990.wav,Birds sing and a piano plays then a bug buzzes real close,Piano,Buzz,db6c98b0064331a52a0449d651c92d9394411f6a399831e2a697229439a6c437
+/audioldm2/train/31264.wav,"Water streaming, followed by a hissing of gas",Water,Hiss,3514d1cb1dde47224707e7306dcd330d87f524eecca0b84ba01fe8e307180c6a
+/audioldm2/train/37775.wav,"Water drips, then hisses and sprays for several seconds",Drip,Spray,754b5be25975691333fb67c7be1f9107e397aa0bc5665141a1076d429c3848a5
+/audioldm2/train/40263.wav,Music is followed by a car revving loudly nearby several times,Music,"Accelerating, revving, vroom",668fe0e078c39fe92c91337fcddd98fe4af60ad29439c4d4301829d96acbc784
+/audioldm2/train/41916.wav,Humming and vibrating of an engine followed by footsteps,Engine,"Walk, footsteps",ff4e574e5e57e11fc3065f204bd93435db30ca116d8e561d32d8cf6cb2ea5831
+/audioldm2/train/4243.wav,Water flowing in a toilet followed by the handle being released,Toilet flush,Clicking,376eb4a0a3972b2c846664f4950de0fee7c02003f6713a744d9a1e56a6303181
+/audioldm2/train/50719.wav,Drill noises followed by a slight pop,Drill,"Burst, pop",bf55b698bdb20e9dbe64ce6c85fbd3b08a8290f2b43ed36235fe99d0e845f993
+/audioldm2/train/53394.wav,Something is being rubbed then wood is tapped,Rub,Tap,1afcf1d451576a4c42241eaf61f43e4823e5f2d0a7cfe576836e8f5e7ea8e718
+/audioldm2/train/57158.wav,Wind blows followed by short vibrations of a sewing machine.,Wind,Sewing machine,286ae4d40c9024f98da9b49c75d501e32ea1bec0b45301a4d62b16bf24c0f110
+/audioldm2/train/60167.wav,"An engine idles and then downshifts, followed by steam blowing loudly nearby",Idling,Steam,f84fa7dca8469ac504f11f109f192648293b980c7f3ba53274489d232f3fa959
+/audioldm2/train/60289.wav,Railroad rail clickety-clack and then two bursts of a train horn,Clickety-clack,Train horn,1ec7d0e9263dfe5c59f5bfad85745a8cc262d6059f129f3bc5e4642857d726d8
+/audioldm2/train/61673.wav,Something is played with and then a small motor starts up and squeaks,Rustle,Engine starting,66c96723cfe6f965fe057b7a7a311c2d56ce52e7f829fd36b76d6c651141687f
+/audioldm2/train/64537.wav,Humming of a powerful engine passing followed by light knocking,Engine,Knock,700c82ec9295d124934c96a97209edb2f391ae39949968dfe0400a72764697e4
+/audioldm2/train/67016.wav,Some liquid flows followed by something sink,Liquid,Plop,3bb660a6f491b6bc02b277101c33d0b50ff9e462ff32367c16e76926777322d5
+/audioldm2/train/7003.wav,Something can be heard walking then the wind picks up,"Walk, footsteps",Wind,cf91b0e7f18add70839a159515c77145044a8f731330dff9cbd6de270de0a2b3
+/audioldm2/train/70339.wav,A toy helicopter flying and buzzing before powering down followed by plastic clanking and rattling,Helicopter,Rattle,7ebe57c62f5bfb55831f73fe2f73946f4041328462857a19cd8495fa61339d20
+/audioldm2/train/71523.wav,A vehicle engine loudly whistling and operating then periodically releasing pressurized air,Engine,Air brake,9805925566049e5449a60bdf5fd8273a0ddfe3a826c5e7625e17b6f80f1ee2e0
+/audioldm2/train/77492.wav,Something does cuckoo followed by a music,"Bird vocalization, bird call, bird song",Music,280ae84ccf0c1697e0aa20fed794ed1d54fc6e3cf7f5544eda4b2b5081aed860
+/audioldm2/train/84581.wav,Wind noise is followed by aircraft softly accelerating,Wind noise (microphone),Aircraft,e14a1d51dacc41a7860f76ece520070fc65d4fec8de21ae642a0683c6047309e
+/audioldm2/train/88376.wav,Clicking and rattling followed by spraying,Rattle,Spray,0cde18411f4cb86c7ea2f79e716b5a0e514c7f2c7027b9cca6e8fa3fcd05d738
+/audioldm2/train/89476.wav,A lot of bugs are buzzing and then silence,Buzz,Silence,a04ddd44cde4c40c76d90b1057e9c647e2d3bd615c34f06de60cc5e9d16f2953
+/audioldm2/train/95749.wav,Wind blowing in a microphone as a vehicle engine becomes louder followed by distant honking and pressurized air releasing three times,Engine,"Vehicle horn, car horn, honking",e476f3977804bf518fc7c3521d5faa2cb2df5bb4fc74236d45914ceb76fd41c1
+/audioldm2/train/99276.wav,Something hisses loudly and then clicking occurs,Hiss,Clicking,3cf6c8c440a4e7b4995d4355558c54bff8fb94d0f86703027e49cb28f09108d2
+/tango/test/102971.wav,A loud engine roars followed by four loud beeps.,Engine,"Beep, bleep",fbed9009ec3a3c898041e3cbbc9981fd3327799217d75715ce02edf7a5692883
+/tango/test/103136.wav,Clicking and sputtering then eventual revving of an idling engine,Clicking,"Accelerating, revving, vroom",336cd6f55d369a801865924cfa078b28785e87acd9b4c8f32e9273c355b5d15a
+/tango/test/103435.wav,A small motor rumbling followed by a cat meowing,Engine,Meow,76de3767422f8aefacaa54ed425fb7d6b9fe369dc35570fbbf257aaaa25577b5
+/tango/test/103527.wav,A sewing machine lightly operating after a couple of metal clacks,Clickety-clack,Sewing machine,eac95f8e7b2c21c772c45cc611c58ee734af0efd580bbf0f3d21e85982d812d8
+/tango/test/103546.wav,"An engine rumbles loudly, then an air horn honk three times",Engine,"Air horn, truck horn",4ad0e036e0d36c8246a5c24473d2dfe8e75339362e4246afdd6ae23d7296b86a
+/tango/test/103558.wav,A muffled train running on railroad tracks followed by a train horn honking,Train,Train horn,19d9a17dc41e61d8d527c3833141325c39a42f2ef9cad7683f42deb22cf00030
+/tango/test/103731.wav,A car engine idles and then the horn blows,Idling,"Vehicle horn, car horn, honking",e9f0149401894a1285c51df00acdb0e72e785e40f5868d0b1b3b062b4bad98e0
+/tango/test/104448.wav,A power tool drill operating followed by compressed air releasing and steam hissing,Drill,Hiss,6a3f52626d3b843508aada523db17d0bc23b9aa4666b3e9183b205f246d7dcae
+/tango/test/104658.wav,A telephone dialing tone followed by a plastic switch flipping on and off,"Telephone dialing, DTMF",Clicking,0ed1f17bb3db457b826f9dc358171519ab63325637fa69208a226b3c8c424a7f
+/tango/test/104683.wav,A bus engine accelerating followed by a bus horn honking while plastic clacks,"Accelerating, revving, vroom","Vehicle horn, car horn, honking",34364a2840bad5f47c619da185f51bde59c16b681e29e3a7a9a8f076aa5903a9
+/tango/test/105422.wav,A motorboat driving by as water splashes followed by wind blowing into a microphone,"Motorboat, speedboat",Wind noise (microphone),03e1c13688387fc98ac8ba0dea7098afd2e58a8c71e58376b08c6f63730faa55
+/tango/test/105730.wav,Water running and gurgling followed by some spring,Gurgling,Boing,93b7b8f0fbea1cf9e102ca0539c9960f61df3d87d6c22544e1c83f614c3409ee
+/tango/test/105988.wav,A vehicle horn is repeatedly tooting followed by a passing engine rumble,"Vehicle horn, car horn, honking",Engine,ed633aba7625a1e3a074c3ef425ba13e9a90606145c4c531a6831c011e24513c
+/tango/test/106325.wav,White noise while music is playing in the background followed by a series of plastic clicking,White noise,Clicking,d24126b1cbf1ebad1b34dfc3bb49d13af1c110400eecc4bdbda6c3663bac681b
+/tango/test/106353.wav,A radio playing in the background followed by a vehicle engine accelerating,Radio,"Accelerating, revving, vroom",1a945a8800807afc688b545e97eb291eaa338a05247da232e6772dc15d4aa9be
+/tango/test/106479.wav,A train horn honking followed by a train running on railroad tracks,Train horn,Train,879532f3100e23a0380fa29b558c9ef0bd5e560605bd6e5e3c7d3a949f3cd865
+/tango/test/106666.wav,A series of electronic beeps followed by static,"Beep, bleep",Static,584b686eaf38f7d6cfb20f604b9ceaeff04136861266dd0d81a17a7e0e26a2d8
+/tango/test/106821.wav,"Rapid filing and scraping of wood occurs, followed by brushing and a thump",Scrape,"Thump, thud",639cc0a7c6e5351526c51151ddc165cb7016ca135f85c18dd6bb399a940223cf
+/tango/test/107237.wav,A duck quacking followed by plastic camera muffling,Quack,Rustle,c7d264b40eec6dc0a3fe320da722c1402bf0650c3c8d36f6ec285b8641921d4d
+/tango/test/17422.wav,Dog panting followed by footsteps,Pant,"Walk, footsteps",6cb617e6e5b9e7f4157a1df44e77b4ac60c035267901268f9e5bde544dab67cb
+/tango/train/11168.wav,Something is being tapped on then a small dog barks sharply,Tap,Bark,35c528a687c5f4bba5e4532f728c9e20dad11a4278013680ec84b4e7f3aed0a5
+/tango/train/12614.wav,Low frequency car engine running followed by honking,Engine,"Vehicle horn, car horn, honking",804184c3c87fbac62c35e5e6c6716d56e231c32db8b8973399832340c167c67b
+/tango/train/14649.wav,"Wind blows, some scraping then a large splash",Wind,"Splash, splatter",2a54a00902766315614fd490f571dde953b0477882d44320d1a6b1d00e67673e
+/tango/train/15649.wav,"Birds are chattering, chirping followed by a gush of water dripping out","Bird vocalization, bird call, bird song",Drip,10daade6aea1788b069220edb512e4ccb293c58259b462021e71557edbfe28cd
+/tango/train/21382.wav,"A wind chime is blowing in the wind followed by birds making beautiful chirping, and tweeting sounds",Wind chime,"Bird vocalization, bird call, bird song",af833bf456728d91d6250d02936a2b5c9b7172b903408f457a44d45b4d13c7ae
+/tango/train/22714.wav,Sander grinding then a small object falling,Sanding,"Thump, thud",25e6b8911aebd8dadd9041fac4d8898bf9dd6de70a8b1e85074aeb8605150de6
+/tango/train/22899.wav,"A tolling signal bell, then a vehicle honking",Bell,"Vehicle horn, car horn, honking",3f5357265c0673c9ace559ed258c9267c3dccf13ce44825c262437ca4b0bf08b
+/tango/train/26950.wav,Repeative scraping followed by clanking,Scrape,Clang,8f1b93163dc77f47144de19d98100f583074f97223a034d563fa5d567abda0b0
+/tango/train/27844.wav,Tick-tock of a clock followed by a long mechanical beep,Tick-tock,"Beep, bleep",d8e5c6c3eb093de25d0debf32469b90bfe215583e750c9f382313f28d0c9ce24
+/tango/train/30990.wav,Birds sing and a piano plays then a bug buzzes real close,Piano,Buzz,3c1285ed1f7dc3795cf5b916c563c371e398aa63e125ddd536d1d06762f5372e
+/tango/train/31264.wav,"Water streaming, followed by a hissing of gas",Water,Hiss,b3ad230bfddc3c8f72584028af36e42c6083a92c6a66cf3c8c63a0a95b525582
+/tango/train/37775.wav,"Water drips, then hisses and sprays for several seconds",Drip,Spray,17bc0c57ef67254d1bf9a913228989891c832367cd1ff7fe471544cf645756eb
+/tango/train/40263.wav,Music is followed by a car revving loudly nearby several times,Music,"Accelerating, revving, vroom",ee148f641c0bbb448cf5f314a738c7bfbe7a04cc597717ef06365b2d8694be58
+/tango/train/41916.wav,Humming and vibrating of an engine followed by footsteps,Engine,"Walk, footsteps",f69f4a93e8539e591a13c6022737eb28dc8862b6861401fdb9950b309e63f308
+/tango/train/4243.wav,Water flowing in a toilet followed by the handle being released,Toilet flush,Clicking,57bb43c4b5b25aa5dac4ada8f37d2443c1e6ccdf4afadc6be5424fcdd954c389
+/tango/train/50719.wav,Drill noises followed by a slight pop,Drill,"Burst, pop",dfcc86bf4a3416938ba53e70c780f396c010d6fe5811fbfcd43c5d51b4b64fd7
+/tango/train/53394.wav,Something is being rubbed then wood is tapped,Rub,Tap,9761672592f4786c297c391bc73466bd046183e409b6ab7525e7928a026a27b1
+/tango/train/57158.wav,Wind blows followed by short vibrations of a sewing machine.,Wind,Sewing machine,e19ce42100a23b0f7023324bd4e56904cfd1e0ee1f619bd539d38107e61dbc01
+/tango/train/60167.wav,"An engine idles and then downshifts, followed by steam blowing loudly nearby",Idling,Steam,9416c8094442e15e14907b9d42715daf91e42d1af9762ed99840a86992ec6690
+/tango/train/60289.wav,Railroad rail clickety-clack and then two bursts of a train horn,Clickety-clack,Train horn,9a2fe5959fd544c9f23136092f3e1b7ab1bc88331ea0bbf2117f210c233ac8d7
+/tango/train/61673.wav,Something is played with and then a small motor starts up and squeaks,Rustle,Engine starting,a9423faebb1cde078e33296f2f1aecd0347c8440f9e689c354a8dfdd9df1d329
+/tango/train/64537.wav,Humming of a powerful engine passing followed by light knocking,Engine,Knock,9173ce33ddef7bf163e8d81fa59448eadad281413da29dbb5a839ac6ed4a1c50
+/tango/train/67016.wav,Some liquid flows followed by something sink,Liquid,Plop,88e783b87aefaacee80be4ed571c05324283dedac69a1c6c12447196a06050d4
+/tango/train/7003.wav,Something can be heard walking then the wind picks up,"Walk, footsteps",Wind,4fc2bf4540cb8240d2652169a0bcfa7e583269ddd0c821919392a39934278440
+/tango/train/70339.wav,A toy helicopter flying and buzzing before powering down followed by plastic clanking and rattling,Helicopter,Rattle,6db4c4a40426887310ca804b527c045a1eb3ddcab7c84a2fd2125a47a2ede593
+/tango/train/71523.wav,A vehicle engine loudly whistling and operating then periodically releasing pressurized air,Engine,Air brake,d3f94ddb0e04a7fa3c6763b5828eae5cefa926a5bd9c4e6b052d06bba8c50554
+/tango/train/77492.wav,Something does cuckoo followed by a music,"Bird vocalization, bird call, bird song",Music,a8e4ff19e31765efc800e968ac1e6921027dd2609f483107309b1e8aafea5a55
+/tango/train/84581.wav,Wind noise is followed by aircraft softly accelerating,Wind noise (microphone),Aircraft,2a82232f9f2b10df7bac6f41ff6ea6e0f8a8b66bc7cdc3c5fb9f00dfa8e56c37
+/tango/train/88376.wav,Clicking and rattling followed by spraying,Rattle,Spray,1b95881cb2cdbde3be3aef1588bf840a3cf5dad3b2c58da17b9f1a6dad40a5ea
+/tango/train/89476.wav,A lot of bugs are buzzing and then silence,Buzz,Silence,8cef06894e1694d9da62c1e80d7a86a4d86f46ca0c632d6eacb09b56b5f5a365
+/tango/train/95749.wav,Wind blowing in a microphone as a vehicle engine becomes louder followed by distant honking and pressurized air releasing three times,Engine,"Vehicle horn, car horn, honking",b8515a0ff82e7ba6fdf28d0d924edeb41c436fee9c7137cbc5c1e5ab336ab62e
+/tango/train/99276.wav,Something hisses loudly and then clicking occurs,Hiss,Clicking,095c70978e9c780ff732bcd78ab8181aa3924318b482846d54b44b4b4f2d7328
+/tango2/test/103173.wav,Metal clacking sharply several times as water drains down a pipe followed by metal rattling,Clickety-clack,Rattle,9ed0ad1f845c31aeea8ff8b39321ab913e99decefad1003bd9983bee323e35dd
+/tango2/test/103359.wav,Water trickling and lightly splashing followed by an animal hooting in the distance,"Trickle, dribble",Hoot,deb2af89c5c9281db97bb41bea7cb8d2b1cd2b9f85a3aeeff84cddc5ae3ffcde
+/tango2/test/103428.wav,A stream of water trickling as plastic clanks against a metal surface followed by water pouring down a drain alongside a camera muffling,"Trickle, dribble",Pour,3ffcfd48a95afb4501a8c10fce873431c289569c85f25d02c13d2f820cb9eaaa
+/tango2/test/103506.wav,Birds chirping and tweeting followed by light wood tapping,"Bird vocalization, bird call, bird song",Tap,cede250ac495d275fa7c2528139d12ad47eccc67838eb58ee61f6bfdf4f91485
+/tango2/test/103707.wav,A metal clank followed by motor vibrating and rumbling,Clang,Engine,e4f53f8e3c5db5d625e9f86933d05e546c097785e075427f7fb5e74a9bb64e72
+/tango2/test/103887.wav,A faucet pouring water as water fills a container followed by scrubbing on a plastic surface and water splashing,"Water tap, faucet",Rub,b7419b93364114fd08b27994a7d7dd5dfbf39260a294e48f6733018fab07bf6d
+/tango2/test/103935.wav,A few seconds of silence then a rasping sound against wood,Silence,Scrape,a3a5e5b29dd01c33dbfa9aad22dd891597421e13dfcd6e0f238ecbc91f59d6b6
+/tango2/test/104446.wav,Wind followed by splashing of water,Wind,"Splash, splatter",fd983a54e5557242cfb87f0c97ca14e2cbfa9fbbc150f235c27a5636bc0f1a22
+/tango2/test/104452.wav,Bells ring followed by clanking,Bell,Clang,e3a83ca869d987f867844a7aad165defeb62cf29801dd10fce975dfbf5b1f727
+/tango2/test/104826.wav,Humming from an engine followed by loud honks of a horn,Engine,"Vehicle horn, car horn, honking",7a3e90fe9b28aec602f4dfcc643d5dadf0f2ee4f01d3f3444bb5458f7b30f6ce
+/tango2/test/104894.wav,Clicking followed by booming engines accelerating into the distance,Clicking,"Accelerating, revving, vroom",b803c0cb8c7e1e746967105bfcc6760474d961bada5f76d57e7cd7d9b00fab0e
+/tango2/test/105433.wav,Compressed air spraying followed by a power tool buzzing,Spray,Power tool,adecb8aba7728d5c41cb4bcf91dd376f1cb86e8225c0227a8df53c724a78144a
+/tango2/test/105679.wav,Rustling followed by whistling,Rustle,Whistling,ddca0c5baf5355ba4c141bdf1a1fa15a781b65f3ae0f9eb600c458126ac666aa
+/tango2/test/106026.wav,A train running on railroad tracks followed by a train horn honking,Train,Train horn,2b081fa0b188fb0a3f35b57c9b39e7280c6ad7fa17b77ff0d2baf024c978ec8f
+/tango2/test/106188.wav,A few electronic-sounding animal noises followed by barking from a small dog,Animal,Bark,f38855ab92630fb864c22c8aafcaebf60ebfe66178e1066a85f9222d0bff3ad9
+/tango2/test/106564.wav,Rustling followed by a sewing machine running.,Rustle,Sewing machine,62e4ff87073e3bc32972b625df520a94f4a23bc6b1ed327998db46b6f52920dd
+/tango2/test/106993.wav,White noise followed by a musical horn honking,White noise,"Vehicle horn, car horn, honking",3a77d10aa46a87409c1bf755d53c8d06cd0656c3f10a59ea13cdf5cc34946c20
+/tango2/test/107235.wav,Water trickles as birds chirp then drums begin to play,"Trickle, dribble",Drum,50014938c9cba5acb6458d7bfafc2b583969a51d50527717ab5e82af8e8a1c8c
+/tango2/test/23160.wav,A train passes by followed by a horn,Train,Train horn,5264655c9e791d9d21016b2f63c27de5f87b01719bad819ede010f86d09e7cba
+/tango2/test/27609.wav,Rustling and shaking followed by a horn and gusts of wind,Rustle,"Vehicle horn, car horn, honking",248478dc3aff12fd512a6a8118593a52b58bc87df3fae02998c3b100215bc90e
+/tango2/train/10897.wav,A rattling noise followed by a toilet flushing,Rattle,Toilet flush,e449a320927fcf3872240ac12476bb3c4271843fc4a5bfef3121943216ce257c
+/tango2/train/11077.wav,"Footsteps and swooshing, then bells ring","Walk, footsteps",Bell,86179c057e2baa231e4acaf4406c3f0889146600d5f2cc770346c78b4784648a
+/tango2/train/12352.wav,Taps followed by engine starting,Tap,Engine starting,2a55155fdff5d4f403a12ecdabc8788600454490ff4f4bd33444bba69b4e9ebf
+/tango2/train/12552.wav,Water trickles then sprays,"Trickle, dribble",Spray,37a63d49b9af3f4101c380349730e229c59792d4034004f6f0ba1cfa758eab68
+/tango2/train/14243.wav,Rustling followed by sewing machine running,Rustle,Sewing machine,dd44ea0602be229be33395b0d3c03f6698332185c197ae5d3c188dc02eb9d3c2
+/tango2/train/17127.wav,A cat meows followed by the sounds of items clattering,Meow,Clatter,8e17f7cfce31ad020ea8481a500ca51f9342a4a86779f46a06a4c084221779f6
+/tango2/train/17697.wav,A handle is pulled followed by a flush of water,Clicking,Toilet flush,cd5ec939b09a233d9b15be999acdbd0dfeb0f2b91fea3c11271f2a24f9c5a921
+/tango2/train/19703.wav,Piano music followed by a big splash of water,Piano,"Splash, splatter",dfa2955dec50c9f1c3c937b71f0beeb53e29db71c35674dd49f254e4fef699b5
+/tango2/train/21333.wav,A sewing machine clicks then is used lightly,Clicking,Sewing machine,57c66bac36a93859bd243832d19f0de97a4929208f1678e68035118f11624c84
+/tango2/train/22760.wav,"A toilet flushes, followed by rustling sounds",Toilet flush,Rustle,88eed570d1cc2fd87b9236d4ca179d7fb3f1d26338ab00f5ba909309d2fa288e
+/tango2/train/24991.wav,A loud whoosh followed by silence,"Whoosh, swoosh, swish",Silence,f6d73c34af13082f7f8078f7c28a4b187bff0f0e5328c2c63d1f1ec1fe4df482
+/tango2/train/28802.wav,A gurgling then loud engine revving sound,Gurgling,"Accelerating, revving, vroom",8bf7e169bc11ebf1d00848a8f706dbf7d4c954f35030c39820a971273d7c6c33
+/tango2/train/44229.wav,"A car accelerates loudly several times, followed by footsteps","Accelerating, revving, vroom","Walk, footsteps",8b683534d24e818a8b2dae5a2263da0344a1c91bbd52262ca756e3c04005dc37
+/tango2/train/54435.wav,A train whistle toots far away and then it starts to chug,Train whistle,Train,1c13669e5dae7fa72dc7e15df562fed5ea1e0d285288bcbfd1792c660fa4b987
+/tango2/train/55785.wav,Humming and vibrating followed by a flushing toilet,Hum,Toilet flush,c03baa5dcce0da85e4579846c6880ef3d03af05da1a355d2e499b6d160ba1bfb
+/tango2/train/55901.wav,Vibration occurs then an engine accelerates,Vibration,"Accelerating, revving, vroom",f5c0f6956592c76d4684a2818c13c3a37401740cd306c760287043fe2d851c25
+/tango2/train/57661.wav,Rustling followed by a toilet flushing,Rustle,Toilet flush,4bc2dea7fac3090e6d6e7f3d65e002ebcea2d7c34fcc1806f2f7bd00f302824e
+/tango2/train/60230.wav,A hammering sound then a clunking sound,Hammer,Thunk,3ac90f7ec7a71ed6c5eb6626e76a76fd08f2fcda1f04846a700994d27ff9bffb
+/tango2/train/63393.wav,A vehicle idles and then honks loudly several times,Idling,"Vehicle horn, car horn, honking",0424ef9ea27b13499b10150a9c93dd76ba8dbae89b53a8d6597e847e97dc3138
+/tango2/train/6480.wav,Bell ringing followed by silence,Bell,Silence,4d93fa8728680b0198b4382520069147c8c58ec308e1dce931a03724416dcd90
+/tango2/train/68657.wav,Dripping water followed by brief silence,Drip,Silence,c0eed45b62f29dca0f6c43f9987f9d2b90f883f6d23db736dcc503aadf79d583
+/tango2/train/72750.wav,Wind blows followed by leaves being stepped on,Wind,"Walk, footsteps",b075b2a43f57f89ba75a08fc1e6e3465111851d15fee9dfa880d9948958b528c
+/tango2/train/73546.wav,Clicking followed by rustling and a goat bleating,Clicking,Bleat,f7eeebd9af26bddf40ebf5bde81760831bee85490ce91a1f0a02e27c01b6bed3
+/tango2/train/75632.wav,Plastic camera muffling followed by a toilet flushing as birds chirp in the background,Rustle,Toilet flush,d304773ba58f0d23e9c1c0cdf08104a751a14313067088bece194f9903e2d1b9
+/tango2/train/86616.wav,A door opened and closed followed by a crackling sound,Door,Crackle,47731331874fae9172487e7c752e01351bef6785c863baeab1ee43468dda98c6
+/tango2/train/91745.wav,Continuous rustling and chirping followed by rapid rustling,"Chirp, tweet",Rustle,0eb47c1454a3eeb7761a052a71708b04ada971e4186c070bdf389178a61dda44

@@ -1,0 +1,138 @@
+{
+  "all": {
+    "n": 3680,
+    "missing": 67,
+    "correct": 2738,
+    "median_response_s": 1.0174520015716553,
+    "responded_under_750ms": 726,
+    "correct_under_3s": 2738
+  },
+  "accuracy_ci": [
+    0.6948369565217392,
+    0.7921195652173911
+  ],
+  "first": {
+    "n": 23,
+    "missing": 0,
+    "correct": 13,
+    "median_response_s": 1.1232712268829346,
+    "responded_under_750ms": 2,
+    "correct_under_3s": 13
+  },
+  "first_by_count": {
+    "n": 92,
+    "missing": 1,
+    "correct": 66,
+    "median_response_s": 1.025040864944458,
+    "responded_under_750ms": 16,
+    "correct_under_3s": 66
+  },
+  "by_count": {
+    "1": {
+      "n": 920,
+      "missing": 15,
+      "correct": 890,
+      "median_response_s": 0.8063259124755859,
+      "responded_under_750ms": 393,
+      "correct_under_3s": 890
+    },
+    "2": {
+      "n": 920,
+      "missing": 14,
+      "correct": 693,
+      "median_response_s": 1.0452076196670532,
+      "responded_under_750ms": 110,
+      "correct_under_3s": 693
+    },
+    "3": {
+      "n": 920,
+      "missing": 16,
+      "correct": 627,
+      "median_response_s": 1.0887253284454346,
+      "responded_under_750ms": 104,
+      "correct_under_3s": 627
+    },
+    "4": {
+      "n": 920,
+      "missing": 22,
+      "correct": 528,
+      "median_response_s": 1.0523828268051147,
+      "responded_under_750ms": 119,
+      "correct_under_3s": 528
+    }
+  },
+  "answers_0_missing_to_4": [
+    [
+      15,
+      890,
+      11,
+      4,
+      0
+    ],
+    [
+      14,
+      26,
+      693,
+      182,
+      5
+    ],
+    [
+      16,
+      2,
+      114,
+      627,
+      161
+    ],
+    [
+      22,
+      2,
+      19,
+      349,
+      528
+    ]
+  ],
+  "models": {
+    "original": {
+      "qwen": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "onsets": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "padded": {
+      "qwen": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "onsets": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "slow": {
+      "qwen": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "onsets": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  }
+}
