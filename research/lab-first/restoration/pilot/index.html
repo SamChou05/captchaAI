@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src 'self' file:; base-uri 'none'; form-action 'none'">
+  <title>Restoration Lab</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="catalog.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><div class="wrap bar">
+    <div class="brand"><span class="logomark" aria-hidden="true"><i></i><i></i><i></i></span>Restoration Lab</div>
+    <nav id="modes" aria-label="Mode">
+      <a id="freeLink" href="index.html">Free play</a>
+      <a id="studyLink" href="index.html?study=1">Study mode</a>
+    </nav>
+    <button class="quiet" hidden id="end">End &amp; discard</button>
+  </div></header>
+  <main class="wrap">
+    <noscript>This local pilot needs JavaScript to show the images.</noscript>
+    <p id="missing" hidden>Build the pilot with build.py and open the resulting index.html.</p>
+    <section id="consent" class="sheet" hidden aria-labelledby="consentTitle">
+      <p class="index">Study mode <span>/</span> 8 photos</p>
+      <h1 id="consentTitle">A short study in <em>restoration.</em></h1>
+      <p>We’re testing how closely quick choices match reviewers’ rankings. You’ll see eight blurry photos. Chance assigns two or four options per photo for the whole session.</p>
+      <h2>What you’ll save</h2>
+      <p>Your file records a random code, prior play, photo and option order, choices, response times, image sizes and viewing interruptions. It stays in this tab until you download it.</p>
+      <p>Take your time. You can skip a photo or end and discard at any point. Closing the tab clears the session. You choose whether to share your file for research.</p>
+      <label class="prior"><input id="prior" type="checkbox" autocomplete="off"> I’ve tried this pilot before.</label>
+      <div class="actions"><button class="primary" id="start">I agree &amp; start <span aria-hidden="true">→</span></button><a href="index.html">Back to free play</a></div>
+    </section>
+    <section id="trial" aria-labelledby="instruction" hidden>
+      <p class="index"><b id="modeName">Free play</b> <span>/</span> <b id="counter"></b></p>
+      <h1 id="instruction" tabindex="-1">Tap the best restoration of this <em>blurry photo.</em></h1>
+      <div class="bench">
+        <div class="stage">
+          <div class="photos pending" id="photos">
+            <figure class="source"><figcaption class="caption"><span class="focusIcon" aria-hidden="true"></span>Blurry original</figcaption><div class="mat" id="original"></div></figure>
+            <div class="options" id="options"></div>
+          </div>
+          <div class="loading" id="loading" role="status">Preparing photo…</div>
+          <div class="loading" id="error" hidden><p>The photo couldn’t load.</p><button id="retry">Retry photo</button></div>
+        </div>
+        <div class="response" id="responses">
+          <p>Can’t pick a favorite?</p>
+          <button id="equal"><span class="equals" aria-hidden="true">=</span> <b id="equalLabel">Look equal</b></button>
+          <button id="unsure"><span class="question" aria-hidden="true">?</span>Unsure</button>
+          <button id="skip" class="quiet" hidden>Skip</button>
+        </div>
+        <div class="result" id="result" hidden>
+          <div><h2 id="picked" tabindex="-1"></h2><p id="verdict"></p></div>
+          <button class="primary" id="next">Try another <span aria-hidden="true">→</span></button>
+        </div>
+      </div>
+    </section>
+    <section id="complete" class="sheet" hidden aria-labelledby="thanks">
+      <p class="index">Study mode <span>/</span> Complete</p>
+      <h1 id="thanks" tabindex="-1">Thanks for <em>taking a look.</em></h1>
+      <p id="summary"></p>
+      <p>Download your session to keep a copy. You can open the JSON file to review it before deciding whether to share it for research.</p>
+      <div class="actions"><button class="primary" id="save">Download JSON <span aria-hidden="true">↓</span></button><a href="index.html">Close session</a></div>
+    </section>
+  </main>
+  <footer class="wrap"><span><i class="lock" aria-hidden="true"></i>Local session</span><span>RefSR-18K <b>·</b> Academic research</span></footer>
+</body>
+</html>

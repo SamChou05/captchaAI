@@ -1,0 +1,90 @@
+{
+  "grouping": "overlap",
+  "raw_agreement": {
+    "lpips_alex": 0.7032608695652174,
+    "lpips_vgg": 0.6926676492262344,
+    "dists": 0.7026529108327192,
+    "milo": 0.704089904200442,
+    "pixel": 0.6426308032424466
+  },
+  "all": {
+    "count": 10856,
+    "groups": 8517,
+    "base_agreement": 0.7207442888725129,
+    "assisted_agreement": 0.7229182019159912,
+    "single_vote_agreement": 0.6700073691967576,
+    "choice_changed": 0.07009948415622697,
+    "gain_agreement": 0.002173913043478261,
+    "gain_ci": [
+      5.568804363855815e-05,
+      0.004432673974746467
+    ],
+    "base_brier": 0.1763750907508118,
+    "assisted_brier": 0.17571486969797015,
+    "drop_brier": 0.0006602210528416627,
+    "drop_brier_ci": [
+      0.0004652183118380647,
+      0.0008515086668724247
+    ]
+  },
+  "lowest_margin_quarter": {
+    "count": 2714,
+    "groups": 2478,
+    "base_agreement": 0.526750184229919,
+    "assisted_agreement": 0.535445836403832,
+    "single_vote_agreement": 0.5257184966838615,
+    "choice_changed": 0.28039793662490786,
+    "gain_agreement": 0.008695652173913044,
+    "gain_ci": [
+      0.00022793980658894725,
+      0.01719231162981163
+    ],
+    "base_brier": 0.24858752366294046,
+    "assisted_brier": 0.2482927230615367,
+    "drop_brier": 0.0002948006014037425,
+    "drop_brier_ci": [
+      -0.00019710742792532755,
+      0.0007720131023698886
+    ]
+  },
+  "other_three_quarters": {
+    "count": 8142,
+    "groups": 6639,
+    "base_agreement": 0.7854089904200443,
+    "assisted_agreement": 0.7854089904200443,
+    "single_vote_agreement": 0.7181036600343895,
+    "choice_changed": 0.0,
+    "gain_agreement": 0.0,
+    "gain_ci": [
+      0.0,
+      0.0
+    ],
+    "base_brier": 0.15230427978010225,
+    "assisted_brier": 0.15152225191011462,
+    "drop_brier": 0.0007820278699876362,
+    "drop_brier_ci": [
+      0.0006020001454436281,
+      0.0009733343304916471
+    ]
+  },
+  "different_candidates": {
+    "count": 10800,
+    "groups": 8499,
+    "base_agreement": 0.7219259259259261,
+    "assisted_agreement": 0.7239814814814814,
+    "single_vote_agreement": 0.6705740740740741,
+    "choice_changed": 0.0690925925925926,
+    "gain_agreement": 0.0020555555555555553,
+    "gain_ci": [
+      -0.00011027864889024112,
+      0.004256574667781802
+    ],
+    "base_brier": 0.1759852794590347,
+    "assisted_brier": 0.17533787786068267,
+    "drop_brier": 0.0006474015983520648,
+    "drop_brier_ci": [
+      0.00046282789237519226,
+      0.0008401031740313342
+    ]
+  }
+}
