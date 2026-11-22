@@ -1,0 +1,58 @@
+{
+  "1": {
+    "model_human": 0.5062614307914308,
+    "model_metadata": 0.5177350427350428,
+    "model_estimator": 0.5237012987012988,
+    "flow_human": 0.490767708957709,
+    "flow_metadata": 0.5177350427350428,
+    "flow_estimator": 0.5237012987012988,
+    "duration_human": 0.6826010855810856,
+    "duration_metadata": 0.7488733488733489,
+    "duration_estimator": 0.39569042069042065,
+    "combined_human": 0.5713819946719947,
+    "combined_metadata": 0.6374125874125873,
+    "combined_estimator": 0.5237012987012988
+  },
+  "3": {
+    "model_human": 0.49442311577311576,
+    "model_metadata": 0.5177350427350428,
+    "model_estimator": 0.5237012987012988,
+    "flow_human": 0.49997238206238215,
+    "flow_metadata": 0.5177350427350428,
+    "flow_estimator": 0.5237012987012988,
+    "duration_human": 0.7301642968142968,
+    "duration_metadata": 0.7488733488733489,
+    "duration_estimator": 0.39569042069042065,
+    "combined_human": 0.5957523243423244,
+    "combined_metadata": 0.6374125874125873,
+    "combined_estimator": 0.5237012987012988
+  },
+  "8": {
+    "model_human": 0.4870025951825952,
+    "model_metadata": 0.5177350427350428,
+    "model_estimator": 0.5237012987012988,
+    "flow_human": 0.5140495582195583,
+    "flow_metadata": 0.5177350427350428,
+    "flow_estimator": 0.5237012987012988,
+    "duration_human": 0.7462890831390829,
+    "duration_metadata": 0.7488733488733489,
+    "duration_estimator": 0.39569042069042065,
+    "combined_human": 0.6070180375180375,
+    "combined_metadata": 0.6374125874125873,
+    "combined_estimator": 0.5237012987012988
+  },
+  "all": {
+    "model_human": 0.502991452991453,
+    "model_metadata": 0.5177350427350428,
+    "model_estimator": 0.5237012987012988,
+    "flow_human": 0.5177350427350428,
+    "flow_metadata": 0.5177350427350428,
+    "flow_estimator": 0.5237012987012988,
+    "duration_human": 0.7488733488733489,
+    "duration_metadata": 0.7488733488733489,
+    "duration_estimator": 0.39569042069042065,
+    "combined_human": 0.6154428904428904,
+    "combined_metadata": 0.6374125874125873,
+    "combined_estimator": 0.5237012987012988
+  }
+}

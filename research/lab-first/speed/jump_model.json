@@ -1,0 +1,500 @@
+[
+  {
+    "ascent": 0.5,
+    "descent": 0.5,
+    "frames": 66,
+    "estimate": 0.7488266932591756,
+    "source_estimate": 0.7488266932591756,
+    "reconstruction_cosine": 1.0
+  },
+  {
+    "ascent": 0.5,
+    "descent": 0.59,
+    "frames": 60,
+    "estimate": 0.7481746356847997
+  },
+  {
+    "ascent": 0.5,
+    "descent": 0.7,
+    "frames": 56,
+    "estimate": 0.6081926278105173
+  },
+  {
+    "ascent": 0.5,
+    "descent": 0.84,
+    "frames": 52,
+    "estimate": 0.5671877360567228
+  },
+  {
+    "ascent": 0.5,
+    "descent": 1.0,
+    "frames": 49,
+    "estimate": 0.5713266464730575
+  },
+  {
+    "ascent": 0.5,
+    "descent": 1.19,
+    "frames": 46,
+    "estimate": 0.4886120254488463
+  },
+  {
+    "ascent": 0.5,
+    "descent": 1.42,
+    "frames": 44,
+    "estimate": 0.5134670003041759
+  },
+  {
+    "ascent": 0.5,
+    "descent": 1.69,
+    "frames": 42,
+    "estimate": 0.5456405941907798
+  },
+  {
+    "ascent": 0.5,
+    "descent": 2.01,
+    "frames": 41,
+    "estimate": 0.46892971253908433,
+    "source_estimate": 0.4691123200253118,
+    "reconstruction_cosine": 0.9837394008934305
+  },
+  {
+    "ascent": 0.59,
+    "descent": 0.5,
+    "frames": 60,
+    "estimate": 0.7653828788281807
+  },
+  {
+    "ascent": 0.59,
+    "descent": 0.59,
+    "frames": 55,
+    "estimate": 0.5551882174349891
+  },
+  {
+    "ascent": 0.59,
+    "descent": 0.7,
+    "frames": 51,
+    "estimate": 0.6003289318308999
+  },
+  {
+    "ascent": 0.59,
+    "descent": 0.84,
+    "frames": 47,
+    "estimate": 0.5808539272958535
+  },
+  {
+    "ascent": 0.59,
+    "descent": 1.0,
+    "frames": 44,
+    "estimate": 0.5759016979190766
+  },
+  {
+    "ascent": 0.59,
+    "descent": 1.19,
+    "frames": 41,
+    "estimate": 0.5026348937201309
+  },
+  {
+    "ascent": 0.59,
+    "descent": 1.42,
+    "frames": 39,
+    "estimate": 0.5194282458003132
+  },
+  {
+    "ascent": 0.59,
+    "descent": 1.69,
+    "frames": 37,
+    "estimate": 0.5149866721144641
+  },
+  {
+    "ascent": 0.59,
+    "descent": 2.01,
+    "frames": 36,
+    "estimate": 0.46630766575237176
+  },
+  {
+    "ascent": 0.7,
+    "descent": 0.5,
+    "frames": 56,
+    "estimate": 0.534886376190798
+  },
+  {
+    "ascent": 0.7,
+    "descent": 0.59,
+    "frames": 51,
+    "estimate": 0.5915634970896516
+  },
+  {
+    "ascent": 0.7,
+    "descent": 0.7,
+    "frames": 47,
+    "estimate": 0.5833303072989198
+  },
+  {
+    "ascent": 0.7,
+    "descent": 0.84,
+    "frames": 43,
+    "estimate": 0.5595250367127775
+  },
+  {
+    "ascent": 0.7,
+    "descent": 1.0,
+    "frames": 40,
+    "estimate": 0.6051492659187505
+  },
+  {
+    "ascent": 0.7,
+    "descent": 1.19,
+    "frames": 37,
+    "estimate": 0.6008724618037764
+  },
+  {
+    "ascent": 0.7,
+    "descent": 1.42,
+    "frames": 35,
+    "estimate": 0.5116670678374009
+  },
+  {
+    "ascent": 0.7,
+    "descent": 1.69,
+    "frames": 33,
+    "estimate": 0.5263020348116423
+  },
+  {
+    "ascent": 0.7,
+    "descent": 2.01,
+    "frames": 31,
+    "estimate": 0.5174762820764506
+  },
+  {
+    "ascent": 0.84,
+    "descent": 0.5,
+    "frames": 52,
+    "estimate": 0.5873585690054308
+  },
+  {
+    "ascent": 0.84,
+    "descent": 0.59,
+    "frames": 47,
+    "estimate": 0.5784938034411606
+  },
+  {
+    "ascent": 0.84,
+    "descent": 0.7,
+    "frames": 43,
+    "estimate": 0.6026014861672256
+  },
+  {
+    "ascent": 0.84,
+    "descent": 0.84,
+    "frames": 39,
+    "estimate": 0.47571059828384793
+  },
+  {
+    "ascent": 0.84,
+    "descent": 1.0,
+    "frames": 36,
+    "estimate": 0.505824198344627
+  },
+  {
+    "ascent": 0.84,
+    "descent": 1.19,
+    "frames": 33,
+    "estimate": 0.5246038963959178
+  },
+  {
+    "ascent": 0.84,
+    "descent": 1.42,
+    "frames": 31,
+    "estimate": 0.48556093966386554
+  },
+  {
+    "ascent": 0.84,
+    "descent": 1.69,
+    "frames": 29,
+    "estimate": 0.45737195338757763
+  },
+  {
+    "ascent": 0.84,
+    "descent": 2.01,
+    "frames": 27,
+    "estimate": 0.5432723385219949
+  },
+  {
+    "ascent": 1.0,
+    "descent": 0.5,
+    "frames": 49,
+    "estimate": 0.5795583110853362
+  },
+  {
+    "ascent": 1.0,
+    "descent": 0.59,
+    "frames": 44,
+    "estimate": 0.6620771033327376
+  },
+  {
+    "ascent": 1.0,
+    "descent": 0.7,
+    "frames": 40,
+    "estimate": 0.5304656318270875
+  },
+  {
+    "ascent": 1.0,
+    "descent": 0.84,
+    "frames": 36,
+    "estimate": 0.495980774957009
+  },
+  {
+    "ascent": 1.0,
+    "descent": 1.0,
+    "frames": 33,
+    "estimate": 0.5433263860251615,
+    "source_estimate": 0.5432028197722312,
+    "reconstruction_cosine": 0.999989634808266
+  },
+  {
+    "ascent": 1.0,
+    "descent": 1.19,
+    "frames": 30,
+    "estimate": 0.45047726633230717
+  },
+  {
+    "ascent": 1.0,
+    "descent": 1.42,
+    "frames": 28,
+    "estimate": 0.4368140145211851
+  },
+  {
+    "ascent": 1.0,
+    "descent": 1.69,
+    "frames": 26,
+    "estimate": 0.43177827305337513
+  },
+  {
+    "ascent": 1.0,
+    "descent": 2.01,
+    "frames": 24,
+    "estimate": 0.49663972273291074
+  },
+  {
+    "ascent": 1.19,
+    "descent": 0.5,
+    "frames": 46,
+    "estimate": 0.535663227598304
+  },
+  {
+    "ascent": 1.19,
+    "descent": 0.59,
+    "frames": 41,
+    "estimate": 0.5663949412226288
+  },
+  {
+    "ascent": 1.19,
+    "descent": 0.7,
+    "frames": 37,
+    "estimate": 0.5337892735137812
+  },
+  {
+    "ascent": 1.19,
+    "descent": 0.84,
+    "frames": 33,
+    "estimate": 0.5076954409820302
+  },
+  {
+    "ascent": 1.19,
+    "descent": 1.0,
+    "frames": 30,
+    "estimate": 0.5043589198364637,
+    "source_estimate": 0.482657772382953,
+    "reconstruction_cosine": 0.8887599765364989
+  },
+  {
+    "ascent": 1.19,
+    "descent": 1.19,
+    "frames": 27,
+    "estimate": 0.4694894454172938
+  },
+  {
+    "ascent": 1.19,
+    "descent": 1.42,
+    "frames": 25,
+    "estimate": 0.4598169239710697
+  },
+  {
+    "ascent": 1.19,
+    "descent": 1.69,
+    "frames": 23,
+    "estimate": 0.40551746638070213
+  },
+  {
+    "ascent": 1.19,
+    "descent": 2.01,
+    "frames": 22,
+    "estimate": 0.5193886799977828
+  },
+  {
+    "ascent": 1.42,
+    "descent": 0.5,
+    "frames": 44,
+    "estimate": 0.5237574448962627
+  },
+  {
+    "ascent": 1.42,
+    "descent": 0.59,
+    "frames": 39,
+    "estimate": 0.4549338821923012
+  },
+  {
+    "ascent": 1.42,
+    "descent": 0.7,
+    "frames": 35,
+    "estimate": 0.5593420069077237
+  },
+  {
+    "ascent": 1.42,
+    "descent": 0.84,
+    "frames": 31,
+    "estimate": 0.46761768750365595
+  },
+  {
+    "ascent": 1.42,
+    "descent": 1.0,
+    "frames": 28,
+    "estimate": 0.44974511079306295
+  },
+  {
+    "ascent": 1.42,
+    "descent": 1.19,
+    "frames": 25,
+    "estimate": 0.5022674565247792
+  },
+  {
+    "ascent": 1.42,
+    "descent": 1.42,
+    "frames": 23,
+    "estimate": 0.41849659603664185
+  },
+  {
+    "ascent": 1.42,
+    "descent": 1.69,
+    "frames": 21,
+    "estimate": 0.44419951436544614
+  },
+  {
+    "ascent": 1.42,
+    "descent": 2.01,
+    "frames": 19,
+    "estimate": 0.3865969884470639
+  },
+  {
+    "ascent": 1.69,
+    "descent": 0.5,
+    "frames": 42,
+    "estimate": 0.5877615241578825
+  },
+  {
+    "ascent": 1.69,
+    "descent": 0.59,
+    "frames": 37,
+    "estimate": 0.47736389855702804
+  },
+  {
+    "ascent": 1.69,
+    "descent": 0.7,
+    "frames": 33,
+    "estimate": 0.5222699451436617
+  },
+  {
+    "ascent": 1.69,
+    "descent": 0.84,
+    "frames": 29,
+    "estimate": 0.5144930780357059
+  },
+  {
+    "ascent": 1.69,
+    "descent": 1.0,
+    "frames": 26,
+    "estimate": 0.4214927839185866
+  },
+  {
+    "ascent": 1.69,
+    "descent": 1.19,
+    "frames": 23,
+    "estimate": 0.4475042937297335
+  },
+  {
+    "ascent": 1.69,
+    "descent": 1.42,
+    "frames": 21,
+    "estimate": 0.4816298715862506
+  },
+  {
+    "ascent": 1.69,
+    "descent": 1.69,
+    "frames": 19,
+    "estimate": 0.4894262985769716
+  },
+  {
+    "ascent": 1.69,
+    "descent": 2.01,
+    "frames": 17,
+    "estimate": 0.3630831390902991
+  },
+  {
+    "ascent": 2.01,
+    "descent": 0.5,
+    "frames": 41,
+    "estimate": 0.5114638103260202,
+    "source_estimate": 0.5039864973741414,
+    "reconstruction_cosine": 0.8584826727336065
+  },
+  {
+    "ascent": 2.01,
+    "descent": 0.59,
+    "frames": 36,
+    "estimate": 0.46300728861383583
+  },
+  {
+    "ascent": 2.01,
+    "descent": 0.7,
+    "frames": 31,
+    "estimate": 0.44857474591737007
+  },
+  {
+    "ascent": 2.01,
+    "descent": 0.84,
+    "frames": 27,
+    "estimate": 0.48583813541229587
+  },
+  {
+    "ascent": 2.01,
+    "descent": 1.0,
+    "frames": 24,
+    "estimate": 0.45608693769746494
+  },
+  {
+    "ascent": 2.01,
+    "descent": 1.19,
+    "frames": 22,
+    "estimate": 0.4918438180453461
+  },
+  {
+    "ascent": 2.01,
+    "descent": 1.42,
+    "frames": 19,
+    "estimate": 0.516693653058927
+  },
+  {
+    "ascent": 2.01,
+    "descent": 1.69,
+    "frames": 17,
+    "estimate": 0.5027751531171225
+  },
+  {
+    "ascent": 2.01,
+    "descent": 2.01,
+    "frames": 16,
+    "estimate": 0.41937538360685356,
+    "source_estimate": 0.4265254717254062,
+    "reconstruction_cosine": 0.9073089780741495
+  }
+]
