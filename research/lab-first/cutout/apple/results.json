@@ -1,0 +1,768 @@
+{
+  "grabcut": {
+    "objects": 50,
+    "photos": 50,
+    "instances_per_object": {
+      "1": 47,
+      "2": 3
+    },
+    "human_taps": {
+      "total": 2395,
+      "background": 11,
+      "different_foreground": 0,
+      "better_than_largest": 0,
+      "worse_than_largest": 11,
+      "same_as_largest": 2384
+    },
+    "oracle_under_50": [
+      "cross"
+    ],
+    "mean_per_object": {
+      "largest": 0.9157820783464407,
+      "largest_success90": 0.82,
+      "all_foreground": 0.8929686638444231,
+      "oracle": 0.9157820783464407,
+      "center": 0.9096287562337533,
+      "center_fallback_largest": 0.9157820783464407,
+      "center_fallback_all": 0.9157820783464407,
+      "center_success90": 0.82,
+      "human": 0.9132204476431387,
+      "human_fallback_largest": 0.9157820783464407,
+      "human_fallback_all": 0.9157820783464407,
+      "human_success90": 0.8183329714864669,
+      "simulator": 0.9141476021602581,
+      "simulator_fallback_largest": 0.9157820783464407,
+      "simulator_fallback_all": 0.9157820783464407,
+      "simulator_success90": 0.82
+    },
+    "contrasts": {
+      "human - largest": [
+        -0.0025616307033019246,
+        -0.005172190803130133,
+        -0.00040744650138934796
+      ],
+      "human - center": [
+        0.0035916914093854202,
+        -0.0028635884813528203,
+        0.014849026389472527
+      ],
+      "human - simulator": [
+        -0.0009271545171193484,
+        -0.002959914052938524,
+        0.0012714205325773495
+      ],
+      "human_fallback_largest - largest": [
+        3.3306690738754695e-18,
+        -1.2212453270876724e-17,
+        1.9984014443252817e-17
+      ],
+      "human_fallback_largest - center_fallback_largest": [
+        3.3306690738754695e-18,
+        -1.2212453270876724e-17,
+        1.9984014443252817e-17
+      ],
+      "human_fallback_largest - simulator_fallback_largest": [
+        3.3306690738754695e-18,
+        -1.2212453270876724e-17,
+        1.9984014443252817e-17
+      ],
+      "center - largest": [
+        -0.006153322112687345,
+        -0.018459966338062034,
+        0.0
+      ],
+      "simulator - largest": [
+        -0.0016344761861825762,
+        -0.0049034285585477285,
+        0.0
+      ],
+      "oracle - largest": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "pooled_with_real_tap_weights": {
+      "human": 0.9156147475588924,
+      "largest": 0.9181423793267902,
+      "center": 0.9122331347091782,
+      "human_fallback_largest": 0.9181423793267902
+    },
+    "multi": {
+      "objects": 3,
+      "photos": 3,
+      "instances_per_object": {
+        "2": 3
+      },
+      "human_taps": {
+        "total": 145,
+        "background": 0,
+        "different_foreground": 0,
+        "better_than_largest": 0,
+        "worse_than_largest": 0,
+        "same_as_largest": 145
+      },
+      "oracle_under_50": [],
+      "mean_per_object": {
+        "largest": 0.9352437364876837,
+        "largest_success90": 0.6666666666666666,
+        "all_foreground": 0.555020161454059,
+        "oracle": 0.9352437364876837,
+        "center": 0.9352437364876837,
+        "center_fallback_largest": 0.9352437364876837,
+        "center_fallback_all": 0.9352437364876837,
+        "center_success90": 0.6666666666666666,
+        "human": 0.9352437364876839,
+        "human_fallback_largest": 0.9352437364876839,
+        "human_fallback_all": 0.9352437364876839,
+        "human_success90": 0.6666666666666666,
+        "simulator": 0.9352437364876837,
+        "simulator_fallback_largest": 0.9352437364876837,
+        "simulator_fallback_all": 0.9352437364876837,
+        "simulator_success90": 0.6666666666666666
+      },
+      "contrasts": {
+        "human - largest": [
+          3.700743415417188e-17,
+          0.0,
+          1.1102230246251565e-16
+        ],
+        "human - center": [
+          3.700743415417188e-17,
+          0.0,
+          1.1102230246251565e-16
+        ],
+        "human - simulator": [
+          3.700743415417188e-17,
+          0.0,
+          1.1102230246251565e-16
+        ],
+        "human_fallback_largest - largest": [
+          3.700743415417188e-17,
+          0.0,
+          1.1102230246251565e-16
+        ],
+        "human_fallback_largest - center_fallback_largest": [
+          3.700743415417188e-17,
+          0.0,
+          1.1102230246251565e-16
+        ],
+        "human_fallback_largest - simulator_fallback_largest": [
+          3.700743415417188e-17,
+          0.0,
+          1.1102230246251565e-16
+        ],
+        "center - largest": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simulator - largest": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "oracle - largest": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "pooled_with_real_tap_weights": {
+        "human": 0.934872757589638,
+        "largest": 0.934872757589638,
+        "center": 0.934872757589638,
+        "human_fallback_largest": 0.934872757589638
+      }
+    }
+  },
+  "berkeley_all": {
+    "objects": 100,
+    "photos": 96,
+    "instances_per_object": {
+      "0": 3,
+      "1": 88,
+      "2": 7,
+      "3": 1,
+      "5": 1
+    },
+    "human_taps": {
+      "total": 4859,
+      "background": 209,
+      "different_foreground": 143,
+      "better_than_largest": 143,
+      "worse_than_largest": 18,
+      "same_as_largest": 4698
+    },
+    "oracle_under_50": [
+      "163062",
+      "189011a",
+      "198023",
+      "239007a",
+      "25098",
+      "253027",
+      "253036",
+      "293029",
+      "302008",
+      "35008",
+      "38092",
+      "43070",
+      "58060",
+      "66053",
+      "78004",
+      "97033"
+    ],
+    "mean_per_object": {
+      "largest": 0.78539843995786,
+      "largest_success90": 0.65,
+      "all_foreground": 0.7720556612972626,
+      "oracle": 0.8142192418322175,
+      "center": 0.8142192418322175,
+      "center_fallback_largest": 0.8142192418322175,
+      "center_fallback_all": 0.8142192418322175,
+      "center_success90": 0.68,
+      "human": 0.8110074039398784,
+      "human_fallback_largest": 0.8140171085829531,
+      "human_fallback_all": 0.8139433891970604,
+      "human_success90": 0.6770989135154525,
+      "simulator": 0.8129124998575011,
+      "simulator_fallback_largest": 0.8141434913957442,
+      "simulator_fallback_all": 0.8141462777911923,
+      "simulator_success90": 0.678984375
+    },
+    "contrasts": {
+      "human - largest": [
+        0.025608963982018465,
+        -0.002880666946777369,
+        0.06333609522243813
+      ],
+      "human - center": [
+        -0.003211837892339073,
+        -0.005255281013390904,
+        -0.001466954932120813
+      ],
+      "human - simulator": [
+        -0.0019050959176228116,
+        -0.003707968596148136,
+        -0.0002945269590726316
+      ],
+      "human_fallback_largest - largest": [
+        0.028618668625093137,
+        5.439653252723651e-19,
+        0.06646584195497424
+      ],
+      "human_fallback_largest - center_fallback_largest": [
+        -0.00020213324926439847,
+        -0.0006316664039512364,
+        5.097962868176739e-18
+      ],
+      "human_fallback_largest - simulator_fallback_largest": [
+        -0.0001263828127911032,
+        -0.0006187752528501937,
+        0.00022279540139203837
+      ],
+      "center - largest": [
+        0.028820801874357538,
+        0.0,
+        0.06705761369369052
+      ],
+      "simulator - largest": [
+        0.027514059899641275,
+        -0.0010916446272295718,
+        0.06550256721691256
+      ],
+      "oracle - largest": [
+        0.028820801874357538,
+        0.0,
+        0.06705761369369052
+      ]
+    },
+    "pooled_with_real_tap_weights": {
+      "human": 0.813893835863289,
+      "largest": 0.7886061950583964,
+      "center": 0.8170826757292475,
+      "human_fallback_largest": 0.8168829968660104
+    },
+    "multi": {
+      "objects": 9,
+      "photos": 9,
+      "instances_per_object": {
+        "2": 7,
+        "3": 1,
+        "5": 1
+      },
+      "human_taps": {
+        "total": 428,
+        "background": 3,
+        "different_foreground": 143,
+        "better_than_largest": 143,
+        "worse_than_largest": 2,
+        "same_as_largest": 283
+      },
+      "oracle_under_50": [],
+      "mean_per_object": {
+        "largest": 0.629973925473405,
+        "largest_success90": 0.6666666666666666,
+        "all_foreground": 0.4817208292445433,
+        "oracle": 0.950205057410711,
+        "center": 0.950205057410711,
+        "center_fallback_largest": 0.950205057410711,
+        "center_fallback_all": 0.950205057410711,
+        "center_success90": 1.0,
+        "human": 0.9437790993674603,
+        "human_fallback_largest": 0.9479591324188844,
+        "human_fallback_all": 0.9471400281311895,
+        "human_success90": 0.9930555555555556,
+        "simulator": 0.948579629697199,
+        "simulator_fallback_largest": 0.949363385894341,
+        "simulator_fallback_all": 0.9493943458437654,
+        "simulator_success90": 0.9982638888888888
+      },
+      "contrasts": {
+        "human - largest": [
+          0.31380517389405527,
+          3.700743415417188e-17,
+          0.6329335111775679
+        ],
+        "human - center": [
+          -0.006425958043250758,
+          -0.015097841078328171,
+          1.2335811384723961e-17
+        ],
+        "human - simulator": [
+          -0.004800530329738793,
+          -0.013530328684044085,
+          0.001683343032739895
+        ],
+        "human_fallback_largest - largest": [
+          0.3179852069454794,
+          6.167905692361981e-17,
+          0.6351047175093807
+        ],
+        "human_fallback_largest - center_fallback_largest": [
+          -0.002245924991826631,
+          -0.006737774975479905,
+          3.700743415417188e-17
+        ],
+        "human_fallback_largest - simulator_fallback_largest": [
+          -0.0014042534754566836,
+          -0.00673777497547988,
+          0.0025250145491098053
+        ],
+        "center - largest": [
+          0.32023113193730596,
+          0.0,
+          0.6404622638746119
+        ],
+        "simulator - largest": [
+          0.31860570422379403,
+          0.0,
+          0.6378668038131778
+        ],
+        "oracle - largest": [
+          0.32023113193730596,
+          0.0,
+          0.6404622638746119
+        ]
+      },
+      "pooled_with_real_tap_weights": {
+        "human": 0.9435710017902013,
+        "largest": 0.6267691193019265,
+        "center": 0.9500570155160992,
+        "human_fallback_largest": 0.9477901005710779
+      }
+    }
+  },
+  "berkeley_new": {
+    "objects": 83,
+    "photos": 79,
+    "instances_per_object": {
+      "0": 3,
+      "1": 72,
+      "2": 6,
+      "3": 1,
+      "5": 1
+    },
+    "human_taps": {
+      "total": 4025,
+      "background": 204,
+      "different_foreground": 96,
+      "better_than_largest": 96,
+      "worse_than_largest": 13,
+      "same_as_largest": 3916
+    },
+    "oracle_under_50": [
+      "163062",
+      "189011a",
+      "198023",
+      "239007a",
+      "25098",
+      "253027",
+      "253036",
+      "293029",
+      "302008",
+      "35008",
+      "38092",
+      "43070",
+      "58060",
+      "66053",
+      "78004",
+      "97033"
+    ],
+    "mean_per_object": {
+      "largest": 0.7618873330892897,
+      "largest_success90": 0.6024096385542169,
+      "all_foreground": 0.740279677789476,
+      "oracle": 0.7852589618040763,
+      "center": 0.7852589618040763,
+      "center_fallback_largest": 0.7852589618040763,
+      "center_fallback_all": 0.7852589618040763,
+      "center_success90": 0.6265060240963856,
+      "human": 0.7825605158798402,
+      "human_fallback_largest": 0.7850154277688179,
+      "human_fallback_all": 0.784926609231598,
+      "human_success90": 0.624255514193685,
+      "simulator": 0.7838571810625795,
+      "simulator_fallback_largest": 0.7851676962179638,
+      "simulator_fallback_all": 0.7851710533209134,
+      "simulator_success90": 0.6254706325301205
+    },
+    "contrasts": {
+      "human - largest": [
+        0.02067318279055049,
+        -0.003283990531205036,
+        0.056846703074609574
+      ],
+      "human - center": [
+        -0.0026984459242361393,
+        -0.004648307169725601,
+        -0.0010830816845826229
+      ],
+      "human - simulator": [
+        -0.001296665182739359,
+        -0.0031009827636411928,
+        0.00032604184783894863
+      ],
+      "human_fallback_largest - largest": [
+        0.02312809467952832,
+        -6.1679056923619804e-18,
+        0.059127036893140326
+      ],
+      "human_fallback_largest - center_fallback_largest": [
+        -0.00024353403525831274,
+        -0.0007675946174597368,
+        4.216036802374012e-18
+      ],
+      "human_fallback_largest - simulator_fallback_largest": [
+        -0.0001522684491459088,
+        -0.0007486416639422103,
+        0.00026735448167044737
+      ],
+      "center - largest": [
+        0.02337162871478663,
+        0.0,
+        0.059875678557082535
+      ],
+      "simulator - largest": [
+        0.021969847973289852,
+        -0.0018605740517448654,
+        0.05831275296760415
+      ],
+      "oracle - largest": [
+        0.02337162871478663,
+        0.0,
+        0.059875678557082535
+      ]
+    },
+    "pooled_with_real_tap_weights": {
+      "human": 0.785736701681139,
+      "largest": 0.7650426092605777,
+      "center": 0.7884170625243213,
+      "human_fallback_largest": 0.7881760092084285
+    },
+    "multi": {
+      "objects": 8,
+      "photos": 8,
+      "instances_per_object": {
+        "2": 6,
+        "3": 1,
+        "5": 1
+      },
+      "human_taps": {
+        "total": 381,
+        "background": 3,
+        "different_foreground": 96,
+        "better_than_largest": 96,
+        "worse_than_largest": 2,
+        "same_as_largest": 283
+      },
+      "oracle_under_50": [],
+      "mean_per_object": {
+        "largest": 0.7087206661575807,
+        "largest_success90": 0.75,
+        "all_foreground": 0.48454124242201396,
+        "oracle": 0.951201314073492,
+        "center": 0.951201314073492,
+        "center_fallback_largest": 0.951201314073492,
+        "center_fallback_all": 0.951201314073492,
+        "center_success90": 1.0,
+        "human": 0.9439721112748348,
+        "human_fallback_largest": 0.948674648457687,
+        "human_fallback_all": 0.9477531561340301,
+        "human_success90": 0.9921875,
+        "simulator": 0.949372707895791,
+        "simulator_fallback_largest": 0.9502544336175758,
+        "simulator_fallback_all": 0.950289263560678,
+        "simulator_success90": 0.998046875
+      },
+      "contrasts": {
+        "human - largest": [
+          0.2352514451172542,
+          -0.009405074365704272,
+          0.5915112969457536
+        ],
+        "human - center": [
+          -0.007229202798657103,
+          -0.01698507121311915,
+          1.3877787807814457e-17
+        ],
+        "human - simulator": [
+          -0.005400596620956141,
+          -0.014274739313633447,
+          0.0018937609118323678
+        ],
+        "human_fallback_largest - largest": [
+          0.23995398230010634,
+          0.0,
+          0.5962138341286056
+        ],
+        "human_fallback_largest - center_fallback_largest": [
+          -0.00252666561580496,
+          -0.007579996847414894,
+          4.163336342344337e-17
+        ],
+        "human_fallback_largest - simulator_fallback_largest": [
+          -0.001579785159888769,
+          -0.007579996847414866,
+          0.002840641367748517
+        ],
+        "center - largest": [
+          0.2424806479159113,
+          0.0,
+          0.606082742987731
+        ],
+        "simulator - largest": [
+          0.24065204173821036,
+          -0.0017634514435695414,
+          0.6014134954422815
+        ],
+        "oracle - largest": [
+          0.2424806479159113,
+          0.0,
+          0.606082742987731
+        ]
+      },
+      "pooled_with_real_tap_weights": {
+        "human": 0.9437358099031715,
+        "largest": 0.7040870946488834,
+        "center": 0.951021935558511,
+        "human_fallback_largest": 0.9484753749378573
+      }
+    }
+  },
+  "berkeley_unique": {
+    "objects": 77,
+    "photos": 77,
+    "instances_per_object": {
+      "0": 3,
+      "1": 66,
+      "2": 6,
+      "3": 1,
+      "5": 1
+    },
+    "human_taps": {
+      "total": 3733,
+      "background": 204,
+      "different_foreground": 96,
+      "better_than_largest": 96,
+      "worse_than_largest": 13,
+      "same_as_largest": 3624
+    },
+    "oracle_under_50": [
+      "163062",
+      "198023",
+      "25098",
+      "253027",
+      "253036",
+      "293029",
+      "302008",
+      "35008",
+      "38092",
+      "43070",
+      "58060",
+      "66053",
+      "78004",
+      "97033"
+    ],
+    "mean_per_object": {
+      "largest": 0.7698354808107063,
+      "largest_success90": 0.6233766233766234,
+      "all_foreground": 0.7465441121109072,
+      "oracle": 0.7950282753993724,
+      "center": 0.7950282753993724,
+      "center_fallback_largest": 0.7950282753993724,
+      "center_fallback_all": 0.7950282753993724,
+      "center_success90": 0.6493506493506493,
+      "human": 0.7921195609615594,
+      "human_fallback_largest": 0.794765764686042,
+      "human_fallback_all": 0.794670025223844,
+      "human_success90": 0.6469247750399462,
+      "simulator": 0.793517264989707,
+      "simulator_fallback_largest": 0.7949298982091474,
+      "simulator_fallback_all": 0.7949335169045346,
+      "simulator_success90": 0.648234577922078
+    },
+    "contrasts": {
+      "human - largest": [
+        0.02228408015085313,
+        -0.0034958977971750508,
+        0.06041354680881207
+      ],
+      "human - center": [
+        -0.0029087144378129814,
+        -0.004998672549721272,
+        -0.0011688860088017864
+      ],
+      "human - simulator": [
+        -0.0013977040281476208,
+        -0.0033640031180516617,
+        0.0003534974607299128
+      ],
+      "human_fallback_largest - largest": [
+        0.024930283875335725,
+        -7.209240419643873e-18,
+        0.062452848099479055
+      ],
+      "human_fallback_largest - center_fallback_largest": [
+        -0.00026251071333038904,
+        -0.0007875321399911664,
+        4.325544251786324e-18
+      ],
+      "human_fallback_largest - simulator_fallback_largest": [
+        -0.00016413352310533027,
+        -0.0007875321399911607,
+        0.00029513157067516556
+      ],
+      "center - largest": [
+        0.02519279458866611,
+        0.0,
+        0.06298610341719073
+      ],
+      "simulator - largest": [
+        0.02368178417900075,
+        -0.001985711341869472,
+        0.061743604675677695
+      ],
+      "oracle - largest": [
+        0.02519279458866611,
+        0.0,
+        0.06298610341719073
+      ]
+    },
+    "pooled_with_real_tap_weights": {
+      "human": 0.7953290448027384,
+      "largest": 0.7730162341965879,
+      "center": 0.7982190668744793,
+      "human_fallback_largest": 0.7979591580621382
+    },
+    "multi": {
+      "objects": 8,
+      "photos": 8,
+      "instances_per_object": {
+        "2": 6,
+        "3": 1,
+        "5": 1
+      },
+      "human_taps": {
+        "total": 381,
+        "background": 3,
+        "different_foreground": 96,
+        "better_than_largest": 96,
+        "worse_than_largest": 2,
+        "same_as_largest": 283
+      },
+      "oracle_under_50": [],
+      "mean_per_object": {
+        "largest": 0.7087206661575807,
+        "largest_success90": 0.75,
+        "all_foreground": 0.48454124242201396,
+        "oracle": 0.951201314073492,
+        "center": 0.951201314073492,
+        "center_fallback_largest": 0.951201314073492,
+        "center_fallback_all": 0.951201314073492,
+        "center_success90": 1.0,
+        "human": 0.9439721112748348,
+        "human_fallback_largest": 0.948674648457687,
+        "human_fallback_all": 0.9477531561340301,
+        "human_success90": 0.9921875,
+        "simulator": 0.949372707895791,
+        "simulator_fallback_largest": 0.9502544336175758,
+        "simulator_fallback_all": 0.950289263560678,
+        "simulator_success90": 0.998046875
+      },
+      "contrasts": {
+        "human - largest": [
+          0.2352514451172542,
+          -0.009405074365704272,
+          0.5915112969457536
+        ],
+        "human - center": [
+          -0.007229202798657103,
+          -0.01698507121311915,
+          1.3877787807814457e-17
+        ],
+        "human - simulator": [
+          -0.005400596620956141,
+          -0.014274739313633447,
+          0.0018937609118323678
+        ],
+        "human_fallback_largest - largest": [
+          0.23995398230010634,
+          0.0,
+          0.5962138341286056
+        ],
+        "human_fallback_largest - center_fallback_largest": [
+          -0.00252666561580496,
+          -0.007579996847414894,
+          4.163336342344337e-17
+        ],
+        "human_fallback_largest - simulator_fallback_largest": [
+          -0.001579785159888769,
+          -0.007579996847414866,
+          0.002840641367748517
+        ],
+        "center - largest": [
+          0.2424806479159113,
+          0.0,
+          0.606082742987731
+        ],
+        "simulator - largest": [
+          0.24065204173821036,
+          -0.0017634514435695414,
+          0.6014134954422815
+        ],
+        "oracle - largest": [
+          0.2424806479159113,
+          0.0,
+          0.606082742987731
+        ]
+      },
+      "pooled_with_real_tap_weights": {
+        "human": 0.9437358099031715,
+        "largest": 0.7040870946488834,
+        "center": 0.951021935558511,
+        "human_fallback_largest": 0.9484753749378573
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "GrabCut": {
+    "objects": 50,
+    "human_first_clicks": 2395,
+    "nss": {
+      "measured": 6.37121542930603,
+      "published": 6.371161956,
+      "mean_abs_error": 0.00046633536816404587,
+      "max_abs_error": 0.0018067503662102524,
+      "max_relative_error": 0.0003265087414165147,
+      "correlation": 0.9999999724080353
+    },
+    "pde": {
+      "measured": 0.00024035484399064443,
+      "published": 0.00024036451994,
+      "mean_abs_error": 2.6871298767227354e-08,
+      "max_abs_error": 1.257281356108501e-07,
+      "max_relative_error": 0.0003818276004481511,
+      "correlation": 0.9999999806468975
+    }
+  },
+  "Berkeley": {
+    "objects": 100,
+    "human_first_clicks": 4859,
+    "nss": {
+      "measured": 7.768119223117829,
+      "published": 7.768178137,
+      "mean_abs_error": 0.0004961403339538517,
+      "max_abs_error": 0.003814709289549967,
+      "max_relative_error": 0.0004485942952155292,
+      "correlation": 0.9999999876061995
+    },
+    "pde": {
+      "measured": 0.0005400876395287923,
+      "published": 0.0005400855017400001,
+      "mean_abs_error": 3.953849602788642e-08,
+      "max_abs_error": 4.3371517906200946e-07,
+      "max_relative_error": 0.0004561296602694193,
+      "correlation": 0.9999999962424719
+    }
+  }
+}

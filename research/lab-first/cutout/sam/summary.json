@@ -1,0 +1,130 @@
+{
+  "Berkeley/center": {
+    "objects": 100,
+    "points": 100,
+    "iou_pct_single": 77.579057790339,
+    "mean_within_object_sd": 0.0,
+    "iou_pct_predicted_best_of_three": 80.59780313074589,
+    "iou_pct_oracle_best_of_three": 90.13912805914879
+  },
+  "Berkeley/mobile": {
+    "objects": 100,
+    "points": 2404,
+    "iou_pct_single": 74.60151073942387,
+    "mean_within_object_sd": 15.570949254561594,
+    "iou_pct_predicted_best_of_three": 76.57179344104763,
+    "iou_pct_oracle_best_of_three": 89.3888509885495
+  },
+  "Berkeley/pc": {
+    "objects": 100,
+    "points": 2455,
+    "iou_pct_single": 74.78370431967952,
+    "mean_within_object_sd": 15.976132868456236,
+    "iou_pct_predicted_best_of_three": 76.79595561538069,
+    "iou_pct_oracle_best_of_three": 89.58784852284184
+  },
+  "Berkeley/uniform": {
+    "objects": 100,
+    "points": 3200,
+    "iou_pct_single": 69.25259445520851,
+    "mean_within_object_sd": 26.94926175090143,
+    "iou_pct_predicted_best_of_three": 70.81746821250772,
+    "iou_pct_oracle_best_of_three": 89.45178494563879
+  },
+  "Berkeley/real": {
+    "objects": 100,
+    "points": 4859,
+    "iou_pct_single": 74.69259018418488,
+    "mean_within_object_sd": 16.713740508467588,
+    "iou_pct_predicted_best_of_three": 76.6848421400983,
+    "iou_pct_oracle_best_of_three": 89.48841759037809
+  },
+  "GrabCut/center": {
+    "objects": 50,
+    "points": 50,
+    "iou_pct_single": 77.92421487905085,
+    "mean_within_object_sd": 0.0,
+    "iou_pct_predicted_best_of_three": 78.79068578407168,
+    "iou_pct_oracle_best_of_three": 92.20411447435617
+  },
+  "GrabCut/mobile": {
+    "objects": 50,
+    "points": 1161,
+    "iou_pct_single": 74.13806097854821,
+    "mean_within_object_sd": 19.149658614286636,
+    "iou_pct_predicted_best_of_three": 74.37267303586208,
+    "iou_pct_oracle_best_of_three": 92.78770640384202
+  },
+  "GrabCut/pc": {
+    "objects": 50,
+    "points": 1234,
+    "iou_pct_single": 74.0979130778821,
+    "mean_within_object_sd": 19.277275669331473,
+    "iou_pct_predicted_best_of_three": 74.45201738574062,
+    "iou_pct_oracle_best_of_three": 92.70017557457591
+  },
+  "GrabCut/uniform": {
+    "objects": 50,
+    "points": 1600,
+    "iou_pct_single": 66.25782862044252,
+    "mean_within_object_sd": 28.813800198410526,
+    "iou_pct_predicted_best_of_three": 66.95617321242935,
+    "iou_pct_oracle_best_of_three": 92.35640216975298
+  },
+  "GrabCut/real": {
+    "objects": 50,
+    "points": 2395,
+    "iou_pct_single": 74.13399136916367,
+    "mean_within_object_sd": 20.6029985797814,
+    "iou_pct_predicted_best_of_three": 74.42937914244537,
+    "iou_pct_oracle_best_of_three": 92.73949817897667
+  },
+  "Berkeley/learned": {
+    "objects": 100,
+    "points": 12800,
+    "iou_pct_single": 75.77817175804921,
+    "mean_within_object_sd": 16.526651990791663,
+    "iou_pct_predicted_best_of_three": 77.92892598942535,
+    "iou_pct_oracle_best_of_three": 90.07828667853391
+  },
+  "GrabCut/learned": {
+    "objects": 50,
+    "points": 6400,
+    "iou_pct_single": 74.35455579842119,
+    "mean_within_object_sd": 19.708190990221315,
+    "iou_pct_predicted_best_of_three": 74.79159346181632,
+    "iou_pct_oracle_best_of_three": 93.14945510969847
+  },
+  "DAVIS/center": {
+    "objects": 345,
+    "points": 345,
+    "iou_pct_single": 67.52877321559936,
+    "mean_within_object_sd": 0.0,
+    "iou_pct_predicted_best_of_three": 68.51970020661373,
+    "iou_pct_oracle_best_of_three": 81.93212919477104
+  },
+  "DAVIS/mobile": {
+    "objects": 345,
+    "points": 8611,
+    "iou_pct_single": 63.420563233185625,
+    "mean_within_object_sd": 16.481532558147773,
+    "iou_pct_predicted_best_of_three": 64.19147459376269,
+    "iou_pct_oracle_best_of_three": 79.86760145368015
+  },
+  "DAVIS/pc": {
+    "objects": 345,
+    "points": 8364,
+    "iou_pct_single": 63.62501412499518,
+    "mean_within_object_sd": 17.35147685933208,
+    "iou_pct_predicted_best_of_three": 64.63405405919166,
+    "iou_pct_oracle_best_of_three": 80.63554144584472
+  },
+  "DAVIS/real": {
+    "objects": 345,
+    "points": 16975,
+    "iou_pct_single": 63.5244797117959,
+    "mean_within_object_sd": 18.09931877563489,
+    "iou_pct_predicted_best_of_three": 64.40940143656077,
+    "iou_pct_oracle_best_of_three": 80.24716354732638
+  }
+}

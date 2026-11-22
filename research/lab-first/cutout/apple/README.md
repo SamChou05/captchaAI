@@ -1,0 +1,48 @@
+# What a real tap adds to Apple’s foreground cutout
+
+**The tap identifies the desired subject when Vision separates several subjects.** On 77 Berkeley photos with unique pixels across both datasets, a real first click gave mean intersection-over-union (IoU) **0.7921**, versus **0.7698** for automatically selecting the largest foreground instance. The paired difference was **+0.0223 [−0.0035, +0.0604]**. Every improvement came from two photos where the desired person was smaller than another detected instance. A target-aware center tap scored **0.7950**, equaling the best available individual mask on all 77. Apple’s request fixes the mask boundaries before the click. Differences in where people tap matter only when they cross an instance boundary. [Apple’s tap-to-select example](https://developer.apple.com/videos/play/wwdc2023/10176/) · [RClicks study](https://arxiv.org/abs/2410.11722)
+
+## Frozen baseline and scores
+
+We first inspected 50 GrabCut images. The largest instance matched the best single instance in all 50, and we fixed this rule before evaluating Berkeley. Its size is the count of pixels with Apple’s full-resolution mask value ≥0.5, measured across the entire photo. Ground truth is used for scoring and the privileged center and simulator controls. RClicks participants saw a photo for 1.5 s, the specified object against a gray background for 2 s, then the original photo for a click. The collection filtered batches and distant misses. The public data represent retained click events, with no participant IDs or per-click timings. The center is the first maximum of the padded Euclidean distance transform of the target. The learned simulator was given the target mask and sampled 128 points per object restricted to its foreground. [Protocol, §3 and Appendix B](https://arxiv.org/html/2410.11722v1) · [Original clicks](https://github.com/emb-ai/rclicks/blob/e20bf7636198545331a9d383b77e42107e97ea09/datasets/clicks.csv) · [Simulator](../simulator/)
+
+| Evaluation set | Real taps | Largest | Real tap | Center | Learned tap | Real, largest on background | Best single mask |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| GrabCut, 50 objects / 50 photos | 2,395 | 0.9158 | 0.9132 | 0.9096 | 0.9141 | 0.9158 | 0.9158 |
+| Berkeley, 100 objects / 96 photos | 4,859 | 0.7854 | 0.8110 | 0.8142 | 0.8129 | 0.8140 | 0.8142 |
+| Berkeley, 83 objects / 79 photos absent from GrabCut | 4,025 | 0.7619 | 0.7826 | 0.7853 | 0.7839 | 0.7850 | 0.7853 |
+| **Berkeley, all duplicate hashes excluded, 77 objects / 77 photos** | **3,733** | **0.7698** | **0.7921** | **0.7950** | **0.7935** | **0.7948** | **0.7950** |
+| Of those 77, eight with multiple detected instances | 381 | 0.7087 | 0.9440 | 0.9512 | 0.9494 | 0.9487 | 0.9512 |
+
+All columns give mean IoU, averaging points within an object and then objects equally. A background tap returns an empty mask (zero IoU) in the primary score. We separately report retaining the largest instance on a background tap. Apple’s WWDC example selects all foreground on background, giving 0.7947 on the 77. The tap-independent all-foreground score is 0.7465. Three images with no observation remain in every denominator. On the 77, real minus center was −0.00291 [−0.00500, −0.00117], real minus learned −0.00140 [−0.00336, +0.00035]. With largest fallback on both methods, real minus learned was −0.00016 [−0.00079, +0.00030]. Intervals are 10,000 paired bootstraps of RGB source hashes, conditional on the observed taps. They reflect the small number of independent photos. The frozen check is a retrospective transfer between public datasets. [Full results](results.json)
+
+## Where the tap changes the cutout
+
+- **Eight of 77 photos** had several predicted instances. Of 381 taps, 96 selected a different foreground ID from the largest and **all 96 improved IoU**. Of the other 285 taps, 282 selected the largest and three hit background. Two of those three reduced IoU and one tied. On photo 151087 (baseball), all 49 selected the batter, IoU 0.970 vs 0 for the largest. On 310007 (snow scene), 47 of 48 selected the standing person, IoU 0.970 vs 0, with one background tap. These two images account for the positive gain.
+- **The other 69 photos** had one instance (66) or no observation (3). Fourteen of the 77 had best single-instance IoU below 0.5. Three gave no observation (253036, 78004, 97033, totaling 145 human taps). In 253027 the lone instance missed the specified zebra entirely, and all 45 clicks landed on label zero. Ten had an oversized single mask with target recall ≥0.827 and precision <0.46. For example, on 163062 all 49 people selected the same region containing the adult bird, whose mask had IoU 0.443. Refining the point inside this region leaves its outline fixed.
+- **The shared statue photo 24077** provides a direct check of intent. The exact same RGB image and Apple masks occur in both datasets. GrabCut requested one statue and all 48 clicks selected ID 1 (IoU 0.929). Berkeley requested the other and all 47 selected ID 2 (IoU 0.942). The largest is ID 1 in both. The shared image is excluded from the transfer check.
+- **Duplicate audit.** We recomputed every decoded RGB SHA-256 and matched the supplied [source table](../sources.csv). Removing all 17 Berkeley records also seen in GrabCut leaves 83 objects. Two additional photos, 189011 and 239007, each occur with three masks. Removing all six records, including the first copy, leaves 77 unique photos. We report both sets to expose the effect of this choice.
+
+## API and reproducibility
+
+On Apple silicon running macOS 26.7.3 (25G342), revision 1 of `VNGenerateForegroundInstanceMaskRequest` returned 147 observations and 163 subject masks across 150 object records. We looked up the label at the normalized source pixel center in the 512×512 UInt8 instance map, with top-left origin, then scored the **original-resolution** float32 mask from `generateScaledMaskForImage(forInstances:from:)` for that ID. We used the RClicks loader’s blue channel, treating 128 as ignored and >128 or 1 as foreground. No source had EXIF rotation. The separate point-conditioned `GenerateIterativeSegmentationRequest(seedPoint:)` requires macOS 27. Median inference times per object were 24.1 ms (GrabCut) and 26.6 ms (Berkeley), with median 5.8 and 5.2 ms to generate a scaled instance mask. These measure local computation. [Vision API](https://developer.apple.com/documentation/vision/vngenerateforegroundinstancemaskrequest) · [Iterative request](https://developer.apple.com/documentation/vision/generateiterativesegmentationrequest) · [RClicks loader](https://github.com/emb-ai/rclicks/blob/e20bf7636198545331a9d383b77e42107e97ea09/isegm/isegm/data/datasets/grabcut.py)
+
+Run `python3 analyze.py` with NumPy to reproduce the summary from [per-object counts and instance scores](objects.jsonl). [Per-point output](points.csv.gz) contains 7,254 human clicks, 150 center taps and 19,200 simulator points. `row_index` is the zero-based row in the full original CSV excluding the header, the within-object draw index for simulated points, or zero for the center. Other fields include original x/y, device, dataset, full stem, RGB hash, target membership, selected/largest ID and IoU under all policies. RClicks is MIT licensed. Research images and binary masks are outside the project. [Data sources](https://github.com/emb-ai/rclicks/tree/e20bf7636198545331a9d383b77e42107e97ea09) · [License](RCLICKS-LICENSE)
+
+The [local mask cache](/private/tmp/lab-first/rclicks/apple) has `maps/<stem>.png` for grabcut and `Berkeley/maps/<stem>.png` for Berkeley, both integer lookup maps at original resolution. The corresponding `masks/<stem>.npz` files contain `native`, `lookup`, `ids`, `masks` (instance × height × width), and `all_foreground`. For the three empty observations the lookup is all zero and the instance dimension is empty. Each dataset has a manifest. A full second Vision execution produced byte-identical PNG and NPZ files for all 150 objects. Replay from the archived scripts and simulator coordinates reproduced all 26,604 per-point rows and the summary identically. We independently verified the center coordinates against OpenCV’s exact distance transform for all 150 objects.
+
+To rebuild with Swift 6.4, macOS 14+, Python 3.12, NumPy, Pillow and SciPy, run these commands from the archive directory. The application requires access to the local Neural Engine. Set the input root to the existing public dataset folder containing `datasets/`, `sources.csv` and `rclicks-HEAD/datasets/clicks.csv`. The simulator coordinates are also recoverable from the archived per-point file, allowing replay without running its model. The original simulator JSONL has SHA-256 `c5c0c882c1a449191758225eec658fb65311ed6aa9ae7cf05d8f6a507dfaf91d`.
+
+```sh
+data_root=/private/tmp/lab-first/rclicks
+out=/private/tmp/apple-cutout-replay
+mkdir -p "$out"
+swiftc -O -module-cache-path "$out/module-cache" export.swift -o "$out/export-maps"
+"$out/export-maps" "$data_root/datasets/GrabCut/data_GT" "$out/raw"
+"$out/export-maps" "$data_root/datasets/Berkeley/images" "$out/Berkeley/raw"
+python3 pack.py "$out/raw" --dataset GrabCut --data "$data_root/datasets" --output "$out"
+python3 pack.py "$out/Berkeley/raw" --dataset Berkeley --data "$data_root/datasets" --output "$out/Berkeley"
+PYTHONPATH=. python3 score.py --data "$data_root/datasets" --clicks "$data_root/rclicks-HEAD/datasets/clicks.csv" --sources "$data_root/sources.csv" --apple "$out" --simulator points.csv.gz --out "$out"
+VECLIB_MAXIMUM_THREADS=1 python3 analyze.py "$out/objects.jsonl" > "$out/results.json"
+cmp results.json "$out/results.json"
+```
