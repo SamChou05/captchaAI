@@ -1,0 +1,4346 @@
+{
+  "all": {
+    "cost": [
+      {
+        "history_panel": 0,
+        "reference_votes": 3715,
+        "source_photos": 300,
+        "attempts": 128,
+        "pass_average": 103.05,
+        "pass_range": [
+          93,
+          112
+        ],
+        "grade_reliability": [
+          0.41391509433962265,
+          0.7349081364829396,
+          0.9358669833729216
+        ]
+      },
+      {
+        "history_panel": 1,
+        "reference_votes": 3560,
+        "source_photos": 300,
+        "attempts": 128,
+        "pass_average": 104.05,
+        "pass_range": [
+          97,
+          110
+        ],
+        "grade_reliability": [
+          0.4069767441860465,
+          0.7544910179640718,
+          0.943342776203966
+        ]
+      },
+      {
+        "history_panel": 2,
+        "reference_votes": 3586,
+        "source_photos": 300,
+        "attempts": 128,
+        "pass_average": 101.4,
+        "pass_range": [
+          95,
+          108
+        ],
+        "grade_reliability": [
+          0.42286348501664817,
+          0.7997448979591837,
+          0.9479221462388217
+        ]
+      }
+    ],
+    "all": {
+      "truth_accuracy": {
+        "n": 9065,
+        "scores": {
+          "hard_all_attempts": 0.923442,
+          "all_human_choices": 0.892885,
+          "human": 0.916922,
+          "ranked": 0.928913,
+          "shuffle": 0.919961,
+          "history_ranked": 0.920987,
+          "history_grade": 0.907926,
+          "mean": 0.924407,
+          "binary_grade": 0.919239,
+          "hard": 0.923933,
+          "distill": 0.937264,
+          "history_distill": 0.915957,
+          "posterior": 0.929448,
+          "reference": 0.937562,
+          "free": 0.937562,
+          "history": 0.91572
+        },
+        "differences": {
+          "human_minus_hard_all_attempts": [
+            -0.00652,
+            -0.015321,
+            0.001229
+          ],
+          "human_minus_all_human_choices": [
+            0.024038,
+            0.017068,
+            0.031679
+          ],
+          "human_minus_ranked": [
+            -0.011991,
+            -0.018846,
+            -0.007146
+          ],
+          "human_minus_shuffle": [
+            -0.003039,
+            -0.00706,
+            0.000134
+          ],
+          "human_minus_history_ranked": [
+            -0.004065,
+            -0.007224,
+            -0.001365
+          ],
+          "human_minus_history_grade": [
+            0.008996,
+            0.004785,
+            0.014017
+          ],
+          "human_minus_mean": [
+            -0.007485,
+            -0.01238,
+            -0.003622
+          ],
+          "human_minus_binary_grade": [
+            -0.002317,
+            -0.003984,
+            -0.001023
+          ],
+          "human_minus_hard": [
+            -0.00701,
+            -0.014057,
+            -0.001478
+          ],
+          "human_minus_distill": [
+            -0.020342,
+            -0.031539,
+            -0.010943
+          ],
+          "human_minus_history_distill": [
+            0.000965,
+            -0.006981,
+            0.00953
+          ],
+          "human_minus_posterior": [
+            -0.012526,
+            -0.019299,
+            -0.007747
+          ],
+          "human_minus_reference": [
+            -0.02064,
+            -0.033088,
+            -0.011041
+          ],
+          "human_minus_free": [
+            -0.02064,
+            -0.032078,
+            -0.012044
+          ],
+          "human_minus_history": [
+            0.001202,
+            -0.006885,
+            0.009688
+          ]
+        },
+        "acquisition_sd": {
+          "human_minus_hard_all_attempts": 0.00984,
+          "human_minus_all_human_choices": 0.011743,
+          "human_minus_ranked": 0.006851,
+          "human_minus_shuffle": 0.00831,
+          "human_minus_history_ranked": 0.006022,
+          "human_minus_history_grade": 0.005193,
+          "human_minus_mean": 0.005792,
+          "human_minus_binary_grade": 0.002862,
+          "human_minus_hard": 0.007185,
+          "human_minus_distill": 0.007557,
+          "human_minus_history_distill": 0.007428,
+          "human_minus_posterior": 0.00655,
+          "human_minus_reference": 0.007426,
+          "human_minus_free": 0.007426,
+          "human_minus_history": 0.007426
+        }
+      },
+      "truth_confidence_gap": {
+        "n": 9065,
+        "scores": {
+          "hard_all_attempts": 0.015227,
+          "all_human_choices": -0.123867,
+          "human": -0.198573,
+          "ranked": -0.182133,
+          "shuffle": -0.210718,
+          "history_ranked": -0.185249,
+          "history_grade": -0.186066,
+          "mean": -0.214861,
+          "binary_grade": -0.219675,
+          "hard": 0.026506,
+          "distill": 0.000907,
+          "history_distill": -0.147258,
+          "posterior": -0.026841,
+          "reference": 0.005396,
+          "free": 0.000252,
+          "history": -0.146867
+        },
+        "differences": {
+          "human_minus_hard_all_attempts": [
+            -0.2138,
+            -0.228592,
+            -0.198492
+          ],
+          "human_minus_all_human_choices": [
+            -0.074706,
+            -0.083733,
+            -0.066951
+          ],
+          "human_minus_ranked": [
+            -0.01644,
+            -0.022191,
+            -0.008933
+          ],
+          "human_minus_shuffle": [
+            0.012146,
+            0.008523,
+            0.016102
+          ],
+          "human_minus_history_ranked": [
+            -0.013323,
+            -0.016306,
+            -0.009772
+          ],
+          "human_minus_history_grade": [
+            -0.012507,
+            -0.018185,
+            -0.007822
+          ],
+          "human_minus_mean": [
+            0.016288,
+            0.01193,
+            0.021166
+          ],
+          "human_minus_binary_grade": [
+            0.021102,
+            0.019629,
+            0.022848
+          ],
+          "human_minus_hard": [
+            -0.225079,
+            -0.240278,
+            -0.208537
+          ],
+          "human_minus_distill": [
+            -0.199479,
+            -0.215104,
+            -0.183921
+          ],
+          "human_minus_history_distill": [
+            -0.051315,
+            -0.060472,
+            -0.041272
+          ],
+          "human_minus_posterior": [
+            -0.171732,
+            -0.183517,
+            -0.159349
+          ],
+          "human_minus_reference": [
+            -0.203968,
+            -0.219759,
+            -0.187995
+          ],
+          "human_minus_free": [
+            -0.198825,
+            -0.214545,
+            -0.183286
+          ],
+          "human_minus_history": [
+            -0.051706,
+            -0.060927,
+            -0.041595
+          ]
+        },
+        "acquisition_sd": {
+          "human_minus_hard_all_attempts": 0.012036,
+          "human_minus_all_human_choices": 0.015718,
+          "human_minus_ranked": 0.007123,
+          "human_minus_shuffle": 0.009759,
+          "human_minus_history_ranked": 0.006334,
+          "human_minus_history_grade": 0.005733,
+          "human_minus_mean": 0.008337,
+          "human_minus_binary_grade": 0.005337,
+          "human_minus_hard": 0.011075,
+          "human_minus_distill": 0.009648,
+          "human_minus_history_distill": 0.009564,
+          "human_minus_posterior": 0.01027,
+          "human_minus_reference": 0.009569,
+          "human_minus_free": 0.009569,
+          "human_minus_history": 0.009569
+        }
+      },
+      "truth_nll": {
+        "n": 9065,
+        "scores": {
+          "hard_all_attempts": 0.269112,
+          "all_human_choices": 0.466731,
+          "human": 0.507638,
+          "ranked": 0.449514,
+          "shuffle": 0.517582,
+          "history_ranked": 0.474906,
+          "history_grade": 0.513972,
+          "mean": 0.504834,
+          "binary_grade": 0.532795,
+          "hard": 0.279757,
+          "distill": 0.194284,
+          "history_distill": 0.430281,
+          "posterior": 0.246336,
+          "reference": 0.195691,
+          "free": 0.196756,
+          "history": 0.430221
+        },
+        "differences": {
+          "human_minus_hard_all_attempts": [
+            0.238526,
+            0.193799,
+            0.281798
+          ],
+          "human_minus_all_human_choices": [
+            0.040908,
+            0.027776,
+            0.052487
+          ],
+          "human_minus_ranked": [
+            0.058125,
+            0.050506,
+            0.065985
+          ],
+          "human_minus_shuffle": [
+            -0.009944,
+            -0.015416,
+            -0.004485
+          ],
+          "human_minus_history_ranked": [
+            0.032732,
+            0.029855,
+            0.035643
+          ],
+          "human_minus_history_grade": [
+            -0.006333,
+            -0.013545,
+            0.000419
+          ],
+          "human_minus_mean": [
+            0.002804,
+            -0.003492,
+            0.009713
+          ],
+          "human_minus_binary_grade": [
+            -0.025157,
+            -0.027342,
+            -0.023078
+          ],
+          "human_minus_hard": [
+            0.227881,
+            0.176377,
+            0.274321
+          ],
+          "human_minus_distill": [
+            0.313354,
+            0.278474,
+            0.350609
+          ],
+          "human_minus_history_distill": [
+            0.077357,
+            0.064738,
+            0.089788
+          ],
+          "human_minus_posterior": [
+            0.261303,
+            0.237946,
+            0.286528
+          ],
+          "human_minus_reference": [
+            0.311947,
+            0.275007,
+            0.351697
+          ],
+          "human_minus_free": [
+            0.310882,
+            0.275174,
+            0.349385
+          ],
+          "human_minus_history": [
+            0.077417,
+            0.064832,
+            0.089914
+          ]
+        },
+        "acquisition_sd": {
+          "human_minus_hard_all_attempts": 0.039287,
+          "human_minus_all_human_choices": 0.040174,
+          "human_minus_ranked": 0.015026,
+          "human_minus_shuffle": 0.017397,
+          "human_minus_history_ranked": 0.011511,
+          "human_minus_history_grade": 0.011804,
+          "human_minus_mean": 0.011706,
+          "human_minus_binary_grade": 0.008509,
+          "human_minus_hard": 0.031246,
+          "human_minus_distill": 0.021759,
+          "human_minus_history_distill": 0.022089,
+          "human_minus_posterior": 0.022778,
+          "human_minus_reference": 0.022062,
+          "human_minus_free": 0.022062,
+          "human_minus_history": 0.022062
+        }
+      },
+      "truth_brier": {
+        "n": 9065,
+        "scores": {
+          "hard_all_attempts": 0.109692,
+          "all_human_choices": 0.181238,
+          "human": 0.183906,
+          "ranked": 0.16157,
+          "shuffle": 0.186611,
+          "history_ranked": 0.172485,
+          "history_grade": 0.188229,
+          "mean": 0.181032,
+          "binary_grade": 0.192596,
+          "hard": 0.111184,
+          "distill": 0.084338,
+          "history_distill": 0.16533,
+          "posterior": 0.100414,
+          "reference": 0.084768,
+          "free": 0.085443,
+          "history": 0.165337
+        },
+        "differences": {
+          "human_minus_hard_all_attempts": [
+            0.074215,
+            0.057968,
+            0.09005
+          ],
+          "human_minus_all_human_choices": [
+            0.002668,
+            -0.002781,
+            0.007666
+          ],
+          "human_minus_ranked": [
+            0.022336,
+            0.018924,
+            0.026252
+          ],
+          "human_minus_shuffle": [
+            -0.002705,
+            -0.004835,
+            -0.000448
+          ],
+          "human_minus_history_ranked": [
+            0.011421,
+            0.010237,
+            0.01271
+          ],
+          "human_minus_history_grade": [
+            -0.004323,
+            -0.007299,
+            -0.001502
+          ],
+          "human_minus_mean": [
+            0.002874,
+            0.000382,
+            0.005597
+          ],
+          "human_minus_binary_grade": [
+            -0.00869,
+            -0.009709,
+            -0.007705
+          ],
+          "human_minus_hard": [
+            0.072722,
+            0.056423,
+            0.089139
+          ],
+          "human_minus_distill": [
+            0.099568,
+            0.083917,
+            0.116657
+          ],
+          "human_minus_history_distill": [
+            0.018577,
+            0.013145,
+            0.023707
+          ],
+          "human_minus_posterior": [
+            0.083493,
+            0.072948,
+            0.095098
+          ],
+          "human_minus_reference": [
+            0.099138,
+            0.0825,
+            0.116976
+          ],
+          "human_minus_free": [
+            0.098463,
+            0.082452,
+            0.115878
+          ],
+          "human_minus_history": [
+            0.01857,
+            0.013134,
+            0.023706
+          ]
+        },
+        "acquisition_sd": {
+          "human_minus_hard_all_attempts": 0.013024,
+          "human_minus_all_human_choices": 0.015314,
+          "human_minus_ranked": 0.005431,
+          "human_minus_shuffle": 0.00573,
+          "human_minus_history_ranked": 0.004181,
+          "human_minus_history_grade": 0.004294,
+          "human_minus_mean": 0.004118,
+          "human_minus_binary_grade": 0.003091,
+          "human_minus_hard": 0.009276,
+          "human_minus_distill": 0.007729,
+          "human_minus_history_distill": 0.007849,
+          "human_minus_posterior": 0.008129,
+          "human_minus_reference": 0.007837,
+          "human_minus_free": 0.007837,
+          "human_minus_history": 0.007837
+        }
+      },
+      "people_accuracy": {
+        "n": 9065,
+        "scores": {
+          "hard_all_attempts": 0.750325,
+          "all_human_choices": 0.743646,
+          "human": 0.750678,
+          "ranked": 0.752124,
+          "shuffle": 0.750276,
+          "history_ranked": 0.752311,
+          "history_grade": 0.750894,
+          "mean": 0.750971,
+          "binary_grade": 0.751037,
+          "hard": 0.752366,
+          "distill": 0.754528,
+          "history_distill": 0.75524,
+          "posterior": 0.752355,
+          "reference": 0.75433,
+          "free": 0.75455,
+          "history": 0.755433
+        },
+        "differences": {
+          "human_minus_hard_all_attempts": [
+            0.000353,
+            -0.003722,
+            0.004483
+          ],
+          "human_minus_all_human_choices": [
+            0.007033,
+            0.002924,
+            0.011661
+          ],
+          "human_minus_ranked": [
+            -0.001445,
+            -0.004514,
+            0.001904
+          ],
+          "human_minus_shuffle": [
+            0.000403,
+            -0.001642,
+            0.002389
+          ],
+          "human_minus_history_ranked": [
+            -0.001633,
+            -0.003341,
+            -5.5e-05
+          ],
+          "human_minus_history_grade": [
+            -0.000215,
+            -0.002755,
+            0.002237
+          ],
+          "human_minus_mean": [
+            -0.000292,
+            -0.002482,
+            0.002054
+          ],
+          "human_minus_binary_grade": [
+            -0.000359,
+            -0.001271,
+            0.000483
+          ],
+          "human_minus_hard": [
+            -0.001688,
+            -0.0051,
+            0.001603
+          ],
+          "human_minus_distill": [
+            -0.00385,
+            -0.009449,
+            0.001323
+          ],
+          "human_minus_history_distill": [
+            -0.004562,
+            -0.009594,
+            1.9e-05
+          ],
+          "human_minus_posterior": [
+            -0.001677,
+            -0.004731,
+            0.001605
+          ],
+          "human_minus_reference": [
+            -0.003651,
+            -0.009771,
+            0.002062
+          ],
+          "human_minus_free": [
+            -0.003872,
+            -0.009293,
+            0.001583
+          ],
+          "human_minus_history": [
+            -0.004755,
+            -0.009769,
+            -5.6e-05
+          ]
+        },
+        "acquisition_sd": {
+          "human_minus_hard_all_attempts": 0.003042,
+          "human_minus_all_human_choices": 0.004375,
+          "human_minus_ranked": 0.001563,
+          "human_minus_shuffle": 0.002598,
+          "human_minus_history_ranked": 0.001256,
+          "human_minus_history_grade": 0.001416,
+          "human_minus_mean": 0.001303,
+          "human_minus_binary_grade": 0.001164,
+          "human_minus_hard": 0.001972,
+          "human_minus_distill": 0.001616,
+          "human_minus_history_distill": 0.00162,
+          "human_minus_posterior": 0.001496,
+          "human_minus_reference": 0.001605,
+          "human_minus_free": 0.001605,
+          "human_minus_history": 0.001605
+        }
+      },
+      "people_confidence_gap": {
+        "n": 9065,
+        "scores": {
+          "hard_all_attempts": 0.188343,
+          "all_human_choices": 0.025372,
+          "human": -0.032329,
+          "ranked": -0.005343,
+          "shuffle": -0.041033,
+          "history_ranked": -0.016573,
+          "history_grade": -0.029033,
+          "mean": -0.041425,
+          "binary_grade": -0.051473,
+          "hard": 0.198073,
+          "distill": 0.183642,
+          "history_distill": 0.013459,
+          "posterior": 0.150252,
+          "reference": 0.188628,
+          "free": 0.183264,
+          "history": 0.01342
+        },
+        "differences": {
+          "human_minus_hard_all_attempts": [
+            -0.220672,
+            -0.235197,
+            -0.205388
+          ],
+          "human_minus_all_human_choices": [
+            -0.057701,
+            -0.063977,
+            -0.051815
+          ],
+          "human_minus_ranked": [
+            -0.026986,
+            -0.031715,
+            -0.022727
+          ],
+          "human_minus_shuffle": [
+            0.008704,
+            0.005774,
+            0.011454
+          ],
+          "human_minus_history_ranked": [
+            -0.015756,
+            -0.017863,
+            -0.013311
+          ],
+          "human_minus_history_grade": [
+            -0.003296,
+            -0.006739,
+            0.000276
+          ],
+          "human_minus_mean": [
+            0.009096,
+            0.005761,
+            0.012214
+          ],
+          "human_minus_binary_grade": [
+            0.019144,
+            0.017926,
+            0.020454
+          ],
+          "human_minus_hard": [
+            -0.230402,
+            -0.2462,
+            -0.214687
+          ],
+          "human_minus_distill": [
+            -0.215971,
+            -0.231876,
+            -0.200341
+          ],
+          "human_minus_history_distill": [
+            -0.045788,
+            -0.052961,
+            -0.038482
+          ],
+          "human_minus_posterior": [
+            -0.182581,
+            -0.194289,
+            -0.171126
+          ],
+          "human_minus_reference": [
+            -0.220957,
+            -0.237524,
+            -0.204501
+          ],
+          "human_minus_free": [
+            -0.215593,
+            -0.231367,
+            -0.20013
+          ],
+          "human_minus_history": [
+            -0.045749,
+            -0.052987,
+            -0.038217
+          ]
+        },
+        "acquisition_sd": {
+          "human_minus_hard_all_attempts": 0.011994,
+          "human_minus_all_human_choices": 0.01665,
+          "human_minus_ranked": 0.005874,
+          "human_minus_shuffle": 0.007155,
+          "human_minus_history_ranked": 0.004781,
+          "human_minus_history_grade": 0.005377,
+          "human_minus_mean": 0.006238,
+          "human_minus_binary_grade": 0.005389,
+          "human_minus_hard": 0.011175,
+          "human_minus_distill": 0.009701,
+          "human_minus_history_distill": 0.009874,
+          "human_minus_posterior": 0.011302,
+          "human_minus_reference": 0.009851,
+          "human_minus_free": 0.009851,
+          "human_minus_history": 0.009851
+        }
+      },
+      "people_nll": {
+        "n": 9065,
+        "scores": {
+          "hard_all_attempts": 2.119585,
+          "all_human_choices": 1.020425,
+          "human": 1.002608,
+          "ranked": 1.007321,
+          "shuffle": 1.022479,
+          "history_ranked": 0.984425,
+          "history_grade": 0.985333,
+          "mean": 1.030714,
+          "binary_grade": 1.011239,
+          "hard": 2.371361,
+          "distill": 1.767123,
+          "history_distill": 0.954182,
+          "posterior": 1.362596,
+          "reference": 1.89196,
+          "free": 1.780106,
+          "history": 0.954346
+        },
+        "differences": {
+          "human_minus_hard_all_attempts": [
+            -1.116978,
+            -1.310336,
+            -0.934381
+          ],
+          "human_minus_all_human_choices": [
+            -0.017817,
+            -0.039802,
+            -0.000389
+          ],
+          "human_minus_ranked": [
+            -0.004713,
+            -0.013521,
+            0.003492
+          ],
+          "human_minus_shuffle": [
+            -0.019872,
+            -0.024949,
+            -0.01533
+          ],
+          "human_minus_history_ranked": [
+            0.018183,
+            0.014385,
+            0.021812
+          ],
+          "human_minus_history_grade": [
+            0.017275,
+            0.012026,
+            0.023006
+          ],
+          "human_minus_mean": [
+            -0.028106,
+            -0.035316,
+            -0.021521
+          ],
+          "human_minus_binary_grade": [
+            -0.008631,
+            -0.01176,
+            -0.005188
+          ],
+          "human_minus_hard": [
+            -1.368754,
+            -1.582695,
+            -1.164096
+          ],
+          "human_minus_distill": [
+            -0.764516,
+            -0.910652,
+            -0.626744
+          ],
+          "human_minus_history_distill": [
+            0.048426,
+            0.031141,
+            0.06211
+          ],
+          "human_minus_posterior": [
+            -0.359988,
+            -0.448228,
+            -0.279181
+          ],
+          "human_minus_reference": [
+            -0.889352,
+            -1.055079,
+            -0.736365
+          ],
+          "human_minus_free": [
+            -0.777498,
+            -0.926698,
+            -0.637583
+          ],
+          "human_minus_history": [
+            0.048261,
+            0.031055,
+            0.062067
+          ]
+        },
+        "acquisition_sd": {
+          "human_minus_hard_all_attempts": 0.240773,
+          "human_minus_all_human_choices": 0.020073,
+          "human_minus_ranked": 0.011705,
+          "human_minus_shuffle": 0.011589,
+          "human_minus_history_ranked": 0.01007,
+          "human_minus_history_grade": 0.008263,
+          "human_minus_mean": 0.011964,
+          "human_minus_binary_grade": 0.007058,
+          "human_minus_hard": 0.216684,
+          "human_minus_distill": 0.027712,
+          "human_minus_history_distill": 0.010438,
+          "human_minus_posterior": 0.047032,
+          "human_minus_reference": 0.010439,
+          "human_minus_free": 0.010439,
+          "human_minus_history": 0.010439
+        }
+      },
+      "people_brier": {
+        "n": 9065,
+        "scores": {
+          "hard_all_attempts": 0.430065,
+          "all_human_choices": 0.367708,
+          "human": 0.362932,
+          "ranked": 0.363378,
+          "shuffle": 0.367946,
+          "history_ranked": 0.358651,
+          "history_grade": 0.359286,
+          "mean": 0.370314,
+          "binary_grade": 0.365486,
+          "hard": 0.435861,
+          "distill": 0.419535,
+          "history_distill": 0.352465,
+          "posterior": 0.397354,
+          "reference": 0.424738,
+          "free": 0.419892,
+          "history": 0.352501
+        },
+        "differences": {
+          "human_minus_hard_all_attempts": [
+            -0.067133,
+            -0.084053,
+            -0.051779
+          ],
+          "human_minus_all_human_choices": [
+            -0.004776,
+            -0.008887,
+            -0.000685
+          ],
+          "human_minus_ranked": [
+            -0.000446,
+            -0.003652,
+            0.002546
+          ],
+          "human_minus_shuffle": [
+            -0.005014,
+            -0.006582,
+            -0.003522
+          ],
+          "human_minus_history_ranked": [
+            0.004281,
+            0.002981,
+            0.005555
+          ],
+          "human_minus_history_grade": [
+            0.003646,
+            0.001721,
+            0.005436
+          ],
+          "human_minus_mean": [
+            -0.007382,
+            -0.009525,
+            -0.005334
+          ],
+          "human_minus_binary_grade": [
+            -0.002554,
+            -0.003655,
+            -0.001496
+          ],
+          "human_minus_hard": [
+            -0.072929,
+            -0.089596,
+            -0.057182
+          ],
+          "human_minus_distill": [
+            -0.056603,
+            -0.073317,
+            -0.040513
+          ],
+          "human_minus_history_distill": [
+            0.010467,
+            0.006267,
+            0.014265
+          ],
+          "human_minus_posterior": [
+            -0.034422,
+            -0.047699,
+            -0.022848
+          ],
+          "human_minus_reference": [
+            -0.061806,
+            -0.079373,
+            -0.044658
+          ],
+          "human_minus_free": [
+            -0.05696,
+            -0.074096,
+            -0.040737
+          ],
+          "human_minus_history": [
+            0.010431,
+            0.006246,
+            0.014235
+          ]
+        },
+        "acquisition_sd": {
+          "human_minus_hard_all_attempts": 0.007684,
+          "human_minus_all_human_choices": 0.00522,
+          "human_minus_ranked": 0.002875,
+          "human_minus_shuffle": 0.002756,
+          "human_minus_history_ranked": 0.002541,
+          "human_minus_history_grade": 0.001944,
+          "human_minus_mean": 0.002865,
+          "human_minus_binary_grade": 0.00159,
+          "human_minus_hard": 0.00738,
+          "human_minus_distill": 0.003284,
+          "human_minus_history_distill": 0.002772,
+          "human_minus_posterior": 0.004791,
+          "human_minus_reference": 0.002771,
+          "human_minus_free": 0.002771,
+          "human_minus_history": 0.002771
+        }
+      },
+      "high_brier": {
+        "n": 6885,
+        "scores": {
+          "human": 0.210244,
+          "ranked": 0.217781,
+          "shuffle": 0.245656,
+          "history_ranked": 0.210591,
+          "history_grade": 0.207124,
+          "historical_pseudo": 0.178596,
+          "history": 0.178847,
+          "global": 0.224902,
+          "level": 0.218429,
+          "category_and_level": 0.229846,
+          "simple": 0.213588,
+          "posterior": 0.302331,
+          "history_plus_human": 0.178737,
+          "history_plus_ranked": 0.178489,
+          "history_plus_historical_pseudo": 0.178843
+        },
+        "differences": {
+          "human_minus_ranked": [
+            -0.007537,
+            -0.017513,
+            0.001063
+          ],
+          "human_minus_shuffle": [
+            -0.035412,
+            -0.043347,
+            -0.027579
+          ],
+          "human_minus_history_ranked": [
+            -0.000347,
+            -0.008784,
+            0.007553
+          ],
+          "human_minus_history_grade": [
+            0.00312,
+            -0.00455,
+            0.010726
+          ],
+          "human_minus_historical_pseudo": [
+            0.031648,
+            0.027795,
+            0.035793
+          ],
+          "human_minus_history": [
+            0.031397,
+            0.027029,
+            0.035963
+          ],
+          "human_minus_global": [
+            -0.014658,
+            -0.02294,
+            -0.00541
+          ],
+          "human_minus_level": [
+            -0.008185,
+            -0.016534,
+            0.000177
+          ],
+          "human_minus_category_and_level": [
+            -0.019602,
+            -0.026107,
+            -0.013677
+          ],
+          "human_minus_simple": [
+            -0.003344,
+            -0.010794,
+            0.004258
+          ],
+          "human_minus_posterior": [
+            -0.092087,
+            -0.122453,
+            -0.065415
+          ],
+          "human_minus_history_plus_human": [
+            0.031507,
+            0.02728,
+            0.035915
+          ],
+          "human_minus_history_plus_ranked": [
+            0.031755,
+            0.027395,
+            0.036141
+          ],
+          "human_minus_history_plus_historical_pseudo": [
+            0.0314,
+            0.02703,
+            0.035965
+          ],
+          "history_plus_human_minus_history_ranked": [
+            -0.031854,
+            -0.039877,
+            -0.02425
+          ],
+          "history_plus_human_minus_history_grade": [
+            -0.028387,
+            -0.035237,
+            -0.02175
+          ],
+          "history_plus_human_minus_history": [
+            -0.00011,
+            -0.000277,
+            5.4e-05
+          ],
+          "history_plus_human_minus_history_plus_ranked": [
+            0.000248,
+            -0.000262,
+            0.000735
+          ],
+          "history_plus_human_minus_history_plus_historical_pseudo": [
+            -0.000107,
+            -0.000271,
+            5.7e-05
+          ]
+        },
+        "acquisition_sd": {
+          "human_minus_ranked": 0.0079,
+          "human_minus_shuffle": 0.010977,
+          "human_minus_history_ranked": 0.006807,
+          "human_minus_history_grade": 0.007891,
+          "human_minus_historical_pseudo": 0.008397,
+          "human_minus_history": 0.008363,
+          "human_minus_global": 0.007464,
+          "human_minus_level": 0.006977,
+          "human_minus_category_and_level": 0.004147,
+          "human_minus_simple": 0.005732,
+          "human_minus_posterior": 0.008363,
+          "human_minus_history_plus_human": 0.00824,
+          "human_minus_history_plus_ranked": 0.008291,
+          "human_minus_history_plus_historical_pseudo": 0.008363,
+          "history_plus_human_minus_history_ranked": 0.004683,
+          "history_plus_human_minus_history_grade": 0.005179,
+          "history_plus_human_minus_history": 0.000162,
+          "history_plus_human_minus_history_plus_ranked": 0.000147,
+          "history_plus_human_minus_history_plus_historical_pseudo": 0.00016
+        }
+      }
+    },
+    "dense_miss": {
+      "truth_accuracy": {
+        "n": 1621,
+        "scores": {
+          "hard_all_attempts": 0.673134,
+          "all_human_choices": 0.638742,
+          "human": 0.712616,
+          "ranked": 0.740006,
+          "shuffle": 0.710333,
+          "history_ranked": 0.725632,
+          "history_grade": 0.704102,
+          "mean": 0.716564,
+          "binary_grade": 0.715484,
+          "hard": 0.692844,
+          "distill": 0.733991,
+          "history_distill": 0.70256,
+          "posterior": 0.734732,
+          "reference": 0.736582,
+          "free": 0.732881,
+          "history": 0.700185
+        },
+        "differences": {
+          "human_minus_hard_all_attempts": [
+            0.039482,
+            0.012066,
+            0.067988
+          ],
+          "human_minus_all_human_choices": [
+            0.073874,
+            0.048637,
+            0.104379
+          ],
+          "human_minus_ranked": [
+            -0.02739,
+            -0.044943,
+            -0.013202
+          ],
+          "human_minus_shuffle": [
+            0.002283,
+            -0.009849,
+            0.013741
+          ],
+          "human_minus_history_ranked": [
+            -0.013017,
+            -0.023146,
+            -0.003698
+          ],
+          "human_minus_history_grade": [
+            0.008513,
+            -0.001469,
+            0.018677
+          ],
+          "human_minus_mean": [
+            -0.003948,
+            -0.017326,
+            0.009132
+          ],
+          "human_minus_binary_grade": [
+            -0.002869,
+            -0.007382,
+            0.001132
+          ],
+          "human_minus_hard": [
+            0.019772,
+            -0.000905,
+            0.038524
+          ],
+          "human_minus_distill": [
+            -0.021376,
+            -0.058267,
+            0.007757
+          ],
+          "human_minus_history_distill": [
+            0.010056,
+            -0.016494,
+            0.039923
+          ],
+          "human_minus_posterior": [
+            -0.022116,
+            -0.036513,
+            -0.010529
+          ],
+          "human_minus_reference": [
+            -0.023967,
+            -0.062952,
+            0.008733
+          ],
+          "human_minus_free": [
+            -0.020265,
+            -0.05694,
+            0.011144
+          ],
+          "human_minus_history": [
+            0.012431,
+            -0.015228,
+            0.042782
+          ]
+        },
+        "acquisition_sd": {
+          "human_minus_hard_all_attempts": 0.026971,
+          "human_minus_all_human_choices": 0.03188,
+          "human_minus_ranked": 0.014304,
+          "human_minus_shuffle": 0.019361,
+          "human_minus_history_ranked": 0.014676,
+          "human_minus_history_grade": 0.009602,
+          "human_minus_mean": 0.014329,
+          "human_minus_binary_grade": 0.008895,
+          "human_minus_hard": 0.027721,
+          "human_minus_distill": 0.015009,
+          "human_minus_history_distill": 0.01438,
+          "human_minus_posterior": 0.011383,
+          "human_minus_reference": 0.014392,
+          "human_minus_free": 0.014392,
+          "human_minus_history": 0.014392
+        }
+      },
+      "truth_confidence_gap": {
+        "n": 1621,
+        "scores": {
+          "hard_all_attempts": 0.114607,
+          "all_human_choices": -0.146632,
+          "human": -0.261352,
+          "ranked": -0.261013,
+          "shuffle": -0.26561,
+          "history_ranked": -0.260376,
+          "history_grade": -0.249134,
+          "mean": -0.268993,
+          "binary_grade": -0.282658,
+          "hard": 0.140668,
+          "distill": 0.043838,
+          "history_distill": -0.221992,
+          "posterior": -0.01971,
+          "reference": 0.051435,
+          "free": 0.037785,
+          "history": -0.219321
+        },
+        "differences": {
+          "human_minus_hard_all_attempts": [
+            -0.375959,
+            -0.406724,
+            -0.342184
+          ],
+          "human_minus_all_human_choices": [
+            -0.11472,
+            -0.143161,
+            -0.089592
+          ],
+          "human_minus_ranked": [
+            -0.000339,
+            -0.016555,
+            0.018239
+          ],
+          "human_minus_shuffle": [
+            0.004258,
+            -0.007232,
+            0.015631
+          ],
+          "human_minus_history_ranked": [
+            -0.000976,
+            -0.010488,
+            0.009601
+          ],
+          "human_minus_history_grade": [
+            -0.012218,
+            -0.022201,
+            -0.002393
+          ],
+          "human_minus_mean": [
+            0.00764,
+            -0.004999,
+            0.020291
+          ],
+          "human_minus_binary_grade": [
+            0.021306,
+            0.016766,
+            0.025823
+          ],
+          "human_minus_hard": [
+            -0.402021,
+            -0.433644,
+            -0.371651
+          ],
+          "human_minus_distill": [
+            -0.30519,
+            -0.336805,
+            -0.266906
+          ],
+          "human_minus_history_distill": [
+            -0.03936,
+            -0.068499,
+            -0.010855
+          ],
+          "human_minus_posterior": [
+            -0.241643,
+            -0.262498,
+            -0.219438
+          ],
+          "human_minus_reference": [
+            -0.312787,
+            -0.34755,
+            -0.270271
+          ],
+          "human_minus_free": [
+            -0.299137,
+            -0.331723,
+            -0.25816
+          ],
+          "human_minus_history": [
+            -0.042031,
+            -0.072129,
+            -0.01295
+          ]
+        },
+        "acquisition_sd": {
+          "human_minus_hard_all_attempts": 0.034719,
+          "human_minus_all_human_choices": 0.034259,
+          "human_minus_ranked": 0.014639,
+          "human_minus_shuffle": 0.023867,
+          "human_minus_history_ranked": 0.012142,
+          "human_minus_history_grade": 0.013902,
+          "human_minus_mean": 0.017857,
+          "human_minus_binary_grade": 0.009791,
+          "human_minus_hard": 0.025103,
+          "human_minus_distill": 0.016082,
+          "human_minus_history_distill": 0.016066,
+          "human_minus_posterior": 0.018734,
+          "human_minus_reference": 0.016292,
+          "human_minus_free": 0.016292,
+          "human_minus_history": 0.016292
+        }
+      },
+      "truth_nll": {
+        "n": 1621,
+        "scores": {
+          "hard_all_attempts": 1.174455,
+          "all_human_choices": 1.248248,
+          "human": 1.219955,
+          "ranked": 1.134784,
+          "shuffle": 1.238762,
+          "history_ranked": 1.172473,
+          "history_grade": 1.224811,
+          "mean": 1.216411,
+          "binary_grade": 1.250015,
+          "hard": 1.200627,
+          "distill": 0.842648,
+          "history_distill": 1.161503,
+          "posterior": 0.868422,
+          "reference": 0.864813,
+          "free": 0.871907,
+          "history": 1.161634
+        },
+        "differences": {
+          "human_minus_hard_all_attempts": [
+            0.045499,
+            -0.158939,
+            0.204937
+          ],
+          "human_minus_all_human_choices": [
+            -0.028293,
+            -0.06607,
+            0.010737
+          ],
+          "human_minus_ranked": [
+            0.085171,
+            0.062754,
+            0.106793
+          ],
+          "human_minus_shuffle": [
+            -0.018808,
+            -0.039277,
+            -0.002113
+          ],
+          "human_minus_history_ranked": [
+            0.047482,
+            0.039437,
+            0.055587
+          ],
+          "human_minus_history_grade": [
+            -0.004856,
+            -0.024517,
+            0.019784
+          ],
+          "human_minus_mean": [
+            0.003543,
+            -0.023143,
+            0.025288
+          ],
+          "human_minus_binary_grade": [
+            -0.03006,
+            -0.036749,
+            -0.023358
+          ],
+          "human_minus_hard": [
+            0.019328,
+            -0.211354,
+            0.203904
+          ],
+          "human_minus_distill": [
+            0.377307,
+            0.255233,
+            0.487283
+          ],
+          "human_minus_history_distill": [
+            0.058452,
+            0.019797,
+            0.101031
+          ],
+          "human_minus_posterior": [
+            0.351532,
+            0.276908,
+            0.418104
+          ],
+          "human_minus_reference": [
+            0.355141,
+            0.219953,
+            0.47689
+          ],
+          "human_minus_free": [
+            0.348048,
+            0.218666,
+            0.463921
+          ],
+          "human_minus_history": [
+            0.058321,
+            0.019587,
+            0.100971
+          ]
+        },
+        "acquisition_sd": {
+          "human_minus_hard_all_attempts": 0.105723,
+          "human_minus_all_human_choices": 0.052455,
+          "human_minus_ranked": 0.028361,
+          "human_minus_shuffle": 0.025134,
+          "human_minus_history_ranked": 0.026708,
+          "human_minus_history_grade": 0.020609,
+          "human_minus_mean": 0.018105,
+          "human_minus_binary_grade": 0.013938,
+          "human_minus_hard": 0.098826,
+          "human_minus_distill": 0.035661,
+          "human_minus_history_distill": 0.035413,
+          "human_minus_posterior": 0.033313,
+          "human_minus_reference": 0.035371,
+          "human_minus_free": 0.035371,
+          "human_minus_history": 0.035371
+        }
+      },
+      "truth_brier": {
+        "n": 1621,
+        "scores": {
+          "hard_all_attempts": 0.460698,
+          "all_human_choices": 0.499705,
+          "human": 0.469835,
+          "ranked": 0.437006,
+          "shuffle": 0.476949,
+          "history_ranked": 0.451994,
+          "history_grade": 0.47122,
+          "mean": 0.47141,
+          "binary_grade": 0.481856,
+          "hard": 0.452764,
+          "distill": 0.358647,
+          "history_distill": 0.461223,
+          "posterior": 0.354527,
+          "reference": 0.363817,
+          "free": 0.371865,
+          "history": 0.461255
+        },
+        "differences": {
+          "human_minus_hard_all_attempts": [
+            0.009137,
+            -0.046329,
+            0.060516
+          ],
+          "human_minus_all_human_choices": [
+            -0.02987,
+            -0.043967,
+            -0.014741
+          ],
+          "human_minus_ranked": [
+            0.032829,
+            0.023117,
+            0.04218
+          ],
+          "human_minus_shuffle": [
+            -0.007115,
+            -0.014381,
+            -0.000192
+          ],
+          "human_minus_history_ranked": [
+            0.017841,
+            0.014985,
+            0.021066
+          ],
+          "human_minus_history_grade": [
+            -0.001386,
+            -0.008756,
+            0.007652
+          ],
+          "human_minus_mean": [
+            -0.001575,
+            -0.01135,
+            0.006791
+          ],
+          "human_minus_binary_grade": [
+            -0.012022,
+            -0.015094,
+            -0.009048
+          ],
+          "human_minus_hard": [
+            0.017071,
+            -0.044333,
+            0.07252
+          ],
+          "human_minus_distill": [
+            0.111188,
+            0.055335,
+            0.161931
+          ],
+          "human_minus_history_distill": [
+            0.008611,
+            -0.006231,
+            0.024235
+          ],
+          "human_minus_posterior": [
+            0.115307,
+            0.077668,
+            0.149675
+          ],
+          "human_minus_reference": [
+            0.106017,
+            0.048348,
+            0.15948
+          ],
+          "human_minus_free": [
+            0.09797,
+            0.042193,
+            0.149015
+          ],
+          "human_minus_history": [
+            0.008579,
+            -0.006341,
+            0.024301
+          ]
+        },
+        "acquisition_sd": {
+          "human_minus_hard_all_attempts": 0.030428,
+          "human_minus_all_human_choices": 0.022631,
+          "human_minus_ranked": 0.012736,
+          "human_minus_shuffle": 0.009735,
+          "human_minus_history_ranked": 0.012717,
+          "human_minus_history_grade": 0.009224,
+          "human_minus_mean": 0.007255,
+          "human_minus_binary_grade": 0.006242,
+          "human_minus_hard": 0.032154,
+          "human_minus_distill": 0.015018,
+          "human_minus_history_distill": 0.01502,
+          "human_minus_posterior": 0.012689,
+          "human_minus_reference": 0.015001,
+          "human_minus_free": 0.015001,
+          "human_minus_history": 0.015001
+        }
+      },
+      "people_accuracy": {
+        "n": 1621,
+        "scores": {
+          "hard_all_attempts": 0.478593,
+          "all_human_choices": 0.477606,
+          "human": 0.49124,
+          "ranked": 0.491888,
+          "shuffle": 0.485595,
+          "history_ranked": 0.496854,
+          "history_grade": 0.4967,
+          "mean": 0.484701,
+          "binary_grade": 0.490901,
+          "hard": 0.488988,
+          "distill": 0.493738,
+          "history_distill": 0.506477,
+          "posterior": 0.491826,
+          "reference": 0.493523,
+          "free": 0.494756,
+          "history": 0.505861
+        },
+        "differences": {
+          "human_minus_hard_all_attempts": [
+            0.012647,
+            -0.004141,
+            0.030799
+          ],
+          "human_minus_all_human_choices": [
+            0.013634,
+            -0.004497,
+            0.029332
+          ],
+          "human_minus_ranked": [
+            -0.000648,
+            -0.010053,
+            0.009208
+          ],
+          "human_minus_shuffle": [
+            0.005645,
+            -0.001049,
+            0.014424
+          ],
+          "human_minus_history_ranked": [
+            -0.005614,
+            -0.012727,
+            0.000321
+          ],
+          "human_minus_history_grade": [
+            -0.00546,
+            -0.014819,
+            0.001962
+          ],
+          "human_minus_mean": [
+            0.006539,
+            -0.001961,
+            0.016899
+          ],
+          "human_minus_binary_grade": [
+            0.000339,
+            -0.003087,
+            0.003566
+          ],
+          "human_minus_hard": [
+            0.002252,
+            -0.009538,
+            0.01465
+          ],
+          "human_minus_distill": [
+            -0.002498,
+            -0.020748,
+            0.017997
+          ],
+          "human_minus_history_distill": [
+            -0.015238,
+            -0.036965,
+            0.005281
+          ],
+          "human_minus_posterior": [
+            -0.000586,
+            -0.009572,
+            0.008121
+          ],
+          "human_minus_reference": [
+            -0.002283,
+            -0.023798,
+            0.021106
+          ],
+          "human_minus_free": [
+            -0.003516,
+            -0.026232,
+            0.018318
+          ],
+          "human_minus_history": [
+            -0.014621,
+            -0.036258,
+            0.005881
+          ]
+        },
+        "acquisition_sd": {
+          "human_minus_hard_all_attempts": 0.009942,
+          "human_minus_all_human_choices": 0.015365,
+          "human_minus_ranked": 0.006238,
+          "human_minus_shuffle": 0.008173,
+          "human_minus_history_ranked": 0.004537,
+          "human_minus_history_grade": 0.005819,
+          "human_minus_mean": 0.005178,
+          "human_minus_binary_grade": 0.003155,
+          "human_minus_hard": 0.01011,
+          "human_minus_distill": 0.005871,
+          "human_minus_history_distill": 0.00586,
+          "human_minus_posterior": 0.006033,
+          "human_minus_reference": 0.00586,
+          "human_minus_free": 0.00586,
+          "human_minus_history": 0.00586
+        }
+      },
+      "people_confidence_gap": {
+        "n": 1621,
+        "scores": {
+          "hard_all_attempts": 0.309148,
+          "all_human_choices": 0.014503,
+          "human": -0.039976,
+          "ranked": -0.012895,
+          "shuffle": -0.040872,
+          "history_ranked": -0.031598,
+          "history_grade": -0.041732,
+          "mean": -0.037129,
+          "binary_grade": -0.058074,
+          "hard": 0.344524,
+          "distill": 0.284091,
+          "history_distill": -0.02591,
+          "posterior": 0.223196,
+          "reference": 0.294495,
+          "free": 0.275909,
+          "history": -0.024997
+        },
+        "differences": {
+          "human_minus_hard_all_attempts": [
+            -0.349124,
+            -0.377547,
+            -0.32036
+          ],
+          "human_minus_all_human_choices": [
+            -0.054479,
+            -0.072595,
+            -0.035851
+          ],
+          "human_minus_ranked": [
+            -0.027081,
+            -0.040379,
+            -0.014441
+          ],
+          "human_minus_shuffle": [
+            0.000896,
+            -0.008997,
+            0.010121
+          ],
+          "human_minus_history_ranked": [
+            -0.008379,
+            -0.015115,
+            -0.000616
+          ],
+          "human_minus_history_grade": [
+            0.001755,
+            -0.007621,
+            0.012606
+          ],
+          "human_minus_mean": [
+            -0.002847,
+            -0.015193,
+            0.0079
+          ],
+          "human_minus_binary_grade": [
+            0.018098,
+            0.013587,
+            0.022062
+          ],
+          "human_minus_hard": [
+            -0.384501,
+            -0.416083,
+            -0.356406
+          ],
+          "human_minus_distill": [
+            -0.324067,
+            -0.355843,
+            -0.293252
+          ],
+          "human_minus_history_distill": [
+            -0.014067,
+            -0.034918,
+            0.009604
+          ],
+          "human_minus_posterior": [
+            -0.263172,
+            -0.28347,
+            -0.243535
+          ],
+          "human_minus_reference": [
+            -0.334472,
+            -0.370364,
+            -0.298568
+          ],
+          "human_minus_free": [
+            -0.315886,
+            -0.349014,
+            -0.280786
+          ],
+          "human_minus_history": [
+            -0.01498,
+            -0.036344,
+            0.008442
+          ]
+        },
+        "acquisition_sd": {
+          "human_minus_hard_all_attempts": 0.029333,
+          "human_minus_all_human_choices": 0.02401,
+          "human_minus_ranked": 0.014508,
+          "human_minus_shuffle": 0.015842,
+          "human_minus_history_ranked": 0.01298,
+          "human_minus_history_grade": 0.012633,
+          "human_minus_mean": 0.01025,
+          "human_minus_binary_grade": 0.008052,
+          "human_minus_hard": 0.029393,
+          "human_minus_distill": 0.016611,
+          "human_minus_history_distill": 0.016341,
+          "human_minus_posterior": 0.021971,
+          "human_minus_reference": 0.016328,
+          "human_minus_free": 0.016328,
+          "human_minus_history": 0.016328
+        }
+      },
+      "people_nll": {
+        "n": 1621,
+        "scores": {
+          "hard_all_attempts": 2.94619,
+          "all_human_choices": 1.783207,
+          "human": 1.758538,
+          "ranked": 1.764335,
+          "shuffle": 1.790907,
+          "history_ranked": 1.730241,
+          "history_grade": 1.730757,
+          "mean": 1.793125,
+          "binary_grade": 1.771057,
+          "hard": 3.32495,
+          "distill": 2.484992,
+          "history_distill": 1.679999,
+          "posterior": 2.089382,
+          "reference": 2.62398,
+          "free": 2.468605,
+          "history": 1.680157
+        },
+        "differences": {
+          "human_minus_hard_all_attempts": [
+            -1.187651,
+            -1.439191,
+            -0.933064
+          ],
+          "human_minus_all_human_choices": [
+            -0.024669,
+            -0.058846,
+            0.009527
+          ],
+          "human_minus_ranked": [
+            -0.005797,
+            -0.027716,
+            0.014664
+          ],
+          "human_minus_shuffle": [
+            -0.032368,
+            -0.046654,
+            -0.019347
+          ],
+          "human_minus_history_ranked": [
+            0.028297,
+            0.021336,
+            0.036111
+          ],
+          "human_minus_history_grade": [
+            0.027781,
+            0.013323,
+            0.043918
+          ],
+          "human_minus_mean": [
+            -0.034587,
+            -0.053758,
+            -0.019573
+          ],
+          "human_minus_binary_grade": [
+            -0.012519,
+            -0.019069,
+            -0.005913
+          ],
+          "human_minus_hard": [
+            -1.566412,
+            -1.890686,
+            -1.233494
+          ],
+          "human_minus_distill": [
+            -0.726454,
+            -0.938851,
+            -0.516671
+          ],
+          "human_minus_history_distill": [
+            0.078539,
+            0.047691,
+            0.113392
+          ],
+          "human_minus_posterior": [
+            -0.330843,
+            -0.465116,
+            -0.205802
+          ],
+          "human_minus_reference": [
+            -0.865442,
+            -1.118646,
+            -0.630675
+          ],
+          "human_minus_free": [
+            -0.710067,
+            -0.922727,
+            -0.505753
+          ],
+          "human_minus_history": [
+            0.078381,
+            0.047353,
+            0.113308
+          ]
+        },
+        "acquisition_sd": {
+          "human_minus_hard_all_attempts": 0.28648,
+          "human_minus_all_human_choices": 0.028911,
+          "human_minus_ranked": 0.015975,
+          "human_minus_shuffle": 0.018043,
+          "human_minus_history_ranked": 0.013913,
+          "human_minus_history_grade": 0.011984,
+          "human_minus_mean": 0.016246,
+          "human_minus_binary_grade": 0.010455,
+          "human_minus_hard": 0.315409,
+          "human_minus_distill": 0.031773,
+          "human_minus_history_distill": 0.013434,
+          "human_minus_posterior": 0.060037,
+          "human_minus_reference": 0.013442,
+          "human_minus_free": 0.013442,
+          "human_minus_history": 0.013442
+        }
+      },
+      "people_brier": {
+        "n": 1621,
+        "scores": {
+          "hard_all_attempts": 0.796364,
+          "all_human_choices": 0.664993,
+          "human": 0.65158,
+          "ranked": 0.652614,
+          "shuffle": 0.659407,
+          "history_ranked": 0.645117,
+          "history_grade": 0.645786,
+          "mean": 0.660711,
+          "binary_grade": 0.655014,
+          "hard": 0.8186,
+          "distill": 0.752604,
+          "history_distill": 0.634305,
+          "posterior": 0.713278,
+          "reference": 0.763829,
+          "free": 0.749655,
+          "history": 0.634333
+        },
+        "differences": {
+          "human_minus_hard_all_attempts": [
+            -0.144785,
+            -0.181412,
+            -0.106629
+          ],
+          "human_minus_all_human_choices": [
+            -0.013414,
+            -0.023151,
+            -0.00255
+          ],
+          "human_minus_ranked": [
+            -0.001035,
+            -0.008408,
+            0.006413
+          ],
+          "human_minus_shuffle": [
+            -0.007827,
+            -0.012583,
+            -0.00352
+          ],
+          "human_minus_history_ranked": [
+            0.006463,
+            0.003894,
+            0.009131
+          ],
+          "human_minus_history_grade": [
+            0.005794,
+            0.000714,
+            0.011216
+          ],
+          "human_minus_mean": [
+            -0.009131,
+            -0.014725,
+            -0.004274
+          ],
+          "human_minus_binary_grade": [
+            -0.003435,
+            -0.006288,
+            -0.000703
+          ],
+          "human_minus_hard": [
+            -0.16702,
+            -0.208475,
+            -0.125292
+          ],
+          "human_minus_distill": [
+            -0.101025,
+            -0.143967,
+            -0.059811
+          ],
+          "human_minus_history_distill": [
+            0.017274,
+            0.00839,
+            0.028264
+          ],
+          "human_minus_posterior": [
+            -0.061699,
+            -0.09299,
+            -0.030331
+          ],
+          "human_minus_reference": [
+            -0.112249,
+            -0.157792,
+            -0.069608
+          ],
+          "human_minus_free": [
+            -0.098076,
+            -0.141191,
+            -0.057886
+          ],
+          "human_minus_history": [
+            0.017247,
+            0.00829,
+            0.028226
+          ]
+        },
+        "acquisition_sd": {
+          "human_minus_hard_all_attempts": 0.022253,
+          "human_minus_all_human_choices": 0.009019,
+          "human_minus_ranked": 0.004341,
+          "human_minus_shuffle": 0.004493,
+          "human_minus_history_ranked": 0.004,
+          "human_minus_history_grade": 0.003519,
+          "human_minus_mean": 0.004335,
+          "human_minus_binary_grade": 0.003062,
+          "human_minus_hard": 0.019627,
+          "human_minus_distill": 0.004937,
+          "human_minus_history_distill": 0.004061,
+          "human_minus_posterior": 0.009671,
+          "human_minus_reference": 0.004061,
+          "human_minus_free": 0.004061,
+          "human_minus_history": 0.004061
+        }
+      },
+      "high_brier": {
+        "n": 829,
+        "scores": {
+          "human": 0.248775,
+          "ranked": 0.28645,
+          "shuffle": 0.31165,
+          "history_ranked": 0.255812,
+          "history_grade": 0.229075,
+          "historical_pseudo": 0.199628,
+          "history": 0.20071,
+          "global": 0.295655,
+          "level": 0.283889,
+          "category_and_level": 0.293944,
+          "simple": 0.263084,
+          "posterior": 0.382343,
+          "history_plus_human": 0.200734,
+          "history_plus_ranked": 0.199278,
+          "history_plus_historical_pseudo": 0.200687
+        },
+        "differences": {
+          "human_minus_ranked": [
+            -0.037675,
+            -0.088222,
+            0.010024
+          ],
+          "human_minus_shuffle": [
+            -0.062876,
+            -0.090719,
+            -0.03676
+          ],
+          "human_minus_history_ranked": [
+            -0.007037,
+            -0.048306,
+            0.03007
+          ],
+          "human_minus_history_grade": [
+            0.0197,
+            -0.003726,
+            0.042533
+          ],
+          "human_minus_historical_pseudo": [
+            0.049147,
+            0.040154,
+            0.058422
+          ],
+          "human_minus_history": [
+            0.048064,
+            0.038025,
+            0.057591
+          ],
+          "human_minus_global": [
+            -0.04688,
+            -0.080266,
+            -0.015352
+          ],
+          "human_minus_level": [
+            -0.035115,
+            -0.067164,
+            -0.005348
+          ],
+          "human_minus_category_and_level": [
+            -0.045169,
+            -0.073,
+            -0.018959
+          ],
+          "human_minus_simple": [
+            -0.01431,
+            -0.038724,
+            0.007976
+          ],
+          "human_minus_posterior": [
+            -0.133569,
+            -0.191717,
+            -0.079619
+          ],
+          "human_minus_history_plus_human": [
+            0.048041,
+            0.038317,
+            0.057552
+          ],
+          "human_minus_history_plus_ranked": [
+            0.049497,
+            0.039957,
+            0.059104
+          ],
+          "human_minus_history_plus_historical_pseudo": [
+            0.048088,
+            0.038052,
+            0.057627
+          ],
+          "history_plus_human_minus_history_ranked": [
+            -0.055078,
+            -0.093285,
+            -0.01987
+          ],
+          "history_plus_human_minus_history_grade": [
+            -0.028341,
+            -0.050043,
+            -0.009892
+          ],
+          "history_plus_human_minus_history": [
+            2.3e-05,
+            -0.000517,
+            0.000426
+          ],
+          "history_plus_human_minus_history_plus_ranked": [
+            0.001456,
+            -0.000723,
+            0.003693
+          ],
+          "history_plus_human_minus_history_plus_historical_pseudo": [
+            4.7e-05,
+            -0.000501,
+            0.000438
+          ]
+        },
+        "acquisition_sd": {
+          "human_minus_ranked": 0.027967,
+          "human_minus_shuffle": 0.031762,
+          "human_minus_history_ranked": 0.025558,
+          "human_minus_history_grade": 0.022546,
+          "human_minus_historical_pseudo": 0.024181,
+          "human_minus_history": 0.023986,
+          "human_minus_global": 0.019794,
+          "human_minus_level": 0.018789,
+          "human_minus_category_and_level": 0.016919,
+          "human_minus_simple": 0.010133,
+          "human_minus_posterior": 0.023986,
+          "human_minus_history_plus_human": 0.023629,
+          "human_minus_history_plus_ranked": 0.023936,
+          "human_minus_history_plus_historical_pseudo": 0.023981,
+          "history_plus_human_minus_history_ranked": 0.014435,
+          "history_plus_human_minus_history_grade": 0.009575,
+          "history_plus_human_minus_history": 0.000641,
+          "history_plus_human_minus_history_plus_ranked": 0.000791,
+          "history_plus_human_minus_history_plus_historical_pseudo": 0.00063
+        }
+      }
+    },
+    "ensemble_miss": {
+      "truth_accuracy": {
+        "n": 566,
+        "scores": {
+          "hard_all_attempts": 0.129594,
+          "all_human_choices": 0.187809,
+          "human": 0.158922,
+          "ranked": 0.137721,
+          "shuffle": 0.145406,
+          "history_ranked": 0.150353,
+          "history_grade": 0.162279,
+          "mean": 0.135512,
+          "binary_grade": 0.15371,
+          "hard": 0.148587,
+          "distill": 0.035336,
+          "history_distill": 0.162898,
+          "posterior": 0.153092,
+          "reference": 0.0,
+          "free": 0.042403,
+          "history": 0.166078
+        },
+        "differences": {
+          "human_minus_hard_all_attempts": [
+            0.029329,
+            -0.018051,
+            0.08999
+          ],
+          "human_minus_all_human_choices": [
+            -0.028887,
+            -0.073422,
+            0.016627
+          ],
+          "human_minus_ranked": [
+            0.021201,
+            -0.006103,
+            0.059466
+          ],
+          "human_minus_shuffle": [
+            0.013516,
+            -0.013813,
+            0.041161
+          ],
+          "human_minus_history_ranked": [
+            0.008569,
+            -0.01412,
+            0.032306
+          ],
+          "human_minus_history_grade": [
+            -0.003357,
+            -0.027225,
+            0.01995
+          ],
+          "human_minus_mean": [
+            0.02341,
+            -0.009129,
+            0.05769
+          ],
+          "human_minus_binary_grade": [
+            0.005212,
+            -0.002741,
+            0.015069
+          ],
+          "human_minus_hard": [
+            0.010336,
+            -0.029849,
+            0.056118
+          ],
+          "human_minus_distill": [
+            0.123587,
+            0.072532,
+            0.190529
+          ],
+          "human_minus_history_distill": [
+            -0.003975,
+            -0.086147,
+            0.065396
+          ],
+          "human_minus_posterior": [
+            0.00583,
+            -0.016759,
+            0.032907
+          ],
+          "human_minus_reference": [
+            0.158922,
+            0.100886,
+            0.239886
+          ],
+          "human_minus_free": [
+            0.116519,
+            0.061288,
+            0.193032
+          ],
+          "human_minus_history": [
+            -0.007155,
+            -0.088517,
+            0.059623
+          ]
+        },
+        "acquisition_sd": {
+          "human_minus_hard_all_attempts": 0.028341,
+          "human_minus_all_human_choices": 0.030721,
+          "human_minus_ranked": 0.023801,
+          "human_minus_shuffle": 0.024009,
+          "human_minus_history_ranked": 0.022809,
+          "human_minus_history_grade": 0.022712,
+          "human_minus_mean": 0.021029,
+          "human_minus_binary_grade": 0.020472,
+          "human_minus_hard": 0.024664,
+          "human_minus_distill": 0.029722,
+          "human_minus_history_distill": 0.02628,
+          "human_minus_posterior": 0.027503,
+          "human_minus_reference": 0.025995,
+          "human_minus_free": 0.025995,
+          "human_minus_history": 0.025995
+        }
+      },
+      "truth_confidence_gap": {
+        "n": 566,
+        "scores": {
+          "hard_all_attempts": 0.482858,
+          "all_human_choices": 0.096466,
+          "human": 0.059659,
+          "ranked": 0.082858,
+          "shuffle": 0.069492,
+          "history_ranked": 0.069512,
+          "history_grade": 0.060891,
+          "mean": 0.089051,
+          "binary_grade": 0.054703,
+          "hard": 0.523039,
+          "distill": 0.488772,
+          "history_distill": 0.084495,
+          "posterior": 0.273683,
+          "reference": 0.545102,
+          "free": 0.480764,
+          "history": 0.081592
+        },
+        "differences": {
+          "human_minus_hard_all_attempts": [
+            -0.4232,
+            -0.482735,
+            -0.364092
+          ],
+          "human_minus_all_human_choices": [
+            -0.036807,
+            -0.081922,
+            0.013449
+          ],
+          "human_minus_ranked": [
+            -0.0232,
+            -0.061198,
+            0.005085
+          ],
+          "human_minus_shuffle": [
+            -0.009833,
+            -0.036596,
+            0.017585
+          ],
+          "human_minus_history_ranked": [
+            -0.009853,
+            -0.034076,
+            0.013647
+          ],
+          "human_minus_history_grade": [
+            -0.001232,
+            -0.025183,
+            0.023774
+          ],
+          "human_minus_mean": [
+            -0.029392,
+            -0.065242,
+            0.005837
+          ],
+          "human_minus_binary_grade": [
+            0.004956,
+            -0.005401,
+            0.013709
+          ],
+          "human_minus_hard": [
+            -0.463381,
+            -0.513006,
+            -0.411527
+          ],
+          "human_minus_distill": [
+            -0.429113,
+            -0.488159,
+            -0.379146
+          ],
+          "human_minus_history_distill": [
+            -0.024837,
+            -0.093498,
+            0.061548
+          ],
+          "human_minus_posterior": [
+            -0.214024,
+            -0.247099,
+            -0.180212
+          ],
+          "human_minus_reference": [
+            -0.485443,
+            -0.55562,
+            -0.423286
+          ],
+          "human_minus_free": [
+            -0.421105,
+            -0.492635,
+            -0.351924
+          ],
+          "human_minus_history": [
+            -0.021933,
+            -0.09022,
+            0.061544
+          ]
+        },
+        "acquisition_sd": {
+          "human_minus_hard_all_attempts": 0.045176,
+          "human_minus_all_human_choices": 0.038248,
+          "human_minus_ranked": 0.024461,
+          "human_minus_shuffle": 0.022814,
+          "human_minus_history_ranked": 0.023054,
+          "human_minus_history_grade": 0.020422,
+          "human_minus_mean": 0.02229,
+          "human_minus_binary_grade": 0.019921,
+          "human_minus_hard": 0.037668,
+          "human_minus_distill": 0.030518,
+          "human_minus_history_distill": 0.024316,
+          "human_minus_posterior": 0.036254,
+          "human_minus_reference": 0.024073,
+          "human_minus_free": 0.024073,
+          "human_minus_history": 0.024073
+        }
+      },
+      "truth_nll": {
+        "n": 566,
+        "scores": {
+          "hard_all_attempts": 3.099327,
+          "all_human_choices": 2.318936,
+          "human": 2.332987,
+          "ranked": 2.299215,
+          "shuffle": 2.362917,
+          "history_ranked": 2.303152,
+          "history_grade": 2.339042,
+          "mean": 2.328131,
+          "binary_grade": 2.339413,
+          "hard": 3.329465,
+          "distill": 2.441656,
+          "history_distill": 2.229397,
+          "posterior": 2.349027,
+          "reference": 2.546923,
+          "free": 2.471705,
+          "history": 2.229906
+        },
+        "differences": {
+          "human_minus_hard_all_attempts": [
+            -0.76634,
+            -1.15716,
+            -0.426016
+          ],
+          "human_minus_all_human_choices": [
+            0.014051,
+            -0.076621,
+            0.101786
+          ],
+          "human_minus_ranked": [
+            0.033772,
+            0.001594,
+            0.061035
+          ],
+          "human_minus_shuffle": [
+            -0.02993,
+            -0.06877,
+            0.000638
+          ],
+          "human_minus_history_ranked": [
+            0.029835,
+            0.010958,
+            0.051161
+          ],
+          "human_minus_history_grade": [
+            -0.006055,
+            -0.044065,
+            0.038632
+          ],
+          "human_minus_mean": [
+            0.004856,
+            -0.042717,
+            0.045216
+          ],
+          "human_minus_binary_grade": [
+            -0.006427,
+            -0.021231,
+            0.005149
+          ],
+          "human_minus_hard": [
+            -0.996478,
+            -1.410486,
+            -0.597174
+          ],
+          "human_minus_distill": [
+            -0.10867,
+            -0.336692,
+            0.118835
+          ],
+          "human_minus_history_distill": [
+            0.10359,
+            0.021134,
+            0.2002
+          ],
+          "human_minus_posterior": [
+            -0.01604,
+            -0.124018,
+            0.097948
+          ],
+          "human_minus_reference": [
+            -0.213936,
+            -0.45347,
+            0.048101
+          ],
+          "human_minus_free": [
+            -0.138718,
+            -0.394608,
+            0.102406
+          ],
+          "human_minus_history": [
+            0.103081,
+            0.019799,
+            0.199996
+          ]
+        },
+        "acquisition_sd": {
+          "human_minus_hard_all_attempts": 0.284751,
+          "human_minus_all_human_choices": 0.067441,
+          "human_minus_ranked": 0.040852,
+          "human_minus_shuffle": 0.054882,
+          "human_minus_history_ranked": 0.037869,
+          "human_minus_history_grade": 0.032517,
+          "human_minus_mean": 0.032256,
+          "human_minus_binary_grade": 0.019128,
+          "human_minus_hard": 0.240316,
+          "human_minus_distill": 0.052228,
+          "human_minus_history_distill": 0.04671,
+          "human_minus_posterior": 0.05033,
+          "human_minus_reference": 0.04673,
+          "human_minus_free": 0.04673,
+          "human_minus_history": 0.04673
+        }
+      },
+      "truth_brier": {
+        "n": 566,
+        "scores": {
+          "hard_all_attempts": 1.193532,
+          "all_human_choices": 0.892705,
+          "human": 0.880997,
+          "ranked": 0.877578,
+          "shuffle": 0.887534,
+          "history_ranked": 0.875784,
+          "history_grade": 0.87998,
+          "mean": 0.884657,
+          "binary_grade": 0.880673,
+          "hard": 1.235078,
+          "distill": 1.091635,
+          "history_distill": 0.870926,
+          "posterior": 0.976665,
+          "reference": 1.130338,
+          "free": 1.100141,
+          "history": 0.871002
+        },
+        "differences": {
+          "human_minus_hard_all_attempts": [
+            -0.312534,
+            -0.389933,
+            -0.236668
+          ],
+          "human_minus_all_human_choices": [
+            -0.011707,
+            -0.038987,
+            0.016007
+          ],
+          "human_minus_ranked": [
+            0.003419,
+            -0.005437,
+            0.011873
+          ],
+          "human_minus_shuffle": [
+            -0.006536,
+            -0.01745,
+            0.001813
+          ],
+          "human_minus_history_ranked": [
+            0.005214,
+            0.000737,
+            0.01044
+          ],
+          "human_minus_history_grade": [
+            0.001018,
+            -0.00755,
+            0.012879
+          ],
+          "human_minus_mean": [
+            -0.00366,
+            -0.015852,
+            0.006386
+          ],
+          "human_minus_binary_grade": [
+            0.000325,
+            -0.004523,
+            0.00435
+          ],
+          "human_minus_hard": [
+            -0.354081,
+            -0.439102,
+            -0.263686
+          ],
+          "human_minus_distill": [
+            -0.210637,
+            -0.286211,
+            -0.147135
+          ],
+          "human_minus_history_distill": [
+            0.010071,
+            -0.011691,
+            0.035187
+          ],
+          "human_minus_posterior": [
+            -0.095668,
+            -0.151676,
+            -0.050233
+          ],
+          "human_minus_reference": [
+            -0.249341,
+            -0.326392,
+            -0.177577
+          ],
+          "human_minus_free": [
+            -0.219143,
+            -0.298567,
+            -0.145286
+          ],
+          "human_minus_history": [
+            0.009996,
+            -0.011684,
+            0.035326
+          ]
+        },
+        "acquisition_sd": {
+          "human_minus_hard_all_attempts": 0.051012,
+          "human_minus_all_human_choices": 0.011441,
+          "human_minus_ranked": 0.007788,
+          "human_minus_shuffle": 0.00892,
+          "human_minus_history_ranked": 0.007535,
+          "human_minus_history_grade": 0.005494,
+          "human_minus_mean": 0.005932,
+          "human_minus_binary_grade": 0.003516,
+          "human_minus_hard": 0.041968,
+          "human_minus_distill": 0.012363,
+          "human_minus_history_distill": 0.00788,
+          "human_minus_posterior": 0.01786,
+          "human_minus_reference": 0.007891,
+          "human_minus_free": 0.007891,
+          "human_minus_history": 0.007891
+        }
+      },
+      "people_accuracy": {
+        "n": 566,
+        "scores": {
+          "hard_all_attempts": 0.196025,
+          "all_human_choices": 0.215283,
+          "human": 0.205477,
+          "ranked": 0.198145,
+          "shuffle": 0.189399,
+          "history_ranked": 0.212986,
+          "history_grade": 0.216431,
+          "mean": 0.185777,
+          "binary_grade": 0.201148,
+          "hard": 0.205654,
+          "distill": 0.195583,
+          "history_distill": 0.242226,
+          "posterior": 0.202739,
+          "reference": 0.187279,
+          "free": 0.190813,
+          "history": 0.243816
+        },
+        "differences": {
+          "human_minus_hard_all_attempts": [
+            0.009452,
+            -0.02383,
+            0.050623
+          ],
+          "human_minus_all_human_choices": [
+            -0.009806,
+            -0.04399,
+            0.022316
+          ],
+          "human_minus_ranked": [
+            0.007332,
+            -0.016867,
+            0.031286
+          ],
+          "human_minus_shuffle": [
+            0.016078,
+            -0.001423,
+            0.036921
+          ],
+          "human_minus_history_ranked": [
+            -0.007509,
+            -0.025366,
+            0.010017
+          ],
+          "human_minus_history_grade": [
+            -0.010954,
+            -0.034097,
+            0.00885
+          ],
+          "human_minus_mean": [
+            0.0197,
+            -0.002818,
+            0.046874
+          ],
+          "human_minus_binary_grade": [
+            0.004329,
+            -0.003196,
+            0.013168
+          ],
+          "human_minus_hard": [
+            -0.000177,
+            -0.024099,
+            0.028328
+          ],
+          "human_minus_distill": [
+            0.009894,
+            -0.038658,
+            0.060387
+          ],
+          "human_minus_history_distill": [
+            -0.036749,
+            -0.084607,
+            0.004665
+          ],
+          "human_minus_posterior": [
+            0.002739,
+            -0.018635,
+            0.022851
+          ],
+          "human_minus_reference": [
+            0.018198,
+            -0.035933,
+            0.075681
+          ],
+          "human_minus_free": [
+            0.014664,
+            -0.041153,
+            0.068163
+          ],
+          "human_minus_history": [
+            -0.038339,
+            -0.086148,
+            0.003709
+          ]
+        },
+        "acquisition_sd": {
+          "human_minus_hard_all_attempts": 0.016527,
+          "human_minus_all_human_choices": 0.019569,
+          "human_minus_ranked": 0.013592,
+          "human_minus_shuffle": 0.016603,
+          "human_minus_history_ranked": 0.009709,
+          "human_minus_history_grade": 0.009653,
+          "human_minus_mean": 0.010698,
+          "human_minus_binary_grade": 0.010913,
+          "human_minus_hard": 0.018467,
+          "human_minus_distill": 0.012206,
+          "human_minus_history_distill": 0.01007,
+          "human_minus_posterior": 0.012643,
+          "human_minus_reference": 0.010191,
+          "human_minus_free": 0.010191,
+          "human_minus_history": 0.010191
+        }
+      },
+      "people_confidence_gap": {
+        "n": 566,
+        "scores": {
+          "hard_all_attempts": 0.416427,
+          "all_human_choices": 0.068992,
+          "human": 0.013104,
+          "ranked": 0.022434,
+          "shuffle": 0.025499,
+          "history_ranked": 0.006879,
+          "history_grade": 0.006739,
+          "mean": 0.038786,
+          "binary_grade": 0.007265,
+          "hard": 0.465972,
+          "distill": 0.328525,
+          "history_distill": 0.005167,
+          "posterior": 0.224036,
+          "reference": 0.357823,
+          "free": 0.332354,
+          "history": 0.003853
+        },
+        "differences": {
+          "human_minus_hard_all_attempts": [
+            -0.403323,
+            -0.447824,
+            -0.358567
+          ],
+          "human_minus_all_human_choices": [
+            -0.055889,
+            -0.090605,
+            -0.015785
+          ],
+          "human_minus_ranked": [
+            -0.00933,
+            -0.033374,
+            0.015341
+          ],
+          "human_minus_shuffle": [
+            -0.012395,
+            -0.03421,
+            0.005658
+          ],
+          "human_minus_history_ranked": [
+            0.006225,
+            -0.01245,
+            0.02436
+          ],
+          "human_minus_history_grade": [
+            0.006365,
+            -0.013612,
+            0.028204
+          ],
+          "human_minus_mean": [
+            -0.025682,
+            -0.053862,
+            -0.001586
+          ],
+          "human_minus_binary_grade": [
+            0.005839,
+            -0.003661,
+            0.01364
+          ],
+          "human_minus_hard": [
+            -0.452868,
+            -0.490863,
+            -0.414705
+          ],
+          "human_minus_distill": [
+            -0.315421,
+            -0.375464,
+            -0.254458
+          ],
+          "human_minus_history_distill": [
+            0.007937,
+            -0.038356,
+            0.062045
+          ],
+          "human_minus_posterior": [
+            -0.210932,
+            -0.24256,
+            -0.175623
+          ],
+          "human_minus_reference": [
+            -0.344719,
+            -0.411475,
+            -0.273332
+          ],
+          "human_minus_free": [
+            -0.31925,
+            -0.388115,
+            -0.252248
+          ],
+          "human_minus_history": [
+            0.009251,
+            -0.037919,
+            0.06298
+          ]
+        },
+        "acquisition_sd": {
+          "human_minus_hard_all_attempts": 0.0373,
+          "human_minus_all_human_choices": 0.027624,
+          "human_minus_ranked": 0.019303,
+          "human_minus_shuffle": 0.021663,
+          "human_minus_history_ranked": 0.013947,
+          "human_minus_history_grade": 0.012335,
+          "human_minus_mean": 0.012918,
+          "human_minus_binary_grade": 0.014692,
+          "human_minus_hard": 0.036331,
+          "human_minus_distill": 0.019731,
+          "human_minus_history_distill": 0.016038,
+          "human_minus_posterior": 0.026094,
+          "human_minus_reference": 0.016177,
+          "human_minus_free": 0.016177,
+          "human_minus_history": 0.016177
+        }
+      },
+      "people_nll": {
+        "n": 566,
+        "scores": {
+          "hard_all_attempts": 3.672656,
+          "all_human_choices": 2.445679,
+          "human": 2.434143,
+          "ranked": 2.432094,
+          "shuffle": 2.469529,
+          "history_ranked": 2.397805,
+          "history_grade": 2.402295,
+          "mean": 2.463031,
+          "binary_grade": 2.441079,
+          "hard": 4.052595,
+          "distill": 3.004203,
+          "history_distill": 2.328932,
+          "posterior": 2.629221,
+          "reference": 3.135015,
+          "free": 3.027226,
+          "history": 2.329235
+        },
+        "differences": {
+          "human_minus_hard_all_attempts": [
+            -1.238513,
+            -1.617448,
+            -0.906511
+          ],
+          "human_minus_all_human_choices": [
+            -0.011536,
+            -0.074345,
+            0.050292
+          ],
+          "human_minus_ranked": [
+            0.002048,
+            -0.023403,
+            0.029604
+          ],
+          "human_minus_shuffle": [
+            -0.035386,
+            -0.061969,
+            -0.013528
+          ],
+          "human_minus_history_ranked": [
+            0.036337,
+            0.02314,
+            0.052426
+          ],
+          "human_minus_history_grade": [
+            0.031848,
+            0.007397,
+            0.061394
+          ],
+          "human_minus_mean": [
+            -0.028888,
+            -0.059634,
+            -0.001823
+          ],
+          "human_minus_binary_grade": [
+            -0.006936,
+            -0.016546,
+            0.001634
+          ],
+          "human_minus_hard": [
+            -1.618452,
+            -2.097998,
+            -1.207733
+          ],
+          "human_minus_distill": [
+            -0.570061,
+            -0.856507,
+            -0.311828
+          ],
+          "human_minus_history_distill": [
+            0.105211,
+            0.051171,
+            0.166542
+          ],
+          "human_minus_posterior": [
+            -0.195078,
+            -0.322205,
+            -0.070834
+          ],
+          "human_minus_reference": [
+            -0.700872,
+            -0.99851,
+            -0.417132
+          ],
+          "human_minus_free": [
+            -0.593084,
+            -0.878615,
+            -0.32964
+          ],
+          "human_minus_history": [
+            0.104908,
+            0.050092,
+            0.166922
+          ]
+        },
+        "acquisition_sd": {
+          "human_minus_hard_all_attempts": 0.33163,
+          "human_minus_all_human_choices": 0.034256,
+          "human_minus_ranked": 0.022401,
+          "human_minus_shuffle": 0.027775,
+          "human_minus_history_ranked": 0.020443,
+          "human_minus_history_grade": 0.017029,
+          "human_minus_mean": 0.019881,
+          "human_minus_binary_grade": 0.013405,
+          "human_minus_hard": 0.34958,
+          "human_minus_distill": 0.044925,
+          "human_minus_history_distill": 0.020781,
+          "human_minus_posterior": 0.062663,
+          "human_minus_reference": 0.020808,
+          "human_minus_free": 0.020808,
+          "human_minus_history": 0.020808
+        }
+      },
+      "people_brier": {
+        "n": 566,
+        "scores": {
+          "hard_all_attempts": 1.127137,
+          "all_human_choices": 0.897637,
+          "human": 0.891653,
+          "ranked": 0.89123,
+          "shuffle": 0.897281,
+          "history_ranked": 0.884914,
+          "history_grade": 0.884882,
+          "mean": 0.89728,
+          "binary_grade": 0.890939,
+          "hard": 1.168706,
+          "distill": 1.026099,
+          "history_distill": 0.871528,
+          "posterior": 0.971019,
+          "reference": 1.05282,
+          "free": 1.032489,
+          "history": 0.871595
+        },
+        "differences": {
+          "human_minus_hard_all_attempts": [
+            -0.235484,
+            -0.290263,
+            -0.173944
+          ],
+          "human_minus_all_human_choices": [
+            -0.005984,
+            -0.023193,
+            0.011418
+          ],
+          "human_minus_ranked": [
+            0.000424,
+            -0.006415,
+            0.00793
+          ],
+          "human_minus_shuffle": [
+            -0.005628,
+            -0.012503,
+            0.000801
+          ],
+          "human_minus_history_ranked": [
+            0.006739,
+            0.003347,
+            0.01031
+          ],
+          "human_minus_history_grade": [
+            0.006772,
+            0.000479,
+            0.015209
+          ],
+          "human_minus_mean": [
+            -0.005627,
+            -0.014382,
+            0.00171
+          ],
+          "human_minus_binary_grade": [
+            0.000714,
+            -0.002594,
+            0.004298
+          ],
+          "human_minus_hard": [
+            -0.277053,
+            -0.339647,
+            -0.211831
+          ],
+          "human_minus_distill": [
+            -0.134445,
+            -0.195921,
+            -0.072878
+          ],
+          "human_minus_history_distill": [
+            0.020125,
+            0.005807,
+            0.037688
+          ],
+          "human_minus_posterior": [
+            -0.079366,
+            -0.120081,
+            -0.039379
+          ],
+          "human_minus_reference": [
+            -0.161167,
+            -0.226658,
+            -0.091311
+          ],
+          "human_minus_free": [
+            -0.140836,
+            -0.203602,
+            -0.076082
+          ],
+          "human_minus_history": [
+            0.020059,
+            0.005566,
+            0.037712
+          ]
+        },
+        "acquisition_sd": {
+          "human_minus_hard_all_attempts": 0.042188,
+          "human_minus_all_human_choices": 0.008796,
+          "human_minus_ranked": 0.006385,
+          "human_minus_shuffle": 0.006502,
+          "human_minus_history_ranked": 0.005732,
+          "human_minus_history_grade": 0.004871,
+          "human_minus_mean": 0.004917,
+          "human_minus_binary_grade": 0.003389,
+          "human_minus_hard": 0.035692,
+          "human_minus_distill": 0.009194,
+          "human_minus_history_distill": 0.005803,
+          "human_minus_posterior": 0.01491,
+          "human_minus_reference": 0.005807,
+          "human_minus_free": 0.005807,
+          "human_minus_history": 0.005807
+        }
+      },
+      "high_brier": {
+        "n": 153,
+        "scores": {
+          "human": 0.269757,
+          "ranked": 0.211215,
+          "shuffle": 0.366613,
+          "history_ranked": 0.211511,
+          "history_grade": 0.209098,
+          "historical_pseudo": 0.173146,
+          "history": 0.177004,
+          "global": 0.387807,
+          "level": 0.32413,
+          "category_and_level": 0.346691,
+          "simple": 0.243347,
+          "posterior": 0.205588,
+          "history_plus_human": 0.176739,
+          "history_plus_ranked": 0.175973,
+          "history_plus_historical_pseudo": 0.176978
+        },
+        "differences": {
+          "human_minus_ranked": [
+            0.058542,
+            -0.031766,
+            0.125255
+          ],
+          "human_minus_shuffle": [
+            -0.096857,
+            -0.157704,
+            -0.033232
+          ],
+          "human_minus_history_ranked": [
+            0.058246,
+            -0.035022,
+            0.124404
+          ],
+          "human_minus_history_grade": [
+            0.060659,
+            0.003513,
+            0.107618
+          ],
+          "human_minus_historical_pseudo": [
+            0.096611,
+            0.069065,
+            0.121537
+          ],
+          "human_minus_history": [
+            0.092753,
+            0.068788,
+            0.117305
+          ],
+          "human_minus_global": [
+            -0.11805,
+            -0.197654,
+            -0.029621
+          ],
+          "human_minus_level": [
+            -0.054373,
+            -0.124172,
+            0.018948
+          ],
+          "human_minus_category_and_level": [
+            -0.076934,
+            -0.143967,
+            -0.007664
+          ],
+          "human_minus_simple": [
+            0.026409,
+            -0.009256,
+            0.05779
+          ],
+          "human_minus_posterior": [
+            0.064168,
+            -0.02744,
+            0.123261
+          ],
+          "human_minus_history_plus_human": [
+            0.093018,
+            0.07127,
+            0.116349
+          ],
+          "human_minus_history_plus_ranked": [
+            0.093784,
+            0.069484,
+            0.118607
+          ],
+          "human_minus_history_plus_historical_pseudo": [
+            0.092779,
+            0.068924,
+            0.117331
+          ],
+          "history_plus_human_minus_history_ranked": [
+            -0.034772,
+            -0.120043,
+            0.021691
+          ],
+          "history_plus_human_minus_history_grade": [
+            -0.032359,
+            -0.083181,
+            0.004999
+          ],
+          "history_plus_human_minus_history": [
+            -0.000265,
+            -0.002745,
+            0.001444
+          ],
+          "history_plus_human_minus_history_plus_ranked": [
+            0.000766,
+            -0.004006,
+            0.004166
+          ],
+          "history_plus_human_minus_history_plus_historical_pseudo": [
+            -0.000239,
+            -0.002665,
+            0.001451
+          ]
+        },
+        "acquisition_sd": {
+          "human_minus_ranked": 0.08542,
+          "human_minus_shuffle": 0.113965,
+          "human_minus_history_ranked": 0.084734,
+          "human_minus_history_grade": 0.085723,
+          "human_minus_historical_pseudo": 0.0857,
+          "human_minus_history": 0.084573,
+          "human_minus_global": 0.077454,
+          "human_minus_level": 0.07068,
+          "human_minus_category_and_level": 0.06772,
+          "human_minus_simple": 0.037048,
+          "human_minus_posterior": 0.084573,
+          "human_minus_history_plus_human": 0.083928,
+          "human_minus_history_plus_ranked": 0.084381,
+          "human_minus_history_plus_historical_pseudo": 0.08457,
+          "history_plus_human_minus_history_ranked": 0.010387,
+          "history_plus_human_minus_history_grade": 0.019214,
+          "history_plus_human_minus_history": 0.001575,
+          "history_plus_human_minus_history_plus_ranked": 0.002306,
+          "history_plus_human_minus_history_plus_historical_pseudo": 0.001571
+        }
+      }
+    }
+  },
+  "challenge": {
+    "cost": [
+      {
+        "history_panel": 0,
+        "reference_votes": 3715,
+        "source_photos": 65,
+        "attempts": 65,
+        "pass_average": 38.15,
+        "pass_range": [
+          32,
+          43
+        ],
+        "grade_reliability": [
+          0.41391509433962265,
+          0.7349081364829396,
+          0.9358669833729216
+        ]
+      },
+      {
+        "history_panel": 1,
+        "reference_votes": 3560,
+        "source_photos": 65,
+        "attempts": 65,
+        "pass_average": 38.15,
+        "pass_range": [
+          34,
+          44
+        ],
+        "grade_reliability": [
+          0.4069767441860465,
+          0.7544910179640718,
+          0.943342776203966
+        ]
+      },
+      {
+        "history_panel": 2,
+        "reference_votes": 3586,
+        "source_photos": 66,
+        "attempts": 66,
+        "pass_average": 37.95,
+        "pass_range": [
+          34,
+          44
+        ],
+        "grade_reliability": [
+          0.42286348501664817,
+          0.7997448979591837,
+          0.9479221462388217
+        ]
+      }
+    ],
+    "dense_miss": {
+      "truth_accuracy": {
+        "n": 1621,
+        "scores": {
+          "hard_all_attempts": 0.701573,
+          "all_human_choices": 0.632788,
+          "human": 0.697841,
+          "ranked": 0.732357,
+          "shuffle": 0.706107,
+          "history_ranked": 0.726095,
+          "history_grade": 0.708729,
+          "mean": 0.708513,
+          "binary_grade": 0.698273,
+          "hard": 0.688464,
+          "distill": 0.735256,
+          "history_distill": 0.701789,
+          "posterior": 0.730753,
+          "reference": 0.736582,
+          "free": 0.732881,
+          "history": 0.700185
+        },
+        "differences": {
+          "human_minus_hard_all_attempts": [
+            -0.003732,
+            -0.023326,
+            0.015679
+          ],
+          "human_minus_all_human_choices": [
+            0.065052,
+            0.037843,
+            0.09617
+          ],
+          "human_minus_ranked": [
+            -0.034516,
+            -0.056713,
+            -0.01781
+          ],
+          "human_minus_shuffle": [
+            -0.008267,
+            -0.017683,
+            0.000694
+          ],
+          "human_minus_history_ranked": [
+            -0.028254,
+            -0.044077,
+            -0.015578
+          ],
+          "human_minus_history_grade": [
+            -0.010888,
+            -0.021821,
+            -0.001268
+          ],
+          "human_minus_mean": [
+            -0.010672,
+            -0.019074,
+            -0.00332
+          ],
+          "human_minus_binary_grade": [
+            -0.000432,
+            -0.00455,
+            0.003888
+          ],
+          "human_minus_hard": [
+            0.009377,
+            -0.004088,
+            0.022855
+          ],
+          "human_minus_distill": [
+            -0.037415,
+            -0.080739,
+            -0.001066
+          ],
+          "human_minus_history_distill": [
+            -0.003948,
+            -0.036525,
+            0.03067
+          ],
+          "human_minus_posterior": [
+            -0.032912,
+            -0.055894,
+            -0.014322
+          ],
+          "human_minus_reference": [
+            -0.038742,
+            -0.084433,
+            -0.000405
+          ],
+          "human_minus_free": [
+            -0.03504,
+            -0.077167,
+            0.00076
+          ],
+          "human_minus_history": [
+            -0.002344,
+            -0.03565,
+            0.031765
+          ]
+        },
+        "acquisition_sd": {
+          "human_minus_hard_all_attempts": 0.017815,
+          "human_minus_all_human_choices": 0.027761,
+          "human_minus_ranked": 0.013448,
+          "human_minus_shuffle": 0.013233,
+          "human_minus_history_ranked": 0.012787,
+          "human_minus_history_grade": 0.012972,
+          "human_minus_mean": 0.013398,
+          "human_minus_binary_grade": 0.008818,
+          "human_minus_hard": 0.019772,
+          "human_minus_distill": 0.0154,
+          "human_minus_history_distill": 0.015622,
+          "human_minus_posterior": 0.014828,
+          "human_minus_reference": 0.015113,
+          "human_minus_free": 0.015113,
+          "human_minus_history": 0.015113
+        }
+      },
+      "truth_confidence_gap": {
+        "n": 1621,
+        "scores": {
+          "hard_all_attempts": 0.051718,
+          "all_human_choices": -0.079859,
+          "human": -0.155532,
+          "ranked": -0.149025,
+          "shuffle": -0.172774,
+          "history_ranked": -0.154519,
+          "history_grade": -0.140805,
+          "mean": -0.184466,
+          "binary_grade": -0.160527,
+          "hard": 0.158253,
+          "distill": 0.050084,
+          "history_distill": -0.221049,
+          "posterior": -0.040247,
+          "reference": 0.051435,
+          "free": 0.037785,
+          "history": -0.219321
+        },
+        "differences": {
+          "human_minus_hard_all_attempts": [
+            -0.20725,
+            -0.229063,
+            -0.183105
+          ],
+          "human_minus_all_human_choices": [
+            -0.075673,
+            -0.110188,
+            -0.043508
+          ],
+          "human_minus_ranked": [
+            -0.006507,
+            -0.026086,
+            0.015837
+          ],
+          "human_minus_shuffle": [
+            0.017242,
+            0.008353,
+            0.026831
+          ],
+          "human_minus_history_ranked": [
+            -0.001012,
+            -0.015446,
+            0.016345
+          ],
+          "human_minus_history_grade": [
+            -0.014727,
+            -0.025745,
+            -0.002424
+          ],
+          "human_minus_mean": [
+            0.028934,
+            0.019088,
+            0.039747
+          ],
+          "human_minus_binary_grade": [
+            0.004996,
+            -0.000481,
+            0.010301
+          ],
+          "human_minus_hard": [
+            -0.313784,
+            -0.344548,
+            -0.284929
+          ],
+          "human_minus_distill": [
+            -0.205616,
+            -0.241101,
+            -0.162652
+          ],
+          "human_minus_history_distill": [
+            0.065517,
+            0.030281,
+            0.100684
+          ],
+          "human_minus_posterior": [
+            -0.115284,
+            -0.138105,
+            -0.091451
+          ],
+          "human_minus_reference": [
+            -0.206967,
+            -0.245846,
+            -0.163591
+          ],
+          "human_minus_free": [
+            -0.193316,
+            -0.228511,
+            -0.152505
+          ],
+          "human_minus_history": [
+            0.06379,
+            0.027852,
+            0.100429
+          ]
+        },
+        "acquisition_sd": {
+          "human_minus_hard_all_attempts": 0.018633,
+          "human_minus_all_human_choices": 0.029373,
+          "human_minus_ranked": 0.010733,
+          "human_minus_shuffle": 0.013583,
+          "human_minus_history_ranked": 0.01337,
+          "human_minus_history_grade": 0.012919,
+          "human_minus_mean": 0.015129,
+          "human_minus_binary_grade": 0.010465,
+          "human_minus_hard": 0.022894,
+          "human_minus_distill": 0.017368,
+          "human_minus_history_distill": 0.0169,
+          "human_minus_posterior": 0.017695,
+          "human_minus_reference": 0.017132,
+          "human_minus_free": 0.017132,
+          "human_minus_history": 0.017132
+        }
+      },
+      "truth_nll": {
+        "n": 1621,
+        "scores": {
+          "hard_all_attempts": 0.999245,
+          "all_human_choices": 1.231999,
+          "human": 1.111689,
+          "ranked": 1.016652,
+          "shuffle": 1.125348,
+          "history_ranked": 1.050585,
+          "history_grade": 1.086239,
+          "mean": 1.128122,
+          "binary_grade": 1.120048,
+          "hard": 1.390731,
+          "distill": 0.852325,
+          "history_distill": 1.161552,
+          "posterior": 0.936467,
+          "reference": 0.864813,
+          "free": 0.871907,
+          "history": 1.161634
+        },
+        "differences": {
+          "human_minus_hard_all_attempts": [
+            0.112444,
+            0.009377,
+            0.205652
+          ],
+          "human_minus_all_human_choices": [
+            -0.12031,
+            -0.19255,
+            -0.061548
+          ],
+          "human_minus_ranked": [
+            0.095037,
+            0.066803,
+            0.124341
+          ],
+          "human_minus_shuffle": [
+            -0.013658,
+            -0.030015,
+            0.00177
+          ],
+          "human_minus_history_ranked": [
+            0.061104,
+            0.036434,
+            0.086013
+          ],
+          "human_minus_history_grade": [
+            0.02545,
+            0.00389,
+            0.046321
+          ],
+          "human_minus_mean": [
+            -0.016433,
+            -0.036832,
+            0.000678
+          ],
+          "human_minus_binary_grade": [
+            -0.008359,
+            -0.016277,
+            -0.000739
+          ],
+          "human_minus_hard": [
+            -0.279042,
+            -0.531935,
+            -0.065907
+          ],
+          "human_minus_distill": [
+            0.259364,
+            0.137986,
+            0.370389
+          ],
+          "human_minus_history_distill": [
+            -0.049862,
+            -0.10337,
+            0.011612
+          ],
+          "human_minus_posterior": [
+            0.175222,
+            0.10568,
+            0.239981
+          ],
+          "human_minus_reference": [
+            0.246876,
+            0.12115,
+            0.360098
+          ],
+          "human_minus_free": [
+            0.239782,
+            0.120222,
+            0.346482
+          ],
+          "human_minus_history": [
+            -0.049945,
+            -0.103488,
+            0.011535
+          ]
+        },
+        "acquisition_sd": {
+          "human_minus_hard_all_attempts": 0.071534,
+          "human_minus_all_human_choices": 0.069779,
+          "human_minus_ranked": 0.028835,
+          "human_minus_shuffle": 0.032445,
+          "human_minus_history_ranked": 0.023255,
+          "human_minus_history_grade": 0.021719,
+          "human_minus_mean": 0.022361,
+          "human_minus_binary_grade": 0.017425,
+          "human_minus_hard": 0.153331,
+          "human_minus_distill": 0.039816,
+          "human_minus_history_distill": 0.039156,
+          "human_minus_posterior": 0.040954,
+          "human_minus_reference": 0.039117,
+          "human_minus_free": 0.039117,
+          "human_minus_history": 0.039117
+        }
+      },
+      "truth_brier": {
+        "n": 1621,
+        "scores": {
+          "hard_all_attempts": 0.400561,
+          "all_human_choices": 0.500323,
+          "human": 0.428488,
+          "ranked": 0.383836,
+          "shuffle": 0.429726,
+          "history_ranked": 0.400305,
+          "history_grade": 0.413432,
+          "mean": 0.433214,
+          "binary_grade": 0.430865,
+          "hard": 0.465987,
+          "distill": 0.360196,
+          "history_distill": 0.461203,
+          "posterior": 0.350833,
+          "reference": 0.363817,
+          "free": 0.371865,
+          "history": 0.461255
+        },
+        "differences": {
+          "human_minus_hard_all_attempts": [
+            0.027927,
+            -0.008535,
+            0.063632
+          ],
+          "human_minus_all_human_choices": [
+            -0.071834,
+            -0.093342,
+            -0.050422
+          ],
+          "human_minus_ranked": [
+            0.044652,
+            0.034099,
+            0.056444
+          ],
+          "human_minus_shuffle": [
+            -0.001238,
+            -0.007964,
+            0.005281
+          ],
+          "human_minus_history_ranked": [
+            0.028183,
+            0.020721,
+            0.037023
+          ],
+          "human_minus_history_grade": [
+            0.015056,
+            0.008503,
+            0.022417
+          ],
+          "human_minus_mean": [
+            -0.004725,
+            -0.012132,
+            0.002146
+          ],
+          "human_minus_binary_grade": [
+            -0.002376,
+            -0.005306,
+            0.000506
+          ],
+          "human_minus_hard": [
+            -0.037499,
+            -0.089804,
+            0.011701
+          ],
+          "human_minus_distill": [
+            0.068293,
+            0.019365,
+            0.115767
+          ],
+          "human_minus_history_distill": [
+            -0.032714,
+            -0.053266,
+            -0.010045
+          ],
+          "human_minus_posterior": [
+            0.077656,
+            0.054853,
+            0.103706
+          ],
+          "human_minus_reference": [
+            0.064671,
+            0.01356,
+            0.113177
+          ],
+          "human_minus_free": [
+            0.056624,
+            0.008809,
+            0.102426
+          ],
+          "human_minus_history": [
+            -0.032767,
+            -0.053335,
+            -0.009969
+          ]
+        },
+        "acquisition_sd": {
+          "human_minus_hard_all_attempts": 0.024526,
+          "human_minus_all_human_choices": 0.027022,
+          "human_minus_ranked": 0.011956,
+          "human_minus_shuffle": 0.01266,
+          "human_minus_history_ranked": 0.009646,
+          "human_minus_history_grade": 0.00939,
+          "human_minus_mean": 0.008991,
+          "human_minus_binary_grade": 0.006543,
+          "human_minus_hard": 0.030103,
+          "human_minus_distill": 0.015571,
+          "human_minus_history_distill": 0.015359,
+          "human_minus_posterior": 0.016221,
+          "human_minus_reference": 0.015344,
+          "human_minus_free": 0.015344,
+          "human_minus_history": 0.015344
+        }
+      },
+      "people_accuracy": {
+        "n": 1621,
+        "scores": {
+          "hard_all_attempts": 0.484392,
+          "all_human_choices": 0.46533,
+          "human": 0.486767,
+          "ranked": 0.490901,
+          "shuffle": 0.486459,
+          "history_ranked": 0.492597,
+          "history_grade": 0.489883,
+          "mean": 0.487446,
+          "binary_grade": 0.486336,
+          "hard": 0.486274,
+          "distill": 0.492227,
+          "history_distill": 0.506262,
+          "posterior": 0.492813,
+          "reference": 0.493523,
+          "free": 0.494756,
+          "history": 0.505861
+        },
+        "differences": {
+          "human_minus_hard_all_attempts": [
+            0.002375,
+            -0.00951,
+            0.014244
+          ],
+          "human_minus_all_human_choices": [
+            0.021437,
+            0.003185,
+            0.040533
+          ],
+          "human_minus_ranked": [
+            -0.004133,
+            -0.015663,
+            0.007645
+          ],
+          "human_minus_shuffle": [
+            0.000308,
+            -0.006033,
+            0.007361
+          ],
+          "human_minus_history_ranked": [
+            -0.00583,
+            -0.01554,
+            0.004154
+          ],
+          "human_minus_history_grade": [
+            -0.003115,
+            -0.011428,
+            0.006621
+          ],
+          "human_minus_mean": [
+            -0.000679,
+            -0.00706,
+            0.005799
+          ],
+          "human_minus_binary_grade": [
+            0.000432,
+            -0.003035,
+            0.004171
+          ],
+          "human_minus_hard": [
+            0.000494,
+            -0.010167,
+            0.01137
+          ],
+          "human_minus_distill": [
+            -0.00546,
+            -0.027216,
+            0.018479
+          ],
+          "human_minus_history_distill": [
+            -0.019494,
+            -0.045323,
+            0.002977
+          ],
+          "human_minus_posterior": [
+            -0.006046,
+            -0.020694,
+            0.008367
+          ],
+          "human_minus_reference": [
+            -0.006755,
+            -0.029116,
+            0.018868
+          ],
+          "human_minus_free": [
+            -0.007989,
+            -0.031408,
+            0.014986
+          ],
+          "human_minus_history": [
+            -0.019093,
+            -0.044328,
+            0.003645
+          ]
+        },
+        "acquisition_sd": {
+          "human_minus_hard_all_attempts": 0.00926,
+          "human_minus_all_human_choices": 0.011246,
+          "human_minus_ranked": 0.006269,
+          "human_minus_shuffle": 0.00753,
+          "human_minus_history_ranked": 0.008094,
+          "human_minus_history_grade": 0.006588,
+          "human_minus_mean": 0.006211,
+          "human_minus_binary_grade": 0.005326,
+          "human_minus_hard": 0.008907,
+          "human_minus_distill": 0.006824,
+          "human_minus_history_distill": 0.006885,
+          "human_minus_posterior": 0.007458,
+          "human_minus_reference": 0.006727,
+          "human_minus_free": 0.006727,
+          "human_minus_history": 0.006727
+        }
+      },
+      "people_confidence_gap": {
+        "n": 1621,
+        "scores": {
+          "hard_all_attempts": 0.268899,
+          "all_human_choices": 0.0876,
+          "human": 0.055542,
+          "ranked": 0.092431,
+          "shuffle": 0.046874,
+          "history_ranked": 0.078979,
+          "history_grade": 0.078042,
+          "mean": 0.036601,
+          "binary_grade": 0.05141,
+          "hard": 0.360443,
+          "distill": 0.293113,
+          "history_distill": -0.025521,
+          "posterior": 0.197692,
+          "reference": 0.294495,
+          "free": 0.275909,
+          "history": -0.024997
+        },
+        "differences": {
+          "human_minus_hard_all_attempts": [
+            -0.213357,
+            -0.236088,
+            -0.191325
+          ],
+          "human_minus_all_human_choices": [
+            -0.032058,
+            -0.058692,
+            -0.006401
+          ],
+          "human_minus_ranked": [
+            -0.036889,
+            -0.051846,
+            -0.021376
+          ],
+          "human_minus_shuffle": [
+            0.008667,
+            -0.000777,
+            0.016974
+          ],
+          "human_minus_history_ranked": [
+            -0.023437,
+            -0.0352,
+            -0.011683
+          ],
+          "human_minus_history_grade": [
+            -0.0225,
+            -0.032807,
+            -0.012945
+          ],
+          "human_minus_mean": [
+            0.01894,
+            0.008973,
+            0.027823
+          ],
+          "human_minus_binary_grade": [
+            0.004132,
+            -0.001281,
+            0.009069
+          ],
+          "human_minus_hard": [
+            -0.304901,
+            -0.336544,
+            -0.275527
+          ],
+          "human_minus_distill": [
+            -0.237571,
+            -0.274087,
+            -0.205175
+          ],
+          "human_minus_history_distill": [
+            0.081063,
+            0.056926,
+            0.108975
+          ],
+          "human_minus_posterior": [
+            -0.14215,
+            -0.164133,
+            -0.119773
+          ],
+          "human_minus_reference": [
+            -0.238953,
+            -0.276205,
+            -0.204072
+          ],
+          "human_minus_free": [
+            -0.220367,
+            -0.255483,
+            -0.186016
+          ],
+          "human_minus_history": [
+            0.080538,
+            0.055518,
+            0.108821
+          ]
+        },
+        "acquisition_sd": {
+          "human_minus_hard_all_attempts": 0.016452,
+          "human_minus_all_human_choices": 0.019643,
+          "human_minus_ranked": 0.00981,
+          "human_minus_shuffle": 0.014393,
+          "human_minus_history_ranked": 0.010048,
+          "human_minus_history_grade": 0.009598,
+          "human_minus_mean": 0.009455,
+          "human_minus_binary_grade": 0.009679,
+          "human_minus_hard": 0.017802,
+          "human_minus_distill": 0.015797,
+          "human_minus_history_distill": 0.016056,
+          "human_minus_posterior": 0.017375,
+          "human_minus_reference": 0.016166,
+          "human_minus_free": 0.016166,
+          "human_minus_history": 0.016166
+        }
+      },
+      "people_nll": {
+        "n": 1621,
+        "scores": {
+          "hard_all_attempts": 2.385552,
+          "all_human_choices": 1.877527,
+          "human": 1.786207,
+          "ranked": 1.828866,
+          "shuffle": 1.801811,
+          "history_ranked": 1.78839,
+          "history_grade": 1.791351,
+          "mean": 1.807946,
+          "binary_grade": 1.793554,
+          "hard": 3.627768,
+          "distill": 2.573545,
+          "history_distill": 1.680054,
+          "posterior": 2.060196,
+          "reference": 2.62398,
+          "free": 2.468605,
+          "history": 1.680157
+        },
+        "differences": {
+          "human_minus_hard_all_attempts": [
+            -0.599344,
+            -0.758801,
+            -0.454319
+          ],
+          "human_minus_all_human_choices": [
+            -0.09132,
+            -0.160619,
+            -0.025337
+          ],
+          "human_minus_ranked": [
+            -0.042659,
+            -0.080626,
+            -0.009637
+          ],
+          "human_minus_shuffle": [
+            -0.015603,
+            -0.033904,
+            0.001417
+          ],
+          "human_minus_history_ranked": [
+            -0.002183,
+            -0.02679,
+            0.019337
+          ],
+          "human_minus_history_grade": [
+            -0.005143,
+            -0.025574,
+            0.012887
+          ],
+          "human_minus_mean": [
+            -0.021739,
+            -0.041222,
+            -0.003216
+          ],
+          "human_minus_binary_grade": [
+            -0.007347,
+            -0.016233,
+            0.002721
+          ],
+          "human_minus_hard": [
+            -1.841561,
+            -2.19503,
+            -1.482921
+          ],
+          "human_minus_distill": [
+            -0.787338,
+            -0.994454,
+            -0.587204
+          ],
+          "human_minus_history_distill": [
+            0.106154,
+            0.056879,
+            0.163776
+          ],
+          "human_minus_posterior": [
+            -0.273988,
+            -0.393592,
+            -0.174924
+          ],
+          "human_minus_reference": [
+            -0.837773,
+            -1.060467,
+            -0.630253
+          ],
+          "human_minus_free": [
+            -0.682398,
+            -0.868266,
+            -0.501949
+          ],
+          "human_minus_history": [
+            0.10605,
+            0.05671,
+            0.163703
+          ]
+        },
+        "acquisition_sd": {
+          "human_minus_hard_all_attempts": 0.137451,
+          "human_minus_all_human_choices": 0.051906,
+          "human_minus_ranked": 0.024847,
+          "human_minus_shuffle": 0.026083,
+          "human_minus_history_ranked": 0.023549,
+          "human_minus_history_grade": 0.017894,
+          "human_minus_mean": 0.022685,
+          "human_minus_binary_grade": 0.015821,
+          "human_minus_hard": 0.362339,
+          "human_minus_distill": 0.023887,
+          "human_minus_history_distill": 0.02244,
+          "human_minus_posterior": 0.039951,
+          "human_minus_reference": 0.022439,
+          "human_minus_free": 0.022439,
+          "human_minus_history": 0.022439
+        }
+      },
+      "people_brier": {
+        "n": 1621,
+        "scores": {
+          "hard_all_attempts": 0.756176,
+          "all_human_choices": 0.687342,
+          "human": 0.660176,
+          "ranked": 0.667975,
+          "shuffle": 0.661758,
+          "history_ranked": 0.66086,
+          "history_grade": 0.662751,
+          "mean": 0.665054,
+          "binary_grade": 0.662685,
+          "hard": 0.838163,
+          "distill": 0.759685,
+          "history_distill": 0.634304,
+          "posterior": 0.709073,
+          "reference": 0.763829,
+          "free": 0.749655,
+          "history": 0.634333
+        },
+        "differences": {
+          "human_minus_hard_all_attempts": [
+            -0.096,
+            -0.12332,
+            -0.070625
+          ],
+          "human_minus_all_human_choices": [
+            -0.027166,
+            -0.044684,
+            -0.009509
+          ],
+          "human_minus_ranked": [
+            -0.007798,
+            -0.016948,
+            0.001303
+          ],
+          "human_minus_shuffle": [
+            -0.001582,
+            -0.006904,
+            0.003129
+          ],
+          "human_minus_history_ranked": [
+            -0.000684,
+            -0.007268,
+            0.005981
+          ],
+          "human_minus_history_grade": [
+            -0.002574,
+            -0.008056,
+            0.003012
+          ],
+          "human_minus_mean": [
+            -0.004878,
+            -0.010659,
+            0.000569
+          ],
+          "human_minus_binary_grade": [
+            -0.002509,
+            -0.005372,
+            0.000231
+          ],
+          "human_minus_hard": [
+            -0.177987,
+            -0.216734,
+            -0.138474
+          ],
+          "human_minus_distill": [
+            -0.099509,
+            -0.13793,
+            -0.062216
+          ],
+          "human_minus_history_distill": [
+            0.025872,
+            0.010245,
+            0.044
+          ],
+          "human_minus_posterior": [
+            -0.048897,
+            -0.072131,
+            -0.025681
+          ],
+          "human_minus_reference": [
+            -0.103652,
+            -0.143262,
+            -0.064987
+          ],
+          "human_minus_free": [
+            -0.089479,
+            -0.126424,
+            -0.054883
+          ],
+          "human_minus_history": [
+            0.025844,
+            0.010176,
+            0.044007
+          ]
+        },
+        "acquisition_sd": {
+          "human_minus_hard_all_attempts": 0.015181,
+          "human_minus_all_human_choices": 0.00886,
+          "human_minus_ranked": 0.005778,
+          "human_minus_shuffle": 0.005819,
+          "human_minus_history_ranked": 0.005941,
+          "human_minus_history_grade": 0.004825,
+          "human_minus_mean": 0.005151,
+          "human_minus_binary_grade": 0.003497,
+          "human_minus_hard": 0.021666,
+          "human_minus_distill": 0.005044,
+          "human_minus_history_distill": 0.004998,
+          "human_minus_posterior": 0.007693,
+          "human_minus_reference": 0.004997,
+          "human_minus_free": 0.004997,
+          "human_minus_history": 0.004997
+        }
+      },
+      "high_brier": {
+        "n": 829,
+        "scores": {
+          "human": 0.261944,
+          "ranked": 0.274395,
+          "shuffle": 0.302878,
+          "history_ranked": 0.24854,
+          "history_grade": 0.237844,
+          "historical_pseudo": 0.205749,
+          "history": 0.20071,
+          "global": 0.260271,
+          "level": 0.261416,
+          "category_and_level": 0.283719,
+          "simple": 0.255529,
+          "posterior": 0.382343,
+          "history_plus_human": 0.201075,
+          "history_plus_ranked": 0.20041,
+          "history_plus_historical_pseudo": 0.20062
+        },
+        "differences": {
+          "human_minus_ranked": [
+            -0.012451,
+            -0.043423,
+            0.017472
+          ],
+          "human_minus_shuffle": [
+            -0.040935,
+            -0.06462,
+            -0.017494
+          ],
+          "human_minus_history_ranked": [
+            0.013404,
+            -0.013738,
+            0.041018
+          ],
+          "human_minus_history_grade": [
+            0.0241,
+            0.001518,
+            0.047302
+          ],
+          "human_minus_historical_pseudo": [
+            0.056195,
+            0.035921,
+            0.078309
+          ],
+          "human_minus_history": [
+            0.061233,
+            0.039175,
+            0.083687
+          ],
+          "human_minus_global": [
+            0.001672,
+            -0.024006,
+            0.029519
+          ],
+          "human_minus_level": [
+            0.000528,
+            -0.027022,
+            0.026811
+          ],
+          "human_minus_category_and_level": [
+            -0.021775,
+            -0.03613,
+            -0.009094
+          ],
+          "human_minus_simple": [
+            0.006415,
+            -0.018573,
+            0.030789
+          ],
+          "human_minus_posterior": [
+            -0.1204,
+            -0.175476,
+            -0.068968
+          ],
+          "human_minus_history_plus_human": [
+            0.060868,
+            0.039335,
+            0.082638
+          ],
+          "human_minus_history_plus_ranked": [
+            0.061534,
+            0.039465,
+            0.083737
+          ],
+          "human_minus_history_plus_historical_pseudo": [
+            0.061323,
+            0.039245,
+            0.083723
+          ],
+          "history_plus_human_minus_history_ranked": [
+            -0.047464,
+            -0.070247,
+            -0.027516
+          ],
+          "history_plus_human_minus_history_grade": [
+            -0.036769,
+            -0.053499,
+            -0.022133
+          ],
+          "history_plus_human_minus_history": [
+            0.000365,
+            -0.001327,
+            0.001747
+          ],
+          "history_plus_human_minus_history_plus_ranked": [
+            0.000666,
+            -0.001569,
+            0.002561
+          ],
+          "history_plus_human_minus_history_plus_historical_pseudo": [
+            0.000455,
+            -0.001199,
+            0.001823
+          ]
+        },
+        "acquisition_sd": {
+          "human_minus_ranked": 0.013724,
+          "human_minus_shuffle": 0.016218,
+          "human_minus_history_ranked": 0.011673,
+          "human_minus_history_grade": 0.011906,
+          "human_minus_historical_pseudo": 0.012226,
+          "human_minus_history": 0.011676,
+          "human_minus_global": 0.010831,
+          "human_minus_level": 0.011528,
+          "human_minus_category_and_level": 0.007449,
+          "human_minus_simple": 0.011971,
+          "human_minus_posterior": 0.011676,
+          "human_minus_history_plus_human": 0.011628,
+          "human_minus_history_plus_ranked": 0.011484,
+          "human_minus_history_plus_historical_pseudo": 0.011663,
+          "history_plus_human_minus_history_ranked": 0.010703,
+          "history_plus_human_minus_history_grade": 0.010429,
+          "history_plus_human_minus_history": 0.000408,
+          "history_plus_human_minus_history_plus_ranked": 0.000491,
+          "history_plus_human_minus_history_plus_historical_pseudo": 0.000407
+        }
+      }
+    }
+  }
+}
