@@ -1,0 +1,512 @@
+{"id": "005e82903658d5b7", "point": [0.355, 0.45], "raw": "```json\n[\n\t{\"point_2d\": [355, 450], \"label\": \"disconnected hair\"}\n]\n```", "seconds": 6.761, "tokens": 643}
+{"id": "00ee911cc04bb562", "point": [0.85, 0.85], "raw": "```json\n[\n    {\"point_2d\": [850, 850], \"label\": \"distorted object\"}\n]\n```", "seconds": 2.521, "tokens": 643}
+{"id": "014c600157b85116", "point": [0.555, 0.65], "raw": "```json\n[\n\t{\"point_2d\": [555, 650], \"label\": \"distorted hand\"}\n]\n```", "seconds": 1.802, "tokens": 643}
+{"id": "01a95bbd467632ef", "point": [0.496, 0.496], "raw": "```json\n[\n\t{\"point_2d\": [496, 496], \"label\": \"strawberry\"}\n]\n```", "seconds": 1.954, "tokens": 643}
+{"id": "04ca70c47e8081e0", "point": [0.885, 0.81], "raw": "```json\n[\n\t{\"point_2d\": [885, 810], \"label\": \"anatomy error\"}\n]\n```", "seconds": 2.191, "tokens": 643}
+{"id": "0556064d2ea6d840", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"fire\"}\n]\n```", "seconds": 2.653, "tokens": 643}
+{"id": "06703a4ad1a7390c", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.645, "tokens": 643}
+{"id": "0705c04b024ee31e", "point": [0.455, 0.455], "raw": "```json\n[\n\t{\"point_2d\": [455, 455], \"label\": \"floating hair\"}\n]\n```", "seconds": 1.037, "tokens": 643}
+{"id": "07bdd38b22463854", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.761, "tokens": 643}
+{"id": "07f26e8dad43e198", "point": [0.492, 0.611], "raw": "```json\n[\n\t{\"point_2d\": [492, 611], \"label\": \"person\"}\n]\n```", "seconds": 1.412, "tokens": 643}
+{"id": "087d3217f7af2ebd", "point": [0.262, 0.55], "raw": "```json\n[\n\t{\"point_2d\": [262, 550], \"label\": \"glowing blue light\"}\n]\n```", "seconds": 1.493, "tokens": 643}
+{"id": "092f575efd861a79", "point": [0.5, 0.5], "raw": "```json\n{\n    \"error_type\": \"anatomy error\",\n    \"point_2d\": [\n        500,\n        500\n    ]\n}\n```", "seconds": 2.707, "tokens": 643}
+{"id": "0a935bf3b2952b0c", "point": [0.496, 0.496], "raw": "```json\n[\n    {\"point_2d\": [496, 496], \"label\": \"text is missing\"}\n]\n```", "seconds": 1.176, "tokens": 643}
+{"id": "0adae62e85fc52fd", "point": [0.29, 0.265], "raw": "```json\n[\n\t{\"point_2d\": [290, 265], \"label\": \"moon\"}\n]\n```", "seconds": 2.086, "tokens": 643}
+{"id": "0aef55fe9b4f93c7", "point": [0.492, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [492, 500], \"label\": \"face\"}\n]\n```", "seconds": 2.156, "tokens": 643}
+{"id": "0aefbd291b2c2bc1", "point": [0.355, 0.815], "raw": "```json\n[\n\t{\"point_2d\": [355, 815], \"label\": \"fire is not realistic\"}\n]\n```", "seconds": 2.158, "tokens": 643}
+{"id": "0b27c7f194805b18", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"text is blurry\"}\n]\n```", "seconds": 2.275, "tokens": 643}
+{"id": "0b8407ea135a88ed", "point": [0.25, 0.85], "raw": "```json\n[\n\t{\"point_2d\": [250, 850], \"label\": \"floating pole\"}\n]\n```", "seconds": 2.109, "tokens": 643}
+{"id": "0c408f7a855548dc", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"anatomy error\"}\n]\n```", "seconds": 2.161, "tokens": 643}
+{"id": "0d123c5617edf53a", "point": [0.496, 0.5], "raw": "```json\n[\n    {\"point_2d\": [496, 500], \"label\": \"distorted face\"}\n]\n```", "seconds": 2.052, "tokens": 643}
+{"id": "0d49d4246d3ed5b7", "point": [0.465, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [465, 500], \"label\": \"glitchy ribbon\"}\n]\n```", "seconds": 2.785, "tokens": 643}
+{"id": "0d90f3801fd77345", "point": [0.542, 0.71], "raw": "```json\n[\n\t{\"point_2d\": [542, 710], \"label\": \"floating object\"}\n]\n```", "seconds": 2.131, "tokens": 643}
+{"id": "0da9ec764977d31c", "point": [0.498, 0.25], "raw": "```json\n{\n    \"error\": \"The castle's architecture is inconsistent with typical castle designs, featuring an unusual blend of styles and proportions.\",\n    \"point_2d\": [\n        498,\n        250\n    ]\n}\n```", "seconds": 2.558, "tokens": 643}
+{"id": "0eaf2f5af77c149d", "point": [0.496, 0.496], "raw": "```json\n[\n    {\"point_2d\": [496, 496], \"label\": \"missing stage\"}\n]\n```", "seconds": 1.449, "tokens": 643}
+{"id": "0f172a9a3bf27b6a", "point": [0.466, 0.55], "raw": "```json\n[\n    {\"point_2d\": [466, 550], \"label\": \"unnatural facial features\"}\n]\n```", "seconds": 1.977, "tokens": 643}
+{"id": "0f4c04127acba139", "point": [0.452, 0.452], "raw": "```json\n[\n\t{\"point_2d\": [452, 452], \"label\": \"impossible motion\"}\n]\n```", "seconds": 1.892, "tokens": 643}
+{"id": "0fe8450abbadeacf", "point": [0.5, 0.5], "raw": "```json\n[\n    {\"point_2d\": [500, 500], \"label\": \"impossible motion\"}\n]\n```", "seconds": 1.773, "tokens": 643}
+{"id": "103bfabc689334ec", "point": [0.496, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [496, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.948, "tokens": 643}
+{"id": "1165a758650320de", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"gun\"}\n]\n```", "seconds": 1.526, "tokens": 643}
+{"id": "1218c912bbcf1235", "point": [0.496, 0.496], "raw": "```json\n[\n    {\"point_2d\": [496, 496], \"label\": \"distorted object\"}\n]\n```", "seconds": 3.939, "tokens": 643}
+{"id": "12870c2a94c0b9c2", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"anatomy error\"}\n]\n```", "seconds": 2.367, "tokens": 643}
+{"id": "12ccbe67b05f148f", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.149, "tokens": 643}
+{"id": "12eb420d1845d346", "point": [0.5, 0.55], "raw": "```json\n[\n\t{\"point_2d\": [500, 550], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.2, "tokens": 643}
+{"id": "131eceb243a4efe3", "point": [0.496, 0.496], "raw": "```json\n[\n\t{\"point_2d\": [496, 496], \"label\": \"unnatural green color\"}\n]\n```", "seconds": 1.262, "tokens": 643}
+{"id": "1334bfd9535d81bd", "point": [0.615, 0.615], "raw": "```json\n[\n\t{\"point_2d\": [615, 615], \"label\": \"impossible motion\"}\n]\n```", "seconds": 1.185, "tokens": 643}
+{"id": "13909aa9bf439887", "point": [0.496, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [496, 500], \"label\": \"alien\"}\n]\n```", "seconds": 1.209, "tokens": 643}
+{"id": "142027346f024255", "point": [0.492, 0.5], "raw": "```json\n[\n    {\"point_2d\": [492, 500], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.248, "tokens": 643}
+{"id": "143891382bbd2f5b", "point": [0.465, 0.45], "raw": "```json\n[\n    {\"point_2d\": [465, 450], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.22, "tokens": 643}
+{"id": "1533fcb0b10626ef", "point": [0.555, 0.455], "raw": "```json\n[\n\t{\"point_2d\": [555, 455], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.224, "tokens": 643}
+{"id": "17c078db898554ca", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.227, "tokens": 643}
+{"id": "17d2247065fd9899", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"smoke coming from ground\"}\n]\n```", "seconds": 1.276, "tokens": 643}
+{"id": "17e35435fcca7754", "point": [0.535, 0.605], "raw": "```json\n[\n\t{\"point_2d\": [535, 605], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.277, "tokens": 643}
+{"id": "182777ae3d4b3810", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"point_1\"}\n]\n```", "seconds": 1.244, "tokens": 643}
+{"id": "183425c3f7f1b621", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.231, "tokens": 643}
+{"id": "1845168ba5850c0d", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"anatomy error\"}\n]\n```", "seconds": 1.253, "tokens": 643}
+{"id": "198207d36ef583e7", "point": [0.496, 0.65], "raw": "```json\n[\n    {\"point_2d\": [496, 650], \"label\": \"mouth\"}\n]\n```", "seconds": 1.319, "tokens": 643}
+{"id": "19bbe407825af562", "point": [0.492, 0.5], "raw": "```json\n[\n    {\"point_2d\": [492, 500], \"label\": \"inconsistent lighting\"}\n]\n```", "seconds": 1.251, "tokens": 643}
+{"id": "1a2b6d9e09b782dc", "point": [0.481, 0.511], "raw": "```json\n[\n\t{\"point_2d\": [481, 511], \"label\": \"dandelion stem is too long\"}\n]\n```", "seconds": 1.321, "tokens": 643}
+{"id": "1a4772437d136710", "point": [0.492, 0.55], "raw": "```json\n[\n\t{\"point_2d\": [492, 550], \"label\": \"The eagle's wings appear unnaturally positioned, with the left wing extending too far back and the right wing not following the expected aerodynamic curve.\"}\n]\n```", "seconds": 1.742, "tokens": 643}
+{"id": "1b45aee1c23a9ceb", "point": null, "raw": "```json\n{\n    \"image_id\": \"Picture 1.png\",\n    \"bbox_2d\": [\n        400,\n        450,\n        600,\n        650\n    ],\n    \"label\": \"distorted beard\"\n}\n```", "seconds": 1.865, "tokens": 643}
+{"id": "1bd39c77cea65de2", "point": [0.555, 0.555], "raw": "```json\n[\n    {\"point_2d\": [555, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.312, "tokens": 643}
+{"id": "1d35f318d9d7f939", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"anatomy error\"}\n]\n```", "seconds": 1.343, "tokens": 643}
+{"id": "1d3df8d70de258fd", "point": [0.535, 0.365], "raw": "```json\n[\n\t{\"point_2d\": [535, 365], \"label\": \"anatomy error\"}\n]\n```", "seconds": 1.251, "tokens": 643}
+{"id": "1d4185bc0da065f2", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"unnatural facial expressions\"}\n]\n```", "seconds": 1.356, "tokens": 643}
+{"id": "1db8eb20d64613e6", "point": [0.496, 0.496], "raw": "```json\n[\n    {\"point_2d\": [496, 496], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.294, "tokens": 643}
+{"id": "1e957c5430333c80", "point": [0.1, 0.55], "raw": "```json\n[\n\t{\"point_2d\": [100, 550], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.315, "tokens": 643}
+{"id": "1f0ff776bf33bd2d", "point": [0.5, 0.5], "raw": "```json\n[\n    {\"point_2d\": [500, 500], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.225, "tokens": 643}
+{"id": "1f2f2bee6c5c48da", "point": [0.755, 0.65], "raw": "```json\n[\n\t{\"point_2d\": [755, 650], \"label\": \"man's head is floating\"}\n]\n```", "seconds": 1.461, "tokens": 643}
+{"id": "1f4f8b1e22e03009", "point": [0.392, 0.55], "raw": "```json\n[\n\t{\"point_2d\": [392, 550], \"label\": \"anatomy error\"}\n]\n```", "seconds": 1.27, "tokens": 643}
+{"id": "1f50bfd6fb8c1d18", "point": [0.425, 0.35], "raw": "```json\n[\n\t{\"point_2d\": [425, 350], \"label\": \"glowing ears\"}\n]\n```", "seconds": 3.81, "tokens": 643}
+{"id": "207591ba49bef201", "point": [0.965, 0.95], "raw": "```json\n[\n\t{\"point_2d\": [965, 950], \"label\": \"purple light\"}\n]\n```", "seconds": 3.755, "tokens": 643}
+{"id": "20d7ed7e24b3fb37", "point": [0.496, 0.855], "raw": "```json\n[\n\t{\"point_2d\": [496, 855], \"label\": \"distorted object\"}\n]\n```", "seconds": 3.834, "tokens": 643}
+{"id": "215f5b9247e17a89", "point": [0.406, 0.555], "raw": "```json\n[\n    {\"point_2d\": [406, 555], \"label\": \"distorted sword\"}\n]\n```", "seconds": 3.818, "tokens": 643}
+{"id": "225a9919a6a9b2ce", "point": [0.25, 0.55], "raw": "```json\n[\n\t{\"point_2d\": [250, 550], \"label\": \"dog's body is distorted\"}\n]\n```", "seconds": 3.881, "tokens": 643}
+{"id": "238d0d2f523c0d2b", "point": [0.5, 0.5], "raw": "```json\n[\n    {\"point_2d\": [500, 500], \"label\": \"floating island\"}\n]\n```", "seconds": 3.793, "tokens": 643}
+{"id": "23cc9b77dfe4bafe", "point": [0.515, 0.656], "raw": "```json\n[\n\t{\"point_2d\": [515, 656], \"label\": \"impossible object\"}\n]\n```", "seconds": 3.738, "tokens": 643}
+{"id": "25ba04c30c85da05", "point": [0.5, 0.5], "raw": "```json\n{\n    \"error_type\": \"anatomy error\",\n    \"point_2d\": [\n        500,\n        500\n    ]\n}\n```", "seconds": 4.225, "tokens": 643}
+{"id": "2635f5f6985f6bf0", "point": [0.465, 0.855], "raw": "```json\n[\n\t{\"point_2d\": [465, 855], \"label\": \"foot\"}\n]\n```", "seconds": 1.736, "tokens": 643}
+{"id": "265a01053887ba93", "point": [0.881, 0.815], "raw": "```json\n[\n\t{\"point_2d\": [881, 815], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.801, "tokens": 643}
+{"id": "26d9f14800d91f7c", "point": [0.555, 0.85], "raw": "```json\n[\n    {\"point_2d\": [555, 850], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.937, "tokens": 643}
+{"id": "273d264620f125dd", "point": [0.492, 0.85], "raw": "```json\n[\n\t{\"point_2d\": [492, 850], \"label\": \"flower\"}\n]\n```", "seconds": 2.04, "tokens": 643}
+{"id": "281bf61100d297b0", "point": [0.465, 0.511], "raw": "```json\n[\n\t{\"point_2d\": [465, 511], \"label\": \"distorted object\"}\n]\n```", "seconds": 2.484, "tokens": 643}
+{"id": "286643a7a4d020e9", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"smoke plume merging into sky\"}\n]\n```", "seconds": 3.432, "tokens": 643}
+{"id": "299c1b975d8b61ec", "point": [0.655, 0.514], "raw": "```json\n[\n\t{\"point_2d\": [655, 514], \"label\": \"distorted object\"}\n]\n```", "seconds": 2.381, "tokens": 643}
+{"id": "2ae39c7aba7e08ea", "point": [0.635, 0.8], "raw": "```json\n[\n\t{\"point_2d\": [635, 800], \"label\": \"distorted object\"}\n]\n```", "seconds": 2.236, "tokens": 643}
+{"id": "2bd4f26810686ab0", "point": [0.555, 0.555], "raw": "```json\n[\n    {\"point_2d\": [555, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 2.276, "tokens": 643}
+{"id": "2bdf92d4283a04a8", "point": [0.496, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [496, 500], \"label\": \"text distortion\"}\n]\n```", "seconds": 1.922, "tokens": 643}
+{"id": "2c6ea79a491790a7", "point": [0.512, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [512, 555], \"label\": \"dinosaur's legs are too short\"}\n]\n```", "seconds": 2.441, "tokens": 643}
+{"id": "2d48af43400b34a9", "point": [0.455, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [455, 555], \"label\": \"anatomy error\"}\n]\n```", "seconds": 3.612, "tokens": 643}
+{"id": "31306a0a5dee3db0", "point": [0.496, 0.855], "raw": "```json\n[\n\t{\"point_2d\": [496, 855], \"label\": \"distorted object\"}\n]\n```", "seconds": 2.805, "tokens": 643}
+{"id": "31a7c727011ff360", "point": [0.455, 0.55], "raw": "```json\n[\n\t{\"point_2d\": [455, 550], \"label\": \"deer's tail is unnaturally positioned\"}\n]\n```", "seconds": 1.565, "tokens": 643}
+{"id": "31cb841d37fce76b", "point": [0.555, 0.555], "raw": "```json\n[\n    {\"point_2d\": [555, 555], \"label\": \"unnatural tree structure\"}\n]\n```", "seconds": 2.437, "tokens": 643}
+{"id": "3225cf1cd5d477bd", "point": [0.408, 0.815], "raw": "```json\n[\n\t{\"point_2d\": [408, 815], \"label\": \"fire is too bright\"}\n]\n```", "seconds": 1.818, "tokens": 643}
+{"id": "32575f7eb304e582", "point": [0.555, 0.5], "raw": "```json\n[\n    {\"point_2d\": [555, 500], \"label\": \"distorted object\"}\n]\n```", "seconds": 2.09, "tokens": 643}
+{"id": "32f302d4ff365b24", "point": [0.555, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [555, 500], \"label\": \"impossible motion\"}\n]\n```", "seconds": 1.153, "tokens": 643}
+{"id": "3329f55d33be0d7a", "point": [0.492, 0.5], "raw": "```json\n[\n    {\"point_2d\": [492, 500], \"label\": \"distorted object\"}\n]\n```", "seconds": 2.082, "tokens": 643}
+{"id": "3388b33e968c087f", "point": [0.496, 0.496], "raw": "```json\n[\n\t{\"point_2d\": [496, 496], \"label\": \"no visible error\"}\n]\n```", "seconds": 1.827, "tokens": 643}
+{"id": "3439deee4a96044d", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"man's head is floating\"}\n]\n```", "seconds": 2.144, "tokens": 643}
+{"id": "3477650002887182", "point": [0.496, 0.555], "raw": "```json\n[\n    {\"point_2d\": [496, 555], \"label\": \"license plate\"}\n]\n```", "seconds": 1.802, "tokens": 643}
+{"id": "34c804edff0241b7", "point": [0.512, 0.55], "raw": "```json\n[\n\t{\"point_2d\": [512, 550], \"label\": \"glowing light\"}\n]\n```", "seconds": 2.634, "tokens": 643}
+{"id": "365c510dc1c6ac6e", "point": [0.496, 0.496], "raw": "```json\n[\n\t{\"point_2d\": [496, 496], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.715, "tokens": 643}
+{"id": "369f08bc2003804d", "point": [0.496, 0.498], "raw": "```json\n[\n\t{\"point_2d\": [496, 498], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.109, "tokens": 643}
+{"id": "3713fc4d1972e0f3", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"train wheels\"}\n]\n```", "seconds": 2.003, "tokens": 643}
+{"id": "375d43f759f47b60", "point": [0.5, 0.5], "raw": "```json\n[\n    {\"point_2d\": [500, 500], \"label\": \"point_1\"}\n]\n```", "seconds": 1.676, "tokens": 643}
+{"id": "37f6c59c35bbbcf3", "point": [0.498, 0.498], "raw": "```json\n[\n\t{\"point_2d\": [498, 498], \"label\": \"impossible motion\"}\n]\n```", "seconds": 2.16, "tokens": 643}
+{"id": "38ab8c54a6076957", "point": [0.25, 0.55], "raw": "```json\n[\n    {\"point_2d\": [250, 550], \"label\": \"unnatural facial expression\"}\n]\n```", "seconds": 1.707, "tokens": 643}
+{"id": "395af370661255a6", "point": [0.496, 0.496], "raw": "```json\n[\n\t{\"point_2d\": [496, 496], \"label\": \"disconnected hat\"}\n]\n```", "seconds": 1.308, "tokens": 643}
+{"id": "395b9a81cfbe85da", "point": [0.406, 0.694], "raw": "```json\n[\n\t{\"point_2d\": [406, 694], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.997, "tokens": 643}
+{"id": "39b660901b38e3e6", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"distorted object\"}\n]\n```", "seconds": 3.089, "tokens": 643}
+{"id": "3a0e3955b83744fc", "point": [0.555, 0.65], "raw": "```json\n[\n\t{\"point_2d\": [555, 650], \"label\": \"dolphin's tail is missing\"}\n]\n```", "seconds": 1.326, "tokens": 643}
+{"id": "3a55d8d60efcceba", "point": [0.41, 0.85], "raw": "```json\n[\n\t{\"point_2d\": [410, 850], \"label\": \"impossible motion\"}\n]\n```", "seconds": 2.044, "tokens": 643}
+{"id": "3be7da298e10026a", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"distorted object\"}\n]\n```", "seconds": 2.01, "tokens": 643}
+{"id": "3d00f4f86f0f8853", "point": [0.465, 0.496], "raw": "```json\n[\n\t{\"point_2d\": [465, 496], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.706, "tokens": 643}
+{"id": "3d67d1df319b2266", "point": [0.165, 0.755], "raw": "```json\n[\n\t{\"point_2d\": [165, 755], \"label\": \"lemon\"}\n]\n```", "seconds": 1.823, "tokens": 643}
+{"id": "3e187b3e03b24153", "point": [0.312, 0.656], "raw": "```json\n[\n\t{\"point_2d\": [312, 656], \"label\": \"floating lollipop\"}\n]\n```", "seconds": 1.145, "tokens": 643}
+{"id": "3eac22ddac279fcb", "point": [0.455, 0.55], "raw": "```json\n[\n\t{\"point_2d\": [455, 550], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.789, "tokens": 643}
+{"id": "3f119a0a7bc88e9a", "point": [0.25, 0.55], "raw": "```json\n[\n    {\"point_2d\": [250, 550], \"label\": \"webbing\"}\n]\n```", "seconds": 2.415, "tokens": 643}
+{"id": "3f95152f86e3d5b7", "point": [0.555, 0.315], "raw": "```json\n[\n\t{\"point_2d\": [555, 315], \"label\": \"bird's head is unnaturally smooth\"}\n]\n```", "seconds": 2.623, "tokens": 643}
+{"id": "403b4841e294b53a", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.207, "tokens": 643}
+{"id": "4045c02c69aef055", "point": [0.212, 0.75], "raw": "```json\n[\n\t{\"point_2d\": [212, 750], \"label\": \"distorted object\"}\n]\n```", "seconds": 2.281, "tokens": 643}
+{"id": "40bc42330f1d1476", "point": [0.555, 0.45], "raw": "```json\n[\n\t{\"point_2d\": [555, 450], \"label\": \"face is distorted\"}\n]\n```", "seconds": 1.592, "tokens": 643}
+{"id": "40f05d702f1c1ce8", "point": [0.415, 0.55], "raw": "```json\n{\n    \"error\": \"The car's wheels are not properly attached to the car's body.\",\n    \"point_2d\": [\n        415,\n        550\n    ]\n}\n```", "seconds": 2.434, "tokens": 643}
+{"id": "4197b83cbcb6de19", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"train wheels are not visible\"}\n]\n```", "seconds": 2.072, "tokens": 643}
+{"id": "43047d0c57a72109", "point": [0.496, 0.496], "raw": "```json\n[\n    {\"point_2d\": [496, 496], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.593, "tokens": 643}
+{"id": "43d97e7b7413d525", "point": [0.55, 0.55], "raw": "```json\n[\n\t{\"point_2d\": [550, 550], \"label\": \"distorted object\"}\n]\n```", "seconds": 2.028, "tokens": 643}
+{"id": "43dcb2c17b5687ed", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"dog's paw holding racket\"}\n]\n```", "seconds": 2.732, "tokens": 643}
+{"id": "4400add5780c0e05", "point": [0.512, 0.75], "raw": "```json\n[\n\t{\"point_2d\": [512, 750], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.504, "tokens": 643}
+{"id": "442024ecdc73fb99", "point": [0.655, 0.55], "raw": "```json\n[\n\t{\"point_2d\": [655, 550], \"label\": \"impossible motion or physical inconsistency\"}\n]\n```", "seconds": 1.913, "tokens": 643}
+{"id": "446c8190701bd96a", "point": [0.412, 0.55], "raw": "```json\n[\n\t{\"point_2d\": [412, 550], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.033, "tokens": 643}
+{"id": "447896d56d1dbe6e", "point": [0.492, 0.496], "raw": "```json\n[\n\t{\"point_2d\": [492, 496], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.49, "tokens": 643}
+{"id": "461a9aedc064de36", "point": [0.492, 0.5], "raw": "```json\n[\n    {\"point_2d\": [492, 500], \"label\": \"helmet\"}\n]\n```", "seconds": 1.718, "tokens": 643}
+{"id": "4747dcb73d50dda6", "point": [0.492, 0.45], "raw": "```json\n[\n\t{\"point_2d\": [492, 450], \"label\": \"sand falling from mouth\"}\n]\n```", "seconds": 1.651, "tokens": 643}
+{"id": "47e0e50bbf22db37", "point": [0.496, 0.555], "raw": "```json\n{\n    \"error_type\": \"anatomy error\",\n    \"point_2d\": [\n        496,\n        555\n    ]\n}\n```", "seconds": 1.455, "tokens": 643}
+{"id": "4cac31e90124fef6", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"anatomy error\"}\n]\n```", "seconds": 1.487, "tokens": 643}
+{"id": "4cc13a9ca905b84e", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"anatomy error\"}\n]\n```", "seconds": 2.374, "tokens": 643}
+{"id": "4db50d77ca5ce7e8", "point": [0.465, 0.555], "raw": "```json\n[\n    {\"point_2d\": [465, 555], \"label\": \"unnatural rabbit ears\"}\n]\n```", "seconds": 1.643, "tokens": 643}
+{"id": "4e6d8ecf385069cd", "point": [0.555, 0.45], "raw": "```json\n[\n\t{\"point_2d\": [555, 450], \"label\": \"reindeer's antlers\"}\n]\n```", "seconds": 1.125, "tokens": 643}
+{"id": "4eeb79c4375eb41f", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.372, "tokens": 643}
+{"id": "4f09931fd303c5ef", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"distorted object\", \"bbox_2d\": [555, 555, 555, 555]}\n]\n```", "seconds": 2.055, "tokens": 643}
+{"id": "4f67bacd166d4c7b", "point": [0.455, 0.855], "raw": "```json\n[\n\t{\"point_2d\": [455, 855], \"label\": \"owl's feet are unnaturally positioned\"}\n]\n```", "seconds": 1.835, "tokens": 643}
+{"id": "4ff5bfc3f5000d02", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"point_1\"}\n]\n```", "seconds": 1.455, "tokens": 643}
+{"id": "513fc1e303f0a2be", "point": [0.462, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [462, 500], \"label\": \"impossible motion\"}\n]\n```", "seconds": 1.971, "tokens": 643}
+{"id": "515714405450273d", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.599, "tokens": 643}
+{"id": "529e10cc9fda3b63", "point": [0.666, 0.85], "raw": "```json\n[\n\t{\"point_2d\": [666, 850], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.21, "tokens": 643}
+{"id": "53e33f00b6345c47", "point": [0.5, 0.85], "raw": "```json\n[\n\t{\"point_2d\": [500, 850], \"label\": \"distorted object\"}\n]\n```", "seconds": 3.88, "tokens": 643}
+{"id": "5528712c04266835", "point": null, "raw": "```json\n{\n    \"image_id\": \"Picture 1\",\n    \"bbox_2d\": [\n        455,\n        355,\n        545,\n        990\n    ]\n}\n```", "seconds": 3.488, "tokens": 643}
+{"id": "55749977bf1f67de", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"disconnected body parts\"}\n]\n```", "seconds": 1.37, "tokens": 643}
+{"id": "560a528aa05a074b", "point": [0.226, 0.392], "raw": "```json\n[\n\t{\"point_2d\": [226, 392], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.84, "tokens": 643}
+{"id": "564b5e5d8545a149", "point": [0.496, 0.85], "raw": "```json\n[\n\t{\"point_2d\": [496, 850], \"label\": \"pyramid\"}\n]\n```", "seconds": 1.709, "tokens": 643}
+{"id": "5679e866f4deb710", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 2.318, "tokens": 643}
+{"id": "56abc3a3ab375c25", "point": [0.25, 0.85], "raw": "```json\n[\n\t{\"point_2d\": [250, 850], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.632, "tokens": 643}
+{"id": "57211ede09a53ad4", "point": [0.555, 0.69], "raw": "```json\n[\n\t{\"point_2d\": [555, 690], \"label\": \"unnatural paw color\"}\n]\n```", "seconds": 1.598, "tokens": 643}
+{"id": "57559295a6a46049", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.562, "tokens": 643}
+{"id": "578bd3ace171c9da", "point": [0.555, 0.555], "raw": "```json\n[\n    {\"point_2d\": [555, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.447, "tokens": 643}
+{"id": "57dd36fd1f10c52a", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.502, "tokens": 643}
+{"id": "58a1651de720a652", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.708, "tokens": 643}
+{"id": "58d5c7e1840dda76", "point": null, "raw": "```json\n{\n    \"image_id\": \"Picture 2000.png\",\n    \"bbox_2d\": [\n        350,\n        150,\n        550,\n        450\n    ],\n    \"label\": \"glowing eyes\"\n}\n```", "seconds": 2.982, "tokens": 643}
+{"id": "5928d957a41a9b77", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"anatomy error\"}\n]\n```", "seconds": 2.597, "tokens": 643}
+{"id": "59eab7dea0748b0a", "point": [0.496, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [496, 500], \"label\": \"inconsistent helmet design\"}\n]\n```", "seconds": 2.701, "tokens": 643}
+{"id": "5a4d262e69c7221b", "point": [0.496, 0.5], "raw": "```json\n[\n    {\"point_2d\": [496, 500], \"label\": \"distorted object\"}\n]\n```", "seconds": 3.393, "tokens": 643}
+{"id": "5a5abf12795ba3b7", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"anatomy error\"}\n]\n```", "seconds": 1.545, "tokens": 643}
+{"id": "5b29f32298a80577", "point": [0.406, 0.95], "raw": "```json\n[\n\t{\"point_2d\": [406, 950], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.653, "tokens": 643}
+{"id": "5c5a779675fba5b3", "point": [0.5, 0.55], "raw": "```json\n[\n\t{\"point_2d\": [500, 550], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.563, "tokens": 643}
+{"id": "5c87946844422dd8", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 2.696, "tokens": 643}
+{"id": "5d24def8a5d33831", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"anatomy error\"}\n]\n```", "seconds": 1.346, "tokens": 643}
+{"id": "5d5bddd65e61b0e5", "point": [0.555, 0.451], "raw": "```json\n[\n\t{\"point_2d\": [555, 451], \"label\": \"impossible motion\"}\n]\n```", "seconds": 1.757, "tokens": 643}
+{"id": "5dbdd91eb0fac196", "point": [0.492, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [492, 555], \"label\": \"distorted armor\"}\n]\n```", "seconds": 1.747, "tokens": 643}
+{"id": "5e51ec58b4ac8c12", "point": [0.492, 0.55], "raw": "```json\n[\n    {\"point_2d\": [492, 550], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.788, "tokens": 643}
+{"id": "5e7a5cdac8e388ee", "point": [0.555, 0.35], "raw": "```json\n[\n\t{\"point_2d\": [555, 350], \"label\": \"faceless figure\"}\n]\n```", "seconds": 1.333, "tokens": 643}
+{"id": "5f001860edf6c1d5", "point": [0.5, 0.5], "raw": "```json\n[\n    {\"point_2d\": [500, 500], \"label\": \"smoke cloud\"}\n]\n```", "seconds": 1.435, "tokens": 643}
+{"id": "5f65dbdc7f23a0f8", "point": [0.492, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [492, 500], \"label\": \"clown\"}\n]\n```", "seconds": 1.332, "tokens": 643}
+{"id": "5fe4b103ac87b6cb", "point": [0.555, 0.155], "raw": "```json\n[\n\t{\"point_2d\": [555, 155], \"label\": \"The sailboat appears to be floating in mid-air, which is physically impossible.\"}\n]\n```", "seconds": 1.666, "tokens": 643}
+{"id": "60f90a8d41e68bfd", "point": [0.496, 0.496], "raw": "```json\n[\n\t{\"point_2d\": [496, 496], \"label\": \"text is distorted\"}\n]\n```", "seconds": 1.484, "tokens": 643}
+{"id": "61885e4b156963dd", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"dog's head is distorted\"}\n]\n```", "seconds": 1.557, "tokens": 643}
+{"id": "625318523d00ff61", "point": [0.5, 0.5], "raw": "```json\n{\n    \"error_type\": [\n        \"anatomy error\"\n    ],\n    \"point_2d\": [\n        500,\n        500\n    ]\n}\n```", "seconds": 1.897, "tokens": 643}
+{"id": "62e823e988f0abcc", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"disconnected head and body\"}\n]\n```", "seconds": 1.496, "tokens": 643}
+{"id": "6311b2704647b7e3", "point": [0.595, 0.211], "raw": "```json\n[\n\t{\"point_2d\": [595, 211], \"label\": \"disconnected hat\"}\n]\n```", "seconds": 1.591, "tokens": 643}
+{"id": "63713fc4dfcd9553", "point": [0.885, 0.855], "raw": "```json\n[\n\t{\"point_2d\": [885, 855], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.457, "tokens": 643}
+{"id": "63aa2931ca7853f7", "point": [0.492, 0.555], "raw": "```json\n[\n    {\"point_2d\": [492, 555], \"label\": \"camera\"}\n]\n```", "seconds": 1.01, "tokens": 643}
+{"id": "64a42f795815c9f9", "point": [0.512, 0.656], "raw": "```json\n[\n\t{\"point_2d\": [512, 656], \"label\": \"coffee cup\"}\n]\n```", "seconds": 1.559, "tokens": 643}
+{"id": "6523f76360b82115", "point": [0.6, 0.55], "raw": "```json\n[\n\t{\"point_2d\": [600, 550], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.611, "tokens": 643}
+{"id": "652f06a737ce43ac", "point": [0.575, 0.55], "raw": "```json\n[\n\t{\"point_2d\": [575, 550], \"label\": \"candle\"}\n]\n```", "seconds": 1.59, "tokens": 643}
+{"id": "6602a43f142f63f1", "point": [0.45, 0.55], "raw": "```json\n[\n\t{\"point_2d\": [450, 550], \"label\": \"bird's tail is unnaturally long\"}\n]\n```", "seconds": 1.835, "tokens": 643}
+{"id": "678b6a716bf62d0e", "point": [0.455, 0.855], "raw": "```json\n[\n\t{\"point_2d\": [455, 855], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.642, "tokens": 643}
+{"id": "67e045ba998defdd", "point": [0.5, 0.5], "raw": "```json\n[\n    {\"point_2d\": [500, 500], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.718, "tokens": 643}
+{"id": "684f970092a6985b", "point": [0.5, 0.416], "raw": "```json\n[\n\t{\"point_2d\": [500, 416], \"label\": \"anatomy error\"}\n]\n```", "seconds": 1.439, "tokens": 643}
+{"id": "691709f61e2b42aa", "point": [0.5, 0.5], "raw": "```json\n[\n    {\"point_2d\": [500, 500], \"label\": \"blurry motion\"}\n]\n```", "seconds": 2.382, "tokens": 643}
+{"id": "695a25ac87b79bbc", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"fireworks\"}\n]\n```", "seconds": 1.79, "tokens": 643}
+{"id": "6a88fce1c8d6f044", "point": [0.555, 0.355], "raw": "```json\n{\n    \"point_2d\": [555, 355],\n    \"label\": \"distorted face\"\n}\n```", "seconds": 2.295, "tokens": 643}
+{"id": "6ace1f1a4870a3dc", "point": [0.455, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [455, 500], \"label\": \"distorted tree trunk\"}\n]\n```", "seconds": 2.057, "tokens": 643}
+{"id": "6b2508b38783b132", "point": [0.465, 0.55], "raw": "```json\n{\n    \"label\": \"banana\",\n    \"point_2d\": [465, 550]\n}\n```", "seconds": 1.852, "tokens": 643}
+{"id": "6b276396bd0d3c9a", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"fish with extra eyes\"}\n]\n```", "seconds": 1.799, "tokens": 643}
+{"id": "6b4e9d7b71973754", "point": [0.655, 0.55], "raw": "```json\n[\n\t{\"point_2d\": [655, 550], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.624, "tokens": 643}
+{"id": "6c71d615d49217a3", "point": [0.855, 0.55], "raw": "```json\n[\n\t{\"point_2d\": [855, 550], \"label\": \"man's arm is unnaturally positioned\"}\n]\n```", "seconds": 2.386, "tokens": 643}
+{"id": "6cf1beb815d412ff", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"text is upside down\"}\n]\n```", "seconds": 1.469, "tokens": 643}
+{"id": "6d530827f89b0fe8", "point": [0.496, 0.496], "raw": "```json\n[\n\t{\"point_2d\": [496, 496], \"label\": \"distorted object\"}\n]\n```", "seconds": 3.05, "tokens": 643}
+{"id": "6d6829d529dd04b7", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"point_1\"}\n]\n```", "seconds": 3.029, "tokens": 643}
+{"id": "6def74475f92866c", "point": [0.381, 0.55], "raw": "```json\n[\n\t{\"point_2d\": [381, 550], \"label\": \"impossible motion\"}\n]\n```", "seconds": 2.926, "tokens": 643}
+{"id": "6e603f3d2a3f9d16", "point": [0.555, 0.555], "raw": "```json\n[\n    {\"point_2d\": [555, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 3.016, "tokens": 643}
+{"id": "6f361272f47d27cf", "point": [0.655, 0.512], "raw": "```json\n[\n\t{\"point_2d\": [655, 512], \"label\": \"distorted object\"}\n]\n```", "seconds": 2.097, "tokens": 643}
+{"id": "7067f5ea0ab55f2f", "point": [0.565, 0.55], "raw": "```json\n[\n\t{\"point_2d\": [565, 550], \"label\": \"distorted object\"}\n]\n```", "seconds": 2.758, "tokens": 643}
+{"id": "706b53222f4deccc", "point": [0.555, 0.555], "raw": "```json\n[\n    {\"point_2d\": [555, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 3.626, "tokens": 643}
+{"id": "7072a534c083823d", "point": [0.45, 0.45], "raw": "```json\n[\n    {\"point_2d\": [450, 450], \"label\": \"glowing effect\"}\n]\n```", "seconds": 3.951, "tokens": 643}
+{"id": "70aa0c97d4d12045", "point": [0.85, 0.55], "raw": "```json\n[\n    {\"point_2d\": [850, 550], \"label\": \"hands are not positioned correctly\"}\n]\n```", "seconds": 3.806, "tokens": 643}
+{"id": "70ac2279d5fed0ac", "point": [0.255, 0.85], "raw": "```json\n[\n\t{\"point_2d\": [255, 850], \"label\": \"distorted object\"}\n]\n```", "seconds": 3.582, "tokens": 643}
+{"id": "710ea67ea5a3026c", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"pink dolphin\"}\n]\n```", "seconds": 3.396, "tokens": 643}
+{"id": "7149b3c5957c44e9", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"text is blurry and indistinct\"}\n]\n```", "seconds": 3.602, "tokens": 643}
+{"id": "73f17df1153298dc", "point": [0.555, 0.855], "raw": "```json\n[\n    {\"point_2d\": [555, 855], \"label\": \"anatomy error\"}\n]\n```", "seconds": 3.34, "tokens": 643}
+{"id": "7406b07947486339", "point": [0.555, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [555, 500], \"label\": \"distorted object\"}\n]\n```", "seconds": 3.893, "tokens": 643}
+{"id": "743cafb203d94d55", "point": [0.5, 0.5], "raw": "```json\n{\n    \"error_type\": \"anatomy error\",\n    \"point_2d\": [\n        500,\n        500\n    ]\n}\n```", "seconds": 4.837, "tokens": 643}
+{"id": "74620e0ad5964a66", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"point_1\"}\n]\n```", "seconds": 4.155, "tokens": 643}
+{"id": "7481e0f8a18d0115", "point": [0.496, 0.498], "raw": "```json\n[\n    {\"point_2d\": [496, 498], \"label\": \"text is blurry\"}\n]\n```", "seconds": 2.846, "tokens": 643}
+{"id": "76d11f466e37bc96", "point": [0.496, 0.496], "raw": "```json\n[\n\t{\"point_2d\": [496, 496], \"label\": \"distorted object\"}\n]\n```", "seconds": 4.015, "tokens": 643}
+{"id": "76ecd9a2da3e3d02", "point": [0.555, 0.555], "raw": "```json\n[\n    {\"point_2d\": [555, 555], \"label\": \"disconnected arm\"}\n]\n```", "seconds": 3.32, "tokens": 643}
+{"id": "772f1a7d1e2bdd87", "point": [0.496, 0.5], "raw": "```json\n[\n    {\"point_2d\": [496, 500], \"label\": \"inconsistent volcano reflection\"}\n]\n```", "seconds": 2.377, "tokens": 643}
+{"id": "7773725e76834665", "point": [0.492, 0.55], "raw": "```json\n[\n    {\"point_2d\": [492, 550], \"label\": \"glowing orb\"}\n]\n```", "seconds": 2.497, "tokens": 643}
+{"id": "79cc9e91f549379f", "point": [0.655, 0.55], "raw": "```json\n[\n\t{\"point_2d\": [655, 550], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.745, "tokens": 643}
+{"id": "79f32655c2e4f0cc", "point": [0.555, 0.555], "raw": "```json\n[\n    {\"point_2d\": [555, 555], \"label\": \"anatomy error\"}\n]\n```", "seconds": 1.961, "tokens": 643}
+{"id": "7a384c372409f4b4", "point": [0.555, 0.555], "raw": "```json\n[\n    {\"point_2d\": [555, 555], \"label\": \"anatomy error\"}\n]\n```", "seconds": 2.493, "tokens": 643}
+{"id": "7c96eaacd75d857a", "point": [0.496, 0.496], "raw": "```json\n[\n    {\"point_2d\": [496, 496], \"label\": \"curtain\"}\n]\n```", "seconds": 2.457, "tokens": 643}
+{"id": "7ceb6978064be143", "point": [0.525, 0.8], "raw": "```json\n[\n    {\"point_2d\": [525, 800], \"label\": \"phone\"}\n]\n```", "seconds": 2.652, "tokens": 643}
+{"id": "7e05f1695b66c3c3", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"impossible motion\"}\n]\n```", "seconds": 1.827, "tokens": 643}
+{"id": "7e5b8f60202f49f4", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"astronaut's helmet is floating in mid-air\"}\n]\n```", "seconds": 2.548, "tokens": 643}
+{"id": "7eaabde657d5aa93", "point": [0.556, 0.556], "raw": "```json\n[\n    {\"point_2d\": [556, 556], \"label\": \"anatomy error\"}\n]\n```", "seconds": 2.531, "tokens": 643}
+{"id": "7f0a1348998b44bd", "point": [0.555, 0.555], "raw": "```json\n[\n    {\"point_2d\": [555, 555], \"label\": \"anatomy error\"}\n]\n```", "seconds": 2.289, "tokens": 643}
+{"id": "7f4b7690ae31bd68", "point": [0.555, 0.555], "raw": "```json\n[\n    {\"point_2d\": [555, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 2.526, "tokens": 643}
+{"id": "7f5875f349c389af", "point": [0.555, 0.555], "raw": "```json\n[\n    {\"point_2d\": [555, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 2.438, "tokens": 643}
+{"id": "7ffadeda7e9eb3d8", "point": [0.555, 0.35], "raw": "```json\n[\n\t{\"point_2d\": [555, 350], \"label\": \"anatomy error\"}\n]\n```", "seconds": 1.836, "tokens": 643}
+{"id": "804df3101178b98b", "point": [0.392, 0.805], "raw": "```json\n{\n    \"error_type\": \"anatomy error\",\n    \"point_2d\": [\n        392,\n        805\n    ]\n}\n```", "seconds": 2.663, "tokens": 643}
+{"id": "8092d21d72ee88b9", "point": [0.469, 0.555], "raw": "```json\n[\n    {\"point_2d\": [469, 555], \"label\": \"anatomy error\"}\n]\n```", "seconds": 2.594, "tokens": 643}
+{"id": "80d8e04c7c34a295", "point": [0.755, 0.555], "raw": "```json\n{\n    \"label\": \"distorted car\",\n    \"point_2d\": [\n        755,\n        555\n    ]\n}\n```", "seconds": 2.291, "tokens": 643}
+{"id": "818a4dd96f36b097", "point": [0.496, 0.496], "raw": "```json\n[\n    {\"point_2d\": [496, 496], \"label\": \"texture inconsistency\"}\n]\n```", "seconds": 2.751, "tokens": 643}
+{"id": "8200b97232840f3f", "point": [0.496, 0.5], "raw": "```json\n[\n    {\"point_2d\": [496, 500], \"label\": \"distorted object\"}\n]\n```", "seconds": 1.984, "tokens": 643}
+{"id": "82323f96fb4649d7", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"anatomy error\"}\n]\n```", "seconds": 2.504, "tokens": 643}
+{"id": "8308ac713354a4fc", "point": [0.556, 0.556], "raw": "```json\n[\n\t{\"point_2d\": [556, 556], \"label\": \"distorted object\"}\n]\n```", "seconds": 5.367, "tokens": 643}
+{"id": "8318241f63557508", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 3.049, "tokens": 643}
+{"id": "84c2b704b3e4280c", "point": [0.555, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [555, 500], \"label\": \"distorted flower\"}\n]\n```", "seconds": 2.26, "tokens": 643}
+{"id": "8548e18c2002c039", "point": [0.455, 0.65], "raw": "```json\n[\n\t{\"point_2d\": [455, 650], \"label\": \"disconnected phone\"}\n]\n```", "seconds": 3.782, "tokens": 643}
+{"id": "85bd5b437d2b7ec4", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"text is distorted\"}\n]\n```", "seconds": 4.44, "tokens": 643}
+{"id": "85f712f0e07efcf8", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"no error\"}\n]\n```", "seconds": 4.144, "tokens": 643}
+{"id": "864e1cadec50788c", "point": [0.455, 0.85], "raw": "```json\n[\n\t{\"point_2d\": [455, 850], \"label\": \"disconnected book\"}\n]\n```", "seconds": 4.455, "tokens": 643}
+{"id": "86de38efa37c85f6", "point": [0.55, 0.55], "raw": "```json\n[\n    {\"point_2d\": [550, 550], \"label\": \"distorted dress\"}\n]\n```", "seconds": 4.378, "tokens": 643}
+{"id": "879b998053d63bde", "point": [0.555, 0.45], "raw": "```json\n[\n\t{\"point_2d\": [555, 450], \"label\": \"distorted object\"}\n]\n```", "seconds": 3.621, "tokens": 643}
+{"id": "897bc28736e50420", "point": [0.492, 0.492], "raw": "```json\n[\n    {\"point_2d\": [492, 492], \"label\": \"distorted object\"}\n]\n```", "seconds": 4.432, "tokens": 643}
+{"id": "8987d9e022e79f5d", "point": [0.483, 0.55], "raw": "```json\n[\n\t{\"point_2d\": [483, 550], \"label\": \"distorted object\"}\n]\n```", "seconds": 4.621, "tokens": 643}
+{"id": "89dc5dc6d312e2fe", "point": [0.555, 0.555], "raw": "```json\n[\n    {\"point_2d\": [555, 555], \"label\": \"anatomy error\"}\n]\n```", "seconds": 4.497, "tokens": 643}
+{"id": "89fec1ef84016a2b", "point": [0.535, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [535, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 3.921, "tokens": 643}
+{"id": "8bcd9438726d1374", "point": [0.455, 0.805], "raw": "```json\n{\n    \"label\": \"impossible motion\",\n    \"point_2d\": [\n        455,\n        805\n    ]\n}\n```", "seconds": 4.205, "tokens": 643}
+{"id": "8c7af248b54e8055", "point": [0.5, 0.5], "raw": "```json\n[\n    {\"point_2d\": [500, 500], \"label\": \"point_1\"}\n]\n```", "seconds": 4.447, "tokens": 643}
+{"id": "8cbfd58fadcfbe68", "point": [0.525, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [525, 500], \"label\": \"water\"}\n]\n```", "seconds": 4.952, "tokens": 643}
+{"id": "8cde0a297bc849fc", "point": [0.556, 0.556], "raw": "```json\n[\n    {\"point_2d\": [556, 556], \"label\": \"distorted object\"}\n]\n```", "seconds": 4.315, "tokens": 643}
+{"id": "8db68e8b14fcdce3", "point": [0.965, 0.11], "raw": "```json\n[\n\t{\"point_2d\": [965, 110], \"label\": \"sun\", \"point_2d\": [965, 110]}\n]\n```", "seconds": 7.566, "tokens": 643}
+{"id": "8dcacaad420d1103", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"distorted wave\"}\n]\n```", "seconds": 3.798, "tokens": 643}
+{"id": "8e4483de0d75de0f", "point": [0.356, 0.6], "raw": "```json\n[\n\t{\"point_2d\": [356, 600], \"label\": \"anatomy error\"}\n]\n```", "seconds": 3.948, "tokens": 643}
+{"id": "8f18f91fdec14e11", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"dog's tail\"}\n]\n```", "seconds": 4.855, "tokens": 643}
+{"id": "8fccf101568dcfbc", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"anatomy error\"}\n]\n```", "seconds": 5.292, "tokens": 643}
+{"id": "8fe9034794b0aebd", "point": [0.555, 0.81], "raw": "```json\n[\n\t{\"point_2d\": [555, 810], \"label\": \"anatomy error\"}\n]\n```", "seconds": 4.757, "tokens": 643}
+{"id": "904323f379a96c7b", "point": [0.356, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [356, 500], \"label\": \"impossible motion\"}\n]\n```", "seconds": 4.863, "tokens": 643}
+{"id": "90f18b7b3e9d1c53", "point": [0.255, 0.255], "raw": "```json\n[\n\t{\"point_2d\": [255, 255], \"label\": \"impossible motion\"}\n]\n```", "seconds": 5.039, "tokens": 643}
+{"id": "91f12e0733121f07", "point": [0.605, 0.511], "raw": "```json\n[\n\t{\"point_2d\": [605, 511], \"label\": \"distorted object\"}\n]\n```", "seconds": 5.397, "tokens": 643}
+{"id": "92b36703c8912495", "point": [0.4, 0.55], "raw": "```json\n[\n\t{\"point_2d\": [400, 550], \"label\": \"distorted object\"}\n]\n```", "seconds": 5.288, "tokens": 643}
+{"id": "92c2a117480bbe9e", "point": [0.512, 0.45], "raw": "```json\n[\n\t{\"point_2d\": [512, 450], \"label\": \"fireworks\"}\n]\n```", "seconds": 4.839, "tokens": 643}
+{"id": "936f1793589bc516", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 4.981, "tokens": 643}
+{"id": "93bb89f214aaca11", "point": [0.581, 0.8], "raw": "```json\n[\n\t{\"point_2d\": [581, 800], \"label\": \"distorted object\"}\n]\n```", "seconds": 4.52, "tokens": 643}
+{"id": "940a6ad345e328b4", "point": [0.469, 0.515], "raw": "```json\n[\n    {\"point_2d\": [469, 515], \"label\": \"distorted object\"}\n]\n```", "seconds": 5.353, "tokens": 643}
+{"id": "94db107f34a1dda2", "point": [0.555, 0.656], "raw": "```json\n[\n\t{\"point_2d\": [555, 656], \"label\": \"smoke coming from the train\"}\n]\n```", "seconds": 5.737, "tokens": 643}
+{"id": "00515a7ede0323a1", "point": [0.496, 0.496], "raw": "```json\n[\n\t{\"point_2d\": [496, 496], \"label\": \"coins\"}\n]\n```", "seconds": 4.923, "tokens": 643}
+{"id": "031529857ff00c77", "point": [0.5, 0.55], "raw": "```json\n[\n\t{\"point_2d\": [500, 550], \"label\": \"distorted car\"}\n]\n```", "seconds": 4.671, "tokens": 643}
+{"id": "06dffa161720e918", "point": [0.512, 0.45], "raw": "```json\n[\n\t{\"point_2d\": [512, 450], \"label\": \"disconnected tofu pieces\"}\n]\n```", "seconds": 5.612, "tokens": 643}
+{"id": "0727813a02d70dd6", "point": [0.455, 0.55], "raw": "```json\n[\n    {\"point_2d\": [455, 550], \"label\": \"impossible motion\"}\n]\n```", "seconds": 5.791, "tokens": 643}
+{"id": "07f05568cb8c09e4", "point": [0.535, 0.656], "raw": "```json\n[\n\t{\"point_2d\": [535, 656], \"label\": \"distorted object\"}\n]\n```", "seconds": 5.981, "tokens": 643}
+{"id": "083c9efe53e30aff", "point": null, "raw": "```json\n{\n    \"image_id\": \"Picture 1.png\",\n    \"bbox_2d\": [\n        500,\n        0,\n        1000,\n        1000\n    ]\n}\n```", "seconds": 6.009, "tokens": 643}
+{"id": "08581e7c19539d03", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 4.917, "tokens": 643}
+{"id": "085cd629d59b0808", "point": [0.555, 0.555], "raw": "```json\n[\n    {\"point_2d\": [555, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 4.845, "tokens": 643}
+{"id": "0875cc057e082f4e", "point": [0.555, 0.85], "raw": "```json\n[\n\t{\"point_2d\": [555, 850], \"label\": \"distorted object\"}\n]\n```", "seconds": 4.711, "tokens": 643}
+{"id": "08b2c215aaa03d0d", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"point_1\"}\n]\n```", "seconds": 4.266, "tokens": 643}
+{"id": "09a398674c009660", "point": [0.496, 0.496], "raw": "```json\n{\n    \"error_type\": \"text error\",\n    \"point_2d\": [\n        496,\n        496\n    ]\n}\n```", "seconds": 4.601, "tokens": 643}
+{"id": "0b4ff53197cb2b1d", "point": [0.205, 0.65], "raw": "```json\n[\n\t{\"point_2d\": [205, 650], \"label\": \"motorcycle appears to be floating\"}\n]\n```", "seconds": 4.058, "tokens": 643}
+{"id": "0ba5e193df4ec382", "point": [0.5, 0.5], "raw": "```json\n{\n    \"label\": \"impossible motion\",\n    \"point_2d\": [\n        500,\n        500\n    ]\n}\n```", "seconds": 4.577, "tokens": 643}
+{"id": "0c3a51990506a0ab", "point": [0.242, 0.711], "raw": "```json\n[\n\t{\"point_2d\": [242, 711], \"label\": \"tree\"}\n]\n```", "seconds": 3.742, "tokens": 643}
+{"id": "0c44d318e2391f4d", "point": [0.481, 0.681], "raw": "```json\n[\n\t{\"point_2d\": [481, 681], \"label\": \"disappearing character\"}\n]\n```", "seconds": 3.636, "tokens": 643}
+{"id": "0c4cf3b5970db59b", "point": [0.455, 0.5], "raw": "```json\n[\n    {\"point_2d\": [455, 500], \"label\": \"anatomy error\"}\n]\n```", "seconds": 3.664, "tokens": 643}
+{"id": "0c6bda0e5907c061", "point": [0.5, 0.5], "raw": "```json\n[\n    {\"point_2d\": [500, 500], \"label\": \"point_1\"}\n]\n```", "seconds": 3.465, "tokens": 643}
+{"id": "0d204ec95a810c13", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"black cat's tail\"}\n]\n```", "seconds": 3.738, "tokens": 643}
+{"id": "0d697a0992e525d1", "point": [0.496, 0.496], "raw": "```json\n[\n\t{\"point_2d\": [496, 496], \"label\": \"distorted object\"}\n]\n```", "seconds": 3.766, "tokens": 643}
+{"id": "0df7f279a39d3b3e", "point": [0.5, 0.5], "raw": "```json\n[\n    {\"point_2d\": [500, 500], \"label\": \"distorted object\"}\n]\n```", "seconds": 4.527, "tokens": 643}
+{"id": "0e5eeb6624884910", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"distorted eye\"}\n]\n```", "seconds": 6.031, "tokens": 643}
+{"id": "0ee3d3fd479fdf00", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"distorted object\"}\n]\n```", "seconds": 3.695, "tokens": 643}
+{"id": "0f1698a20eca25b5", "point": [0.496, 0.496], "raw": "```json\n[\n\t{\"point_2d\": [496, 496], \"label\": \"impossible motion\"}\n]\n```", "seconds": 4.314, "tokens": 643}
+{"id": "0fdb6638741757ce", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"point_1\"}\n]\n```", "seconds": 2.53, "tokens": 643}
+{"id": "104b4787ef11c60c", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"dumbbell\"}\n]\n```", "seconds": 3.874, "tokens": 643}
+{"id": "1087eaa58b7e8bb2", "point": [0.556, 0.556], "raw": "```json\n[\n\t{\"point_2d\": [556, 556], \"label\": \"distorted object\"}\n]\n```", "seconds": 3.57, "tokens": 643}
+{"id": "10a09249fd84234d", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"impossible motion\"}\n]\n```", "seconds": 3.319, "tokens": 643}
+{"id": "12ded31d80bb135c", "point": [0.755, 0.85], "raw": "```json\n[\n\t{\"point_2d\": [755, 850], \"label\": \"distorted object\"}\n]\n```", "seconds": 4.263, "tokens": 643}
+{"id": "134c6fd6cb916a73", "point": [0.855, 0.55], "raw": "```json\n[\n\t{\"point_2d\": [855, 550], \"label\": \"purple flower with distorted shape\"}\n]\n```", "seconds": 3.127, "tokens": 643}
+{"id": "138aca80b641f688", "point": [0.496, 0.496], "raw": "```json\n[\n\t{\"point_2d\": [496, 496], \"label\": \"distorted object\"}\n]\n```", "seconds": 3.895, "tokens": 643}
+{"id": "13b07a1be301df00", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"anatomy error\"}\n]\n```", "seconds": 3.205, "tokens": 643}
+{"id": "146d4e77a90c1a01", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"clouds\"}\n]\n```", "seconds": 4.171, "tokens": 643}
+{"id": "148feabbcf394ac5", "point": [0.465, 0.65], "raw": "```json\n[\n    {\"point_2d\": [465, 650], \"label\": \"impossible motion\"}\n]\n```", "seconds": 4.675, "tokens": 643}
+{"id": "149351fd09f16906", "point": [0.555, 0.45], "raw": "```json\n[\n\t{\"point_2d\": [555, 450], \"label\": \"ghost-like figure with distorted face\"}\n]\n```", "seconds": 3.819, "tokens": 643}
+{"id": "14d10b678e844414", "point": [0.755, 0.651], "raw": "```json\n[\n\t{\"point_2d\": [755, 651], \"label\": \"distorted object\"}\n]\n```", "seconds": 3.848, "tokens": 643}
+{"id": "151ac49babc1f3e1", "point": [0.406, 0.2], "raw": "```json\n[\n\t{\"point_2d\": [406, 200], \"label\": \"distorted object\"}\n]\n```", "seconds": 3.279, "tokens": 643}
+{"id": "15be3831e3885818", "point": [0.5, 0.55], "raw": "```json\n[\n\t{\"point_2d\": [500, 550], \"label\": \"anatomy error\"}\n]\n```", "seconds": 3.994, "tokens": 643}
+{"id": "1608418a25b04a03", "point": [0.552, 0.85], "raw": "```json\n[\n\t{\"point_2d\": [552, 850], \"label\": \"swords\"}\n]\n```", "seconds": 4.329, "tokens": 643}
+{"id": "1615e410aa016fed", "point": [0.456, 0.55], "raw": "```json\n[\n    {\"point_2d\": [456, 550], \"label\": \"distorted object\"}\n]\n```", "seconds": 3.256, "tokens": 643}
+{"id": "166335b11afe4d4c", "point": [0.206, 0.656], "raw": "```json\n{\n    \"label\": \"fire on the ground\",\n    \"point_2d\": [\n        206,\n        656\n    ]\n}\n```", "seconds": 5.327, "tokens": 643}
+{"id": "16b6d3697ad29bd8", "point": [0.5, 0.5], "raw": "```json\n{\n    \"label\": \"anatomy error\",\n    \"point_2d\": [500, 500]\n}\n```", "seconds": 4.311, "tokens": 643}
+{"id": "1734f0862a3e235d", "point": [0.5, 0.5], "raw": "```json\n{\n    \"error\": \"The reflection of the mountains in the water is distorted and does not match the actual mountains.\",\n    \"point_2d\": [\n        500,\n        500\n    ]\n}\n```", "seconds": 5.434, "tokens": 643}
+{"id": "189bc8ea0e1dcb4b", "point": [0.555, 0.25], "raw": "```json\n[\n\t{\"point_2d\": [555, 250], \"label\": \"distorted face\"}\n]\n```", "seconds": 2.901, "tokens": 643}
+{"id": "196ca7ea2a2565f7", "point": [0.656, 0.5], "raw": "```json\n{\n    \"label\": \"waterfall\",\n    \"point_2d\": [\n        656,\n        500\n    ]\n}\n```", "seconds": 5.876, "tokens": 643}
+{"id": "19a3151a9a8977f5", "point": [0.496, 0.496], "raw": "```json\n[\n\t{\"point_2d\": [496, 496], \"label\": \"distorted object\"}\n]\n```", "seconds": 3.181, "tokens": 643}
+{"id": "19cd4c30d20ddcda", "point": [0.496, 0.496], "raw": "```json\n[\n    {\"point_2d\": [496, 496], \"label\": \"repeated pattern\"}\n]\n```", "seconds": 3.575, "tokens": 643}
+{"id": "19e75b2fdbacf0f2", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"distorted object\"}\n]\n```", "seconds": 3.986, "tokens": 643}
+{"id": "1a7f01a6c0ba30af", "point": [0.466, 0.511], "raw": "```json\n[\n\t{\"point_2d\": [466, 511], \"label\": \"heart is floating\"}\n]\n```", "seconds": 3.137, "tokens": 643}
+{"id": "1ae519a7cc89d07f", "point": [0.496, 0.496], "raw": "```json\n[\n\t{\"point_2d\": [496, 496], \"label\": \"text is distorted\"}\n]\n```", "seconds": 4.534, "tokens": 643}
+{"id": "1b386e2ad89f39f9", "point": [0.465, 0.5], "raw": "```json\n[\n    {\"point_2d\": [465, 500], \"label\": \"unnatural facial features\"}\n]\n```", "seconds": 4.168, "tokens": 643}
+{"id": "1c60c963ecb99cd2", "point": [0.496, 0.496], "raw": "```json\n[\n\t{\"point_2d\": [496, 496], \"label\": \"texture inconsistency\"}\n]\n```", "seconds": 4.044, "tokens": 643}
+{"id": "1ec4d8519c29c2ba", "point": [0.565, 0.55], "raw": "```json\n[\n\t{\"point_2d\": [565, 550], \"label\": \"distorted owl\"}\n]\n```", "seconds": 3.523, "tokens": 643}
+{"id": "1eda16f7cea59143", "point": [0.481, 0.855], "raw": "```json\n[\n\t{\"point_2d\": [481, 855], \"label\": \"alien's hands are missing\"}\n]\n```", "seconds": 4.08, "tokens": 643}
+{"id": "1f1c46ea0b138f91", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"point_1\"}\n]\n```", "seconds": 4.483, "tokens": 643}
+{"id": "1f2bf7a3478f5dc4", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"impossible motion\"}\n]\n```", "seconds": 3.922, "tokens": 643}
+{"id": "203dd2b882150e5e", "point": [0.492, 0.492], "raw": "```json\n[\n\t{\"point_2d\": [492, 492], \"label\": \"distorted object\"}\n]\n```", "seconds": 3.856, "tokens": 643}
+{"id": "216619bf11a6d337", "point": [0.496, 0.498], "raw": "```json\n[\n    {\"point_2d\": [496, 498], \"label\": \"inconsistent light bulb\"}\n]\n```", "seconds": 4.03, "tokens": 643}
+{"id": "23608212a1ba9fdd", "point": [0.496, 0.496], "raw": "```json\n[\n    {\"point_2d\": [496, 496], \"label\": \"distorted object\"}\n]\n```", "seconds": 3.424, "tokens": 643}
+{"id": "2437e74aa388d574", "point": [0.355, 0.55], "raw": "```json\n[\n\t{\"point_2d\": [355, 550], \"label\": \"lightning\"}\n]\n```", "seconds": 3.665, "tokens": 643}
+{"id": "24e72e3fb4265e56", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"disconnected hands\"}\n]\n```", "seconds": 4.264, "tokens": 643}
+{"id": "250e72fd52038bd5", "point": [0.755, 0.156], "raw": "```json\n[\n\t{\"point_2d\": [755, 156], \"label\": \"distorted building\"}\n]\n```", "seconds": 4.054, "tokens": 643}
+{"id": "252e3803505f9daa", "point": [0.555, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [555, 500], \"label\": \"distorted object\"}\n]\n```", "seconds": 3.73, "tokens": 643}
+{"id": "267b63c4809ae759", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"impossible motion\"}\n]\n```", "seconds": 5.977, "tokens": 643}
+{"id": "26a120483b2e36d0", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"The moon's surface appears unnaturally smooth and lacks the typical craters and textures.\"}\n]\n```", "seconds": 5.292, "tokens": 643}
+{"id": "26fdfa7424785a54", "point": [0.455, 0.65], "raw": "```json\n[\n    {\"point_2d\": [455, 650], \"label\": \"unnatural hand position\"}\n]\n```", "seconds": 4.803, "tokens": 643}
+{"id": "27c16a6f023390b4", "point": [0.555, 0.45], "raw": "```json\n[\n\t{\"point_2d\": [555, 450], \"label\": \"impossible motion\"}\n]\n```", "seconds": 5.879, "tokens": 643}
+{"id": "27f197c808899614", "point": [0.496, 0.925], "raw": "```json\n[\n    {\"point_2d\": [496, 925], \"label\": \"floating feet\"}\n]\n```", "seconds": 4.957, "tokens": 643}
+{"id": "2944e1fac3074356", "point": [0.36, 0.275], "raw": "```json\n[\n\t{\"point_2d\": [360, 275], \"label\": \"distorted object\"}\n]\n```", "seconds": 5.726, "tokens": 643}
+{"id": "29e0094c52ebfbcf", "point": [0.556, 0.85], "raw": "```json\n[\n\t{\"point_2d\": [556, 850], \"label\": \"floating book\"}\n]\n```", "seconds": 5.67, "tokens": 643}
+{"id": "2a9fd4e1f6ab77c9", "point": [0.555, 0.65], "raw": "```json\n[\n\t{\"point_2d\": [555, 650], \"label\": \"impossible motion\"}\n]\n```", "seconds": 5.545, "tokens": 643}
+{"id": "2aff082b0cf6aa70", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 5.224, "tokens": 643}
+{"id": "2b9b2f197dccf5a6", "point": [0.5, 0.5], "raw": "```json\n[\n    {\"point_2d\": [500, 500], \"label\": \"distorted object\"}\n]\n```", "seconds": 5.891, "tokens": 643}
+{"id": "2c8c445957f4c318", "point": [0.465, 0.156], "raw": "```json\n[\n\t{\"point_2d\": [465, 156], \"label\": \"distorted object\"}\n]\n```", "seconds": 5.489, "tokens": 643}
+{"id": "2d6147bd7e708fda", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"disconnected map\"}\n]\n```", "seconds": 5.149, "tokens": 643}
+{"id": "2db1e4e793079b44", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"unnatural lighting\"}\n]\n```", "seconds": 4.474, "tokens": 643}
+{"id": "2e9865e0f0855b04", "point": [0.555, 0.855], "raw": "```json\n[\n\t{\"point_2d\": [555, 855], \"label\": \"foot is floating in the air\"}\n]\n```", "seconds": 5.724, "tokens": 643}
+{"id": "2edfccf0f1126348", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"distorted object\"}\n]\n```", "seconds": 5.23, "tokens": 643}
+{"id": "2f18234b912f1c6c", "point": [0.483, 0.65], "raw": "```json\n[\n\t{\"point_2d\": [483, 650], \"label\": \"distorted object\"}\n]\n```", "seconds": 5.685, "tokens": 643}
+{"id": "307f1d9c9e9fdd34", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 5.083, "tokens": 643}
+{"id": "30897a8bcc137002", "point": [0.5, 0.5], "raw": "```json\n{\n    \"label\": \"impossible motion\",\n    \"point_2d\": [\n        500,\n        500\n    ]\n}\n```", "seconds": 5.408, "tokens": 643}
+{"id": "32529a2ff2f08e4a", "point": [0.498, 0.498], "raw": "```json\n[\n\t{\"point_2d\": [498, 498], \"label\": \"distorted object\"}\n]\n```", "seconds": 5.756, "tokens": 643}
+{"id": "32b853b3bc0c11bc", "point": [0.25, 0.45], "raw": "```json\n{\n    \"error_image_id\": \"0.0\",\n    \"error_description\": \"The arm of the Iron Man suit is distorted and does not look like a normal arm.\",\n    \"point_2d\": [\n        250,\n        450\n    ]\n}\n```", "seconds": 8.288, "tokens": 643}
+{"id": "32e5e28a94f785dc", "point": [0.481, 0.01], "raw": "```json\n{\n    \"label\": \"Helmet\",\n    \"point_2d\": [\n        481,\n        10\n    ]\n}\n```", "seconds": 6.055, "tokens": 643}
+{"id": "33b4e4b66c76dbbd", "point": [0.496, 0.555], "raw": "```json\n{\n    \"error_type\": \"anatomy error\",\n    \"point_2d\": [\n        496,\n        555\n    ]\n}\n```", "seconds": 5.953, "tokens": 643}
+{"id": "3541353cbc3d173b", "point": [0.555, 0.555], "raw": "```json\n{\n    \"label\": \"distorted object\",\n    \"point_2d\": [555, 555]\n}\n```", "seconds": 5.581, "tokens": 643}
+{"id": "35e3f6e77633f398", "point": [0.555, 0.855], "raw": "```json\n[\n\t{\"point_2d\": [555, 855], \"label\": \"river\"}\n]\n```", "seconds": 4.922, "tokens": 643}
+{"id": "36b34a13fc5fda20", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"The woman's hair is floating in an unnatural way, defying gravity.\"}\n]\n```", "seconds": 6.314, "tokens": 643}
+{"id": "3732661bba80680a", "point": [0.555, 0.555], "raw": "```json\n[\n    {\"point_2d\": [555, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 5.607, "tokens": 643}
+{"id": "383b707798ab13bb", "point": [0.512, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [512, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 6.259, "tokens": 643}
+{"id": "391a5cdf7e2c4777", "point": [0.465, 0.55], "raw": "```json\n[\n    {\"point_2d\": [465, 550], \"label\": \"distorted car\"}\n]\n```", "seconds": 5.696, "tokens": 643}
+{"id": "39613df1599dac03", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"face is blurry\"}\n]\n```", "seconds": 4.613, "tokens": 643}
+{"id": "396219c40c451bff", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"dog's tail\"}\n]\n```", "seconds": 5.64, "tokens": 643}
+{"id": "3b112e0a00b92977", "point": [0.5, 0.5], "raw": "```json\n{\n    \"error_type\": \"anatomy error\",\n    \"point_2d\": [\n        500,\n        500\n    ]\n}\n```", "seconds": 6.636, "tokens": 643}
+{"id": "3b190a65966509d4", "point": [0.496, 0.465], "raw": "```json\n[\n\t{\"point_2d\": [496, 465], \"label\": \"distorted object\"}\n]\n```", "seconds": 5.925, "tokens": 643}
+{"id": "3b34ba84cfdc96e2", "point": [0.45, 0.825], "raw": "```json\n[\n\t{\"point_2d\": [450, 825], \"label\": \"glowing star\"}\n]\n```", "seconds": 5.713, "tokens": 643}
+{"id": "3cae17ec751d9f7d", "point": [0.856, 0.856], "raw": "```json\n[\n\t{\"point_2d\": [856, 856], \"label\": \"inconsistent helmet design\"}\n]\n```", "seconds": 5.803, "tokens": 643}
+{"id": "3d3a4fb7057bebaa", "point": [0.25, 0.55], "raw": "```json\n[\n    {\"point_2d\": [250, 550], \"label\": \"distorted object\"}\n]\n```", "seconds": 5.461, "tokens": 643}
+{"id": "3d6a4c2836767cc7", "point": [0.496, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [496, 500], \"label\": \"distorted object\"}\n]\n```", "seconds": 5.567, "tokens": 643}
+{"id": "3d6eaf8f96fe4278", "point": [0.496, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [496, 500], \"label\": \"text is distorted\"}\n]\n```", "seconds": 6.641, "tokens": 643}
+{"id": "3e8431c5e11ba6b8", "point": [0.25, 0.55], "raw": "```json\n[\n    {\"point_2d\": [250, 550], \"label\": \"inconsistent hair color\"}\n]\n```", "seconds": 7.119, "tokens": 643}
+{"id": "3e928f4e400e3c52", "point": [0.555, 0.555], "raw": "```json\n[\n    {\"point_2d\": [555, 555], \"label\": \"anatomy error\"}\n]\n```", "seconds": 5.907, "tokens": 643}
+{"id": "3f3844972eed1fa6", "point": [0.06, 0.25], "raw": "```json\n[\n\t{\"point_2d\": [60, 250], \"label\": \"person with distorted proportions\"}\n]\n```", "seconds": 5.687, "tokens": 643}
+{"id": "3f7956b12145e61e", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"unnatural water texture\"}\n]\n```", "seconds": 5.955, "tokens": 643}
+{"id": "406d49598a9d7715", "point": [0.5, 0.5], "raw": "```json\n[\n    {\"point_2d\": [500, 500], \"label\": \"impossible motion\"}\n]\n```", "seconds": 6.114, "tokens": 643}
+{"id": "428e0e57964eda02", "point": [0.496, 0.496], "raw": "```json\n{\n    \"label\": \"distorted tree\",\n    \"point_2d\": [\n        496,\n        496\n    ]\n}\n```", "seconds": 6.222, "tokens": 643}
+{"id": "442a2da252361b3f", "point": [0.615, 0.515], "raw": "```json\n[\n\t{\"point_2d\": [615, 515], \"label\": \"distorted object\"}\n]\n```", "seconds": 5.302, "tokens": 643}
+{"id": "466b658ddab268dc", "point": [0.492, 0.5], "raw": "```json\n[\n    {\"point_2d\": [492, 500], \"label\": \"inconsistent hand position\"}\n]\n```", "seconds": 6.048, "tokens": 643}
+{"id": "4770ffdcdfca16e2", "point": [0.496, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [496, 500], \"label\": \"face\"}\n]\n```", "seconds": 5.307, "tokens": 643}
+{"id": "488eb9d8d2865414", "point": [0.5, 0.5], "raw": "```json\n[\n    {\"point_2d\": [500, 500], \"label\": \"distorted object\"}\n]\n```", "seconds": 5.268, "tokens": 643}
+{"id": "4a2e7e8b1adf20df", "point": [0.465, 0.45], "raw": "```json\n{\n    \"label\": \"banana\",\n    \"point_2d\": [\n        465,\n        450\n    ]\n}\n```", "seconds": 6.633, "tokens": 643}
+{"id": "4ac6d89088170668", "point": [0.455, 0.555], "raw": "```json\n{\n    \"error_type\": \"anatomy error\",\n    \"point_2d\": [\n        455,\n        555\n    ]\n}\n```", "seconds": 6.682, "tokens": 643}
+{"id": "4b12a9105b550721", "point": [0.465, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [465, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 5.564, "tokens": 643}
+{"id": "4bc70f0d0a02d2f1", "point": [0.456, 0.656], "raw": "```json\n[\n\t{\"point_2d\": [456, 656], \"label\": \"distorted mouth\"}\n]\n```", "seconds": 6.128, "tokens": 643}
+{"id": "4c56fc9d9bade415", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 5.421, "tokens": 643}
+{"id": "4c67b3f42d49ce3d", "point": [0.555, 0.555], "raw": "```json\n[\n    {\"point_2d\": [555, 555], \"label\": \"glowing spots\"}\n]\n```", "seconds": 5.772, "tokens": 643}
+{"id": "4ca5528483dd61f3", "point": [0.455, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [455, 555], \"label\": \"panda's paw looks distorted\"}\n]\n```", "seconds": 6.374, "tokens": 643}
+{"id": "4e2970aa574ae384", "point": [0.396, 0.45], "raw": "```json\n[\n\t{\"point_2d\": [396, 450], \"label\": \"distorted object\"}\n]\n```", "seconds": 5.656, "tokens": 643}
+{"id": "4e7155d27e9c60bc", "point": [0.555, 0.555], "raw": "```json\n[\n    {\"point_2d\": [555, 555], \"label\": \"anatomy error\"}\n]\n```", "seconds": 5.676, "tokens": 643}
+{"id": "4e93c735d5293430", "point": [0.555, 0.356], "raw": "```json\n[\n\t{\"point_2d\": [555, 356], \"label\": \"smoke coming out of bottle\"}\n]\n```", "seconds": 5.982, "tokens": 643}
+{"id": "4f71377f602a7ca3", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"missing bowl\", \"point_2d\": [500, 500]}\n]\n```", "seconds": 6.429, "tokens": 643}
+{"id": "4fd99a3054a89e19", "point": [0.735, 0.666], "raw": "```json\n[\n\t{\"point_2d\": [735, 666], \"label\": \"distorted object\"}\n]\n```", "seconds": 4.86, "tokens": 643}
+{"id": "501355886b4d9022", "point": [0.455, 0.455], "raw": "```json\n[\n\t{\"point_2d\": [455, 455], \"label\": \"impossible motion\"}\n]\n```", "seconds": 5.285, "tokens": 643}
+{"id": "50c57530ab89de9a", "point": [0.5, 0.5], "raw": "```json\n[\n    {\"point_2d\": [500, 500], \"label\": \"robot\"}\n]\n```", "seconds": 4.684, "tokens": 643}
+{"id": "51c79354d5c23df5", "point": [0.455, 0.455], "raw": "```json\n[\n    {\"point_2d\": [455, 455], \"label\": \"inconsistent object appearance\"}\n]\n```", "seconds": 5.08, "tokens": 643}
+{"id": "55b4b510bbddd477", "point": [0.555, 0.555], "raw": "```json\n[\n    {\"point_2d\": [555, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 6.459, "tokens": 643}
+{"id": "55da2c568a05d00b", "point": [0.496, 0.355], "raw": "```json\n{\n    \"label\": \"distorted face\",\n    \"point_2d\": [\n        496,\n        355\n    ]\n}\n```", "seconds": 7.065, "tokens": 643}
+{"id": "55e2a4557b1ba6c8", "point": [0.496, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [496, 500], \"label\": \"text\"}\n]\n```", "seconds": 5.709, "tokens": 643}
+{"id": "579f6c3f5539e22f", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"inconsistent object\"}\n]\n```", "seconds": 6.875, "tokens": 643}
+{"id": "00750339a600d0b6", "point": [0.5, 0.5], "raw": "```json\n[\n    {\"point_2d\": [500, 500], \"label\": \"distorted object\"}\n]\n```", "seconds": 6.432, "tokens": 587}
+{"id": "0098cb0277a7891a", "point": [0.492, 0.555], "raw": "```json\n[\n    {\"point_2d\": [492, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 6.219, "tokens": 587}
+{"id": "01b5349e5d9db395", "point": [0.496, 0.5], "raw": "```json\n[\n    {\"point_2d\": [496, 500], \"label\": \"glitchy texture\"}\n]\n```", "seconds": 6.242, "tokens": 587}
+{"id": "02f290cfc68d6805", "point": [0.5, 0.5], "raw": "```json\n[\n    {\"point_2d\": [500, 500], \"label\": \"point_1\"}\n]\n```", "seconds": 4.203, "tokens": 587}
+{"id": "076119e5830f7e0b", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"impossible motion\"}\n]\n```", "seconds": 9.976, "tokens": 587}
+{"id": "0811674b5bb422ab", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"point_1\"}\n]\n```", "seconds": 6.494, "tokens": 587}
+{"id": "08b82cb60cd6d2ef", "point": [0.5, 0.5], "raw": "```json\n[\n    {\"point_2d\": [500, 500], \"label\": \"point_1\"}\n]\n```", "seconds": 6.919, "tokens": 587}
+{"id": "0a6b575bc4547e85", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"unnatural lighting\"}\n]\n```", "seconds": 6.102, "tokens": 587}
+{"id": "0a9d4f1205f6f756", "point": [0.492, 0.492], "raw": "```json\n[\n    {\"point_2d\": [492, 492], \"label\": \"distorted object\"}\n]\n```", "seconds": 6.036, "tokens": 587}
+{"id": "0c9d20f9bcf16429", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"impossible motion\"}\n]\n```", "seconds": 5.955, "tokens": 587}
+{"id": "0d117e013b7f5b00", "point": [0.255, 0.555], "raw": "```json\n[\n    {\"point_2d\": [255, 555], \"label\": \"disconnected hands\"}\n]\n```", "seconds": 5.461, "tokens": 587}
+{"id": "0ef5eb45a87a3f89", "point": [0.262, 0.85], "raw": "```json\n[\n    {\"point_2d\": [262, 850], \"label\": \"bread floating\"}\n]\n```", "seconds": 4.418, "tokens": 587}
+{"id": "100d3a7c6b0d9fd5", "point": [0.5, 0.5], "raw": "```json\n[\n    {\"point_2d\": [500, 500], \"label\": \"distorted object\"}\n]\n```", "seconds": 6.396, "tokens": 587}
+{"id": "107063174889f430", "point": [0.465, 0.51], "raw": "```json\n[\n\t{\"point_2d\": [465, 510], \"label\": \"broken glass pieces\"}\n]\n```", "seconds": 5.292, "tokens": 587}
+{"id": "10708591679d2b63", "point": [0.5, 0.5], "raw": "```json\n[\n    {\"point_2d\": [500, 500], \"label\": \"text\"}\n]\n```", "seconds": 4.336, "tokens": 587}
+{"id": "11a22a5ac46d5503", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"raindrops not falling naturally\"}\n]\n```", "seconds": 5.344, "tokens": 587}
+{"id": "125b9a16029b2b77", "point": [0.656, 0.45], "raw": "```json\n[\n    {\"point_2d\": [656, 450], \"label\": \"disconnected hand\"}\n]\n```", "seconds": 5.271, "tokens": 587}
+{"id": "127394316630d3db", "point": [0.555, 0.511], "raw": "```json\n[\n\t{\"point_2d\": [555, 511], \"label\": \"distorted object\"}\n]\n```", "seconds": 5.406, "tokens": 587}
+{"id": "12fbad385b0200d9", "point": [0.555, 0.555], "raw": "```json\n[\n    {\"point_2d\": [555, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 5.019, "tokens": 587}
+{"id": "131bbd78d12a4af5", "point": [0.85, 0.5], "raw": "```json\n[\n    {\"point_2d\": [850, 500], \"label\": \"face\"}\n]\n```", "seconds": 4.635, "tokens": 587}
+{"id": "160b702d7e5e3e7c", "point": [0.5, 0.65], "raw": "```json\n[\n    {\"point_2d\": [500, 650], \"label\": \"floating object\"}\n]\n```", "seconds": 4.838, "tokens": 587}
+{"id": "162e28d9718b7155", "point": [0.555, 0.555], "raw": "```json\n[\n    {\"point_2d\": [555, 555], \"label\": \"point_1\"}\n]\n```", "seconds": 5.827, "tokens": 587}
+{"id": "17943c47fe9121d5", "point": [0.555, 0.35], "raw": "```json\n[\n    {\"point_2d\": [555, 350], \"label\": \"distorted object\"}\n]\n```", "seconds": 5.312, "tokens": 587}
+{"id": "1a44128909fc551d", "point": [0.492, 0.496], "raw": "```json\n[\n    {\"point_2d\": [492, 496], \"label\": \"distorted object\"}\n]\n```", "seconds": 5.592, "tokens": 587}
+{"id": "1ba97c16847f0ac1", "point": [0.496, 0.496], "raw": "```json\n[\n\t{\"point_2d\": [496, 496], \"label\": \"bees flying in a circle\"}\n]\n```", "seconds": 5.251, "tokens": 587}
+{"id": "1bb18bf830f8609e", "point": [0.496, 0.496], "raw": "```json\n[\n    {\"point_2d\": [496, 496], \"label\": \"text\"}\n]\n```", "seconds": 4.423, "tokens": 587}
+{"id": "1bbe741b2ccf3d09", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"unnatural lighting\"}\n]\n```", "seconds": 4.636, "tokens": 587}
+{"id": "1cca20d0b3bb0b98", "point": [0.555, 0.55], "raw": "```json\n[\n\t{\"point_2d\": [555, 550], \"label\": \"text is not readable\"}\n]\n```", "seconds": 4.626, "tokens": 587}
+{"id": "1ce4a72d95e37a44", "point": [0.555, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [555, 500], \"label\": \"distorted object\"}\n]\n```", "seconds": 4.737, "tokens": 587}
+{"id": "1d01569edf49f347", "point": [0.55, 0.65], "raw": "```json\n[\n    {\"point_2d\": [550, 650], \"label\": \"book\"}\n]\n```", "seconds": 4.636, "tokens": 587}
+{"id": "1d959a6dd86c9391", "point": [0.496, 0.55], "raw": "```json\n[\n    {\"point_2d\": [496, 550], \"label\": \"distorted object\"}\n]\n```", "seconds": 4.984, "tokens": 587}
+{"id": "1e2383f81d33b388", "point": [0.5, 0.5], "raw": "```json\n[\n    {\"point_2d\": [500, 500], \"label\": \"point_1\"}\n]\n```", "seconds": 4.742, "tokens": 587}
+{"id": "1e6f32c121cdbf6e", "point": [0.855, 0.55], "raw": "```json\n[\n    {\"point_2d\": [855, 550], \"label\": \"anatomy error\"}\n]\n```", "seconds": 4.952, "tokens": 587}
+{"id": "1e9848ed4459c081", "point": [0.456, 0.456], "raw": "```json\n[\n    {\"point_2d\": [456, 456], \"label\": \"distorted object\"}\n]\n```", "seconds": 4.095, "tokens": 587}
+{"id": "1edb945e8b401d88", "point": [0.45, 0.5], "raw": "```json\n[\n    {\"point_2d\": [450, 500], \"label\": \"clouds\"}\n]\n```", "seconds": 4.234, "tokens": 587}
+{"id": "1f290f8966a59a99", "point": [0.655, 0.45], "raw": "```json\n[\n    {\"point_2d\": [655, 450], \"label\": \"fire\"}\n]\n```", "seconds": 4.052, "tokens": 587}
+{"id": "1ff6fa00b1f910fd", "point": [0.5, 0.816], "raw": "```json\n[\n    {\"point_2d\": [500, 816], \"label\": \"dog's paw\"}\n]\n```", "seconds": 3.962, "tokens": 587}
+{"id": "2013dc5911c49b91", "point": [0.5, 0.5], "raw": "```json\n[\n    {\"point_2d\": [500, 500], \"label\": \"point_1\"}\n]\n```", "seconds": 5.045, "tokens": 587}
+{"id": "20564e19c93e80f0", "point": [0.25, 0.65], "raw": "```json\n[\n    {\"point_2d\": [250, 650], \"label\": \"dog's head is floating\"}\n]\n```", "seconds": 4.742, "tokens": 587}
+{"id": "20ec89fba3b0956a", "point": [0.855, 0.15], "raw": "```json\n[\n\t{\"point_2d\": [855, 150], \"label\": \"impossible motion\"}\n]\n```", "seconds": 4.727, "tokens": 587}
+{"id": "22a9fd8f069637f5", "point": [0.5, 0.5], "raw": "```json\n[\n    {\"point_2d\": [500, 500], \"label\": \"floating sphere\"}\n]\n```", "seconds": 5.304, "tokens": 587}
+{"id": "235c1b166806d007", "point": [0.483, 0.555], "raw": "```json\n[\n    {\"point_2d\": [483, 555], \"label\": \"fire\"}\n]\n```", "seconds": 4.877, "tokens": 587}
+{"id": "2407255ba038da00", "point": [0.635, 0.85], "raw": "```json\n[\n\t{\"point_2d\": [635, 850], \"label\": \"disconnected hands\"}\n]\n```", "seconds": 4.514, "tokens": 587}
+{"id": "247ef15d489d61e7", "point": [0.555, 0.45], "raw": "```json\n[\n\t{\"point_2d\": [555, 450], \"label\": \"distorted object\"}\n]\n```", "seconds": 3.791, "tokens": 587}
+{"id": "248bc707f73e6420", "point": [0.45, 0.5], "raw": "```json\n[\n    {\"point_2d\": [450, 500], \"label\": \"distorted object\"}\n]\n```", "seconds": 3.778, "tokens": 587}
+{"id": "24cba11f247205ab", "point": [0.492, 0.55], "raw": "```json\n[\n\t{\"point_2d\": [492, 550], \"label\": \"impossible motion\"}\n]\n```", "seconds": 4.238, "tokens": 587}
+{"id": "2599b81c1925bc29", "point": [0.555, 0.555], "raw": "```json\n[\n    {\"point_2d\": [555, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 4.729, "tokens": 587}
+{"id": "2629fde374671c42", "point": [0.55, 0.75], "raw": "```json\n[\n    {\"point_2d\": [550, 750], \"label\": \"distorted car\"}\n]\n```", "seconds": 5.427, "tokens": 587}
+{"id": "26f4175d57902a84", "point": [0.55, 0.45], "raw": "```json\n[\n\t{\"point_2d\": [550, 450], \"label\": \"impossible motion\"}\n]\n```", "seconds": 5.268, "tokens": 587}
+{"id": "275b5d2f430e7f8c", "point": [0.565, 0.811], "raw": "```json\n[\n\t{\"point_2d\": [565, 811], \"label\": \"distorted object\"}\n]\n```", "seconds": 5.261, "tokens": 587}
+{"id": "286ab0b2e328c3b1", "point": [0.595, 0.45], "raw": "```json\n[\n\t{\"point_2d\": [595, 450], \"label\": \"impossible motion\"}\n]\n```", "seconds": 5.549, "tokens": 587}
+{"id": "28933b20b215d882", "point": [0.069, 0.75], "raw": "```json\n[\n\t{\"point_2d\": [69, 750], \"label\": \"table legs are too thin\"}\n]\n```", "seconds": 5.288, "tokens": 587}
+{"id": "28b69a1fce3b2789", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 4.715, "tokens": 587}
+{"id": "2af2dbad106b277e", "point": [0.556, 0.35], "raw": "```json\n[\n    {\"point_2d\": [556, 350], \"label\": \"distorted object\"}\n]\n```", "seconds": 10.293, "tokens": 587}
+{"id": "2b77a5d86c5a75a0", "point": [0.555, 0.511], "raw": "```json\n[\n\t{\"point_2d\": [555, 511], \"label\": \"impossible motion\", \"point_2d\": [555, 511]}\n]\n```", "seconds": 10.826, "tokens": 587}
+{"id": "2bc532c147fc59ec", "point": [0.45, 0.45], "raw": "```json\n[\n    {\"point_2d\": [450, 450], \"label\": \"point_1\"}\n]\n```", "seconds": 8.18, "tokens": 587}
+{"id": "2c310d2cf92071f0", "point": [0.812, 0.812], "raw": "```json\n[\n\t{\"point_2d\": [812, 812], \"label\": \"disconnected chair base\"}\n]\n```", "seconds": 8.627, "tokens": 587}
+{"id": "2d07591835d056e7", "point": [0.365, 0.806], "raw": "```json\n[\n\t{\"point_2d\": [365, 806], \"label\": \"distorted object\"}\n]\n```", "seconds": 8.797, "tokens": 587}
+{"id": "2d159f77512055f9", "point": [0.492, 0.55], "raw": "```json\n[\n\t{\"point_2d\": [492, 550], \"label\": \"distorted object\"}\n]\n```", "seconds": 7.827, "tokens": 587}
+{"id": "2e8b50325fd7f61d", "point": [0.496, 0.496], "raw": "```json\n[\n    {\"point_2d\": [496, 496], \"label\": \"distorted object\"}\n]\n```", "seconds": 8.524, "tokens": 587}
+{"id": "30ad24d0e7e5f2e6", "point": [0.496, 0.496], "raw": "```json\n[\n\t{\"point_2d\": [496, 496], \"label\": \"text overlay\"}\n]\n```", "seconds": 7.911, "tokens": 587}
+{"id": "398f6dbbb6c3cd0e", "point": [0.635, 0.642], "raw": "```json\n[\n\t{\"point_2d\": [635, 642], \"label\": \"distorted object\"}\n]\n```", "seconds": 7.631, "tokens": 587}
+{"id": "3a5bf1766071d495", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"distorted object\"}\n]\n```", "seconds": 7.478, "tokens": 587}
+{"id": "3b82e58613bda069", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"anatomy error\"}\n]\n```", "seconds": 8.031, "tokens": 587}
+{"id": "3e16cc1cc2abc75c", "point": [0.555, 0.555], "raw": "```json\n[\n    {\"point_2d\": [555, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 8.159, "tokens": 587}
+{"id": "3e1ed24e10f2edaf", "point": [0.755, 0.214], "raw": "```json\n[\n\t{\"point_2d\": [755, 214], \"label\": \"distorted object\"}\n]\n```", "seconds": 7.132, "tokens": 587}
+{"id": "3f461f81f002bf64", "point": [0.55, 0.55], "raw": "```json\n[\n    {\"point_2d\": [550, 550], \"label\": \"point_1\"}\n]\n```", "seconds": 7.81, "tokens": 587}
+{"id": "3f51d8c044007241", "point": [0.65, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [650, 500], \"label\": \"The beer bottle appears to be floating without any support.\"}\n]\n```", "seconds": 9.726, "tokens": 587}
+{"id": "3fe485298f3487c3", "point": [0.555, 0.555], "raw": "```json\n[\n    {\"point_2d\": [555, 555], \"label\": \"clown\"}\n]\n```", "seconds": 7.94, "tokens": 587}
+{"id": "406251dab11f0d0f", "point": [0.655, 0.356], "raw": "```json\n[\n\t{\"point_2d\": [655, 356], \"label\": \"distorted object\", \"point_2d\": [655, 356]}\n]\n```", "seconds": 9.869, "tokens": 587}
+{"id": "413b2faa533cfbe1", "point": [0.462, 0.511], "raw": "```json\n[\n    {\"point_2d\": [462, 511], \"label\": \"anatomy error\"}\n]\n```", "seconds": 7.691, "tokens": 587}
+{"id": "41be36cfcc28e67c", "point": [0.555, 0.555], "raw": "```json\n[\n    {\"point_2d\": [555, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 7.797, "tokens": 587}
+{"id": "433579c494631223", "point": [0.5, 0.5], "raw": "```json\n[\n    {\"point_2d\": [500, 500], \"label\": \"point_1\"}\n]\n```", "seconds": 9.216, "tokens": 587}
+{"id": "4521d0b8d3345e84", "point": [0.555, 0.555], "raw": "```json\n[\n    {\"point_2d\": [555, 555], \"label\": \"point_1\"}\n]\n```", "seconds": 7.959, "tokens": 587}
+{"id": "459a33c026b90a21", "point": [0.455, 0.656], "raw": "```json\n[\n\t{\"point_2d\": [455, 656], \"label\": \"distorted object\"}\n]\n```", "seconds": 6.228, "tokens": 587}
+{"id": "46ccda2710c0b07e", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"curtain inconsistency\"}\n]\n```", "seconds": 6.404, "tokens": 587}
+{"id": "4760779d3da81bdf", "point": [0.496, 0.496], "raw": "```json\n[\n    {\"point_2d\": [496, 496], \"label\": \"distorted object\"}\n]\n```", "seconds": 5.428, "tokens": 587}
+{"id": "4b0fe17408c635bc", "point": [0.5, 0.5], "raw": "```json\n[\n    {\"point_2d\": [500, 500], \"label\": \"distorted object\"}\n]\n```", "seconds": 6.54, "tokens": 587}
+{"id": "4b773bd230370388", "point": [0.16, 0.15], "raw": "```json\n[\n\t{\"point_2d\": [160, 150], \"label\": \"impossible object\"}\n]\n```", "seconds": 6.834, "tokens": 587}
+{"id": "4d4f7f71fa349ad3", "point": [0.555, 0.45], "raw": "```json\n[\n    {\"point_2d\": [555, 450], \"label\": \"drum floating in mid-air\"}\n]\n```", "seconds": 7.499, "tokens": 587}
+{"id": "4d87842f42b6286d", "point": [0.455, 0.555], "raw": "```json\n[\n    {\"point_2d\": [455, 555], \"label\": \"floating laptop\"}\n]\n```", "seconds": 6.51, "tokens": 587}
+{"id": "4d8987b880aa1545", "point": [0.555, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [555, 500], \"label\": \"anatomy error\"}\n]\n```", "seconds": 6.232, "tokens": 587}
+{"id": "4ee822349a392e2e", "point": [0.5, 0.5], "raw": "```json\n[\n    {\"point_2d\": [500, 500], \"label\": \"superhero\"}\n]\n```", "seconds": 6.013, "tokens": 587}
+{"id": "4feae85285d87fd2", "point": [0.455, 0.555], "raw": "```json\n{\n    \"label\": \"Impossible motion\",\n    \"point_2d\": [\n        455,\n        555\n    ]\n}\n```", "seconds": 6.785, "tokens": 587}
+{"id": "508b61f3c421c94c", "point": [0.455, 0.55], "raw": "```json\n[\n    {\"point_2d\": [455, 550], \"label\": \"anatomy error\"}\n]\n```", "seconds": 5.473, "tokens": 587}
+{"id": "509be77dcde0091a", "point": [0.5, 0.5], "raw": "```json\n[\n    {\"point_2d\": [500, 500], \"label\": \"distorted object\"}\n]\n```", "seconds": 5.451, "tokens": 587}
+{"id": "50fbaa21f3f17b41", "point": [0.492, 0.555], "raw": "```json\n[\n    {\"point_2d\": [492, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 2.909, "tokens": 587}
+{"id": "5149958ad8c4bee4", "point": [0.5, 0.45], "raw": "```json\n[\n\t{\"point_2d\": [500, 450], \"label\": \"distorted object\"}\n]\n```", "seconds": 2.524, "tokens": 587}
+{"id": "5213f9bfb4709df9", "point": [0.5, 0.5], "raw": "```json\n[\n    {\"point_2d\": [500, 500], \"label\": \"eye\"}\n]\n```", "seconds": 2.154, "tokens": 587}
+{"id": "531e0e596247aff5", "point": [0.496, 0.556], "raw": "```json\n[\n    {\"point_2d\": [496, 556], \"label\": \"disappearing rabbit\"}\n]\n```", "seconds": 6.062, "tokens": 587}
+{"id": "54fe0a12fc50bf71", "point": [0.555, 0.45], "raw": "```json\n[\n\t{\"point_2d\": [555, 450], \"label\": \"disappearing bird\"}\n]\n```", "seconds": 3.276, "tokens": 643}
+{"id": "55555e0c29f10876", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"floating objects\"}\n]\n```", "seconds": 3.23, "tokens": 587}
+{"id": "5592f9589ee23b83", "point": [0.75, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [750, 500], \"label\": \"distorted object\"}\n]\n```", "seconds": 3.487, "tokens": 587}
+{"id": "58805c90d0c7fd52", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"text spelling error\"}\n]\n```", "seconds": 4.089, "tokens": 587}
+{"id": "5c2f4d6ded43889e", "point": [0.5, 0.5], "raw": "```json\n[\n    {\"point_2d\": [500, 500], \"label\": \"point_1\"}\n]\n```", "seconds": 3.535, "tokens": 587}
+{"id": "5ce86fbfffb4d47b", "point": [0.655, 0.5], "raw": "```json\n[\n    {\"point_2d\": [655, 500], \"label\": \"distorted object\"}\n]\n```", "seconds": 3.405, "tokens": 587}
+{"id": "5dff43d5d0082e18", "point": [0.496, 0.496], "raw": "```json\n[\n\t{\"point_2d\": [496, 496], \"label\": \"snowflakes\"}\n]\n```", "seconds": 4.493, "tokens": 587}
+{"id": "5e69ec7c1da54f50", "point": [0.655, 0.55], "raw": "```json\n[\n    {\"point_2d\": [655, 550], \"label\": \"hair\"}\n]\n```", "seconds": 5.892, "tokens": 587}
+{"id": "60265417d53f7374", "point": [0.856, 0.55], "raw": "```json\n[\n    {\"point_2d\": [856, 550], \"label\": \"fire is too bright\"}\n]\n```", "seconds": 6.558, "tokens": 587}
+{"id": "60911d355c41db90", "point": [0.555, 0.555], "raw": "```json\n[\n    {\"point_2d\": [555, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 5.74, "tokens": 587}
+{"id": "6141ec3eeb0242e3", "point": [0.955, 0.915], "raw": "```json\n[\n    {\"point_2d\": [955, 915], \"label\": \"distorted object\"}\n]\n```", "seconds": 6.514, "tokens": 587}
+{"id": "61accfc361d14e5f", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"grass appears unnaturally uniform\"}\n]\n```", "seconds": 8.232, "tokens": 587}
+{"id": "6215abd5ff874541", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"fire\"}\n]\n```", "seconds": 6.479, "tokens": 587}
+{"id": "6465f92849fe0751", "point": [0.5, 0.5], "raw": "```json\n[\n    {\"point_2d\": [500, 500], \"label\": \"point_1\"}\n]\n```", "seconds": 5.857, "tokens": 587}
+{"id": "65e7ded7f869b66b", "point": [0.856, 0.512], "raw": "```json\n[\n\t{\"point_2d\": [856, 512], \"label\": \"glitching frog\"}\n]\n```", "seconds": 1.074, "tokens": 587}
+{"id": "665887fa3a039d7d", "point": [0.555, 0.55], "raw": "```json\n[\n\t{\"point_2d\": [555, 550], \"label\": \"train wheels appear to be floating without proper connection to the train body.\"}\n]\n```", "seconds": 0.822, "tokens": 587}
+{"id": "66aae82c8e95540d", "point": [0.555, 0.855], "raw": "```json\n[\n\t{\"point_2d\": [555, 855], \"label\": \"impossible motion\"}\n]\n```", "seconds": 0.705, "tokens": 587}
+{"id": "672e1b90db1d0b74", "point": [0.555, 0.85], "raw": "```json\n[\n\t{\"point_2d\": [555, 850], \"label\": \"smoke\"}\n]\n```", "seconds": 0.695, "tokens": 587}
+{"id": "6a06546c94cdf1ea", "point": [0.655, 0.45], "raw": "```json\n[\n    {\"point_2d\": [655, 450], \"label\": \"distorted object\"}\n]\n```", "seconds": 0.695, "tokens": 587}
+{"id": "6bac42f2df931952", "point": [0.5, 0.5], "raw": "```json\n[\n    {\"point_2d\": [500, 500], \"label\": \"point_1\"}\n]\n```", "seconds": 0.7, "tokens": 587}
+{"id": "6d16e0e1e09fce78", "point": [0.465, 0.555], "raw": "```json\n[\n    {\"point_2d\": [465, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 0.849, "tokens": 643}
+{"id": "6e1b3bb7c159a537", "point": [0.555, 0.555], "raw": "```json\n[\n    {\"point_2d\": [555, 555], \"label\": \"distorted object\"}\n]\n```", "seconds": 0.682, "tokens": 587}
+{"id": "6e67a89fa5cb2a86", "point": [0.555, 0.85], "raw": "```json\n[\n    {\"point_2d\": [555, 850], \"label\": \"distorted object\"}\n]\n```", "seconds": 0.694, "tokens": 587}
+{"id": "6e8e19428315857c", "point": [0.5, 0.5], "raw": "```json\n[\n    {\"point_2d\": [500, 500], \"label\": \"anatomy error\"}\n]\n```", "seconds": 0.695, "tokens": 587}
+{"id": "6fe1a02e265e27fb", "point": [0.585, 0.455], "raw": "```json\n[\n\t{\"point_2d\": [585, 455], \"label\": \"street_lights\"}\n]\n```", "seconds": 0.68, "tokens": 587}
+{"id": "707ae34d85c50776", "point": [0.856, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [856, 555], \"label\": \"floating desk\"}\n]\n```", "seconds": 0.687, "tokens": 587}
+{"id": "718e81edacc0bb03", "point": [0.555, 0.555], "raw": "```json\n[\n\t{\"point_2d\": [555, 555], \"label\": \"tortoise with extra limbs\"}\n]\n```", "seconds": 0.755, "tokens": 587}
+{"id": "71d0d09614d52827", "point": [0.5, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [500, 500], \"label\": \"impossible motion\"}\n]\n```", "seconds": 0.672, "tokens": 587}
+{"id": "71f53a304c9c6518", "point": [0.555, 0.5], "raw": "```json\n[\n\t{\"point_2d\": [555, 500], \"label\": \"distorted object\"}\n]\n```", "seconds": 0.694, "tokens": 587}
+{"id": "728c25480be1c1ca", "point": [0.496, 0.496], "raw": "```json\n[\n\t{\"point_2d\": [496, 496], \"label\": \"distorted object\"}\n]\n```", "seconds": 0.7, "tokens": 587}
+{"id": "73279c29e4d52bf2", "point": [0.455, 0.55], "raw": "```json\n[\n    {\"point_2d\": [455, 550], \"label\": \"distorted object\"}\n]\n```", "seconds": 0.7, "tokens": 587}
+{"id": "73440b97c139b667", "point": [0.555, 0.458], "raw": "```json\n[\n\t{\"point_2d\": [555, 458], \"label\": \"point_1\"}\n]\n```", "seconds": 0.708, "tokens": 587}
+{"id": "755916e84b90ca7e", "point": [0.555, 0.555], "raw": "```json\n[\n    {\"point_2d\": [555, 555], \"label\": \"anatomy error\"}\n]\n```", "seconds": 0.671, "tokens": 587}
+{"id": "75591ed66689bbd4", "point": [0.5, 0.5], "raw": "```json\n[\n    {\"point_2d\": [500, 500], \"label\": \"point_1\"}\n]\n```", "seconds": 0.719, "tokens": 587}
+{"id": "75a7199f3d1f1687", "point": [0.25, 0.55], "raw": "```json\n[\n    {\"point_2d\": [250, 550], \"label\": \"painting on canvas\"}\n]\n```", "seconds": 0.759, "tokens": 587}
+{"id": "76317359566901e6", "point": [0.512, 0.55], "raw": "```json\n[\n\t{\"point_2d\": [512, 550], \"label\": \"impossible motion\"}\n]\n```", "seconds": 0.728, "tokens": 587}
+{"id": "76753dfeca470929", "point": [0.555, 0.1], "raw": "```json\n[\n\t{\"point_2d\": [555, 100], \"label\": \"impossible motion\"}\n]\n```", "seconds": 0.699, "tokens": 587}
+{"id": "77edff649d09a345", "point": [0.555, 0.555], "raw": "```json\n[\n    {\"point_2d\": [555, 555], \"label\": \"point_1\"}\n]\n```", "seconds": 0.699, "tokens": 587}

@@ -1,0 +1,260 @@
+[
+  {
+    "group": "cases",
+    "file": "rich-test.parquet",
+    "url": "https://huggingface.co/datasets/Exploration/richhf_18k_with_images/resolve/722f9e0117b58c23f93fe4b0b14df488f742db2f/data/test-00000-of-00001.parquet",
+    "sha256": "0c52660f5ebb2e3f8e3eb320d99368354b537dc8f1373a2185c9fe94e2c9cfda"
+  },
+  {
+    "group": "cases",
+    "file": "rich-train.parquet",
+    "url": "https://huggingface.co/datasets/Exploration/richhf_18k_with_images/resolve/722f9e0117b58c23f93fe4b0b14df488f742db2f/data/train-00000-of-00006.parquet",
+    "sha256": "0c5f1fed9659e221e8cb026eb759129dfd33f254a4ac00cf43ee5c30b185998c"
+  },
+  {
+    "group": "cases",
+    "file": "sdgtest.jsonl",
+    "url": "https://huggingface.co/datasets/P1n3/SDG-30K/resolve/24102023f317bc4ec9f4aa7bdbc088efd3c2cc36/annotations/test.jsonl",
+    "sha256": "b7289f956717ab498adf8dd1383e6426e4cacd40528ebb0466c7a3537b172341"
+  },
+  {
+    "group": "cases",
+    "file": "rapid-00.parquet",
+    "url": "https://huggingface.co/datasets/Rapidata/text-2-image-Rich-Human-Feedback/resolve/ef5f2836c3f45f1db535c84321a39a463fa7e67d/data/train-00000-of-00054.parquet",
+    "sha256": "24ac930fd699081232a7b90f223dba0514c795a2ee5419beee58ff18bb785927"
+  },
+  {
+    "group": "cases",
+    "file": "rapid-10.parquet",
+    "url": "https://huggingface.co/datasets/Rapidata/text-2-image-Rich-Human-Feedback/resolve/ef5f2836c3f45f1db535c84321a39a463fa7e67d/data/train-00010-of-00054.parquet",
+    "sha256": "d20d6dc783f093d86e397886e8b97890d1762d886f3076b68ef39cf65863bae7"
+  },
+  {
+    "group": "cases",
+    "file": "rapid-20.parquet",
+    "url": "https://huggingface.co/datasets/Rapidata/text-2-image-Rich-Human-Feedback/resolve/ef5f2836c3f45f1db535c84321a39a463fa7e67d/data/train-00020-of-00054.parquet",
+    "sha256": "bba23c3992c4710ec0f33446cafb65fabeb11da7ee306c998b56a116989d09bc"
+  },
+  {
+    "group": "cases",
+    "file": "rapid-40.parquet",
+    "url": "https://huggingface.co/datasets/Rapidata/text-2-image-Rich-Human-Feedback/resolve/ef5f2836c3f45f1db535c84321a39a463fa7e67d/data/train-00040-of-00054.parquet",
+    "sha256": "3238a42e02dc3e7a6618452ce057851027c6c840e1fa107933af291c058a1f99"
+  },
+  {
+    "group": "pick",
+    "file": "test-00000-of-00010-a4b2a15ad966dd4c.parquet",
+    "url": "https://huggingface.co/datasets/pickapic-anonymous/pickapic_v1/resolve/8e69b58d729339cb7771133c70ee18b527fd4ae3/data/test-00000-of-00010-a4b2a15ad966dd4c.parquet",
+    "sha256": "e24227a1025020a83353a5a25b28ac741190fcf4fbf6293ef367f77607e61a94"
+  },
+  {
+    "group": "pick",
+    "file": "test-00001-of-00010-203a8d11c0186021.parquet",
+    "url": "https://huggingface.co/datasets/pickapic-anonymous/pickapic_v1/resolve/8e69b58d729339cb7771133c70ee18b527fd4ae3/data/test-00001-of-00010-203a8d11c0186021.parquet",
+    "sha256": "6185c7353352c40c9fb6d59fc0b22a264fd8e63e0d542a8e3ad7819f75709618"
+  },
+  {
+    "group": "pick",
+    "file": "test-00002-of-00010-135c9b4b5e6faa36.parquet",
+    "url": "https://huggingface.co/datasets/pickapic-anonymous/pickapic_v1/resolve/8e69b58d729339cb7771133c70ee18b527fd4ae3/data/test-00002-of-00010-135c9b4b5e6faa36.parquet",
+    "sha256": "d282cd9dfb6f8b641eeb81591846fa221310af5cccc4bded0c5adb9e38fcf015"
+  },
+  {
+    "group": "pick",
+    "file": "test-00003-of-00010-5c54b6b9c0788603.parquet",
+    "url": "https://huggingface.co/datasets/pickapic-anonymous/pickapic_v1/resolve/8e69b58d729339cb7771133c70ee18b527fd4ae3/data/test-00003-of-00010-5c54b6b9c0788603.parquet",
+    "sha256": "be38648721b7d055f96c1b3eaad47d4a78ac4df4527787964e977b8821186a9b"
+  },
+  {
+    "group": "pick",
+    "file": "test-00004-of-00010-f14d66f4b59a23f2.parquet",
+    "url": "https://huggingface.co/datasets/pickapic-anonymous/pickapic_v1/resolve/8e69b58d729339cb7771133c70ee18b527fd4ae3/data/test-00004-of-00010-f14d66f4b59a23f2.parquet",
+    "sha256": "1ca289a0ed2880f744ae0c2624e41c81227f17be04ebb9a2b3944ecd1bf76f24"
+  },
+  {
+    "group": "pick",
+    "file": "test-00005-of-00010-3f4018acaeb256f9.parquet",
+    "url": "https://huggingface.co/datasets/pickapic-anonymous/pickapic_v1/resolve/8e69b58d729339cb7771133c70ee18b527fd4ae3/data/test-00005-of-00010-3f4018acaeb256f9.parquet",
+    "sha256": "987122a70459deee3f7588907d43135b547f99c355ff160948e6a1bac7e586bb"
+  },
+  {
+    "group": "pick",
+    "file": "test-00006-of-00010-46b7ab2bdeeff8ee.parquet",
+    "url": "https://huggingface.co/datasets/pickapic-anonymous/pickapic_v1/resolve/8e69b58d729339cb7771133c70ee18b527fd4ae3/data/test-00006-of-00010-46b7ab2bdeeff8ee.parquet",
+    "sha256": "63e42461dcf021d2afec8bacbd45d324b93a31bd38710bb8ab3d46c455cf05dd"
+  },
+  {
+    "group": "pick",
+    "file": "test-00007-of-00010-b0354eeab94f6a4b.parquet",
+    "url": "https://huggingface.co/datasets/pickapic-anonymous/pickapic_v1/resolve/8e69b58d729339cb7771133c70ee18b527fd4ae3/data/test-00007-of-00010-b0354eeab94f6a4b.parquet",
+    "sha256": "5c86d1f3adf5d58e44936b724a286d74ccc7d0a5b2dd689497697ceab6157816"
+  },
+  {
+    "group": "pick",
+    "file": "test-00008-of-00010-6fd9d1251a0c366b.parquet",
+    "url": "https://huggingface.co/datasets/pickapic-anonymous/pickapic_v1/resolve/8e69b58d729339cb7771133c70ee18b527fd4ae3/data/test-00008-of-00010-6fd9d1251a0c366b.parquet",
+    "sha256": "070e46a1804e923650d68bfefbdd1d1b274ee861be8843bae8fb4535a7a77544"
+  },
+  {
+    "group": "pick",
+    "file": "test-00009-of-00010-1ea8cf5f3be9b44e.parquet",
+    "url": "https://huggingface.co/datasets/pickapic-anonymous/pickapic_v1/resolve/8e69b58d729339cb7771133c70ee18b527fd4ae3/data/test-00009-of-00010-1ea8cf5f3be9b44e.parquet",
+    "sha256": "7a1925c14b7fffbcc5bde0e083a17f15fcd5299c3e2b48ee7e1101281c8562e6"
+  },
+  {
+    "group": "features",
+    "file": "pickscore/config.json",
+    "url": "https://huggingface.co/yuvalkirstain/PickScore_v1/resolve/a4e4367c6dfa7288a00c550414478f865b875800/config.json",
+    "sha256": "bfa2a8243d3f82ad7c4746a0b62817e895f9f225926e6caecfc9dbb9171647ce"
+  },
+  {
+    "group": "features",
+    "file": "pickscore/merges.txt",
+    "url": "https://huggingface.co/yuvalkirstain/PickScore_v1/resolve/a4e4367c6dfa7288a00c550414478f865b875800/merges.txt",
+    "sha256": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a"
+  },
+  {
+    "group": "features",
+    "file": "pickscore/model.safetensors",
+    "url": "https://huggingface.co/yuvalkirstain/PickScore_v1/resolve/a4e4367c6dfa7288a00c550414478f865b875800/model.safetensors",
+    "sha256": "ef31ef6fc5ff4d9bb90dd232df4e145887ba62c5a03aa2841415f8c25f18d52e"
+  },
+  {
+    "group": "features",
+    "file": "pickscore/preprocessor_config.json",
+    "url": "https://huggingface.co/yuvalkirstain/PickScore_v1/resolve/a4e4367c6dfa7288a00c550414478f865b875800/preprocessor_config.json",
+    "sha256": "6652117bf1702428f09a2eabb0fe985f7582b46ef22f9cac789034a86da128f3"
+  },
+  {
+    "group": "features",
+    "file": "pickscore/special_tokens_map.json",
+    "url": "https://huggingface.co/yuvalkirstain/PickScore_v1/resolve/a4e4367c6dfa7288a00c550414478f865b875800/special_tokens_map.json",
+    "sha256": "c4864a9376a8401918425bed71fc14fc0e81f9b59ec45c1cf96cccb2df508eac"
+  },
+  {
+    "group": "features",
+    "file": "pickscore/tokenizer.json",
+    "url": "https://huggingface.co/yuvalkirstain/PickScore_v1/resolve/a4e4367c6dfa7288a00c550414478f865b875800/tokenizer.json",
+    "sha256": "f7f3b7af117d467b58374797691a6438d3e6b9e9cef800dfd5dced7f697a90cd"
+  },
+  {
+    "group": "features",
+    "file": "pickscore/tokenizer_config.json",
+    "url": "https://huggingface.co/yuvalkirstain/PickScore_v1/resolve/a4e4367c6dfa7288a00c550414478f865b875800/tokenizer_config.json",
+    "sha256": "60ba2912bc6344c94bc16bbdec27fa1209409167b6f2fdf3cfe9e65462ea3967"
+  },
+  {
+    "group": "features",
+    "file": "pickscore/vocab.json",
+    "url": "https://huggingface.co/yuvalkirstain/PickScore_v1/resolve/a4e4367c6dfa7288a00c550414478f865b875800/vocab.json",
+    "sha256": "5047b556ce86ccaf6aa22b3ffccfc52d391ea4accdab9c2f2407da5b742d4363"
+  },
+  {
+    "group": "doctor",
+    "file": "doc/chat_template.json",
+    "url": "https://huggingface.co/GYX97/ImageDoctor/resolve/c3afc0073d366114e853c9dd69b6524802255c61/chat_template.json",
+    "sha256": "94174d7176c52a7192f96fc34eb2cf23c7c2059d63cdbfadca1586ba89731fb7"
+  },
+  {
+    "group": "doctor",
+    "file": "doc/config.json",
+    "url": "https://huggingface.co/GYX97/ImageDoctor/resolve/c3afc0073d366114e853c9dd69b6524802255c61/config.json",
+    "sha256": "ccf5ba6042a8eb433038672263e05ecb46a5d8a9b20fd03c4ac232085ff995cf"
+  },
+  {
+    "group": "doctor",
+    "file": "doc/generation_config.json",
+    "url": "https://huggingface.co/GYX97/ImageDoctor/resolve/c3afc0073d366114e853c9dd69b6524802255c61/generation_config.json",
+    "sha256": "4b29042631115db170a865f0d6ffffd09145ac9ad6f442f257c0fd31030334e4"
+  },
+  {
+    "group": "doctor",
+    "file": "doc/model-00001-of-00002.safetensors",
+    "url": "https://huggingface.co/GYX97/ImageDoctor/resolve/c3afc0073d366114e853c9dd69b6524802255c61/model-00001-of-00002.safetensors",
+    "sha256": "1c489da147f447aecc5368d91f63276b6b07e38e04561b98850defe418a1560c"
+  },
+  {
+    "group": "doctor",
+    "file": "doc/model-00002-of-00002.safetensors",
+    "url": "https://huggingface.co/GYX97/ImageDoctor/resolve/c3afc0073d366114e853c9dd69b6524802255c61/model-00002-of-00002.safetensors",
+    "sha256": "6d74334ae04d82ea744b08ef19f542b5dd716b7ce2dd953c9c65a1dce864309f"
+  },
+  {
+    "group": "doctor",
+    "file": "doc/model.safetensors.index.json",
+    "url": "https://huggingface.co/GYX97/ImageDoctor/resolve/c3afc0073d366114e853c9dd69b6524802255c61/model.safetensors.index.json",
+    "sha256": "fbd398821aa167823cd51e646e0b9a6fdf0d73c3e725456ca60e188e0cffa4be"
+  },
+  {
+    "group": "doctor",
+    "file": "doc/modeling_ImageDoctor.py",
+    "url": "https://huggingface.co/GYX97/ImageDoctor/resolve/c3afc0073d366114e853c9dd69b6524802255c61/modeling_ImageDoctor.py",
+    "sha256": "53b616bd74010876c2e76c1bfa03cda51a33e5c9229219b328e443b0cd8cc977"
+  },
+  {
+    "group": "doctor",
+    "file": "doc/preprocessor_config.json",
+    "url": "https://huggingface.co/GYX97/ImageDoctor/resolve/c3afc0073d366114e853c9dd69b6524802255c61/preprocessor_config.json",
+    "sha256": "c1c9d43adb750cc52f317b130734fefa8edba78a5814066f6c10ecc1826e98af"
+  },
+  {
+    "group": "doctor",
+    "file": "doc/special_tokens_map.json",
+    "url": "https://huggingface.co/GYX97/ImageDoctor/resolve/c3afc0073d366114e853c9dd69b6524802255c61/special_tokens_map.json",
+    "sha256": "53439bd9867bd458e19f0ce87b9a06261917d9595eb8589edb9b84dfc904fe47"
+  },
+  {
+    "group": "doctor",
+    "file": "doc/tokenizer.json",
+    "url": "https://huggingface.co/GYX97/ImageDoctor/resolve/c3afc0073d366114e853c9dd69b6524802255c61/tokenizer.json",
+    "sha256": "3f0a390600f1225d4752ef13378287db66fde45e725007b1fa5f3396a0be0109"
+  },
+  {
+    "group": "doctor",
+    "file": "doc/tokenizer_config.json",
+    "url": "https://huggingface.co/GYX97/ImageDoctor/resolve/c3afc0073d366114e853c9dd69b6524802255c61/tokenizer_config.json",
+    "sha256": "19419f5b664d7add968d9b496efd971310c63352055bea442d44e358ebe6efb9"
+  },
+  {
+    "group": "verify",
+    "file": "train.tfrecord",
+    "url": "https://media.githubusercontent.com/media/google-research-datasets/richhf-18k/65290d3ce0e8c9cd407e25e54574cad8589353b6/train.tfrecord",
+    "sha256": "3ab17365e49aeaa8d8c32e5317161be28092c83111a8d8eb0d2658895fab2d33"
+  },
+  {
+    "group": "verify",
+    "file": "test.tfrecord",
+    "url": "https://media.githubusercontent.com/media/google-research-datasets/richhf-18k/65290d3ce0e8c9cd407e25e54574cad8589353b6/test.tfrecord",
+    "sha256": "6819ef72631de3af32904f2af3c990b8be0c9597ef3917b9cf0a799161156049"
+  },
+  {
+    "group": "doctor",
+    "file": "doc_inference.py",
+    "url": "https://raw.githubusercontent.com/EthanG97/ImageDoctor/66da035126a08efc386a61953028a09de3db4563/inference.py",
+    "sha256": "5378d847cb281b238dacdf9ea53752c08b1341427ae93f7bc96abd5f3da21980"
+  },
+  {
+    "group": "qwen",
+    "file": "llama.tar.gz",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12556/llama-b12556-bin-macos-arm64.tar.gz",
+    "sha256": "eb92254d5ada74c6753bd6ef0d23f498ffe2872b7222043eb48743abcaac8333"
+  },
+  {
+    "group": "qwen",
+    "file": "Qwen3.5-9B-Q4_K_M.gguf",
+    "url": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/resolve/3885219b6810b007914f3a7950a8d1b469d598a5/Qwen3.5-9B-Q4_K_M.gguf",
+    "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8"
+  },
+  {
+    "group": "qwen",
+    "file": "mmproj-F16.gguf",
+    "url": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/resolve/3885219b6810b007914f3a7950a8d1b469d598a5/mmproj-F16.gguf",
+    "sha256": "f70dc3509053962b0d0d3ee8a7eacebf5d60aa560cad78254ae8698516ae029f"
+  },
+  {
+    "group": "features",
+    "file": "dino3.safetensors",
+    "url": "https://huggingface.co/timm/vit_small_patch16_dinov3.lvd1689m/resolve/3bf4720a82ec2066db88137180ff1f83a675cef0/model.safetensors",
+    "sha256": "2a1ec16ae28ffa07bc0ead0241ee7df9fc26451fe6f9f839b7b3afa0a906b040"
+  }
+]

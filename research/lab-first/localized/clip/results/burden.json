@@ -1,0 +1,14 @@
+{
+  "same_single": 1118,
+  "same_single_end": 802,
+  "intersubmission": {
+    "vc2": {
+      "n": 370,
+      "median_s": 60.82316839694977
+    },
+    "sora": {
+      "n": 120,
+      "median_s": 74.08719408512115
+    }
+  }
+}
