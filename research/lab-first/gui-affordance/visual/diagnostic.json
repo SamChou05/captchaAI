@@ -1,0 +1,37 @@
+{
+  "counts": {
+    "test": 2029,
+    "train": 1600,
+    "eval": 500
+  },
+  "max_abs_unit_norm_error": 0.00022661685943603516,
+  "yes_no_mass_min": 0.981257438659668,
+  "yes_no_mass_median": 0.9991365671157837,
+  "test_majority_positive": 1364,
+  "test_predicted_positive_if_logit_ge_0": 1800,
+  "test_agreement_if_logit_ge_0": 1485,
+  "test_all_pairs": {
+    "wins": 742618,
+    "losses": 147523,
+    "ties": 16919,
+    "groups": 1,
+    "pairs": 907060,
+    "auc": 0.8280350803695455
+  },
+  "test_same_screen_clickable": {
+    "wins": 226,
+    "losses": 38,
+    "ties": 4,
+    "groups": 68,
+    "pairs": 268,
+    "auc": 0.8507462686567164
+  },
+  "test_same_screen_static": {
+    "wins": 218,
+    "losses": 126,
+    "ties": 8,
+    "groups": 114,
+    "pairs": 352,
+    "auc": 0.6306818181818182
+  }
+}

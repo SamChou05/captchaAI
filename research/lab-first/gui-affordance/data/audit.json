@@ -1,0 +1,177 @@
+{
+  "all": {
+    "elements": 18667,
+    "screens": 3218,
+    "source_apps": 2299,
+    "activity_packages": 2151,
+    "activity_differs_from_app": 1382,
+    "clickable_votes_0_to_5": [
+      141,
+      287,
+      555,
+      1272,
+      3081,
+      6364
+    ],
+    "unclickable_votes_0_to_5": [
+      1494,
+      1981,
+      1642,
+      1039,
+      523,
+      288
+    ],
+    "disabled": 239,
+    "clickable_disabled": 226,
+    "unclickable_has_clickable_ancestor": 0,
+    "unclickable_has_clickable_descendant": 74,
+    "leaf_nodes": 14366,
+    "clickable_majority_negative": 983,
+    "unclickable_majority_positive": 1850
+  },
+  "splits": {
+    "train": {
+      "elements": 14781,
+      "screens": 2567,
+      "source_apps": 1845,
+      "activity_packages": 1722,
+      "activity_differs_from_app": 1176,
+      "clickable_votes_0_to_5": [
+        109,
+        232,
+        444,
+        995,
+        2426,
+        5096
+      ],
+      "unclickable_votes_0_to_5": [
+        1143,
+        1568,
+        1318,
+        797,
+        414,
+        239
+      ],
+      "disabled": 186,
+      "clickable_disabled": 175,
+      "unclickable_has_clickable_ancestor": 0,
+      "unclickable_has_clickable_descendant": 57,
+      "leaf_nodes": 11212,
+      "clickable_majority_negative": 785,
+      "unclickable_majority_positive": 1450
+    },
+    "eval": {
+      "elements": 1857,
+      "screens": 309,
+      "source_apps": 224,
+      "activity_packages": 216,
+      "activity_differs_from_app": 106,
+      "clickable_votes_0_to_5": [
+        17,
+        25,
+        56,
+        141,
+        332,
+        599
+      ],
+      "unclickable_votes_0_to_5": [
+        174,
+        191,
+        158,
+        102,
+        43,
+        19
+      ],
+      "disabled": 22,
+      "clickable_disabled": 22,
+      "unclickable_has_clickable_ancestor": 0,
+      "unclickable_has_clickable_descendant": 10,
+      "leaf_nodes": 1490,
+      "clickable_majority_negative": 98,
+      "unclickable_majority_positive": 164
+    },
+    "test": {
+      "elements": 2029,
+      "screens": 342,
+      "source_apps": 230,
+      "activity_packages": 230,
+      "activity_differs_from_app": 100,
+      "clickable_votes_0_to_5": [
+        15,
+        30,
+        55,
+        136,
+        323,
+        669
+      ],
+      "unclickable_votes_0_to_5": [
+        177,
+        222,
+        166,
+        140,
+        66,
+        30
+      ],
+      "disabled": 31,
+      "clickable_disabled": 29,
+      "unclickable_has_clickable_ancestor": 0,
+      "unclickable_has_clickable_descendant": 7,
+      "leaf_nodes": 1664,
+      "clickable_majority_negative": 100,
+      "unclickable_majority_positive": 236
+    }
+  },
+  "test_enabled_unseen_activity_without_clickable_descendants": {
+    "elements": 1892,
+    "screens": 323,
+    "source_apps": 221,
+    "activity_packages": 221,
+    "activity_differs_from_app": 9,
+    "clickable_votes_0_to_5": [
+      14,
+      25,
+      47,
+      124,
+      292,
+      615
+    ],
+    "unclickable_votes_0_to_5": [
+      174,
+      214,
+      156,
+      136,
+      65,
+      30
+    ],
+    "disabled": 0,
+    "clickable_disabled": 0,
+    "unclickable_has_clickable_ancestor": 0,
+    "unclickable_has_clickable_descendant": 0,
+    "leaf_nodes": 1591,
+    "clickable_majority_negative": 86,
+    "unclickable_majority_positive": 231
+  },
+  "pairwise_overlap_source_apps_and_screens": 0,
+  "test_elements_in_previously_seen_activity_packages": {
+    "android": 38,
+    "com.android.email": 6,
+    "com.google.android.gms": 6,
+    "com.android.camera2": 16,
+    "com.android.messaging": 5,
+    "com.facebook.katana": 2,
+    "com.android.documentsui": 4,
+    "com.android.browser": 12,
+    "com.android.gallery3d": 2
+  },
+  "test_elements_on_identical_source_jpeg_seen_train_or_eval": 0,
+  "screen_resolutions": {
+    "1080x1920": 2520,
+    "540x960": 698
+  },
+  "repeated_identical_pointer": [
+    [
+      "53010",
+      "e63f17b"
+    ]
+  ]
+}
