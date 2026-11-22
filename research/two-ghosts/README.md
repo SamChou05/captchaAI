@@ -1,0 +1,19 @@
+# Two Ghosts
+
+**[Open the offline study package](two-ghosts-prefix-study.zip).** Extract it and open `two-ghosts.html` in a browser. Each trial plays a field of dots once. Tap Star, Ring or Unsure afterward, or skip at any time. The nine trials cross three motion strengths with three clip lengths. A local download is available at the end. Anyone running a human study should obtain consent before collecting the exported responses. The separate in-chat demo allows replays to illustrate the effect.
+
+## Research decision
+
+Use the task to measure **how much motion people need to perceive a shape**. In each twin pair, reordering the same frames switches which shape has coherent motion. At 10, 20 and 30 frames, the complete image inventory, first frame and final frame agree exactly. A method that ignores frame order would give the same answer to both twins. The durations are approximately 333, 667 and 1,000 ms. We rebuilt the original prototype after discovering that its short prefixes shared just four of ten and fourteen of twenty frames. The revised version passed an independent audit of 144 prefix pairs across 16 seeds, three strengths and three durations.
+
+Set this version aside for verification. We generated 36 new trials with 18 distinct seeds, two twin pairs in each duration–strength cell. One Codex chat saw each sequence as a grid of ordered frames and identified the intended shape on **19/36**. A separate Codex chat saw a static picture summarizing adjacent-frame motion in the same pixels and identified **36/36**, including all twelve one-third-second trials. The temporal summary uses a simple local correlation without a shape mask, label or learned parameters. This demonstrates that a low score on still grids is highly sensitive to the input representation. The observers were separate chats in the same project with prior unrelated research context, no exact checkpoint ID and no answer feedback. Native human playback and native video-model performance remain unmeasured. [Related human and specialist motion study](https://arxiv.org/abs/2411.01505)
+
+## Data that could be valuable
+
+The true shape is known from the generator. What each person adds is one sample of their percept at a randomly assigned duration and signal strength. Across independent viewers, estimate the probability of identifying the target or being unsure. Include wrong and uncertain first responses, retain skips separately, and check actual playback timing. As a downstream test, compare a motion-strength predictor with the same predictor plus a few human pilot responses. Score which one predicts fresh viewers on the same clips and on new seeds. This would measure whether the human responses help identify legible motion beyond the available physical signal. Browser callback timing is an approximation of display timing. The task requires visual motion perception and would need an alternative for people who cannot use it.
+
+## Reproduce the comparison
+
+`observations.csv` records the seed, strength, duration, target, and both blinded responses and confidence estimates. The 18 seeds run from 915172 to 915189. Both targets appear for every seed. A shuffle with seed 8831 assigned neutral IDs M01–M36. Each observer saw the IDs in ascending order, up to three images per call, and was asked to guess star or ring without inspecting the generator, key or other files. The input formats differ and a single read per item was recorded in each condition.
+
+Run `python3 compare.py` for the scores. To recreate the two packets, extract the archive, run its own `python3 audit.py`, then run `python3 compare.py --generator /path/to/extracted/two-ghosts-prefix-study --output /path/to/new/folder`. Rendering requires Node, NumPy, SciPy and Pillow. The archive has additional checks for playback, frame equality, interruption recovery and local result export. All 72 rendered comparison images were checked against the copies used by the observers.
