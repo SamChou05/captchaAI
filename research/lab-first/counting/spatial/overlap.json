@@ -1,0 +1,391 @@
+{
+  "exact_total_gate": {
+    "worker_quantity_pass": 0.982421875,
+    "models": {
+      "Codex": {
+        "quantity_pass": 0.83984375,
+        "missed": 41,
+        "productive_missed": 4,
+        "items_helped": 0,
+        "items_harmed": 0
+      },
+      "Qwen": {
+        "quantity_pass": 0.84375,
+        "missed": 40,
+        "productive_missed": 10,
+        "items_helped": 0,
+        "items_harmed": 0
+      },
+      "Molmo": {
+        "quantity_pass": 0.828125,
+        "missed": 44,
+        "productive_missed": 7,
+        "items_helped": 1,
+        "items_harmed": 0
+      },
+      "Calibrated": {
+        "quantity_pass": 0.875,
+        "missed": 32,
+        "productive_missed": 12,
+        "items_helped": 1,
+        "items_harmed": 0
+      }
+    }
+  },
+  "gate_methods": {
+    "Codex staged": {
+      "presence_pass": 0.85546875,
+      "missed": 37,
+      "productive_missed": 0,
+      "positive_items_helped": 0,
+      "positive_items_harmed": 0,
+      "lab_accuracy_delta_over_all_gate_misses": 0.0
+    },
+    "Qwen three options": {
+      "presence_pass": 0.76953125,
+      "missed": 59,
+      "productive_missed": 0,
+      "positive_items_helped": 0,
+      "positive_items_harmed": 0,
+      "lab_accuracy_delta_over_all_gate_misses": 0.0
+    },
+    "Visual ridge": {
+      "presence_pass": 0.90234375,
+      "missed": 25,
+      "productive_missed": 3,
+      "positive_items_helped": 0,
+      "positive_items_harmed": 0,
+      "lab_accuracy_delta_over_all_gate_misses": 0.0
+    },
+    "Joint ridge": {
+      "presence_pass": 0.90625,
+      "missed": 24,
+      "productive_missed": 4,
+      "positive_items_helped": 0,
+      "positive_items_harmed": 0,
+      "lab_accuracy_delta_over_all_gate_misses": 0.0
+    },
+    "Joint trees": {
+      "presence_pass": 0.88671875,
+      "missed": 29,
+      "productive_missed": 6,
+      "positive_items_helped": 0,
+      "positive_items_harmed": 0,
+      "lab_accuracy_delta_over_all_gate_misses": 0.0
+    },
+    "Combined": {
+      "presence_pass": 0.90625,
+      "missed": 24,
+      "productive_missed": 3,
+      "positive_items_helped": 0,
+      "positive_items_harmed": 0,
+      "lab_accuracy_delta_over_all_gate_misses": 0.0
+    },
+    "Molmo numeric": {
+      "presence_pass": 0.85546875,
+      "missed": 37,
+      "productive_missed": 0,
+      "positive_items_helped": 0,
+      "positive_items_harmed": 0,
+      "lab_accuracy_delta_over_all_gate_misses": 0.0
+    }
+  },
+  "best_observed": "Joint ridge",
+  "label_weight": 0.40995726801907145,
+  "worker_presence_pass": 0.98828125,
+  "hard64_worker_pass": 0.9765625,
+  "hard64_machine_pass": 0.75,
+  "spatial_metrics": [
+    "agreement",
+    "brier"
+  ],
+  "all_on_side": {
+    "all positives": {
+      "n": 159,
+      "prompts": 44,
+      "scores": {
+        "Known Codex": [
+          0.8207547169811321,
+          0.151888679245283
+        ],
+        "Model": [
+          0.8270440251572327,
+          0.1428244023870251
+        ],
+        "One review": [
+          0.8050314465408805,
+          0.12634659808827559
+        ],
+        "Human alone": [
+          0.8301886792452831,
+          0.16981132075471697
+        ],
+        "Known relation panel": [
+          0.8459119496855346,
+          0.12403913347309575
+        ]
+      },
+      "delta95": {
+        "Model": [
+          [
+            -0.04519811575910558,
+            0.008548850574712805
+          ],
+          [
+            -0.05377128534938969,
+            0.007673779912291582
+          ]
+        ],
+        "Known Codex": [
+          [
+            -0.044644104150039755,
+            0.02212459392853155
+          ],
+          [
+            -0.06842804570916257,
+            0.00228940415393783
+          ]
+        ]
+      }
+    },
+    "single target": {
+      "n": 51,
+      "prompts": 13,
+      "scores": {
+        "Known Codex": [
+          0.8431372549019608,
+          0.11763725490196077
+        ],
+        "Model": [
+          0.8627450980392157,
+          0.1121383131393547
+        ],
+        "One review": [
+          0.7941176470588235,
+          0.12453989485301219
+        ],
+        "Human alone": [
+          0.803921568627451,
+          0.19607843137254902
+        ],
+        "Known relation panel": [
+          0.8431372549019608,
+          0.12636165577342046
+        ]
+      },
+      "delta95": {
+        "Model": [
+          [
+            -0.08860759493670878,
+            -0.025000000000000022
+          ],
+          [
+            -0.035698834014390356,
+            0.033095575403559015
+          ]
+        ],
+        "Known Codex": [
+          [
+            -0.08641975308641958,
+            0.019230769230769055
+          ],
+          [
+            -0.036297561083872686,
+            0.0253919228209096
+          ]
+        ]
+      }
+    },
+    "multiple targets": {
+      "n": 108,
+      "prompts": 39,
+      "scores": {
+        "Known Codex": [
+          0.8101851851851852,
+          0.16806296296296297
+        ],
+        "Model": [
+          0.8101851851851852,
+          0.1573150556428695
+        ],
+        "One review": [
+          0.8101851851851852,
+          0.1271997635049277
+        ],
+        "Human alone": [
+          0.8425925925925926,
+          0.1574074074074074
+        ],
+        "Known relation panel": [
+          0.8472222222222222,
+          0.12294238683127574
+        ]
+      },
+      "delta95": {
+        "Model": [
+          [
+            -0.02717391304347838,
+            0.03847087378640782
+          ],
+          [
+            -0.07460865035724693,
+            0.0026675340255472146
+          ]
+        ],
+        "Known Codex": [
+          [
+            -0.02717391304347838,
+            0.03847087378640782
+          ],
+          [
+            -0.09585256169341605,
+            -0.0018659414803107322
+          ]
+        ]
+      }
+    },
+    "present gate misses": {
+      "n": 4,
+      "prompts": 3,
+      "scores": {
+        "Known Codex": [
+          0.875,
+          0.07082500000000001
+        ],
+        "Model": [
+          0.875,
+          0.07330979560726664
+        ],
+        "One review": [
+          0.875,
+          0.09615889821188879
+        ],
+        "Human alone": [
+          0.75,
+          0.25
+        ],
+        "Known relation panel": [
+          0.875,
+          0.18055555555555558
+        ]
+      },
+      "delta95": {
+        "Model": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -0.0038334658530986775,
+            0.04782267455576053
+          ]
+        ],
+        "Known Codex": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0001892366303694369,
+            0.04937554863561622
+          ]
+        ]
+      }
+    },
+    "present gate uncertain": {
+      "n": 35,
+      "prompts": 17,
+      "scores": {
+        "Known Codex": [
+          0.7857142857142857,
+          0.18701714285714285
+        ],
+        "Model": [
+          0.8142857142857143,
+          0.16642442146103084
+        ],
+        "One review": [
+          0.8285714285714286,
+          0.11764618625227347
+        ],
+        "Human alone": [
+          0.8571428571428571,
+          0.14285714285714285
+        ],
+        "Known relation panel": [
+          0.9,
+          0.08730158730158731
+        ]
+      },
+      "delta95": {
+        "Model": [
+          [
+            -0.03846153846153855,
+            0.10344827586206884
+          ],
+          [
+            -0.1456236287157215,
+            0.0027356724666305265
+          ]
+        ],
+        "Known Codex": [
+          [
+            -0.02941176470588236,
+            0.14814814814814814
+          ],
+          [
+            -0.2062339987587678,
+            0.003775274587294128
+          ]
+        ]
+      }
+    }
+  },
+  "curation": {
+    "Machine": {
+      "positive_images_reviewed": 0,
+      "retained": 64,
+      "value": 0.804890625,
+      "delta95": [
+        0.0,
+        0.0
+      ]
+    },
+    "Review gate misses": {
+      "positive_images_reviewed": 4,
+      "retained": 64,
+      "value": 0.804890625,
+      "delta95": [
+        0.0,
+        0.0
+      ]
+    },
+    "Review uncertain gates": {
+      "positive_images_reviewed": 35,
+      "retained": 64,
+      "value": 0.793046875,
+      "delta95": [
+        -0.03431099392168657,
+        0.0
+      ]
+    },
+    "Review threshold": {
+      "positive_images_reviewed": 64,
+      "retained": 64,
+      "value": 0.804375,
+      "delta95": [
+        -0.05608394104157032,
+        0.05492673783230215
+      ]
+    },
+    "Review all": {
+      "positive_images_reviewed": 159,
+      "retained": 64,
+      "value": 0.779265625,
+      "delta95": [
+        -0.08292715716771915,
+        0.025863090857744964
+      ]
+    }
+  }
+}

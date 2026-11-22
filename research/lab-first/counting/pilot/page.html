@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src 'self' file: data:; connect-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Count Club</title>
+    <link rel="icon" href="data:," />
+    <style>
+      /* STYLE */
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="bar">
+        <div class="brand">
+          <span class="mark" aria-hidden="true"
+            ><i></i><i></i><i></i><i></i></span
+          >Count Club
+        </div>
+        <a class="utility" id="to-study" href="study.html#from-demo" hidden>
+          <span class="flask" aria-hidden="true"
+            ><svg viewBox="0 0 24 24">
+              <path
+                d="M9 3h6m-5 0v6l-6 10a1.25 1.25 0 0 0 1 2h14a1.25 1.25 0 0 0 1-2L14 9V3M8 15h8"
+              /></svg></span
+          >Study mode
+        </a>
+        <a class="utility" id="to-game" href="index.html" hidden>Free play</a>
+        <button class="utility" id="end" hidden>End &amp; discard</button>
+      </div>
+    </header>
+    <main>
+      <noscript>Enable JavaScript to play Count Club.</noscript>
+      <section class="center" id="consent" hidden aria-labelledby="study-title">
+        <p class="eyebrow">Optional study</p>
+        <h1 id="study-title" tabindex="-1">Try one random picture.</h1>
+        <p id="study-intro">
+          Help us learn how people count objects in AI images. Pick a count,
+          then rate the round before seeing the original prompt and five
+          people’s answers. You can skip or stop at any time.
+        </p>
+        <div class="notice">
+          <b>Your response stays in this tab.</b>
+          <p>
+            The record includes the picture, your first choice, response time,
+            input method, display size, interruptions, prior play and ratings.
+            Downloading saves a file on your device. Sharing is up to you.
+            Closing the tab discards the in-memory copy.
+          </p>
+        </div>
+        <label class="prior"
+          ><input type="checkbox" id="seen" /><span id="prior-label"
+            >I’ve seen a Count Club picture before.</span
+          ></label
+        >
+        <button class="primary" id="begin">I agree, start round</button>
+      </section>
+      <section class="stage" id="stage" hidden>
+        <div class="picture">
+          <img
+            id="photo"
+            alt="AI-generated picture for counting"
+            draggable="false"
+          />
+        </div>
+        <div class="panel">
+          <div class="progress">
+            <p class="eyebrow" id="position"></p>
+            <span id="ticks" aria-hidden="true"></span>
+          </div>
+          <div id="ask">
+            <h1 id="question" tabindex="-1"></h1>
+            <p id="hint">Pick a count to reveal the original prompt.</p>
+            <div id="keypad" role="group" aria-labelledby="question"></div>
+            <div class="secondary">
+              <button id="unsure" type="button">
+                <span aria-hidden="true" class="query">?</span>Not sure</button
+              ><button id="skip" class="plain" hidden>Skip picture</button>
+            </div>
+          </div>
+          <div id="result" hidden>
+            <p class="sub" id="prompt-label">The model was asked to draw</p>
+            <h1 id="prompt" tabindex="-1" aria-describedby="prompt-label"></h1>
+            <p id="review-question"></p>
+            <div class="verdict">
+              <div class="mine">
+                <span class="verdict-label" id="mine-label">Your answer</span
+                ><strong id="mine"></strong>
+              </div>
+              <div>
+                <span class="verdict-label">Five reviewers</span>
+                <div id="votes"></div>
+              </div>
+            </div>
+            <button id="next" class="primary">Next picture</button>
+            <button id="download" class="primary" hidden>
+              Download response
+            </button>
+            <p id="status" role="status"></p>
+          </div>
+        </div>
+      </section>
+      <section class="center" id="ratings" hidden aria-labelledby="rate-title">
+        <p class="eyebrow">Study reflection</p>
+        <h1 id="rate-title" tabindex="-1">How was that?</h1>
+        <form id="survey">
+          <fieldset>
+            <legend id="clarity-title">How clear was the counting task?</legend>
+            <div id="clarity" class="scale"></div>
+            <div class="ends">
+              <span>Very unclear</span><span>Very clear</span>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>How much did you enjoy it?</legend>
+            <div id="enjoyment" class="scale"></div>
+            <div class="ends">
+              <span>Not at all</span><span>Very much</span>
+            </div>
+          </fieldset>
+          <div class="actions">
+            <button type="submit" class="primary">Reveal prompt</button
+            ><button type="button" class="plain" id="skip-ratings">
+              Skip ratings
+            </button>
+          </div>
+        </form>
+      </section>
+      <section class="center" id="error" hidden>
+        <h1 tabindex="-1" id="error-title">Picture unavailable.</h1>
+        <p>Check that the images folder is beside this page, then try again.</p>
+        <button id="retry" class="primary">Try again</button>
+      </section>
+      <p id="loading" role="status" hidden>Opening picture…</p>
+    </main>
+    <footer>
+      <div class="bar">
+        <span
+          >Images &amp; counts from
+          <a
+            href="https://github.com/google-deepmind/geckonum_benchmark_t2i"
+            rel="noreferrer"
+            target="_blank"
+            >GeckoNum</a
+          ></span
+        ><span
+          >© 2024 DeepMind Technologies Limited ·
+          <a
+            href="https://creativecommons.org/licenses/by/4.0/"
+            target="_blank"
+            rel="noreferrer"
+            >CC BY 4.0</a
+          ></span
+        >
+      </div>
+    </footer>
+    <script id="data" type="application/json">
+      /* DATA */
+    </script>
+    <script>
+      /* SCRIPT */
+    </script>
+  </body>
+</html>

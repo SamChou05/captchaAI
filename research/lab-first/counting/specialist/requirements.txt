@@ -1,0 +1,5 @@
+mlx-vlm==0.7.12
+mlx==0.32.4
+numpy==2.5.4
+pillow==13.0.0
+transformers==5.23.0

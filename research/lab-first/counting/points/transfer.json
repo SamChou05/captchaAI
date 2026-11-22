@@ -1,0 +1,36 @@
+{
+  "new_tap_on_heldout": {
+    "anchor_only": {
+      "corrected_pct": 88.13411950910832,
+      "gain_pp": 8.4198337948226,
+      "interval_pp": [
+        2.640306908745332,
+        19.00130406380406
+      ]
+    },
+    "auto_complete": {
+      "corrected_pct": 88.5532419382957,
+      "gain_pp": 6.696099081152822,
+      "interval_pp": [
+        1.174511760848971,
+        15.750589139725212
+      ]
+    }
+  },
+  "train_crops": 24,
+  "draws": 100,
+  "sites": 7,
+  "test_crops": 77,
+  "candidate_ceiling_pct": 98.7012987012987,
+  "selected_location_hit_pct": {
+    "anchor_only": 79.71428571428572,
+    "auto_complete": 81.85714285714286,
+    "human_complete": 81.12987012987014,
+    "full_reference": 80.71428571428572
+  },
+  "human_minus_auto_pp": -0.727272727272727,
+  "interval_pp": [
+    -3.4999999999999996,
+    0.6354732789855073
+  ]
+}

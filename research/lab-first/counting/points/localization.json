@@ -1,0 +1,563 @@
+{
+  "penguins": {
+    "molmo": {
+      "trials": 77,
+      "count_pass": 56,
+      "all_localized": 48,
+      "points_on_count_pass": 183,
+      "valid_points_on_count_pass": 175,
+      "all_matches": 253,
+      "gt_total": 269,
+      "repairable_by_one_extra": 3,
+      "repairable_by_two_extra": 0,
+      "wrong_present": 26
+    },
+    "molmo_given_count": {
+      "trials": 77,
+      "count_pass": 71,
+      "all_localized": 51,
+      "points_on_count_pass": 235,
+      "valid_points_on_count_pass": 215,
+      "all_matches": 246,
+      "gt_total": 269,
+      "repairable_by_one_extra": 0,
+      "repairable_by_two_extra": 0,
+      "wrong_present": 25
+    },
+    "dino_given_count": {
+      "trials": 77,
+      "count_pass": 77,
+      "all_localized": 45,
+      "points_on_count_pass": 269,
+      "valid_points_on_count_pass": 231,
+      "all_matches": 231,
+      "gt_total": 269,
+      "repairable_by_one_extra": 0,
+      "repairable_by_two_extra": 0,
+      "wrong_present": 32
+    },
+    "molmo_then_dino_if_wrong_count": {
+      "trials": 77,
+      "count_pass": 77,
+      "all_localized": 58,
+      "points_on_count_pass": 269,
+      "valid_points_on_count_pass": 250,
+      "all_matches": 250,
+      "gt_total": 269,
+      "repairable_by_one_extra": 0,
+      "repairable_by_two_extra": 0,
+      "wrong_present": 19
+    },
+    "provided_points": {
+      "trials": 77,
+      "count_pass": 77,
+      "all_localized": 77,
+      "points_on_count_pass": 269,
+      "valid_points_on_count_pass": 269,
+      "all_matches": 269,
+      "gt_total": 269,
+      "repairable_by_one_extra": 0,
+      "repairable_by_two_extra": 0,
+      "wrong_present": 0
+    }
+  },
+  "simulated_correction": {
+    "crops": 77,
+    "site_groups": 7,
+    "estimated_pct": {
+      "dino": 72.72727272727273,
+      "hybrid": 84.4155844155844,
+      "accepted1": 83.88287598206988,
+      "usable1": 77.05903889961212,
+      "corrected1": 89.28126297248554,
+      "fixed1": 9.272105463328034,
+      "spoiled1": 4.406426906426907,
+      "accepted2": 82.61883624512376,
+      "usable2": 76.23660736289487,
+      "corrected2": 88.9288376200602,
+      "fixed2": 8.91968011090268,
+      "spoiled2": 4.406426906426907
+    },
+    "delta_over_hybrid": {
+      "1": {
+        "pp": 4.865678556901128,
+        "interval": [
+          1.071194663148686,
+          13.273277933068572
+        ]
+      },
+      "2": {
+        "pp": 4.513253204475775,
+        "interval": [
+          0.7781952785921148,
+          13.06774986709198
+        ]
+      }
+    }
+  },
+  "all_targets": {
+    "crops": 77,
+    "locations": 269,
+    "effect_by_policy": {
+      "dino": {
+        "pp": 9.860637164376529,
+        "interval": [
+          4.884384994850111,
+          15.672520034588999
+        ]
+      },
+      "hybrid": {
+        "pp": 4.28349605152113,
+        "interval": [
+          2.183824696904364,
+          8.390347152251913
+        ]
+      },
+      "point": {
+        "pp": 2.953217135035316,
+        "interval": [
+          0.5494532901940308,
+          7.630521598081126
+        ]
+      },
+      "count_prompt": {
+        "pp": 6.123191100463826,
+        "interval": [
+          3.013540457465691,
+          13.176856314356314
+        ]
+      },
+      "tile": {
+        "pp": 11.433766416077209,
+        "interval": [
+          6.033089564493506,
+          16.572350251753793
+        ]
+      },
+      "context": {
+        "pp": 8.297153014685483,
+        "interval": [
+          4.857942359413594,
+          14.013371524009829
+        ]
+      },
+      "anchor_fit": {
+        "pp": 3.190623667896395,
+        "interval": [
+          1.2240561536336185,
+          6.058665046165046
+        ]
+      },
+      "agreement": {
+        "pp": 2.2944076905115867,
+        "interval": [
+          0.673470819661312,
+          4.922868137153851
+        ]
+      }
+    },
+    "automatic_policies_pct": {
+      "dino": 79.74025974025975,
+      "hybrid": 86.01731601731602,
+      "point": 88.61471861471861,
+      "count_prompt": 85.4978354978355,
+      "tile": 77.7056277056277,
+      "context": 82.22943722943722,
+      "anchor_fit": 87.46753246753246,
+      "agreement": 87.81385281385282
+    },
+    "selected_auto_pct": 85.08658008658008,
+    "with_count_gated_tap_pct": 89.60870054051871,
+    "change_pp": 4.522120453938635,
+    "interval_pp": [
+      2.2905962671587674,
+      8.504901142192198
+    ]
+  },
+  "natural_deficits": [
+    {
+      "id": "DAMOa2014a_000002",
+      "valid": true,
+      "automatic": false,
+      "total": 3,
+      "accepted": 3,
+      "completed": 3
+    },
+    {
+      "id": "HALFc2013a_000005",
+      "valid": false,
+      "automatic": false,
+      "total": 36,
+      "accepted": 19,
+      "completed": 0
+    },
+    {
+      "id": "HALFc2013a_000010",
+      "valid": false,
+      "automatic": false,
+      "total": 4,
+      "accepted": 2,
+      "completed": 0
+    },
+    {
+      "id": "PETEe2013a_000008",
+      "valid": true,
+      "automatic": true,
+      "total": 4,
+      "accepted": 3,
+      "completed": 3
+    },
+    {
+      "id": "SPIGa2012a_000011",
+      "valid": true,
+      "automatic": true,
+      "total": 4,
+      "accepted": 1,
+      "completed": 0
+    }
+  ],
+  "radius_x0.5": {
+    "crops": 77,
+    "locations": 269,
+    "effect_by_policy": {
+      "dino": {
+        "pp": 6.649639940728163,
+        "interval": [
+          3.1679952070370416,
+          9.315615952869246
+        ]
+      },
+      "hybrid": {
+        "pp": 1.5072822983705203,
+        "interval": [
+          -2.4667484824906114,
+          6.727888602888603
+        ]
+      },
+      "point": {
+        "pp": 0.9854376206816865,
+        "interval": [
+          -3.4181270675523545,
+          6.948288213066537
+        ]
+      },
+      "count_prompt": {
+        "pp": 1.2841800038396542,
+        "interval": [
+          -2.7744454075762848,
+          5.909407612755234
+        ]
+      },
+      "tile": {
+        "pp": 7.830375871464093,
+        "interval": [
+          3.9807917580717027,
+          10.319051103142012
+        ]
+      },
+      "context": {
+        "pp": 3.5625607140385465,
+        "interval": [
+          0.42787527445426693,
+          6.419297691759121
+        ]
+      },
+      "anchor_fit": {
+        "pp": 0.9081714525064278,
+        "interval": [
+          -3.273096581965994,
+          5.972642691392691
+        ]
+      },
+      "agreement": {
+        "pp": -0.3262413208673843,
+        "interval": [
+          -3.979352685889417,
+          3.5100766595019475
+        ]
+      }
+    },
+    "automatic_policies_pct": {
+      "dino": 55.62770562770562,
+      "hybrid": 64.69696969696969,
+      "point": 68.03030303030302,
+      "count_prompt": 67.31601731601731,
+      "tile": 53.787878787878796,
+      "context": 63.03030303030302,
+      "anchor_fit": 68.982683982684,
+      "agreement": 69.74025974025973
+    },
+    "selected_auto_pct": 67.72727272727272,
+    "with_count_gated_tap_pct": 68.33176733714129,
+    "change_pp": 0.6044946098685463,
+    "interval_pp": [
+      -3.3820454202227594,
+      5.149884472252893
+    ]
+  },
+  "radius_x2": {
+    "crops": 77,
+    "locations": 269,
+    "effect_by_policy": {
+      "dino": {
+        "pp": 11.159536852886607,
+        "interval": [
+          6.210348427739731,
+          19.692062939025313
+        ]
+      },
+      "hybrid": {
+        "pp": 6.375241890020216,
+        "interval": [
+          3.5249350587184862,
+          12.069313193420339
+        ]
+      },
+      "point": {
+        "pp": 6.375241890020216,
+        "interval": [
+          3.5249350587184862,
+          12.069313193420339
+        ]
+      },
+      "count_prompt": {
+        "pp": 7.277125447076186,
+        "interval": [
+          3.605061504335552,
+          11.8572591991342
+        ]
+      },
+      "tile": {
+        "pp": 9.044382273446313,
+        "interval": [
+          4.2973856209150325,
+          12.422118153377523
+        ]
+      },
+      "context": {
+        "pp": 3.5298171997679386,
+        "interval": [
+          1.6719055308514692,
+          5.167483660130718
+        ]
+      },
+      "anchor_fit": {
+        "pp": 2.848546363324688,
+        "interval": [
+          1.6283524904214561,
+          4.883720930232557
+        ]
+      },
+      "agreement": {
+        "pp": 1.0680567380074768,
+        "interval": [
+          -0.407545045045045,
+          2.917583879509167
+        ]
+      }
+    },
+    "automatic_policies_pct": {
+      "dino": 86.6017316017316,
+      "hybrid": 91.42857142857143,
+      "point": 91.86147186147188,
+      "count_prompt": 90.84415584415585,
+      "tile": 88.61471861471861,
+      "context": 95.23809523809523,
+      "anchor_fit": 95.25974025974025,
+      "agreement": 97.0995670995671
+    },
+    "selected_auto_pct": 97.0995670995671,
+    "with_count_gated_tap_pct": 98.16762383757457,
+    "change_pp": 1.0680567380074768,
+    "interval_pp": [
+      -0.407545045045045,
+      2.917583879509167
+    ]
+  },
+  "pixmo_absent": {
+    "molmo": {
+      "trials": 17,
+      "count_pass": 15,
+      "all_localized": 15,
+      "points_on_count_pass": 0,
+      "valid_points_on_count_pass": 0,
+      "all_matches": 0,
+      "gt_total": 0,
+      "repairable_by_one_extra": 0,
+      "repairable_by_two_extra": 0,
+      "wrong_present": 2
+    },
+    "molmo_given_count": {
+      "trials": 17,
+      "count_pass": 15,
+      "all_localized": 15,
+      "points_on_count_pass": 0,
+      "valid_points_on_count_pass": 0,
+      "all_matches": 0,
+      "gt_total": 0,
+      "repairable_by_one_extra": 0,
+      "repairable_by_two_extra": 0,
+      "wrong_present": 2
+    },
+    "dino_given_count": {
+      "trials": 17,
+      "count_pass": 17,
+      "all_localized": 17,
+      "points_on_count_pass": 0,
+      "valid_points_on_count_pass": 0,
+      "all_matches": 0,
+      "gt_total": 0,
+      "repairable_by_one_extra": 0,
+      "repairable_by_two_extra": 0,
+      "wrong_present": 0
+    },
+    "molmo_then_dino_if_wrong_count": {
+      "trials": 17,
+      "count_pass": 17,
+      "all_localized": 17,
+      "points_on_count_pass": 0,
+      "valid_points_on_count_pass": 0,
+      "all_matches": 0,
+      "gt_total": 0,
+      "repairable_by_one_extra": 0,
+      "repairable_by_two_extra": 0,
+      "wrong_present": 0
+    },
+    "provided_points": {
+      "trials": 17,
+      "count_pass": 17,
+      "all_localized": 17,
+      "points_on_count_pass": 0,
+      "valid_points_on_count_pass": 0,
+      "all_matches": 0,
+      "gt_total": 0,
+      "repairable_by_one_extra": 0,
+      "repairable_by_two_extra": 0,
+      "wrong_present": 0
+    }
+  },
+  "pixmo_single": {
+    "molmo": {
+      "trials": 10,
+      "count_pass": 10,
+      "all_localized": 10,
+      "points_on_count_pass": 10,
+      "valid_points_on_count_pass": 10,
+      "all_matches": 10,
+      "gt_total": 10,
+      "repairable_by_one_extra": 0,
+      "repairable_by_two_extra": 0,
+      "wrong_present": 0
+    },
+    "molmo_given_count": {
+      "trials": 10,
+      "count_pass": 10,
+      "all_localized": 10,
+      "points_on_count_pass": 10,
+      "valid_points_on_count_pass": 10,
+      "all_matches": 10,
+      "gt_total": 10,
+      "repairable_by_one_extra": 0,
+      "repairable_by_two_extra": 0,
+      "wrong_present": 0
+    },
+    "dino_given_count": {
+      "trials": 10,
+      "count_pass": 10,
+      "all_localized": 3,
+      "points_on_count_pass": 10,
+      "valid_points_on_count_pass": 3,
+      "all_matches": 3,
+      "gt_total": 10,
+      "repairable_by_one_extra": 0,
+      "repairable_by_two_extra": 0,
+      "wrong_present": 7
+    },
+    "molmo_then_dino_if_wrong_count": {
+      "trials": 10,
+      "count_pass": 10,
+      "all_localized": 10,
+      "points_on_count_pass": 10,
+      "valid_points_on_count_pass": 10,
+      "all_matches": 10,
+      "gt_total": 10,
+      "repairable_by_one_extra": 0,
+      "repairable_by_two_extra": 0,
+      "wrong_present": 0
+    },
+    "provided_points": {
+      "trials": 10,
+      "count_pass": 10,
+      "all_localized": 10,
+      "points_on_count_pass": 10,
+      "valid_points_on_count_pass": 10,
+      "all_matches": 10,
+      "gt_total": 10,
+      "repairable_by_one_extra": 0,
+      "repairable_by_two_extra": 0,
+      "wrong_present": 0
+    }
+  },
+  "pixmo_multiple": {
+    "molmo": {
+      "trials": 24,
+      "count_pass": 12,
+      "all_localized": 9,
+      "points_on_count_pass": 35,
+      "valid_points_on_count_pass": 32,
+      "all_matches": 79,
+      "gt_total": 101,
+      "repairable_by_one_extra": 6,
+      "repairable_by_two_extra": 2,
+      "wrong_present": 6
+    },
+    "molmo_given_count": {
+      "trials": 24,
+      "count_pass": 19,
+      "all_localized": 10,
+      "points_on_count_pass": 65,
+      "valid_points_on_count_pass": 45,
+      "all_matches": 66,
+      "gt_total": 101,
+      "repairable_by_one_extra": 2,
+      "repairable_by_two_extra": 0,
+      "wrong_present": 11
+    },
+    "dino_given_count": {
+      "trials": 24,
+      "count_pass": 24,
+      "all_localized": 2,
+      "points_on_count_pass": 101,
+      "valid_points_on_count_pass": 27,
+      "all_matches": 27,
+      "gt_total": 101,
+      "repairable_by_one_extra": 0,
+      "repairable_by_two_extra": 0,
+      "wrong_present": 22
+    },
+    "molmo_then_dino_if_wrong_count": {
+      "trials": 24,
+      "count_pass": 24,
+      "all_localized": 10,
+      "points_on_count_pass": 101,
+      "valid_points_on_count_pass": 52,
+      "all_matches": 52,
+      "gt_total": 101,
+      "repairable_by_one_extra": 0,
+      "repairable_by_two_extra": 0,
+      "wrong_present": 14
+    },
+    "provided_points": {
+      "trials": 24,
+      "count_pass": 24,
+      "all_localized": 21,
+      "points_on_count_pass": 101,
+      "valid_points_on_count_pass": 98,
+      "all_matches": 98,
+      "gt_total": 101,
+      "repairable_by_one_extra": 0,
+      "repairable_by_two_extra": 0,
+      "wrong_present": 3
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "old": {
+    "most": {
+      "imagen_c": 999,
+      "dalle_3": 1
+    },
+    "ref_correct": 998,
+    "flip_raw": 0,
+    "flip_auto": 4,
+    "rmse": 0.0068792214498660615
+  },
+  "reference": {
+    "most": {
+      "imagen_c": 999,
+      "dalle_3": 1
+    },
+    "ref_correct": 1000,
+    "flip_raw": 2,
+    "flip_auto": 6,
+    "rmse": 0.0
+  },
+  "one_binary": {
+    "most": {
+      "imagen_c": 1000
+    },
+    "ref_correct": 999,
+    "flip_raw": 1,
+    "flip_auto": 5,
+    "rmse": 0.006619838070021576
+  },
+  "gated_vote": {
+    "most": {
+      "imagen_c": 999,
+      "dalle_3": 1
+    },
+    "ref_correct": 998,
+    "flip_raw": 0,
+    "flip_auto": 4,
+    "rmse": 0.00670989631431828
+  },
+  "auto": {
+    "most": {
+      "imagen_c": 995,
+      "dalle_3": 5
+    },
+    "ref_correct": 994,
+    "flip_raw": 4,
+    "flip_auto": 0,
+    "rmse": 0.009195826561505405
+  },
+  "auto_human": {
+    "most": {
+      "imagen_c": 993,
+      "dalle_3": 7
+    },
+    "ref_correct": 992,
+    "flip_raw": 6,
+    "flip_auto": 2,
+    "rmse": 0.009003139871039604
+  }
+}

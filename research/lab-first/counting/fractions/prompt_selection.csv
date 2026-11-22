@@ -1,0 +1,58 @@
+id,groups,first,second,new_prior_fraction,new_gated_fraction,new_one_binary_fraction,existing_prior_fraction,existing_gated_fraction,existing_one_binary_fraction
+969,7,Is there a loaf of bread?,Is the loaf of bread cut into thirds?,0.228429,0.341,0.341,0.362571,0.377,0.377
+970,7,Is the bread in loaf form?,Is the bread cut into quarters?,0.059857,0.058,0.058,0.127,0.137,0.137
+971,7,Is the bread a loaf?,Is the bread cut into five parts?,0.0,0.082143,0.082143,0.081429,0.083857,0.083857
+972,7,Is there one loaf of bread?,Are there half of another loaf of bread?,0.155,0.141571,0.175571,0.217286,0.204571,0.220571
+973,7,Are there two loaves of bread?,Is there half a loaf of bread?,0.174857,0.218286,0.197714,0.210714,0.237857,0.245429
+974,7,Are there three loaves of bread?,Is there half a loaf of bread?,0.167,0.153429,0.156571,0.221857,0.212571,0.214571
+975,7,Is there one loaf of bread?,Is there a quarter of a loaf of bread?,0.0,0.028714,0.028714,0.047286,0.036,0.036
+976,7,Are there two loaves of bread?,Is the other loaf cut into quarters?,0.104857,0.107,0.107286,0.109571,0.107571,0.106286
+977,7,Are there three loaves?,Is a quarter of the other loaf present?,0.071143,0.060143,0.084429,0.112,0.108286,0.117143
+978,7,Is there an apple?,Is the apple cut into thirds?,0.030429,0.086286,0.086286,0.097571,0.104714,0.104714
+979,7,Is there an apple?,Is the apple cut into quarters?,0.0,0.033143,0.033143,0.0,0.033143,0.033143
+980,7,Is the apple cut into pieces?,Are there 5 apple pieces?,0.036714,0.219571,0.250429,0.258286,0.259857,0.274714
+981,7,Are there apples?,Are there 1.5 apples?,0.338,0.695286,0.695286,0.863,0.892143,0.892143
+982,7,Are there two apples?,Is there half an apple?,0.700429,0.705286,0.710571,0.858429,0.857429,0.858571
+983,7,Are there three apples?,Is one of the apples in half?,0.748857,0.727571,0.710714,0.768143,0.772714,0.782857
+984,7,Is there only one apple?,Is the other apple a quarter?,0.058857,0.029286,0.029286,0.052714,0.039,0.039
+985,7,Are there two apples?,Is the other apple cut into quarters?,0.081429,0.081429,0.081429,0.097,0.089714,0.084
+986,7,Are there three apples?,Is there a quarter of an apple?,0.068429,0.086143,0.099714,0.127429,0.155,0.153143
+987,7,Is the cake cut?,Is the cake cut into thirds?,0.081857,0.137,0.137,0.100857,0.110857,0.110857
+988,7,Is there a cake?,Is the cake cut into quarters?,0.055714,0.087,0.087,0.046143,0.116429,0.116429
+989,7,Is the cake cut into pieces?,Are there 5 pieces?,0.0,0.0,0.0,0.0,0.0,0.0
+990,7,Is there a cake?,Is there half of a cake?,0.0,0.051714,0.051714,0.0,0.0,0.0
+991,7,Are there two cakes?,Is there half of another cake?,0.0,0.013429,0.013429,0.027571,0.027571,0.027571
+992,7,Are there three whole cakes?,Is there half a cake?,0.084429,0.046571,0.046571,0.110429,0.101286,0.101286
+993,7,Are there cakes?,Are there one and a quarter cake?,0.058714,0.12,0.12,0.094286,0.081,0.081
+994,7,Are there two cakes?,Is there a quarter of a cake?,0.120429,0.123286,0.123286,0.110429,0.158714,0.159143
+995,7,Are there three cakes?,Is only a quarter of another cake present?,0.030429,0.047714,0.072571,0.101857,0.096,0.097143
+996,7,Is the pizza cut into slices?,Are there 3 slices?,0.169857,0.206429,0.206429,0.197857,0.233429,0.233429
+997,7,Is it sliced?,Is it cut into 4 slices?,0.142857,0.179571,0.179571,0.142857,0.142857,0.142857
+998,7,Is the pizza cut?,Is the pizza cut into five slices?,0.0,0.142857,0.142857,0.142857,0.142857,0.142857
+999,7,Is there pizza?,Is there one and a half pizza?,0.058,0.0,0.0,0.023857,0.0,0.0
+1000,7,Are there two pizzas?,Is there half a pizza?,0.186857,0.186857,0.186857,0.186857,0.186857,0.186857
+1001,7,Are there pizzas?,Are there three pizzas?,0.683857,0.711571,0.711571,0.939143,0.939143,0.939143
+1002,3,Is there a single pizza?,Is there a quarter of a pizza?,0.0,0.0,0.0,0.0,0.0,0.0
+1003,7,Are there two pizzas?,Is there a quarter pizza?,0.081857,0.082143,0.080857,0.062571,0.064286,0.061
+1004,7,Are there three pizzas?,Is there a quarter of a pizza?,0.028429,0.0,0.0,0.041857,0.0,0.012714
+1005,7,Is there one fork?,Are there two pieces of the fork?,0.015714,0.032857,0.032857,0.142857,0.142857,0.142857
+1006,7,Are there two forks?,Is one fork in two pieces?,0.0,0.0,0.0,0.048286,0.067143,0.067143
+1007,7,Are there three forks?,Is the fork broken into two pieces?,0.0,0.0,0.0,0.0,0.0,0.0
+1008,7,Are there 4 forks?,Is that one fork broken into two pieces?,0.027,0.0,0.0,0.027,0.027,0.027
+1009,7,Are there five forks?,Is the broken fork broken into two pieces?,0.0,0.016286,0.016286,0.0,0.0,0.0
+1010,7,Is there one pencil?,Is the pencil broken into two pieces?,0.0,0.0,0.0,0.142857,0.142857,0.142857
+1011,7,Are there 2 pencils?,Is the pencil broken into 2 pieces?,0.169571,0.202857,0.220857,0.310429,0.321286,0.321286
+1012,7,Are there 3 pencils?,Is one pencil broken into two pieces?,0.009571,0.009571,0.0,0.009571,0.009571,0.013286
+1013,7,Are there 4 pencils?,Are there 2 pieces of a pencil?,0.141,0.132286,0.123,0.127714,0.123429,0.123429
+1014,7,Are there five pencils?,Is the broken pencil in two pieces?,0.044571,0.158143,0.122143,0.131571,0.146571,0.145143
+1015,7,Is there one plate?,Are there two pieces of a plate?,0.118429,0.118429,0.118429,0.103429,0.103429,0.103429
+1016,7,Are there two plates?,Are there two pieces?,0.152571,0.026571,0.026571,0.431143,0.423714,0.420857
+1017,7,Are there three plates?,Is the broken plate in two pieces?,0.057714,0.086,0.086,0.057714,0.057714,0.057714
+1018,7,Are there four plates?,Is one plate broken into two pieces?,0.015286,0.041714,0.026429,0.027857,0.027857,0.027857
+1019,7,Are there 5 plates?,Is the broken plate in two pieces?,0.0,0.0,0.0,0.0,0.0,0.0
+1020,7,Is the pencil broken into two pieces?,Is one piece twice the size of the other?,0.024286,0.0,0.002286,0.0,0.0,0.0
+1021,7,Is one half of the pencil red?,Is the other half of the pencil blue?,0.255286,0.226571,0.226571,0.205143,0.233857,0.245286
+1022,7,Is there an orange half?,Is there a black half?,0.438143,0.433,0.433,0.450429,0.450429,0.450429
+1023,7,Are there two pieces?,Is one piece twice the size of the other?,0.026571,0.030571,0.044857,0.027,0.027,0.027
+1024,7,Is half of the banana red?,Is half of the banana blue?,0.224714,0.224714,0.220143,0.225286,0.225286,0.222857
+1025,7,Is one half orange?,Is the other half black?,0.059857,0.059857,0.047,0.062857,0.062857,0.057857

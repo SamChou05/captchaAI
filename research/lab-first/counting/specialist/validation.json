@@ -1,0 +1,97 @@
+{
+  "overall": {
+    "items": 1276,
+    "point_count_missing": 3,
+    "direct_count_missing": 0,
+    "agreed": 1014,
+    "point_list_terminated": 1243,
+    "explicit_zero": 19,
+    "point_range": [
+      0,
+      50
+    ],
+    "direct_range": [
+      0,
+      22
+    ]
+  },
+  "manifest_sha256": "d67828de726a188e32f50105e05b23451da87aa1f50c14c47b2f17818a36444f",
+  "splits": {
+    "train": {
+      "items": 636,
+      "point_count_missing": 0,
+      "direct_count_missing": 0,
+      "agreed": 514,
+      "point_list_terminated": 623,
+      "explicit_zero": 11,
+      "point_range": [
+        0,
+        22
+      ],
+      "direct_range": [
+        0,
+        15
+      ]
+    },
+    "test": {
+      "items": 640,
+      "point_count_missing": 3,
+      "direct_count_missing": 0,
+      "agreed": 500,
+      "point_list_terminated": 620,
+      "explicit_zero": 8,
+      "point_range": [
+        0,
+        50
+      ],
+      "direct_range": [
+        0,
+        22
+      ]
+    }
+  },
+  "ordered_image_hashes_sha256": "00015cbb9a7f7436c5da2867f0b8844c01a61c92decd364146d21f5e52b36144",
+  "molmopoint_sha256": "5acbd1b84ab94f41eb38f38e27f69c9f5af06ef8adfe1769bd29ad77d47ca251",
+  "molmopoint_direct_sha256": "e6c6b583d18db7b6682ad0ce394cf65ea8039021f880a695cb7f6b9e86f45a92",
+  "stock_check": {
+    "n": 32,
+    "primary_count_agrees": 32,
+    "all_point_tokens_agree": 27,
+    "direct_count_agrees": 31,
+    "differences": [
+      {
+        "id": "64a309c1c7dbf7a2",
+        "primary": 1,
+        "stock_primary": 1,
+        "direct": 1,
+        "stock_direct": 0
+      }
+    ]
+  },
+  "stock_edge_check": {
+    "n": 6,
+    "primary_count_agrees": 6,
+    "all_point_tokens_agree": 5,
+    "direct_count_agrees": 5,
+    "differences": [
+      {
+        "id": "37c75bf63c47a393",
+        "primary": 13,
+        "stock_primary": 13,
+        "direct": 15,
+        "stock_direct": 14
+      }
+    ]
+  },
+  "stock_retry_counts": {
+    "count": 6,
+    "numeric": 2,
+    "four_tile": 6
+  },
+  "replay_check": {
+    "n": 32,
+    "count": 32,
+    "numeric": 32,
+    "points": 32
+  }
+}

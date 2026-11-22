@@ -1,0 +1,567 @@
+{
+  "eligible": {
+    "total_frames": 29597,
+    "unanimous_2_to_6": 1216
+  },
+  "main": {
+    "count_pass": {
+      "numerator": 5070.0,
+      "denominator": 5777.0,
+      "pct": 87.76181409035831,
+      "interval": [
+        83.05944907779697,
+        90.3769823553142
+      ]
+    },
+    "exact_set": {
+      "numerator": 4537.0,
+      "denominator": 5777.0,
+      "pct": 78.53557209624373,
+      "interval": [
+        73.6873805476456,
+        83.22689855199637
+      ]
+    },
+    "set_given_count": {
+      "numerator": 4537.0,
+      "denominator": 5070.0,
+      "pct": 89.48717948717949,
+      "interval": [
+        84.36929230884468,
+        96.07700132185575
+      ]
+    },
+    "points_given_count": {
+      "numerator": 16027.0,
+      "denominator": 16692.0,
+      "pct": 96.01605559549485,
+      "interval": [
+        93.87852290162898,
+        98.65136266577902
+      ]
+    },
+    "count_and_anchor_pass": {
+      "numerator": 4863.666666666673,
+      "denominator": 5777.0,
+      "pct": 84.19017944723339,
+      "interval": [
+        80.39848555168437,
+        86.8878431566756
+      ]
+    },
+    "set_given_count_anchor": {
+      "numerator": 4537.000000000017,
+      "denominator": 4863.666666666673,
+      "pct": 93.28353094373267,
+      "interval": [
+        89.94527996121685,
+        97.43487227182948
+      ]
+    },
+    "unverified_points_given_count_anchor": {
+      "numerator": 10789.966666666618,
+      "denominator": 11164.333333333288,
+      "pct": 96.64676200997219,
+      "interval": [
+        94.76809994533033,
+        98.81594880235427
+      ]
+    },
+    "images": 989,
+    "sites": 12
+  },
+  "replay": {
+    "0": {
+      "trials": 5777,
+      "count_pass": 4858,
+      "exact_set": 4858,
+      "offer_new_point": 0,
+      "usable_new_point": 0
+    },
+    "1": {
+      "trials": 5777,
+      "count_pass": 4863,
+      "exact_set": 4696,
+      "offer_new_point": 4863,
+      "usable_new_point": 4696
+    },
+    "2": {
+      "trials": 5777,
+      "count_pass": 4940,
+      "exact_set": 4621,
+      "offer_new_point": 4783,
+      "usable_new_point": 4621
+    }
+  },
+  "radius_half": {
+    "count_pass": {
+      "numerator": 5070.0,
+      "denominator": 5777.0,
+      "pct": 87.76181409035831,
+      "interval": [
+        83.05944907779697,
+        90.3769823553142
+      ]
+    },
+    "exact_set": {
+      "numerator": 2781.0,
+      "denominator": 5777.0,
+      "pct": 48.13917258092435,
+      "interval": [
+        37.90049011045008,
+        60.44965895685984
+      ]
+    },
+    "set_given_count": {
+      "numerator": 2781.0,
+      "denominator": 5070.0,
+      "pct": 54.85207100591716,
+      "interval": [
+        42.55675481737088,
+        70.80492424242424
+      ]
+    },
+    "points_given_count": {
+      "numerator": 12928.0,
+      "denominator": 16692.0,
+      "pct": 77.4502755811167,
+      "interval": [
+        68.71879486681792,
+        87.92592757877011
+      ]
+    },
+    "count_and_anchor_pass": {
+      "numerator": 3916.750000000007,
+      "denominator": 5777.0,
+      "pct": 67.79903063873995,
+      "interval": [
+        60.98675515715773,
+        75.58311609873512
+      ]
+    },
+    "set_given_count_anchor": {
+      "numerator": 2780.999999999991,
+      "denominator": 3916.750000000007,
+      "pct": 71.00274462245449,
+      "interval": [
+        61.866398616046126,
+        81.11014796820784
+      ]
+    },
+    "unverified_points_given_count_anchor": {
+      "numerator": 7467.099999999986,
+      "denominator": 9011.249999999978,
+      "pct": 82.86419753086425,
+      "interval": [
+        75.59641761247497,
+        89.84870186492178
+      ]
+    },
+    "images": 989,
+    "sites": 12
+  },
+  "radius_double": {
+    "count_pass": {
+      "numerator": 5070.0,
+      "denominator": 5777.0,
+      "pct": 87.76181409035831,
+      "interval": [
+        83.05944907779697,
+        90.3769823553142
+      ]
+    },
+    "exact_set": {
+      "numerator": 5009.0,
+      "denominator": 5777.0,
+      "pct": 86.70590271767354,
+      "interval": [
+        81.86950175205364,
+        89.39685174884632
+      ]
+    },
+    "set_given_count": {
+      "numerator": 5009.0,
+      "denominator": 5070.0,
+      "pct": 98.79684418145956,
+      "interval": [
+        98.25556422142694,
+        99.17275831116108
+      ]
+    },
+    "points_given_count": {
+      "numerator": 16618.0,
+      "denominator": 16692.0,
+      "pct": 99.55667385573928,
+      "interval": [
+        99.32676677981523,
+        99.71306794422621
+      ]
+    },
+    "count_and_anchor_pass": {
+      "numerator": 5048.400000000007,
+      "denominator": 5777.0,
+      "pct": 87.38791760429301,
+      "interval": [
+        82.64163587490434,
+        90.02348512572766
+      ]
+    },
+    "set_given_count_anchor": {
+      "numerator": 5009.000000000009,
+      "denominator": 5048.400000000007,
+      "pct": 99.21955471040334,
+      "interval": [
+        98.84675846939301,
+        99.47845628973796
+      ]
+    },
+    "unverified_points_given_count_anchor": {
+      "numerator": 11529.549999999972,
+      "denominator": 11573.599999999973,
+      "pct": 99.61939241031311,
+      "interval": [
+        99.43811840128534,
+        99.75564381307693
+      ]
+    },
+    "images": 989,
+    "sites": 12
+  },
+  "by_count": {
+    "2": {
+      "count_pass": {
+        "numerator": 1886.0,
+        "denominator": 2096.0,
+        "pct": 89.98091603053435,
+        "interval": [
+          86.11873661649784,
+          92.0393522590026
+        ]
+      },
+      "exact_set": {
+        "numerator": 1735.0,
+        "denominator": 2096.0,
+        "pct": 82.77671755725191,
+        "interval": [
+          79.49114732250429,
+          86.9943907640725
+        ]
+      },
+      "set_given_count": {
+        "numerator": 1735.0,
+        "denominator": 1886.0,
+        "pct": 91.99363732767762,
+        "interval": [
+          87.6153861661153,
+          97.32293209635924
+        ]
+      },
+      "points_given_count": {
+        "numerator": 3605.0,
+        "denominator": 3772.0,
+        "pct": 95.57264050901378,
+        "interval": [
+          92.97165174136337,
+          98.64452868467961
+        ]
+      },
+      "count_and_anchor_pass": {
+        "numerator": 1802.5,
+        "denominator": 2096.0,
+        "pct": 85.99713740458016,
+        "interval": [
+          83.56785115029939,
+          88.67815510378314
+        ]
+      },
+      "set_given_count_anchor": {
+        "numerator": 1735.0,
+        "denominator": 1802.5,
+        "pct": 96.25520110957004,
+        "interval": [
+          94.25272769706517,
+          98.65595264610168
+        ]
+      },
+      "unverified_points_given_count_anchor": {
+        "numerator": 1735.0,
+        "denominator": 1802.5,
+        "pct": 96.25520110957004,
+        "interval": [
+          94.25272769706517,
+          98.65595264610168
+        ]
+      },
+      "images": 345,
+      "sites": 12
+    },
+    "3": {
+      "count_pass": {
+        "numerator": 1425.0,
+        "denominator": 1592.0,
+        "pct": 89.51005025125629,
+        "interval": [
+          86.29023281532761,
+          91.64439828465973
+        ]
+      },
+      "exact_set": {
+        "numerator": 1298.0,
+        "denominator": 1592.0,
+        "pct": 81.53266331658291,
+        "interval": [
+          75.47286263526716,
+          86.43138283799277
+        ]
+      },
+      "set_given_count": {
+        "numerator": 1298.0,
+        "denominator": 1425.0,
+        "pct": 91.08771929824562,
+        "interval": [
+          85.92002516008702,
+          96.59382438881306
+        ]
+      },
+      "points_given_count": {
+        "numerator": 4122.0,
+        "denominator": 4275.0,
+        "pct": 96.42105263157895,
+        "interval": [
+          94.30178958820333,
+          98.70666414714033
+        ]
+      },
+      "count_and_anchor_pass": {
+        "numerator": 1374.0000000000039,
+        "denominator": 1592.0,
+        "pct": 86.30653266331682,
+        "interval": [
+          82.39107951373806,
+          89.16943228208261
+        ]
+      },
+      "set_given_count_anchor": {
+        "numerator": 1298.0000000000045,
+        "denominator": 1374.0000000000039,
+        "pct": 94.4687045123727,
+        "interval": [
+          91.12359086728246,
+          97.87166718382782
+        ]
+      },
+      "unverified_points_given_count_anchor": {
+        "numerator": 2667.333333333341,
+        "denominator": 2748.0000000000077,
+        "pct": 97.06453178068901,
+        "interval": [
+          95.24257075719072,
+          98.92352522018982
+        ]
+      },
+      "images": 267,
+      "sites": 12
+    },
+    "4": {
+      "count_pass": {
+        "numerator": 676.0,
+        "denominator": 790.0,
+        "pct": 85.56962025316456,
+        "interval": [
+          76.31566172713336,
+          90.51633878747755
+        ]
+      },
+      "exact_set": {
+        "numerator": 581.0,
+        "denominator": 790.0,
+        "pct": 73.54430379746836,
+        "interval": [
+          67.96671322784233,
+          79.10127674258109
+        ]
+      },
+      "set_given_count": {
+        "numerator": 581.0,
+        "denominator": 676.0,
+        "pct": 85.94674556213018,
+        "interval": [
+          80.62941210475879,
+          95.604941777904
+        ]
+      },
+      "points_given_count": {
+        "numerator": 2584.0,
+        "denominator": 2704.0,
+        "pct": 95.56213017751479,
+        "interval": [
+          93.79676787186453,
+          98.71417266584572
+        ]
+      },
+      "count_and_anchor_pass": {
+        "numerator": 646.0,
+        "denominator": 790.0,
+        "pct": 81.77215189873418,
+        "interval": [
+          74.28288173917677,
+          85.72681262642354
+        ]
+      },
+      "set_given_count_anchor": {
+        "numerator": 581.0,
+        "denominator": 646.0,
+        "pct": 89.93808049535603,
+        "interval": [
+          85.96470559055508,
+          96.8518099940884
+        ]
+      },
+      "unverified_points_given_count_anchor": {
+        "numerator": 1864.5,
+        "denominator": 1938.0,
+        "pct": 96.20743034055728,
+        "interval": [
+          94.64884835079641,
+          98.86522938829052
+        ]
+      },
+      "images": 149,
+      "sites": 12
+    },
+    "5": {
+      "count_pass": {
+        "numerator": 557.0,
+        "denominator": 647.0,
+        "pct": 86.08964451313756,
+        "interval": [
+          80.64484253474436,
+          89.30819660032964
+        ]
+      },
+      "exact_set": {
+        "numerator": 458.0,
+        "denominator": 647.0,
+        "pct": 70.78825347758887,
+        "interval": [
+          62.59398496240601,
+          79.29553395108613
+        ]
+      },
+      "set_given_count": {
+        "numerator": 458.0,
+        "denominator": 557.0,
+        "pct": 82.2262118491921,
+        "interval": [
+          72.45767221032239,
+          94.64659602480252
+        ]
+      },
+      "points_given_count": {
+        "numerator": 2649.0,
+        "denominator": 2785.0,
+        "pct": 95.11669658886895,
+        "interval": [
+          92.2032433563507,
+          98.78424088376185
+        ]
+      },
+      "count_and_anchor_pass": {
+        "numerator": 530.0000000000031,
+        "denominator": 647.0,
+        "pct": 81.9165378670793,
+        "interval": [
+          77.36476982667855,
+          85.18441892775475
+        ]
+      },
+      "set_given_count_anchor": {
+        "numerator": 458.00000000000205,
+        "denominator": 530.0000000000031,
+        "pct": 86.41509433962253,
+        "interval": [
+          78.50965714356161,
+          95.7042081243179
+        ]
+      },
+      "unverified_points_given_count_anchor": {
+        "numerator": 2028.8000000000102,
+        "denominator": 2120.0000000000123,
+        "pct": 95.6981132075471,
+        "interval": [
+          93.07938526548035,
+          98.79497557116343
+        ]
+      },
+      "images": 123,
+      "sites": 11
+    },
+    "6": {
+      "count_pass": {
+        "numerator": 526.0,
+        "denominator": 652.0,
+        "pct": 80.67484662576688,
+        "interval": [
+          69.98431910461122,
+          87.91679134929271
+        ]
+      },
+      "exact_set": {
+        "numerator": 465.0,
+        "denominator": 652.0,
+        "pct": 71.31901840490798,
+        "interval": [
+          60.209131629848315,
+          79.3726063806264
+        ]
+      },
+      "set_given_count": {
+        "numerator": 465.0,
+        "denominator": 526.0,
+        "pct": 88.40304182509506,
+        "interval": [
+          80.3680281256128,
+          94.66365042536736
+        ]
+      },
+      "points_given_count": {
+        "numerator": 3067.0,
+        "denominator": 3156.0,
+        "pct": 97.17997465145754,
+        "interval": [
+          94.86426292214999,
+          98.88669590643275
+        ]
+      },
+      "count_and_anchor_pass": {
+        "numerator": 511.1666666666655,
+        "denominator": 652.0,
+        "pct": 78.39979550102231,
+        "interval": [
+          68.12477355072447,
+          85.66459719142627
+        ]
+      },
+      "set_given_count_anchor": {
+        "numerator": 464.9999999999995,
+        "denominator": 511.1666666666655,
+        "pct": 90.96837300293457,
+        "interval": [
+          84.65524950297872,
+          95.77487849734511
+        ]
+      },
+      "unverified_points_given_count_anchor": {
+        "numerator": 2494.333333333344,
+        "denominator": 2555.8333333333444,
+        "pct": 97.59373981089011,
+        "interval": [
+          95.65208382133031,
+          98.9746736382576
+        ]
+      },
+      "images": 105,
+      "sites": 12
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "added_tokens.json": "085c97dbff1bc599095fb572e8e21fc5e7bed8ceb5a9a465314c7f136d62ec74",
+  "tokenizer_config.json": "a41ac2e05318f6482ebef2e44ff887a1dc3fe54df3bde3f4a6d36d253a779da3",
+  "special_tokens_map.json": "7af6f09d819fce2662d3be59766042b6d20835104745049754cc61e1755c33fd",
+  "model-00001-of-00002.safetensors": "ad0da3b2887d98124b8ca6cbfcaab2fcf7f90b3b831316c74313ca9560d65ca3",
+  "config.json": "ab315a9673ffb98f16883258e127a6d6d8e02f06e4ef51036605ce70d0d94c3b",
+  "tokenizer.json": "2f437033cf8ca3315943460f7b7681d01130795107d9a99dc124fd9d6898e932",
+  "processor_config.json": "90f6eea70ac5ee31221d5a83790f20ed6f4240521d5aba8ba776746e2600c6f4",
+  "generation_config.json": "103506d168927632c8f627d470611ec14e5bc38246470173713b5c28762026b0",
+  "chat_template.jinja": "ec66862fda57dc1aef90a21b2a0f64c18a280e2483206449bd251a73b8993101",
+  "model-00002-of-00002.safetensors": "a476095645fbf5b0c2b387a8ccc4abe02d4970eea7e929e9dea4580f53f8e461",
+  "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+  "model.safetensors.index.json": "19d23bad4f1cf6a8299520d2c12c08703f5c3e5ec4552083c6b1db76fb997b08",
+  "video_preprocessor_config.json": "ab16df7a17cb94cf57daeab7c6760a8be8cfad1fa37258cb86ad48d09ffd1815",
+  "preprocessor_config.json": "55095e6b866bc23016b010af76125ca6f6fc3360057a193f888294a4a5030b04"
+}

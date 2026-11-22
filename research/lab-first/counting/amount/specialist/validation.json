@@ -1,0 +1,173 @@
+{
+  "manifest_sha256": "8264e028f603406cb0919275a46cdbac1c8c45004482a066fbf6204016d40d65",
+  "ordered_images_sha256": "d2c4c31eef4f4719a4e60dad67f56ec15419b9b793e45c4ae950a72676e7c8a4",
+  "coverage": {
+    "images": 686,
+    "category_queries": 1133,
+    "comparison": 447,
+    "images_with_all_point_counts": 675,
+    "images_with_all_direct_counts": 686,
+    "double_censored": 2,
+    "point_valid": 1122,
+    "direct_valid": 1133,
+    "either_valid": 1133,
+    "point_cap": 43,
+    "point_retry": 40,
+    "direct_retry": 4,
+    "counts_agree_after_cap": 654,
+    "point_spelled_number": 23,
+    "direct_spelled_number": 4,
+    "menu_greedy_matches_valid_choice": 686,
+    "single": 239
+  },
+  "menu_relation_agreement": {
+    "counts": {
+      "n_determinate": 445,
+      "n_agree": 226
+    },
+    "direct_counts": {
+      "n_determinate": 447,
+      "n_agree": 223
+    }
+  },
+  "predictions_sha256": "a77b64d3c550c9b7ea51dbb32ded5ca7fb528e73b8abc7e39ff7956e25e101a5",
+  "reference_check": {
+    "images": 23,
+    "menu_agrees": 22,
+    "objects": 38,
+    "primary_agrees": 34,
+    "direct_agrees": 35,
+    "stock_primary_available": 34,
+    "stock_direct_available": 38,
+    "differences": [
+      {
+        "id": "6d42e03b448598fd",
+        "slot": 0,
+        "primary": [
+          10,
+          10
+        ],
+        "direct": [
+          10,
+          11
+        ],
+        "menu": [
+          "3",
+          "3"
+        ]
+      },
+      {
+        "id": "3d1e3cba6d807061",
+        "slot": 0,
+        "primary": [
+          7,
+          null
+        ],
+        "direct": [
+          14,
+          14
+        ],
+        "menu": [
+          "3",
+          "3"
+        ]
+      },
+      {
+        "id": "cb735a7e50eacf8b",
+        "slot": 1,
+        "primary": [
+          4,
+          4
+        ],
+        "direct": [
+          4,
+          5
+        ],
+        "menu": [
+          "2",
+          "2"
+        ]
+      },
+      {
+        "id": "75e20b1ae64a1ec5",
+        "slot": 0,
+        "primary": [
+          3,
+          null
+        ],
+        "direct": [
+          2,
+          2
+        ],
+        "menu": [
+          "3",
+          "3"
+        ]
+      },
+      {
+        "id": "2bd5dd83ada3af4f",
+        "slot": 0,
+        "primary": [
+          11,
+          11
+        ],
+        "direct": [
+          0,
+          11
+        ],
+        "menu": [
+          "4",
+          "4"
+        ]
+      },
+      {
+        "id": "eb7e5ef67e70fe54",
+        "slot": 0,
+        "primary": [
+          14,
+          null
+        ],
+        "direct": [
+          7,
+          7
+        ],
+        "menu": [
+          "4",
+          "4"
+        ]
+      },
+      {
+        "id": "2f221da8984dc9d4",
+        "slot": 0,
+        "primary": [
+          2,
+          2
+        ],
+        "direct": [
+          2,
+          2
+        ],
+        "menu": [
+          "4",
+          "3"
+        ]
+      },
+      {
+        "id": "2f221da8984dc9d4",
+        "slot": 1,
+        "primary": [
+          1,
+          1
+        ],
+        "direct": [
+          0,
+          0
+        ],
+        "menu": [
+          "4",
+          "3"
+        ]
+      }
+    ]
+  }
+}

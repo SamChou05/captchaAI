@@ -1,0 +1,58 @@
+prompt_id	cohort	first	second
+969	other	Is there a loaf of bread?	Is the loaf of bread cut into thirds?
+970	other	Is the bread in loaf form?	Is the bread cut into quarters?
+971	other	Is the bread a loaf?	Is the bread cut into five parts?
+972	whole	Is there one loaf of bread?	Are there half of another loaf of bread?
+973	whole	Are there two loaves of bread?	Is there half a loaf of bread?
+974	whole	Are there three loaves of bread?	Is there half a loaf of bread?
+975	whole	Is there one loaf of bread?	Is there a quarter of a loaf of bread?
+976	whole	Are there two loaves of bread?	Is the other loaf cut into quarters?
+977	whole	Are there three loaves?	Is a quarter of the other loaf present?
+978	other	Is there an apple?	Is the apple cut into thirds?
+979	other	Is there an apple?	Is the apple cut into quarters?
+980	other	Is the apple cut into pieces?	Are there 5 apple pieces?
+981	other	Are there apples?	Are there 1.5 apples?
+982	whole	Are there two apples?	Is there half an apple?
+983	whole	Are there three apples?	Is one of the apples in half?
+984	whole	Is there only one apple?	Is the other apple a quarter?
+985	whole	Are there two apples?	Is the other apple cut into quarters?
+986	whole	Are there three apples?	Is there a quarter of an apple?
+987	other	Is the cake cut?	Is the cake cut into thirds?
+988	other	Is there a cake?	Is the cake cut into quarters?
+989	other	Is the cake cut into pieces?	Are there 5 pieces?
+990	other	Is there a cake?	Is there half of a cake?
+991	whole	Are there two cakes?	Is there half of another cake?
+992	whole	Are there three whole cakes?	Is there half a cake?
+993	other	Are there cakes?	Are there one and a quarter cake?
+994	whole	Are there two cakes?	Is there a quarter of a cake?
+995	whole	Are there three cakes?	Is only a quarter of another cake present?
+996	other	Is the pizza cut into slices?	Are there 3 slices?
+997	other	Is it sliced?	Is it cut into 4 slices?
+998	other	Is the pizza cut?	Is the pizza cut into five slices?
+999	other	Is there pizza?	Is there one and a half pizza?
+1000	whole	Are there two pizzas?	Is there half a pizza?
+1001	other	Are there pizzas?	Are there three pizzas?
+1002	whole	Is there a single pizza?	Is there a quarter of a pizza?
+1003	whole	Are there two pizzas?	Is there a quarter pizza?
+1004	whole	Are there three pizzas?	Is there a quarter of a pizza?
+1005	broken	Is there one fork?	Are there two pieces of the fork?
+1006	broken	Are there two forks?	Is one fork in two pieces?
+1007	broken	Are there three forks?	Is the fork broken into two pieces?
+1008	broken	Are there 4 forks?	Is that one fork broken into two pieces?
+1009	broken	Are there five forks?	Is the broken fork broken into two pieces?
+1010	broken	Is there one pencil?	Is the pencil broken into two pieces?
+1011	broken	Are there 2 pencils?	Is the pencil broken into 2 pieces?
+1012	broken	Are there 3 pencils?	Is one pencil broken into two pieces?
+1013	broken	Are there 4 pencils?	Are there 2 pieces of a pencil?
+1014	broken	Are there five pencils?	Is the broken pencil in two pieces?
+1015	broken	Is there one plate?	Are there two pieces of a plate?
+1016	broken	Are there two plates?	Are there two pieces?
+1017	broken	Are there three plates?	Is the broken plate in two pieces?
+1018	broken	Are there four plates?	Is one plate broken into two pieces?
+1019	broken	Are there 5 plates?	Is the broken plate in two pieces?
+1020	other	Is the pencil broken into two pieces?	Is one piece twice the size of the other?
+1021	color	Is one half of the pencil red?	Is the other half of the pencil blue?
+1022	color	Is there an orange half?	Is there a black half?
+1023	other	Are there two pieces?	Is one piece twice the size of the other?
+1024	color	Is half of the banana red?	Is half of the banana blue?
+1025	color	Is one half orange?	Is the other half black?

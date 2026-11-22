@@ -1,0 +1,29 @@
+{
+  "human": {
+    "n": 640,
+    "n_same_top": 640,
+    "max_probability_error": 0.003975957632064819,
+    "mean_probability_error": 0.00014778166951145977,
+    "unmasked_top_is_digit": 640,
+    "min_digit_mass": 0.9223587512969971,
+    "seconds": 181.78577733400743
+  },
+  "teacher": {
+    "n": 640,
+    "n_same_top": 637,
+    "max_probability_error": 0.005711555480957031,
+    "mean_probability_error": 0.00017429562285542488,
+    "unmasked_top_is_digit": 640,
+    "min_digit_mass": 0.9647834897041321,
+    "seconds": 265.94389616698027
+  },
+  "codex": {
+    "n": 640,
+    "n_same_top": 639,
+    "max_probability_error": 0.0039057135581970215,
+    "mean_probability_error": 0.0001152992554125376,
+    "unmasked_top_is_digit": 639,
+    "min_digit_mass": 0.5704141855239868,
+    "seconds": 409.91566654201597
+  }
+}
