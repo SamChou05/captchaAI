@@ -1,0 +1,92 @@
+{
+  "n_menus": 102,
+  "n_clusters": 19,
+  "median_turn": 8.5,
+  "same_choice": 65,
+  "author_window": {
+    "rates": {
+      "random": 0.17647058823529407,
+      "lexical": 0.2647058823529412,
+      "qwen": 0.3137254901960784,
+      "outsider": 0.3627450980392157,
+      "train_outsider": 0.32098039215686275,
+      "train_qwen": 0.3137254901960784,
+      "best_possible": 0.45098039215686275
+    },
+    "paired": {
+      "outsider_minus_qwen": {
+        "difference": 0.049019607843137254,
+        "ci95": [
+          -0.012195121951219513,
+          0.09375
+        ]
+      },
+      "outsider_minus_random": {
+        "difference": 0.1862745098039216,
+        "ci95": [
+          0.08853900935374151,
+          0.2568318544141976
+        ]
+      },
+      "train_outsider_minus_qwen": {
+        "difference": 0.0072549019607843135,
+        "ci95": [
+          0.0,
+          0.030410958904109584
+        ]
+      },
+      "train_outsider_minus_train_qwen": {
+        "difference": 0.0072549019607843135,
+        "ci95": [
+          0.0,
+          0.030410958904109584
+        ]
+      }
+    },
+    "affected_menus": 1,
+    "affected_clusters": 1
+  },
+  "other_members_window": {
+    "rates": {
+      "random": 0.17647058823529407,
+      "lexical": 0.34967320261437906,
+      "qwen": 0.3480392156862745,
+      "outsider": 0.3905228758169934,
+      "train_outsider": 0.3529084967320261,
+      "train_qwen": 0.3480392156862745,
+      "best_possible": 0.44934640522875813
+    },
+    "paired": {
+      "outsider_minus_qwen": {
+        "difference": 0.04248366013071895,
+        "ci95": [
+          -0.030001366120218576,
+          0.09976277372262765
+        ]
+      },
+      "outsider_minus_random": {
+        "difference": 0.2140522875816994,
+        "ci95": [
+          0.1419707020453289,
+          0.2615487151477321
+        ]
+      },
+      "train_outsider_minus_qwen": {
+        "difference": 0.004869281045751634,
+        "ci95": [
+          0.0,
+          0.015820105820105818
+        ]
+      },
+      "train_outsider_minus_train_qwen": {
+        "difference": 0.004869281045751634,
+        "ci95": [
+          0.0,
+          0.015820105820105818
+        ]
+      }
+    },
+    "affected_menus": 2,
+    "affected_clusters": 2
+  }
+}

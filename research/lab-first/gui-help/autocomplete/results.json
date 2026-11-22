@@ -1,0 +1,178 @@
+{
+  "fresh_users_and_tasks": {
+    "n_users": 81,
+    "n_tasks": 13,
+    "n_families": 11,
+    "n_user_tasks": 238,
+    "n_offers": 3151,
+    "n_accepted": 276,
+    "weighted_prevalence": 0.08699743364145096,
+    "tutorial": {
+      "0": {
+        "users": 66,
+        "later_rate": 0.0849737042670796
+      },
+      "1": {
+        "users": 15,
+        "later_rate": 0.09590184288868502
+      }
+    },
+    "matched_prefix_suffix": 39,
+    "metrics": {
+      "prevalence": {
+        "brier": 0.08011425785078372,
+        "precision_at_20pct": 0.03514762005675542
+      },
+      "prior": {
+        "brier": 0.07963390877517836,
+        "precision_at_20pct": 0.10932237048305063
+      },
+      "qwen": {
+        "brier": 0.0796185634842726,
+        "precision_at_20pct": 0.14065772554981665
+      },
+      "context": {
+        "brier": 0.08022412245989322,
+        "precision_at_20pct": 0.15108972207347363
+      },
+      "context_own": {
+        "brier": 0.0807870206967462,
+        "precision_at_20pct": 0.15017624797327114
+      },
+      "context_other": {
+        "brier": 0.07998781230640029,
+        "precision_at_20pct": 0.150779551553073
+      },
+      "history": {
+        "brier": 0.08016095836642383,
+        "precision_at_20pct": 0.15716014305684387
+      },
+      "history_own": {
+        "brier": 0.08048430624259731,
+        "precision_at_20pct": 0.15077509304328057
+      },
+      "history_other": {
+        "brier": 0.08001005837400536,
+        "precision_at_20pct": 0.15680291854838477
+      }
+    },
+    "effects": {
+      "context_own_minus_context": {
+        "difference": 0.0005628982368529798,
+        "ci95": [
+          -0.00013141549146248682,
+          0.0015709746511259047
+        ]
+      },
+      "context_own_minus_context_other": {
+        "difference": 0.0007992083903459058,
+        "ci95": [
+          -0.00032917972666681345,
+          0.002241117684621062
+        ]
+      },
+      "history_own_minus_history": {
+        "difference": 0.00032334787617348693,
+        "ci95": [
+          -0.0002085604485107913,
+          0.0010015858505337703
+        ]
+      },
+      "history_own_minus_history_other": {
+        "difference": 0.00047424786859194947,
+        "ci95": [
+          -0.0002652741285395871,
+          0.0012723733051049075
+        ]
+      }
+    }
+  },
+  "fresh_users": {
+    "n_users": 81,
+    "n_tasks": 13,
+    "n_families": 11,
+    "n_user_tasks": 238,
+    "n_offers": 3151,
+    "n_accepted": 276,
+    "weighted_prevalence": 0.08699743364145096,
+    "tutorial": {
+      "0": {
+        "users": 66,
+        "later_rate": 0.0849737042670796
+      },
+      "1": {
+        "users": 15,
+        "later_rate": 0.09590184288868502
+      }
+    },
+    "matched_prefix_suffix": 39,
+    "metrics": {
+      "prevalence": {
+        "brier": 0.07976600278474577,
+        "precision_at_20pct": 0.05675363910078048
+      },
+      "prior": {
+        "brier": 0.08001251473021703,
+        "precision_at_20pct": 0.13679540614775582
+      },
+      "qwen": {
+        "brier": 0.07939789854115344,
+        "precision_at_20pct": 0.14240106381247858
+      },
+      "context": {
+        "brier": 0.08034213865711595,
+        "precision_at_20pct": 0.1501973835199804
+      },
+      "context_own": {
+        "brier": 0.0805951278666806,
+        "precision_at_20pct": 0.14795562765371187
+      },
+      "context_other": {
+        "brier": 0.07999747253828879,
+        "precision_at_20pct": 0.14517352810361292
+      },
+      "history": {
+        "brier": 0.08133395289512504,
+        "precision_at_20pct": 0.1476155961110728
+      },
+      "history_own": {
+        "brier": 0.08161559457717847,
+        "precision_at_20pct": 0.14707829312493942
+      },
+      "history_other": {
+        "brier": 0.08103925058698497,
+        "precision_at_20pct": 0.15756267938363525
+      }
+    },
+    "effects": {
+      "context_own_minus_context": {
+        "difference": 0.00025298920956464733,
+        "ci95": [
+          -0.00048193707611124815,
+          0.001149073416947256
+        ]
+      },
+      "context_own_minus_context_other": {
+        "difference": 0.000597655328391809,
+        "ci95": [
+          -0.0006389202506468738,
+          0.00233752325033576
+        ]
+      },
+      "history_own_minus_history": {
+        "difference": 0.00028164168205342774,
+        "ci95": [
+          -0.0003720220790744763,
+          0.0010718638535382782
+        ]
+      },
+      "history_own_minus_history_other": {
+        "difference": 0.0005763439901935068,
+        "ci95": [
+          -0.0006142862302308389,
+          0.001996351178529574
+        ]
+      }
+    }
+  }
+}

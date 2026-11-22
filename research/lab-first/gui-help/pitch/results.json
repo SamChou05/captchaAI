@@ -1,0 +1,370 @@
+{
+  "replay": {
+    "placed": 300,
+    "never": 30,
+    "inside_author": 113,
+    "before_author": 157,
+    "after_author": 30,
+    "ideal_author": 43,
+    "inside_any": 159,
+    "ideal_any": 71,
+    "inside_envelope": 161
+  },
+  "clusters": 20,
+  "15_by_now": {
+    "n": 196,
+    "author_yes": 50,
+    "outsider_sent_by": 0.39742468415937804,
+    "member_yes": 0.22959183673469388,
+    "with_independent_member": 63,
+    "author_yes_in_independent_subset": 12,
+    "metrics": {
+      "prior": {
+        "brier": 0.20040148064034422,
+        "auc": 0.4148794520547945
+      },
+      "raw_qwen": {
+        "brier": 0.2102951433090671,
+        "auc": 0.7672602739726027
+      },
+      "calibrated_qwen": {
+        "brier": 0.18033460112353675,
+        "auc": 0.6658082191780822
+      },
+      "context": {
+        "brier": 0.16619926339927887,
+        "auc": 0.7530301369863014
+      },
+      "outsider_train": {
+        "brier": 0.17821333880589504,
+        "auc": 0.7659342465753425
+      },
+      "outsider_received": {
+        "brier": 0.1452642358840546,
+        "auc": 0.8342630136986301
+      },
+      "member_received": {
+        "brier": 0.09320675258501225,
+        "auc": 0.9251150684931505
+      }
+    },
+    "effects": {
+      "calibrated_qwen_minus_prior": {
+        "difference": -0.020066879516807464,
+        "ci95": [
+          -0.02699586927124949,
+          -0.010985541688873723
+        ]
+      },
+      "context_minus_calibrated_qwen": {
+        "difference": -0.01413533772425787,
+        "ci95": [
+          -0.029866790841043864,
+          0.0007524959466348222
+        ]
+      },
+      "outsider_received_minus_context": {
+        "difference": -0.02093502751522427,
+        "ci95": [
+          -0.031787477917263156,
+          -0.01328485548697874
+        ]
+      },
+      "outsider_received_minus_context_independent_subset": {
+        "difference": -0.017425218352026827,
+        "ci95": [
+          -0.03852284117064535,
+          0.0019366907531139232
+        ]
+      },
+      "member_received_minus_context": {
+        "difference": -0.07299251081426662,
+        "ci95": [
+          -0.10440086257812879,
+          -0.05111537344925562
+        ]
+      },
+      "member_received_minus_context_independent_subset": {
+        "difference": -0.04887779023751079,
+        "ci95": [
+          -0.10138162700285563,
+          -0.017246643597427905
+        ]
+      },
+      "outsider_train_minus_context": {
+        "difference": 0.012014075406616158,
+        "ci95": [
+          -0.008022093344100308,
+          0.033176844791922955
+        ]
+      }
+    }
+  },
+  "15_now": {
+    "n": 196,
+    "author_yes": 23,
+    "outsider_sent_by": 0.39742468415937804,
+    "member_yes": 0.13520408163265307,
+    "with_independent_member": 63,
+    "author_yes_in_independent_subset": 7,
+    "metrics": {
+      "prior": {
+        "brier": 0.10588219124554506,
+        "auc": 0.4654209600402111
+      },
+      "raw_qwen": {
+        "brier": 0.2736679254578047,
+        "auc": 0.6445086705202313
+      },
+      "calibrated_qwen": {
+        "brier": 0.10426940602712502,
+        "auc": 0.5588740889670771
+      },
+      "context": {
+        "brier": 0.10398074645867902,
+        "auc": 0.6130485046494093
+      },
+      "outsider_train": {
+        "brier": 0.1953477590438994,
+        "auc": 0.685574264890676
+      },
+      "outsider_received": {
+        "brier": 0.10443813985611666,
+        "auc": 0.6099220909776326
+      },
+      "member_received": {
+        "brier": 0.10043100647748425,
+        "auc": 0.6869364161849711
+      }
+    },
+    "effects": {
+      "calibrated_qwen_minus_prior": {
+        "difference": -0.001612785218420058,
+        "ci95": [
+          -0.0028127426286563982,
+          -0.0003703427371205999
+        ]
+      },
+      "context_minus_calibrated_qwen": {
+        "difference": -0.00028865956844598524,
+        "ci95": [
+          -0.0032768259394100807,
+          0.002015373704930453
+        ]
+      },
+      "outsider_received_minus_context": {
+        "difference": 0.00045739339743764654,
+        "ci95": [
+          -0.0003791989578270005,
+          0.001622524765357825
+        ]
+      },
+      "outsider_received_minus_context_independent_subset": {
+        "difference": 0.0005825052731214068,
+        "ci95": [
+          -0.0013332606645463613,
+          0.0031463504085277034
+        ]
+      },
+      "member_received_minus_context": {
+        "difference": -0.003549739981194759,
+        "ci95": [
+          -0.010261839327391376,
+          0.0042944954148365485
+        ]
+      },
+      "member_received_minus_context_independent_subset": {
+        "difference": -0.0057813899609721,
+        "ci95": [
+          -0.017595709469746635,
+          0.003372729380169177
+        ]
+      },
+      "outsider_train_minus_context": {
+        "difference": 0.09136701258522036,
+        "ci95": [
+          0.058119620072220574,
+          0.13527838983562473
+        ]
+      }
+    }
+  },
+  "5_by_now": {
+    "n": 196,
+    "author_yes": 9,
+    "outsider_sent_by": 0.1879737609329446,
+    "member_yes": 0.03741496598639456,
+    "with_independent_member": 63,
+    "author_yes_in_independent_subset": 2,
+    "metrics": {
+      "prior": {
+        "brier": 0.04451775425754162,
+        "auc": 0.48
+      },
+      "raw_qwen": {
+        "brier": 0.14072335896226387,
+        "auc": 0.8835412953060013
+      },
+      "calibrated_qwen": {
+        "brier": 0.043690571134210814,
+        "auc": 0.6370053475935828
+      },
+      "context": {
+        "brier": 0.04013512210065983,
+        "auc": 0.7607605466428996
+      },
+      "outsider_train": {
+        "brier": 0.06696831516640037,
+        "auc": 0.8211527035056447
+      },
+      "outsider_received": {
+        "brier": 0.038925028756991206,
+        "auc": 0.7813784907902556
+      },
+      "member_received": {
+        "brier": 0.03407188895650713,
+        "auc": 0.8346761734997028
+      }
+    },
+    "effects": {
+      "calibrated_qwen_minus_prior": {
+        "difference": -0.0008271831233308172,
+        "ci95": [
+          -0.0017901351330377746,
+          -0.00018672175933233065
+        ]
+      },
+      "context_minus_calibrated_qwen": {
+        "difference": -0.003555449033550975,
+        "ci95": [
+          -0.009681427295818912,
+          0.00040603045054389515
+        ]
+      },
+      "outsider_received_minus_context": {
+        "difference": -0.001210093343668621,
+        "ci95": [
+          -0.0037054047085471483,
+          0.0005122341136486814
+        ]
+      },
+      "outsider_received_minus_context_independent_subset": {
+        "difference": -0.0003143771507139714,
+        "ci95": [
+          -0.0036903833487130274,
+          0.002973642884385768
+        ]
+      },
+      "member_received_minus_context": {
+        "difference": -0.006063233144152688,
+        "ci95": [
+          -0.01296490826385257,
+          -0.0015715856337291912
+        ]
+      },
+      "member_received_minus_context_independent_subset": {
+        "difference": -0.006268834450045321,
+        "ci95": [
+          -0.019213338953115795,
+          -0.00033228999103478455
+        ]
+      },
+      "outsider_train_minus_context": {
+        "difference": 0.026833193065740543,
+        "ci95": [
+          0.005592034926295133,
+          0.04356923034595051
+        ]
+      }
+    }
+  },
+  "5_now": {
+    "n": 196,
+    "author_yes": 16,
+    "outsider_sent_by": 0.1879737609329446,
+    "member_yes": 0.09183673469387756,
+    "with_independent_member": 63,
+    "author_yes_in_independent_subset": 3,
+    "metrics": {
+      "prior": {
+        "brier": 0.07560066550392702,
+        "auc": 0.5160243055555555
+      },
+      "raw_qwen": {
+        "brier": 0.14819782521285124,
+        "auc": 0.8776041666666667
+      },
+      "calibrated_qwen": {
+        "brier": 0.07216848092577759,
+        "auc": 0.7225972222222222
+      },
+      "context": {
+        "brier": 0.0675165478921293,
+        "auc": 0.8090555555555555
+      },
+      "outsider_train": {
+        "brier": 0.08272685880545218,
+        "auc": 0.8003680555555556
+      },
+      "outsider_received": {
+        "brier": 0.06642378392775376,
+        "auc": 0.8172777777777779
+      },
+      "member_received": {
+        "brier": 0.0631438099276554,
+        "auc": 0.8684652777777778
+      }
+    },
+    "effects": {
+      "calibrated_qwen_minus_prior": {
+        "difference": -0.0034321845781494363,
+        "ci95": [
+          -0.006766364085385867,
+          -0.0015653838448829954
+        ]
+      },
+      "context_minus_calibrated_qwen": {
+        "difference": -0.004651933033648308,
+        "ci95": [
+          -0.013779385835031745,
+          0.002081619660686598
+        ]
+      },
+      "outsider_received_minus_context": {
+        "difference": -0.0010927639643755235,
+        "ci95": [
+          -0.00350348171437903,
+          0.000670092740780333
+        ]
+      },
+      "outsider_received_minus_context_independent_subset": {
+        "difference": 7.563408482107279e-05,
+        "ci95": [
+          -0.003980266683024266,
+          0.004652275719052944
+        ]
+      },
+      "member_received_minus_context": {
+        "difference": -0.004372737964473888,
+        "ci95": [
+          -0.013079184276702672,
+          0.0012934196100537509
+        ]
+      },
+      "member_received_minus_context_independent_subset": {
+        "difference": 0.004579073028225962,
+        "ci95": [
+          -0.001101560878852014,
+          0.0159517209241684
+        ]
+      },
+      "outsider_train_minus_context": {
+        "difference": 0.015210310913322875,
+        "ci95": [
+          0.0004597644393565415,
+          0.02780350750460089
+        ]
+      }
+    }
+  }
+}
