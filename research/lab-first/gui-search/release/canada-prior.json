@@ -1,0 +1,8 @@
+{
+  "source": "Codex, this research context, model identifier unavailable. Saw the research question, task, methodology, variant descriptions and seven original design images, before inspecting the result section.",
+  "endpoint": "Click any control that can change the search scope to seek flu-vaccine results (including Health or Health Canada).",
+  "probability_by_design_1_to_7": [0.37, 0.27, 0.43, 0.38, 0.20, 0.60, 0.68],
+  "selected_design": 7,
+  "reason": "The Travel heading and the visible Health topic make the mismatch and destination easy to recognize. Department labels in design 6 are similarly helpful.",
+  "strict_endpoint": "If only changing to all results counts and choosing Health is a miss, I would choose design 1, followed by design 3."
+}
