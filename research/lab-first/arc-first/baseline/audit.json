@@ -1,0 +1,70 @@
+{
+  "counts": {
+    "original": {
+      "plays": 317,
+      "flag_diff": 0,
+      "won_diff": 0,
+      "solves": 135,
+      "first_level": 278,
+      "l1_by16": 58,
+      "inputs": 165542,
+      "short_prefix": 13,
+      "prefix_resets": 34,
+      "prefix_action7": 10,
+      "nonmonotone": 0,
+      "first_count_diff": 0,
+      "raw_one_more": 0,
+      "total_diff": 2,
+      "total_extra": 6
+    },
+    "legacy": {
+      "plays": 23,
+      "flag_diff": 1,
+      "won_diff": 0,
+      "solves": 9,
+      "first_level": 22,
+      "l1_by16": 3,
+      "inputs": 14637,
+      "short_prefix": 1,
+      "prefix_resets": 0,
+      "prefix_action7": 0,
+      "nonmonotone": 0,
+      "first_count_diff": 22,
+      "raw_one_more": 22,
+      "total_diff": 0,
+      "total_extra": 0
+    }
+  },
+  "elapsed": {
+    "1": {
+      "n": 317,
+      "median_s": 7.687877,
+      "under_3s": 41
+    },
+    "3": {
+      "n": 314,
+      "median_s": 10.9168385,
+      "under_3s": 1
+    },
+    "8": {
+      "n": 313,
+      "median_s": 17.321167,
+      "under_3s": 0
+    },
+    "16": {
+      "n": 304,
+      "median_s": 27.929992,
+      "under_3s": 0
+    }
+  },
+  "median_of_median_input_spacing_s": {
+    "original": 0.8536249999999992,
+    "legacy": 0.6119380000000003
+  },
+  "completion_s": {
+    "n": 278,
+    "median": 40.610026500000004,
+    "fastest": 4.788889,
+    "under_3s": 0
+  }
+}

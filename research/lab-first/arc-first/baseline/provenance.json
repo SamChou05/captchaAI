@@ -1,0 +1,20 @@
+{
+  "raw_matches": 340,
+  "official_links": 250,
+  "matched": 248,
+  "matched_by_type": {
+    "anchored": 229,
+    "legacy": 19
+  },
+  "missing": [
+    {
+      "game": "g50t",
+      "official_level": 5
+    },
+    {
+      "game": "g50t",
+      "official_level": 7
+    }
+  ],
+  "level_diff": []
+}

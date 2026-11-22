@@ -1,0 +1,205 @@
+{
+  "ar25": {
+    "canonical_vs_timeline_diff": 0,
+    "model_level1": 10,
+    "model_runs": 10,
+    "think_level1": 5,
+    "think_runs": 5,
+    "undo_events": 0
+  },
+  "bp35": {
+    "canonical_vs_timeline_diff": 0,
+    "model_level1": 7,
+    "model_runs": 10,
+    "think_level1": 7,
+    "think_runs": 7,
+    "undo_events": 0
+  },
+  "cd82": {
+    "canonical_vs_timeline_diff": 0,
+    "model_level1": 9,
+    "model_runs": 10,
+    "observed_order_diff": 1,
+    "think_level1": 6,
+    "think_runs": 6,
+    "undo_events": 0
+  },
+  "cn04": {
+    "canonical_vs_timeline_diff": 0,
+    "model_level1": 10,
+    "model_runs": 10,
+    "think_level1": 6,
+    "think_runs": 6,
+    "undo_events": 0
+  },
+  "dc22": {
+    "canonical_vs_timeline_diff": 0,
+    "model_level1": 10,
+    "model_runs": 10,
+    "think_level1": 4,
+    "think_runs": 4,
+    "undo_events": 0
+  },
+  "ft09": {
+    "canonical_vs_timeline_diff": 1,
+    "model_level1": 10,
+    "model_runs": 10,
+    "think_level1": 4,
+    "think_runs": 4,
+    "undo_events": 5
+  },
+  "g50t": {
+    "canonical_vs_timeline_diff": 0,
+    "model_level1": 6,
+    "model_runs": 10,
+    "observed_order_diff": 1,
+    "think_level1": 6,
+    "think_runs": 6,
+    "undo_events": 0
+  },
+  "ka59": {
+    "canonical_vs_timeline_diff": 0,
+    "model_level1": 10,
+    "model_runs": 10,
+    "think_level1": 5,
+    "think_runs": 5,
+    "undo_events": 0
+  },
+  "lf52": {
+    "canonical_vs_timeline_diff": 0,
+    "model_level1": 9,
+    "model_runs": 10,
+    "think_level1": 4,
+    "think_runs": 4,
+    "undo_events": 0
+  },
+  "lp85": {
+    "canonical_vs_timeline_diff": 0,
+    "model_level1": 10,
+    "model_runs": 10,
+    "think_level1": 7,
+    "think_runs": 7,
+    "undo_events": 0
+  },
+  "ls20": {
+    "canonical_vs_timeline_diff": 0,
+    "model_level1": 10,
+    "model_runs": 10,
+    "think_level1": 6,
+    "think_runs": 6,
+    "undo_events": 0
+  },
+  "m0r0": {
+    "canonical_vs_timeline_diff": 0,
+    "model_level1": 10,
+    "model_runs": 10,
+    "think_level1": 5,
+    "think_runs": 5,
+    "undo_events": 0
+  },
+  "r11l": {
+    "canonical_vs_timeline_diff": 0,
+    "model_level1": 10,
+    "model_runs": 10,
+    "think_level1": 7,
+    "think_runs": 7,
+    "undo_events": 0
+  },
+  "re86": {
+    "canonical_vs_timeline_diff": 0,
+    "model_level1": 10,
+    "model_runs": 10,
+    "think_level1": 7,
+    "think_runs": 7,
+    "undo_events": 0
+  },
+  "s5i5": {
+    "canonical_vs_timeline_diff": 0,
+    "model_level1": 8,
+    "model_runs": 10,
+    "observed_order_diff": 1,
+    "think_level1": 5,
+    "think_runs": 5,
+    "undo_events": 0
+  },
+  "sb26": {
+    "canonical_vs_timeline_diff": 0,
+    "model_level1": 10,
+    "model_runs": 10,
+    "think_level1": 7,
+    "think_runs": 7,
+    "undo_events": 0
+  },
+  "sc25": {
+    "canonical_vs_timeline_diff": 0,
+    "model_level1": 9,
+    "model_runs": 10,
+    "think_level1": 6,
+    "think_runs": 6,
+    "undo_events": 0
+  },
+  "sk48": {
+    "canonical_vs_timeline_diff": 0,
+    "model_level1": 9,
+    "model_runs": 10,
+    "think_level1": 7,
+    "think_runs": 7,
+    "undo_events": 0
+  },
+  "sp80": {
+    "canonical_vs_timeline_diff": 0,
+    "model_level1": 10,
+    "model_runs": 10,
+    "think_level1": 5,
+    "think_runs": 5,
+    "undo_events": 0
+  },
+  "su15": {
+    "canonical_vs_timeline_diff": 0,
+    "model_level1": 8,
+    "model_runs": 10,
+    "think_level1": 5,
+    "think_runs": 5,
+    "undo_events": 0
+  },
+  "tn36": {
+    "canonical_vs_timeline_diff": 0,
+    "model_level1": 10,
+    "model_runs": 10,
+    "think_level1": 7,
+    "think_runs": 7,
+    "undo_events": 0
+  },
+  "tr87": {
+    "canonical_vs_timeline_diff": 0,
+    "model_level1": 9,
+    "model_runs": 10,
+    "think_level1": 6,
+    "think_runs": 6,
+    "undo_events": 0
+  },
+  "tu93": {
+    "canonical_vs_timeline_diff": 0,
+    "model_level1": 10,
+    "model_runs": 10,
+    "think_level1": 5,
+    "think_runs": 5,
+    "undo_events": 0
+  },
+  "vc33": {
+    "canonical_vs_timeline_diff": 0,
+    "model_level1": 10,
+    "model_runs": 10,
+    "think_level1": 5,
+    "think_runs": 5,
+    "undo_events": 0
+  },
+  "wa30": {
+    "canonical_vs_timeline_diff": 0,
+    "model_level1": 10,
+    "model_runs": 10,
+    "think_level1": 7,
+    "think_runs": 7,
+    "undo_events": 0
+  }
+}
