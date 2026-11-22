@@ -1,0 +1,62 @@
+[
+  {
+    "exact": 142,
+    "match95": 83,
+    "match99": 83,
+    "area999": 128,
+    "stable400": 61,
+    "relative800": 108,
+    "relative1000": 114,
+    "relative1200": 120
+  },
+  {
+    "exact": 168,
+    "match95": 84,
+    "match99": 84,
+    "area999": 123,
+    "stable400": 69,
+    "relative800": 81,
+    "relative1000": 114,
+    "relative1200": 120
+  },
+  {
+    "exact": 168,
+    "match95": 106,
+    "match99": 128,
+    "area999": 128,
+    "stable400": 62,
+    "relative800": 132,
+    "relative1000": 138,
+    "relative1200": 144
+  },
+  {
+    "exact": 168,
+    "match95": 99,
+    "match99": 128,
+    "area999": 128,
+    "stable400": 114,
+    "relative800": 123,
+    "relative1000": 129,
+    "relative1200": 135
+  },
+  {
+    "exact": 168,
+    "match95": 112,
+    "match99": 114,
+    "area999": 128,
+    "stable400": 75,
+    "relative800": 102,
+    "relative1000": 144,
+    "relative1200": 150
+  },
+  {
+    "exact": 168,
+    "match95": 119,
+    "match99": 128,
+    "area999": 129,
+    "stable400": 70,
+    "relative800": 78,
+    "relative1000": 84,
+    "relative1200": 156
+  }
+]

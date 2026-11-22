@@ -1,0 +1,30 @@
+[
+  {
+    "field": "package list",
+    "forward_reverse": [
+      "A",
+      "A"
+    ]
+  },
+  {
+    "field": "merchant details",
+    "forward_reverse": [
+      "A",
+      "A"
+    ]
+  },
+  {
+    "field": "business status, booking entry and price",
+    "forward_reverse": [
+      "A",
+      "A"
+    ]
+  },
+  {
+    "field": "first service item and price",
+    "forward_reverse": [
+      "A",
+      "A"
+    ]
+  }
+]
