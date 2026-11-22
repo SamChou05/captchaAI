@@ -1,0 +1,566 @@
+[
+  {
+    "file": "responses.csv",
+    "url": "https://ecosystem.sonicom.eu/data/58/23386/41223/AXD_full_dataset_20260202.csv",
+    "bytes": 4030901,
+    "sha256": "5f24dce580862f736f894f690d155516b5c5d05f3faf15610f47c1aa2a6333a8"
+  },
+  {
+    "file": "filters/P0001_headphoneEQ_48kHz.mat",
+    "url": "https://ecosystem.sonicom.eu/data/17/16058/32472/P0001_headphoneEQ_48kHz.mat",
+    "bytes": 455791,
+    "sha256": "40bbe162fcd0c882495a9db1de9b9dbf663508c2940a172007a0ac18a2284b53"
+  },
+  {
+    "file": "filters/P0003_headphoneEQ_48kHz.mat",
+    "url": "https://ecosystem.sonicom.eu/data/17/16060/32476/P0003_headphoneEQ_48kHz.mat",
+    "bytes": 454414,
+    "sha256": "f339259c37c112b33ea31929aeca0295201284286b8b08b1dea53c6613f020f1"
+  },
+  {
+    "file": "filters/P0006_headphoneEQ_48kHz.mat",
+    "url": "https://ecosystem.sonicom.eu/data/17/16063/32482/P0006_headphoneEQ_48kHz.mat",
+    "bytes": 454809,
+    "sha256": "7059bd97132f58882b6a4877b33cecc87c76f43f5301ffb8c4e000abd62c9428"
+  },
+  {
+    "file": "filters/P0012_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "url": "https://ecosystem.sonicom.eu/data/3/643/2093/P0012_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "bytes": 2775846,
+    "sha256": "7043899cb29d1e4e3b266042de8350a226f19e4b98394944ae9981becc19f2d7"
+  },
+  {
+    "file": "filters/P0015_headphoneEQ_48kHz.mat",
+    "url": "https://ecosystem.sonicom.eu/data/17/16072/32500/P0015_headphoneEQ_48kHz.mat",
+    "bytes": 455634,
+    "sha256": "4e175c2af2a62f17bf6e95f4619dc6819649449eebf8153ae185a5eefc948d9f"
+  },
+  {
+    "file": "filters/P0019_headphoneEQ_48kHz.mat",
+    "url": "https://ecosystem.sonicom.eu/data/17/16076/32508/P0019_headphoneEQ_48kHz.mat",
+    "bytes": 455040,
+    "sha256": "9866e4668cea3139343f99ac8c23f6e72afa1cf2022c3099213a0fb04dcf8f5b"
+  },
+  {
+    "file": "filters/P0031_headphoneEQ_48kHz.mat",
+    "url": "https://ecosystem.sonicom.eu/data/17/16088/32532/P0031_headphoneEQ_48kHz.mat",
+    "bytes": 454972,
+    "sha256": "7aeacdb8284cc49cc3e7986685e24f50cf0bd59f6311a1b0b382f26e81eea39b"
+  },
+  {
+    "file": "filters/P0032_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "url": "https://ecosystem.sonicom.eu/data/3/623/1933/P0032_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "bytes": 2786992,
+    "sha256": "861778c69ccfb4bd14d94cd6ed80cee3c28f730c7483895ccbef9d90abed5adb"
+  },
+  {
+    "file": "filters/P0034_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "url": "https://ecosystem.sonicom.eu/data/3/621/1917/P0034_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "bytes": 2773862,
+    "sha256": "700138be495e27ab21a827f299ceeec27e258862986d5e6bce4d21bf7aa09c93"
+  },
+  {
+    "file": "filters/P0045_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "url": "https://ecosystem.sonicom.eu/data/3/1250/4477/P0045_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "bytes": 2744583,
+    "sha256": "d8cb4e37e699b6ac4e5f8ece67a10bb9c7410fccac95a33e941570c7952382ba"
+  },
+  {
+    "file": "filters/P0050_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "url": "https://ecosystem.sonicom.eu/data/3/1255/4517/P0050_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "bytes": 2772193,
+    "sha256": "f1667b5bf1c0d29b460b805cd88af47d9c6abacab537dea7425fc30abf613826"
+  },
+  {
+    "file": "filters/P0052_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "url": "https://ecosystem.sonicom.eu/data/3/1257/4533/P0052_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "bytes": 2781654,
+    "sha256": "05f435f39ff0a55cbeb8204dd06b6ca9f3625ae4a0c74513c9e65d5d836a8c0d"
+  },
+  {
+    "file": "filters/P0055_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "url": "https://ecosystem.sonicom.eu/data/3/1260/4557/P0055_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "bytes": 2785071,
+    "sha256": "300f60268dbad66fb1f902f2f05ad309f722ed9bf13ec252b92625f999a00783"
+  },
+  {
+    "file": "filters/P0063_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "url": "https://ecosystem.sonicom.eu/data/3/1268/4621/P0063_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "bytes": 2763907,
+    "sha256": "3cc3a8e15bfa6d86d3770a5d7142d6ba34848c4ccd346151ba652b38026c80c1"
+  },
+  {
+    "file": "filters/P0069_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "url": "https://ecosystem.sonicom.eu/data/3/1274/4669/P0069_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "bytes": 2777215,
+    "sha256": "a99365c8e43e65b7516b18ad47101bdd616d01ed141083ac1b87ed8fcc992b41"
+  },
+  {
+    "file": "filters/P0079_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "url": "https://ecosystem.sonicom.eu/data/3/1468/5087/P0079_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "bytes": 2762048,
+    "sha256": "6a73fb014111c9bed95215362f65c0a19bc535fa6bc2f11c46095184610913ed"
+  },
+  {
+    "file": "filters/P0086_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "url": "https://ecosystem.sonicom.eu/data/3/1475/5143/P0086_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "bytes": 2736706,
+    "sha256": "35b20316325ae71c5b0c25f307e9d318f6f892317ebaae99fb57ce44afa41c56"
+  },
+  {
+    "file": "filters/P0090_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "url": "https://ecosystem.sonicom.eu/data/3/1479/5175/P0090_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "bytes": 2777587,
+    "sha256": "479bddd2b970ce583ec6b0b3bb8be1829e3f6f0fb059aefd6de1c38f461a5c7f"
+  },
+  {
+    "file": "filters/P0098_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "url": "https://ecosystem.sonicom.eu/data/3/1487/5239/P0098_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "bytes": 2781717,
+    "sha256": "829a59137627100496c8ea8638e62f5c526c73cb4088bb8e1e2db6399176a4f7"
+  },
+  {
+    "file": "filters/P0107_headphoneEQ_48kHz.mat",
+    "url": "https://ecosystem.sonicom.eu/data/17/16104/32564/P0107_headphoneEQ_48kHz.mat",
+    "bytes": 454398,
+    "sha256": "92e84187c0194f5f68176b1a9f69146cba20bfbd9dc47e0e4d0d862c452b3006"
+  },
+  {
+    "file": "filters/P0115_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "url": "https://ecosystem.sonicom.eu/data/3/670/2309/P0115_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "bytes": 2758100,
+    "sha256": "c0d60b2a31839a4ddf77b63fe69c3a6160c1b1f14171786d0a537cde1ae1da01"
+  },
+  {
+    "file": "filters/P0144_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "url": "https://ecosystem.sonicom.eu/data/3/711/2637/P0144_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "bytes": 2776781,
+    "sha256": "b5708d14c0a877b14e06906cde3e60dd667fbc04219c93751317f354e02a00cd"
+  },
+  {
+    "file": "filters/P0155_headphoneEQ_48kHz.mat",
+    "url": "https://ecosystem.sonicom.eu/data/17/16151/32658/P0155_headphoneEQ_48kHz.mat",
+    "bytes": 453500,
+    "sha256": "a6a843237fd60eb8e07a51448902bf91d2707a83a812b0723ea676721d5f8ac0"
+  },
+  {
+    "file": "filters/P0173_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "url": "https://ecosystem.sonicom.eu/data/3/751/2957/P0173_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "bytes": 2745741,
+    "sha256": "95018ec388dcc8863621858a8903f62ab2a6bacb42c05c3df99a0f4869e37370"
+  },
+  {
+    "file": "filters/P0181_headphoneEQ_48kHz.mat",
+    "url": "https://ecosystem.sonicom.eu/data/17/16176/32708/P0181_headphoneEQ_48kHz.mat",
+    "bytes": 454662,
+    "sha256": "217e8717684d162743e2bd268c64cb1598c768d269b830e30543dd8341f7728a"
+  },
+  {
+    "file": "filters/P0184_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "url": "https://ecosystem.sonicom.eu/data/3/740/2869/P0184_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "bytes": 2774355,
+    "sha256": "f2a93fe8099bba3f7ccd73db1bee4c93d38320203c4030d8774e22a5fb6334f8"
+  },
+  {
+    "file": "filters/P0196_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "url": "https://ecosystem.sonicom.eu/data/3/728/2773/P0196_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "bytes": 2752079,
+    "sha256": "7fcd370d118de7edabcb391db182240b50bd2f25e2cfa1fead2edcc5922be65e"
+  },
+  {
+    "file": "filters/P0197_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "url": "https://ecosystem.sonicom.eu/data/3/727/2765/P0197_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "bytes": 2746748,
+    "sha256": "f216139e01e476b8665048a4a37ea5e4e7fded749fc6ec990f92eafd47e8c908"
+  },
+  {
+    "file": "filters/P0199_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "url": "https://ecosystem.sonicom.eu/data/3/725/2749/P0199_FreeFieldCompMinPhase_NoITD_48kHz.sofa",
+    "bytes": 2762582,
+    "sha256": "72a54497c8562a1a6bbfbc4fa9a6b89132bc24ee9bcc39b4e89250c0d975afee"
+  },
+  {
+    "file": "filters/P0204_headphoneEQ_48kHz.mat",
+    "url": "https://ecosystem.sonicom.eu/data/17/23116/40600/P0204_headphoneEQ_48kHz.mat",
+    "bytes": 455097,
+    "sha256": "a22898a4b48b4c7bf05d59043216c873f88675c7934b946dcbfd3fb4a60bdf87"
+  },
+  {
+    "file": "filters/P0213_headphoneEQ_48kHz.mat",
+    "url": "https://ecosystem.sonicom.eu/data/17/23125/40609/P0213_headphoneEQ_48kHz.mat",
+    "bytes": 455790,
+    "sha256": "1c092bcb6c4caae9d43b06491364b209cf73374065c26e2b7876708f9566ef92"
+  },
+  {
+    "file": "filters/P0224_headphoneEQ_48kHz.mat",
+    "url": "https://ecosystem.sonicom.eu/data/17/23136/40620/P0224_headphoneEQ_48kHz.mat",
+    "bytes": 455598,
+    "sha256": "d214b9ebd92586ec555a16a47015a9476ff39dc992aa7d62dce527b16482f5bb"
+  },
+  {
+    "file": "filters/P0225_headphoneEQ_48kHz.mat",
+    "url": "https://ecosystem.sonicom.eu/data/17/23137/40621/P0225_headphoneEQ_48kHz.mat",
+    "bytes": 455404,
+    "sha256": "607b98b767e1bfe28d758c7ee76b4512e8d20c745378d179b8621b6328c6e97e"
+  },
+  {
+    "file": "filters/P0243_headphoneEQ_48kHz.mat",
+    "url": "https://ecosystem.sonicom.eu/data/17/23155/40639/P0243_headphoneEQ_48kHz.mat",
+    "bytes": 455590,
+    "sha256": "5923ac68b6e5d6d8c40f842c30a4c190005f5cd7500e0d452ecfd999c4a6cb38"
+  },
+  {
+    "file": "filters/P0244_headphoneEQ_48kHz.mat",
+    "url": "https://ecosystem.sonicom.eu/data/17/23156/40640/P0244_headphoneEQ_48kHz.mat",
+    "bytes": 455036,
+    "sha256": "707de9ea3244ebb4faefb6645f6ecf496154a8648cbf88915e848218102a5723"
+  },
+  {
+    "file": "filters/P0250_headphoneEQ_48kHz.mat",
+    "url": "https://ecosystem.sonicom.eu/data/17/23161/40645/P0250_headphoneEQ_48kHz.mat",
+    "bytes": 455823,
+    "sha256": "545335fd662846e8c1d3d4fd44eda4a95bc26f4ac51508d03f0313aa5028c851"
+  },
+  {
+    "file": "filters/P0259_headphoneEQ_48kHz.mat",
+    "url": "https://ecosystem.sonicom.eu/data/17/23167/40651/P0259_headphoneEQ_48kHz.mat",
+    "bytes": 455342,
+    "sha256": "aa675a203bc39c4bf03e758cc21e85e874c64c7f87e1e445209bfcc322a52b1b"
+  },
+  {
+    "file": "filters/P0261_headphoneEQ_48kHz.mat",
+    "url": "https://ecosystem.sonicom.eu/data/17/23169/40653/P0261_headphoneEQ_48kHz.mat",
+    "bytes": 455513,
+    "sha256": "ab0a5d9ba2d8742e18111f05bbe2e947ce5d7b71caa138772a55a40304cfd0e7"
+  },
+  {
+    "file": "filters/P0012_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0012/HRTF/HRTF/48kHz/P0012_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "bytes": 1655805,
+    "sha256": "ad4a9393f9c6ff768e167121d39e3c66c03a418efa01adb397d0b4bdf007f80c"
+  },
+  {
+    "file": "filters/P0032_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0032/HRTF/HRTF/48kHz/P0032_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "bytes": 1655805,
+    "sha256": "f2a4df59611870f95933ee7f853ffd4c9bb4e97b19484f8e35063f69ae19e926"
+  },
+  {
+    "file": "filters/P0034_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0034/HRTF/HRTF/48kHz/P0034_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "bytes": 1655805,
+    "sha256": "b9a1a96d132aa73708d4b194a652055283333bd816072a281b605b9dd2e29268"
+  },
+  {
+    "file": "filters/P0045_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0045/HRTF/HRTF/48kHz/P0045_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "bytes": 1655805,
+    "sha256": "767d9bf6d852bc26efdfb064fefab731c4e9536e6f47414088f36388f504ea95"
+  },
+  {
+    "file": "filters/P0050_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0050/HRTF/HRTF/48kHz/P0050_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "bytes": 1655805,
+    "sha256": "d6f2d20b2e72c93d4a49dda4e44538017984488c01b57ed54d7aba79794aa10e"
+  },
+  {
+    "file": "filters/P0052_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0052/HRTF/HRTF/48kHz/P0052_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "bytes": 1655805,
+    "sha256": "4fe6b1ac37d1eeab83cf63bc1e3f8ff3bcc27333cfeb85862e66e8db37d0110d"
+  },
+  {
+    "file": "filters/P0055_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0055/HRTF/HRTF/48kHz/P0055_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "bytes": 1655805,
+    "sha256": "2dc5fb06fe95168650d74de26433fd7c5883c3ed733130995ffb703200ea8c34"
+  },
+  {
+    "file": "filters/P0063_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0063/HRTF/HRTF/48kHz/P0063_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "bytes": 1655805,
+    "sha256": "a3f2add90edcb7193c34d90cd3c71c5c7601327c7f64f4480aa77f48ba81eb78"
+  },
+  {
+    "file": "filters/P0069_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0069/HRTF/HRTF/48kHz/P0069_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "bytes": 1655805,
+    "sha256": "83064e5c7594546f8619d84b02da2491f30f4dd2b0b74edadef0d2bfe1b43b79"
+  },
+  {
+    "file": "filters/P0079_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0079/HRTF/HRTF/48kHz/P0079_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "bytes": 1655805,
+    "sha256": "f0e6278c230976753b9f7b9c3c0ca9c4efa2bef1cd4ea05ed9b86ab3e131c0ec"
+  },
+  {
+    "file": "filters/P0086_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0086/HRTF/HRTF/48kHz/P0086_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "bytes": 1655805,
+    "sha256": "15e3fe0457d4b83610e5675aaa9ca6d3a5b27959fc3c69c79dcbd94035d7bcb7"
+  },
+  {
+    "file": "filters/P0090_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0090/HRTF/HRTF/48kHz/P0090_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "bytes": 1655805,
+    "sha256": "173cea02f9da391286c2c39f3ae2db73768ada1d60956cdda2bc272c8054b597"
+  },
+  {
+    "file": "filters/P0098_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0098/HRTF/HRTF/48kHz/P0098_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "bytes": 1655805,
+    "sha256": "e0089411cfd38db805b6807d26e9ac8178d103207d8d280e1499a370169bb591"
+  },
+  {
+    "file": "filters/P0115_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0115/HRTF/HRTF/48kHz/P0115_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "bytes": 1655805,
+    "sha256": "15b56e6be2aa4e325e706156ba993b81621c7ae88c17c9ceac0bc3fd3f2ef478"
+  },
+  {
+    "file": "filters/P0144_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0144/HRTF/HRTF/48kHz/P0144_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "bytes": 1655805,
+    "sha256": "d6bd6b23d41716d96f647542f441ff4f5f57872a21d7d544dcd8fdccd3d30c17"
+  },
+  {
+    "file": "filters/P0173_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0173/HRTF/HRTF/48kHz/P0173_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "bytes": 1655805,
+    "sha256": "c64d0e48cf603513242822bd446d4457fd3c3e40be79a28395fe3a28923f0e9f"
+  },
+  {
+    "file": "filters/P0184_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0184/HRTF/HRTF/48kHz/P0184_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "bytes": 1655805,
+    "sha256": "94391dba3f768e171a6d0b228064bcef3da429c6d13550122d43ef3931ab154b"
+  },
+  {
+    "file": "filters/P0196_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0196/HRTF/HRTF/48kHz/P0196_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "bytes": 1655805,
+    "sha256": "0449177d75cf5efe579037d352a66c778c09f6dfe65ccaa0acf9dbeb3897d5e6"
+  },
+  {
+    "file": "filters/P0197_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0197/HRTF/HRTF/48kHz/P0197_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "bytes": 1655805,
+    "sha256": "b176c2f7bfe2af82248a52f617e8ae1e3258c63c3d0ba462a2e27ba24111a643"
+  },
+  {
+    "file": "filters/P0199_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0199/HRTF/HRTF/48kHz/P0199_FreeFieldCompMinPhase_NoITD_48kHz.3dti-hrtf",
+    "bytes": 1655805,
+    "sha256": "9aa24488821f571747f0f7655caa60a5d565ac39201a5e74e44ae39bc103cf15"
+  },
+  {
+    "file": "filters/P0001_headphoneEQ_48kHz.wav",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0001/HRTF/HPEQ/48kHz/P0001_headphoneEQ_48kHz.wav",
+    "bytes": 8272,
+    "sha256": "a994867ecbb3c7cde94274b5ea1c87d5553c0378124fca1d6a6e989e1fce03e3"
+  },
+  {
+    "file": "filters/P0003_headphoneEQ_48kHz.wav",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0003/HRTF/HPEQ/48kHz/P0003_headphoneEQ_48kHz.wav",
+    "bytes": 8272,
+    "sha256": "0796f184b8f5061ea14dac79f8c90deb5fcac7b12193ade4779fb06a641e1305"
+  },
+  {
+    "file": "filters/P0006_headphoneEQ_48kHz.wav",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0006/HRTF/HPEQ/48kHz/P0006_headphoneEQ_48kHz.wav",
+    "bytes": 8272,
+    "sha256": "e1ce705c550a91f35de74cc3c1d04b6cf7c5780bbe1d5f90cff91b80b0bb8531"
+  },
+  {
+    "file": "filters/P0015_headphoneEQ_48kHz.wav",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0015/HRTF/HPEQ/48kHz/P0015_headphoneEQ_48kHz.wav",
+    "bytes": 8272,
+    "sha256": "b1e663d71d1777e03292030b1ed53ffeff7d8a269ee2ca8c22ffd97d381f8482"
+  },
+  {
+    "file": "filters/P0019_headphoneEQ_48kHz.wav",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0019/HRTF/HPEQ/48kHz/P0019_headphoneEQ_48kHz.wav",
+    "bytes": 8272,
+    "sha256": "75637b09b4cc3e7fc636d3000bf9645ebd16509e3b2ac5a4539c82dd36c3e4e0"
+  },
+  {
+    "file": "filters/P0031_headphoneEQ_48kHz.wav",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0031/HRTF/HPEQ/48kHz/P0031_headphoneEQ_48kHz.wav",
+    "bytes": 8272,
+    "sha256": "6126f5b0d9ee792b039de36155057b681bb79652924f8da69a011e277e59d115"
+  },
+  {
+    "file": "filters/P0107_headphoneEQ_48kHz.wav",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0107/HRTF/HPEQ/48kHz/P0107_headphoneEQ_48kHz.wav",
+    "bytes": 8272,
+    "sha256": "6154c0d96092a51920633b56ba2a6358e6b5188c57222bb60055156be6f439d3"
+  },
+  {
+    "file": "filters/P0155_headphoneEQ_48kHz.wav",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0155/HRTF/HPEQ/48kHz/P0155_headphoneEQ_48kHz.wav",
+    "bytes": 8272,
+    "sha256": "566fc498dcd494d41ca1bb8cb06276db701f7baa2274a898ca0de46c324fcabe"
+  },
+  {
+    "file": "filters/P0181_headphoneEQ_48kHz.wav",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0181/HRTF/HPEQ/48kHz/P0181_headphoneEQ_48kHz.wav",
+    "bytes": 8272,
+    "sha256": "bd5738467891f03634e48cd5c1cc08cf883fd1554dc70e021f06b24ea8f61ff2"
+  },
+  {
+    "file": "filters/P0204_headphoneEQ_48kHz.wav",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0204/HRTF/HPEQ/48kHz/P0204_headphoneEQ_48kHz.wav",
+    "bytes": 8272,
+    "sha256": "9b0ef108fbf8ba92e9dcdae20fe43cbab5827198a75c943774054c4da30de53e"
+  },
+  {
+    "file": "filters/P0213_headphoneEQ_48kHz.wav",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0213/HRTF/HPEQ/48kHz/P0213_headphoneEQ_48kHz.wav",
+    "bytes": 8272,
+    "sha256": "913c8a6bbe76bd4d4140a6cc8d1d26b1deae96f1224660535937da7e9acdc334"
+  },
+  {
+    "file": "filters/P0224_headphoneEQ_48kHz.wav",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0224/HRTF/HPEQ/48kHz/P0224_headphoneEQ_48kHz.wav",
+    "bytes": 8272,
+    "sha256": "a3a93db486edf3b1e7ca710dabb77c2593f0cc65f7d83d755f7b530fed5e402d"
+  },
+  {
+    "file": "filters/P0225_headphoneEQ_48kHz.wav",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0225/HRTF/HPEQ/48kHz/P0225_headphoneEQ_48kHz.wav",
+    "bytes": 8272,
+    "sha256": "c34dc3b982b950599c970951e8364baf258439bc80541bc585315a52a1c2ffbb"
+  },
+  {
+    "file": "filters/P0243_headphoneEQ_48kHz.wav",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0243/HRTF/HPEQ/48kHz/P0243_headphoneEQ_48kHz.wav",
+    "bytes": 8272,
+    "sha256": "c09908126e9ef1e02a41507bfc0237e1dc0fec56f572b2f87d23f4c8d36a6555"
+  },
+  {
+    "file": "filters/P0244_headphoneEQ_48kHz.wav",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0244/HRTF/HPEQ/48kHz/P0244_headphoneEQ_48kHz.wav",
+    "bytes": 8272,
+    "sha256": "259b2b51187039e80dd82eee7cfaf4ecdffae5a236e7cc6a112d9a7d80543ec4"
+  },
+  {
+    "file": "filters/P0250_headphoneEQ_48kHz.wav",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0250/HRTF/HPEQ/48kHz/P0250_headphoneEQ_48kHz.wav",
+    "bytes": 8272,
+    "sha256": "525d42bb13e072750dbf618189d6229d717371b539e3747670ed1c5df36e0ac2"
+  },
+  {
+    "file": "filters/P0259_headphoneEQ_48kHz.wav",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0259/HRTF/HPEQ/48kHz/P0259_headphoneEQ_48kHz.wav",
+    "bytes": 8272,
+    "sha256": "fd74273f3f918e260e435474deecff0e5539d2893c66e0d810b09a0789be73a3"
+  },
+  {
+    "file": "filters/P0261_headphoneEQ_48kHz.wav",
+    "url": "https://transfer.ic.ac.uk:9090/2022_SONICOM-HRTF-DATASET/P0261/HRTF/HPEQ/48kHz/P0261_headphoneEQ_48kHz.wav",
+    "bytes": 8272,
+    "sha256": "31c021eef9645362e93976508019fdcb8298d2849732f87a9a583b4baebb0736"
+  },
+  {
+    "file": "original/Listening Test Data - P0003 2024-11-12 14-15-47.csv",
+    "url": "https://ecosystem.sonicom.eu/data/57/16021/32370/Listening%20Test%20Data%20-%20P0003%202024-11-12%2014-15-47.csv",
+    "bytes": 29726,
+    "sha256": "45e9bb6954a80220bee081f8d4cb9c1439fda5fce0e84d7afd4e04a479397431"
+  },
+  {
+    "file": "original/Listening Test Data - P0006 2024-10-22 16-34-07.csv",
+    "url": "https://ecosystem.sonicom.eu/data/57/16022/32373/Listening%20Test%20Data%20-%20P0006%202024-10-22%2016-34-07.csv",
+    "bytes": 31070,
+    "sha256": "509cbf40f1dce112b57932ff23627223a475250465a17eb69fffb1167423a78d"
+  },
+  {
+    "file": "original/Listening Test Data - P0015 2024-10-23 15-46-09.csv",
+    "url": "https://ecosystem.sonicom.eu/data/57/16023/32391/Listening%20Test%20Data%20-%20P0015%202024-10-23%2015-46-09.csv",
+    "bytes": 28464,
+    "sha256": "7fa5abcb3a285173c6610cbd0cae380083d8372e1e8b6354d97b9637438ee3b9"
+  },
+  {
+    "file": "original/Listening Test Data - P0019 2024-11-26 15-31-37.csv",
+    "url": "https://ecosystem.sonicom.eu/data/57/16024/32392/Listening%20Test%20Data%20-%20P0019%202024-11-26%2015-31-37.csv",
+    "bytes": 31119,
+    "sha256": "e8f83077caff72ba6783a7366ce0101d0e3f97514f20d54011b0ae87ce860089"
+  },
+  {
+    "file": "original/Listening Test Data - P0031 2024-10-30 17-53-49.csv",
+    "url": "https://ecosystem.sonicom.eu/data/57/16025/32393/Listening%20Test%20Data%20-%20P0031%202024-10-30%2017-53-49.csv",
+    "bytes": 29070,
+    "sha256": "d2458040a2ec85319c05054e8b8354324e449fa6439cbe1311f2d8b66940dd06"
+  },
+  {
+    "file": "original/Listening Test Data - P0107 2024-10-22 11-13-49.csv",
+    "url": "https://ecosystem.sonicom.eu/data/57/16026/32394/Listening%20Test%20Data%20-%20P0107%202024-10-22%2011-13-49.csv",
+    "bytes": 28026,
+    "sha256": "de634678be67ba71d523a47790c54bda75e583ba9ef99111429c3e6d3dd2c42d"
+  },
+  {
+    "file": "original/Listening Test Data - P0155 2024-11-14 13-22-53.csv",
+    "url": "https://ecosystem.sonicom.eu/data/57/16027/32395/Listening%20Test%20Data%20-%20P0155%202024-11-14%2013-22-53.csv",
+    "bytes": 29649,
+    "sha256": "401dadcb60c985a32ef5aae8725d28626ee80f92621317b793be7a31ffff358e"
+  },
+  {
+    "file": "original/Listening Test Data - P0181 2024-10-25 14-25-12.csv",
+    "url": "https://ecosystem.sonicom.eu/data/57/16028/32396/Listening%20Test%20Data%20-%20P0181%202024-10-25%2014-25-12.csv",
+    "bytes": 28507,
+    "sha256": "d29a7df5b2d46f03574849f052a54ae9d1583329da7dca4a0347c909fd85ce02"
+  },
+  {
+    "file": "original/Listening Test Data - P0204 2024-10-17 09-47-03.csv",
+    "url": "https://ecosystem.sonicom.eu/data/57/16029/32397/Listening%20Test%20Data%20-%20P0204%202024-10-17%2009-47-03.csv",
+    "bytes": 29545,
+    "sha256": "b3ffd0c52fc6665bc907b81203c444ebc43d8738f2d48ec65d961153bc2e3b0e"
+  },
+  {
+    "file": "original/Listening Test Data - P0213 2024-10-18 11-44-04.csv",
+    "url": "https://ecosystem.sonicom.eu/data/57/16030/32398/Listening%20Test%20Data%20-%20P0213%202024-10-18%2011-44-04.csv",
+    "bytes": 30696,
+    "sha256": "effcf5653dc632c95cf7361b7a84ed980eccac0c4904ebb93d3f4fc3230e812e"
+  },
+  {
+    "file": "original/Listening Test Data - P0224 2024-11-05 15-49-13.csv",
+    "url": "https://ecosystem.sonicom.eu/data/57/16031/32399/Listening%20Test%20Data%20-%20P0224%202024-11-05%2015-49-13.csv",
+    "bytes": 29190,
+    "sha256": "2a13d12b99c8f281d14616c1e15f7057789c6d5dae1a2818a556ef6a7ca307fb"
+  },
+  {
+    "file": "original/Listening Test Data - P0225 2024-11-05 17-20-56.csv",
+    "url": "https://ecosystem.sonicom.eu/data/57/16032/32400/Listening%20Test%20Data%20-%20P0225%202024-11-05%2017-20-56.csv",
+    "bytes": 27722,
+    "sha256": "f6df18f3b26369284574a28024c5b7c8bb8771ff09cf6165cae166e09272a784"
+  },
+  {
+    "file": "original/Listening Test Data - P0243 2024-10-15 18-06-20.csv",
+    "url": "https://ecosystem.sonicom.eu/data/57/16033/32401/Listening%20Test%20Data%20-%20P0243%202024-10-15%2018-06-20.csv",
+    "bytes": 29895,
+    "sha256": "63226af61390367c90dd13af45d145645f01eaf4972b815e3481ccb25743a755"
+  },
+  {
+    "file": "original/Listening Test Data - P0244 2024-10-23 10-10-57.csv",
+    "url": "https://ecosystem.sonicom.eu/data/57/16034/32402/Listening%20Test%20Data%20-%20P0244%202024-10-23%2010-10-57.csv",
+    "bytes": 29155,
+    "sha256": "728c641b7b49c6f817b26d3d028632e1f256cc39b0af9e9a7ab658225d80f5dc"
+  },
+  {
+    "file": "original/Listening Test Data - P0250 2024-10-23 11-50-13.csv",
+    "url": "https://ecosystem.sonicom.eu/data/57/16035/32403/Listening%20Test%20Data%20-%20P0250%202024-10-23%2011-50-13.csv",
+    "bytes": 29768,
+    "sha256": "267d6852374dc778c2ef8d6e7110d69ad14d1dfd20ae692b73d6005fc71c6ffd"
+  },
+  {
+    "file": "original/Listening Test Data - P0259 2024-11-20 12-20-51.csv",
+    "url": "https://ecosystem.sonicom.eu/data/57/16036/32404/Listening%20Test%20Data%20-%20P0259%202024-11-20%2012-20-51.csv",
+    "bytes": 29285,
+    "sha256": "a657fc8a1ce9eafabc82c3e4942f293eee9cde910a604b33e7d60336b5896709"
+  },
+  {
+    "file": "original/Listening Test Data - P0261 2024-11-26 13-29-23.csv",
+    "url": "https://ecosystem.sonicom.eu/data/57/16037/32405/Listening%20Test%20Data%20-%20P0261%202024-11-26%2013-29-23.csv",
+    "bytes": 28643,
+    "sha256": "eb6b09498c39b45f8ef8c99074b2d7bbbe269b53f38b658ec9cec9b065bd79fe"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "u": {
+    "sessions": 16,
+    "responses": 320,
+    "median_seconds": 16.333738207817078,
+    "mean_total_seconds_per_session": 404.7297970801592
+  },
+  "uh": {
+    "sessions": 16,
+    "responses": 320,
+    "median_seconds": 21.06938362121582,
+    "mean_total_seconds_per_session": 499.62523302435875
+  },
+  "euh": {
+    "sessions": 16,
+    "responses": 320,
+    "median_seconds": 17.70193648338318,
+    "mean_total_seconds_per_session": 454.09694074094296
+  }
+}

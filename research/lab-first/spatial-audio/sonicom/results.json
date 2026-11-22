@@ -1,0 +1,1115 @@
+{
+  "side_check": {
+    "Daugintis2025": {
+      "sessions": 18,
+      "first_eligible_passed": 18,
+      "off_axis_passed": 1052,
+      "off_axis_count": 1080,
+      "median_inter_record_s": 4.0
+    },
+    "Pirard2025": {
+      "sessions": 20,
+      "first_eligible_passed": 20,
+      "off_axis_passed": 1191,
+      "off_axis_count": 1200,
+      "median_inter_record_s": 5.0
+    },
+    "Poole2025": {
+      "sessions": 20,
+      "first_eligible_passed": 20,
+      "off_axis_passed": 1195,
+      "off_axis_count": 1200,
+      "median_inter_record_s": 4.0
+    }
+  },
+  "selection": {
+    "Daugintis2025": {
+      "1": {
+        "all": {
+          "schedules": 360,
+          "listeners": 18,
+          "az_error_deg": {
+            "default": 20.5539,
+            "population": 20.5539,
+            "prior": 20.7263,
+            "flags": 20.7147,
+            "passing_angle": 20.674,
+            "all_angle": 20.6436,
+            "hindsight": 18.3864
+          },
+          "switch_from_default_fraction": {
+            "default": 0.0,
+            "population": 0.0,
+            "prior": 0.0444,
+            "flags": 0.0417,
+            "passing_angle": 0.0306,
+            "all_angle": 0.0333,
+            "hindsight": 0.1667
+          },
+          "passing_angle_minus_comparator_deg_and_ci": {
+            "default": [
+              0.1201,
+              0.0,
+              0.3284
+            ],
+            "population": [
+              0.1201,
+              0.0,
+              0.3284
+            ],
+            "prior": [
+              -0.0522,
+              -0.2528,
+              0.0961
+            ],
+            "flags": [
+              -0.0407,
+              -0.2181,
+              0.0961
+            ]
+          }
+        },
+        "all_pass": {
+          "schedules": 351,
+          "listeners": 18,
+          "az_error_deg": {
+            "default": 20.1688,
+            "population": 20.1688,
+            "prior": 20.3456,
+            "flags": 20.3337,
+            "passing_angle": 20.292,
+            "all_angle": 20.2607,
+            "hindsight": 18.1319
+          },
+          "switch_from_default_fraction": {
+            "default": 0.0,
+            "population": 0.0,
+            "prior": 0.0456,
+            "flags": 0.0427,
+            "passing_angle": 0.0313,
+            "all_angle": 0.0342,
+            "hindsight": 0.1624
+          },
+          "passing_angle_minus_comparator_deg_and_ci": {
+            "default": [
+              0.1232,
+              0.0,
+              0.3378
+            ],
+            "population": [
+              0.1232,
+              0.0,
+              0.3378
+            ],
+            "prior": [
+              -0.0536,
+              -0.26,
+              0.0983
+            ],
+            "flags": [
+              -0.0417,
+              -0.2243,
+              0.0983
+            ]
+          }
+        }
+      },
+      "2": {
+        "all": {
+          "schedules": 360,
+          "listeners": 18,
+          "az_error_deg": {
+            "default": 20.5539,
+            "population": 20.5539,
+            "prior": 20.7263,
+            "flags": 20.6887,
+            "passing_angle": 20.6926,
+            "all_angle": 20.6549,
+            "hindsight": 18.3864
+          },
+          "switch_from_default_fraction": {
+            "default": 0.0,
+            "population": 0.0,
+            "prior": 0.0444,
+            "flags": 0.0333,
+            "passing_angle": 0.0278,
+            "all_angle": 0.0389,
+            "hindsight": 0.1667
+          },
+          "passing_angle_minus_comparator_deg_and_ci": {
+            "default": [
+              0.1388,
+              0.0,
+              0.3522
+            ],
+            "population": [
+              0.1388,
+              0.0,
+              0.3522
+            ],
+            "prior": [
+              -0.0336,
+              -0.2931,
+              0.1922
+            ],
+            "flags": [
+              0.0039,
+              -0.1804,
+              0.1922
+            ]
+          }
+        },
+        "all_pass": {
+          "schedules": 342,
+          "listeners": 18,
+          "az_error_deg": {
+            "default": 19.7633,
+            "population": 19.7633,
+            "prior": 19.9448,
+            "flags": 19.9053,
+            "passing_angle": 19.9094,
+            "all_angle": 19.8696,
+            "hindsight": 17.8641
+          },
+          "switch_from_default_fraction": {
+            "default": 0.0,
+            "population": 0.0,
+            "prior": 0.0468,
+            "flags": 0.0351,
+            "passing_angle": 0.0292,
+            "all_angle": 0.0409,
+            "hindsight": 0.1579
+          },
+          "passing_angle_minus_comparator_deg_and_ci": {
+            "default": [
+              0.1461,
+              0.0,
+              0.3704
+            ],
+            "population": [
+              0.1461,
+              0.0,
+              0.3704
+            ],
+            "prior": [
+              -0.0354,
+              -0.3085,
+              0.2023
+            ],
+            "flags": [
+              0.0041,
+              -0.189,
+              0.2047
+            ]
+          }
+        }
+      },
+      "6": {
+        "all": {
+          "schedules": 360,
+          "listeners": 18,
+          "az_error_deg": {
+            "default": 20.5539,
+            "population": 20.5539,
+            "prior": 20.7263,
+            "flags": 20.6179,
+            "passing_angle": 21.0417,
+            "all_angle": 20.6665,
+            "hindsight": 18.3864
+          },
+          "switch_from_default_fraction": {
+            "default": 0.0,
+            "population": 0.0,
+            "prior": 0.0444,
+            "flags": 0.0167,
+            "passing_angle": 0.0611,
+            "all_angle": 0.0611,
+            "hindsight": 0.1667
+          },
+          "passing_angle_minus_comparator_deg_and_ci": {
+            "default": [
+              0.4878,
+              0.0,
+              1.1494
+            ],
+            "population": [
+              0.4878,
+              0.0,
+              1.1494
+            ],
+            "prior": [
+              0.3154,
+              -0.1108,
+              0.9784
+            ],
+            "flags": [
+              0.4238,
+              0.0,
+              1.067
+            ]
+          }
+        },
+        "all_pass": {
+          "schedules": 308,
+          "listeners": 18,
+          "az_error_deg": {
+            "default": 18.3238,
+            "population": 18.3238,
+            "prior": 18.4613,
+            "flags": 18.3986,
+            "passing_angle": 18.7071,
+            "all_angle": 18.5462,
+            "hindsight": 16.8283
+          },
+          "switch_from_default_fraction": {
+            "default": 0.0,
+            "population": 0.0,
+            "prior": 0.039,
+            "flags": 0.0195,
+            "passing_angle": 0.0519,
+            "all_angle": 0.0584,
+            "hindsight": 0.1429
+          },
+          "passing_angle_minus_comparator_deg_and_ci": {
+            "default": [
+              0.3833,
+              0.0,
+              0.8725
+            ],
+            "population": [
+              0.3833,
+              0.0,
+              0.8725
+            ],
+            "prior": [
+              0.2458,
+              -0.1005,
+              0.7347
+            ],
+            "flags": [
+              0.3086,
+              0.0,
+              0.779
+            ]
+          }
+        }
+      }
+    },
+    "pooled": {
+      "1": {
+        "all": {
+          "schedules": 1160,
+          "listeners": 34,
+          "az_error_deg": {
+            "default": 30.2235,
+            "population": 26.508,
+            "prior": 26.5615,
+            "flags": 26.5579,
+            "passing_angle": 26.5772,
+            "all_angle": 26.5678,
+            "hindsight": 24.0929
+          },
+          "switch_from_default_fraction": {
+            "default": 0.0,
+            "population": 0.3448,
+            "prior": 0.3586,
+            "flags": 0.3578,
+            "passing_angle": 0.356,
+            "all_angle": 0.3569,
+            "hindsight": 0.3655
+          },
+          "passing_angle_minus_comparator_deg_and_ci": {
+            "default": [
+              -3.6463,
+              -6.1731,
+              -0.9546
+            ],
+            "population": [
+              0.0692,
+              0.0107,
+              0.1442
+            ],
+            "prior": [
+              0.0157,
+              -0.0573,
+              0.0891
+            ],
+            "flags": [
+              0.0193,
+              -0.0472,
+              0.0898
+            ]
+          }
+        },
+        "all_pass": {
+          "schedules": 1149,
+          "listeners": 34,
+          "az_error_deg": {
+            "default": 30.1714,
+            "population": 26.4203,
+            "prior": 26.4743,
+            "flags": 26.4707,
+            "passing_angle": 26.4902,
+            "all_angle": 26.4807,
+            "hindsight": 24.039
+          },
+          "switch_from_default_fraction": {
+            "default": 0.0,
+            "population": 0.3481,
+            "prior": 0.3621,
+            "flags": 0.3612,
+            "passing_angle": 0.3594,
+            "all_angle": 0.3603,
+            "hindsight": 0.3664
+          },
+          "passing_angle_minus_comparator_deg_and_ci": {
+            "default": [
+              -3.6812,
+              -6.2324,
+              -0.9643
+            ],
+            "population": [
+              0.0699,
+              0.0108,
+              0.1461
+            ],
+            "prior": [
+              0.0159,
+              -0.058,
+              0.0899
+            ],
+            "flags": [
+              0.0195,
+              -0.0477,
+              0.0907
+            ]
+          }
+        }
+      },
+      "2": {
+        "all": {
+          "schedules": 1160,
+          "listeners": 34,
+          "az_error_deg": {
+            "default": 30.2235,
+            "population": 26.508,
+            "prior": 26.5615,
+            "flags": 26.5499,
+            "passing_angle": 26.6619,
+            "all_angle": 26.6501,
+            "hindsight": 24.0929
+          },
+          "switch_from_default_fraction": {
+            "default": 0.0,
+            "population": 0.3448,
+            "prior": 0.3586,
+            "flags": 0.3552,
+            "passing_angle": 0.3552,
+            "all_angle": 0.3586,
+            "hindsight": 0.3655
+          },
+          "passing_angle_minus_comparator_deg_and_ci": {
+            "default": [
+              -3.5617,
+              -6.0839,
+              -0.8775
+            ],
+            "population": [
+              0.1539,
+              0.0423,
+              0.2984
+            ],
+            "prior": [
+              0.1004,
+              -0.033,
+              0.2585
+            ],
+            "flags": [
+              0.112,
+              -0.0081,
+              0.2622
+            ]
+          }
+        },
+        "all_pass": {
+          "schedules": 1138,
+          "listeners": 34,
+          "az_error_deg": {
+            "default": 30.1183,
+            "population": 26.3309,
+            "prior": 26.3855,
+            "flags": 26.3736,
+            "passing_angle": 26.4878,
+            "all_angle": 26.4758,
+            "hindsight": 23.984
+          },
+          "switch_from_default_fraction": {
+            "default": 0.0,
+            "population": 0.3515,
+            "prior": 0.3656,
+            "flags": 0.362,
+            "passing_angle": 0.362,
+            "all_angle": 0.3656,
+            "hindsight": 0.3673
+          },
+          "passing_angle_minus_comparator_deg_and_ci": {
+            "default": [
+              -3.6305,
+              -6.2064,
+              -0.9006
+            ],
+            "population": [
+              0.1568,
+              0.0433,
+              0.3036
+            ],
+            "prior": [
+              0.1023,
+              -0.0337,
+              0.2623
+            ],
+            "flags": [
+              0.1142,
+              -0.0083,
+              0.2674
+            ]
+          }
+        }
+      },
+      "6": {
+        "all": {
+          "schedules": 1160,
+          "listeners": 34,
+          "az_error_deg": {
+            "default": 30.2235,
+            "population": 26.508,
+            "prior": 26.5615,
+            "flags": 26.5279,
+            "passing_angle": 27.1604,
+            "all_angle": 27.0439,
+            "hindsight": 24.0929
+          },
+          "switch_from_default_fraction": {
+            "default": 0.0,
+            "population": 0.3448,
+            "prior": 0.3586,
+            "flags": 0.35,
+            "passing_angle": 0.3672,
+            "all_angle": 0.3672,
+            "hindsight": 0.3655
+          },
+          "passing_angle_minus_comparator_deg_and_ci": {
+            "default": [
+              -3.0631,
+              -5.5807,
+              -0.3909
+            ],
+            "population": [
+              0.6524,
+              0.3133,
+              1.0439
+            ],
+            "prior": [
+              0.5989,
+              0.2557,
+              1.0003
+            ],
+            "flags": [
+              0.6325,
+              0.2972,
+              1.0268
+            ]
+          }
+        },
+        "all_pass": {
+          "schedules": 1096,
+          "listeners": 34,
+          "az_error_deg": {
+            "default": 30.0099,
+            "population": 26.0774,
+            "prior": 26.1161,
+            "flags": 26.0984,
+            "passing_angle": 26.7154,
+            "all_angle": 26.6702,
+            "hindsight": 23.813
+          },
+          "switch_from_default_fraction": {
+            "default": 0.0,
+            "population": 0.365,
+            "prior": 0.3759,
+            "flags": 0.3704,
+            "passing_angle": 0.3832,
+            "all_angle": 0.385,
+            "hindsight": 0.3723
+          },
+          "passing_angle_minus_comparator_deg_and_ci": {
+            "default": [
+              -3.2945,
+              -5.9361,
+              -0.4807
+            ],
+            "population": [
+              0.6379,
+              0.3004,
+              1.0259
+            ],
+            "prior": [
+              0.5993,
+              0.257,
+              0.9986
+            ],
+            "flags": [
+              0.6169,
+              0.2768,
+              1.0116
+            ]
+          }
+        }
+      }
+    },
+    "Pirard2025": {
+      "1": {
+        "all": {
+          "schedules": 400,
+          "listeners": 20,
+          "az_error_deg": {
+            "default": 41.3419,
+            "population": 30.5669,
+            "prior": 30.5669,
+            "flags": 30.5669,
+            "passing_angle": 30.5669,
+            "all_angle": 30.5669,
+            "hindsight": 27.1856
+          },
+          "switch_from_default_fraction": {
+            "default": 0.0,
+            "population": 1.0,
+            "prior": 1.0,
+            "flags": 1.0,
+            "passing_angle": 1.0,
+            "all_angle": 1.0,
+            "hindsight": 0.68
+          },
+          "passing_angle_minus_comparator_deg_and_ci": {
+            "default": [
+              -10.775,
+              -18.4106,
+              -2.9517
+            ],
+            "population": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "prior": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "flags": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "all_pass": {
+          "schedules": 400,
+          "listeners": 20,
+          "az_error_deg": {
+            "default": 41.3419,
+            "population": 30.5669,
+            "prior": 30.5669,
+            "flags": 30.5669,
+            "passing_angle": 30.5669,
+            "all_angle": 30.5669,
+            "hindsight": 27.1856
+          },
+          "switch_from_default_fraction": {
+            "default": 0.0,
+            "population": 1.0,
+            "prior": 1.0,
+            "flags": 1.0,
+            "passing_angle": 1.0,
+            "all_angle": 1.0,
+            "hindsight": 0.68
+          },
+          "passing_angle_minus_comparator_deg_and_ci": {
+            "default": [
+              -10.775,
+              -18.4106,
+              -2.9517
+            ],
+            "population": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "prior": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "flags": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "2": {
+        "all": {
+          "schedules": 400,
+          "listeners": 20,
+          "az_error_deg": {
+            "default": 41.3419,
+            "population": 30.5669,
+            "prior": 30.5669,
+            "flags": 30.5669,
+            "passing_angle": 30.7029,
+            "all_angle": 30.7029,
+            "hindsight": 27.1856
+          },
+          "switch_from_default_fraction": {
+            "default": 0.0,
+            "population": 1.0,
+            "prior": 1.0,
+            "flags": 1.0,
+            "passing_angle": 0.995,
+            "all_angle": 0.995,
+            "hindsight": 0.68
+          },
+          "passing_angle_minus_comparator_deg_and_ci": {
+            "default": [
+              -10.639,
+              -18.1794,
+              -2.9197
+            ],
+            "population": [
+              0.136,
+              0.0,
+              0.4081
+            ],
+            "prior": [
+              0.136,
+              0.0,
+              0.4081
+            ],
+            "flags": [
+              0.136,
+              0.0,
+              0.4081
+            ]
+          }
+        },
+        "all_pass": {
+          "schedules": 400,
+          "listeners": 20,
+          "az_error_deg": {
+            "default": 41.3419,
+            "population": 30.5669,
+            "prior": 30.5669,
+            "flags": 30.5669,
+            "passing_angle": 30.7029,
+            "all_angle": 30.7029,
+            "hindsight": 27.1856
+          },
+          "switch_from_default_fraction": {
+            "default": 0.0,
+            "population": 1.0,
+            "prior": 1.0,
+            "flags": 1.0,
+            "passing_angle": 0.995,
+            "all_angle": 0.995,
+            "hindsight": 0.68
+          },
+          "passing_angle_minus_comparator_deg_and_ci": {
+            "default": [
+              -10.639,
+              -18.1794,
+              -2.9197
+            ],
+            "population": [
+              0.136,
+              0.0,
+              0.4081
+            ],
+            "prior": [
+              0.136,
+              0.0,
+              0.4081
+            ],
+            "flags": [
+              0.136,
+              0.0,
+              0.4081
+            ]
+          }
+        }
+      },
+      "6": {
+        "all": {
+          "schedules": 400,
+          "listeners": 20,
+          "az_error_deg": {
+            "default": 41.3419,
+            "population": 30.5669,
+            "prior": 30.5669,
+            "flags": 30.5669,
+            "passing_angle": 31.4384,
+            "all_angle": 31.4384,
+            "hindsight": 27.1856
+          },
+          "switch_from_default_fraction": {
+            "default": 0.0,
+            "population": 1.0,
+            "prior": 1.0,
+            "flags": 1.0,
+            "passing_angle": 0.97,
+            "all_angle": 0.97,
+            "hindsight": 0.68
+          },
+          "passing_angle_minus_comparator_deg_and_ci": {
+            "default": [
+              -9.9035,
+              -17.1384,
+              -2.4555
+            ],
+            "population": [
+              0.8715,
+              0.1609,
+              1.8163
+            ],
+            "prior": [
+              0.8715,
+              0.1609,
+              1.8163
+            ],
+            "flags": [
+              0.8715,
+              0.1609,
+              1.8163
+            ]
+          }
+        },
+        "all_pass": {
+          "schedules": 400,
+          "listeners": 20,
+          "az_error_deg": {
+            "default": 41.3419,
+            "population": 30.5669,
+            "prior": 30.5669,
+            "flags": 30.5669,
+            "passing_angle": 31.4384,
+            "all_angle": 31.4384,
+            "hindsight": 27.1856
+          },
+          "switch_from_default_fraction": {
+            "default": 0.0,
+            "population": 1.0,
+            "prior": 1.0,
+            "flags": 1.0,
+            "passing_angle": 0.97,
+            "all_angle": 0.97,
+            "hindsight": 0.68
+          },
+          "passing_angle_minus_comparator_deg_and_ci": {
+            "default": [
+              -9.9035,
+              -17.1384,
+              -2.4555
+            ],
+            "population": [
+              0.8715,
+              0.1609,
+              1.8163
+            ],
+            "prior": [
+              0.8715,
+              0.1609,
+              1.8163
+            ],
+            "flags": [
+              0.8715,
+              0.1609,
+              1.8163
+            ]
+          }
+        }
+      }
+    },
+    "Poole2025": {
+      "1": {
+        "all": {
+          "schedules": 400,
+          "listeners": 20,
+          "az_error_deg": {
+            "default": 27.8078,
+            "population": 27.8078,
+            "prior": 27.8078,
+            "flags": 27.8078,
+            "passing_angle": 27.9004,
+            "all_angle": 27.9004,
+            "hindsight": 26.136
+          },
+          "switch_from_default_fraction": {
+            "default": 0.0,
+            "population": 0.0,
+            "prior": 0.0,
+            "flags": 0.0,
+            "passing_angle": 0.005,
+            "all_angle": 0.005,
+            "hindsight": 0.23
+          },
+          "passing_angle_minus_comparator_deg_and_ci": {
+            "default": [
+              0.0926,
+              0.0,
+              0.235
+            ],
+            "population": [
+              0.0926,
+              0.0,
+              0.235
+            ],
+            "prior": [
+              0.0926,
+              0.0,
+              0.235
+            ],
+            "flags": [
+              0.0926,
+              0.0,
+              0.235
+            ]
+          }
+        },
+        "all_pass": {
+          "schedules": 398,
+          "listeners": 20,
+          "az_error_deg": {
+            "default": 27.7662,
+            "population": 27.7662,
+            "prior": 27.7662,
+            "flags": 27.7662,
+            "passing_angle": 27.8593,
+            "all_angle": 27.8593,
+            "hindsight": 26.086
+          },
+          "switch_from_default_fraction": {
+            "default": 0.0,
+            "population": 0.0,
+            "prior": 0.0,
+            "flags": 0.0,
+            "passing_angle": 0.005,
+            "all_angle": 0.005,
+            "hindsight": 0.2312
+          },
+          "passing_angle_minus_comparator_deg_and_ci": {
+            "default": [
+              0.0931,
+              0.0,
+              0.235
+            ],
+            "population": [
+              0.0931,
+              0.0,
+              0.235
+            ],
+            "prior": [
+              0.0931,
+              0.0,
+              0.235
+            ],
+            "flags": [
+              0.0931,
+              0.0,
+              0.235
+            ]
+          }
+        }
+      },
+      "2": {
+        "all": {
+          "schedules": 400,
+          "listeners": 20,
+          "az_error_deg": {
+            "default": 27.8078,
+            "population": 27.8078,
+            "prior": 27.8078,
+            "flags": 27.8078,
+            "passing_angle": 27.9931,
+            "all_angle": 27.9931,
+            "hindsight": 26.136
+          },
+          "switch_from_default_fraction": {
+            "default": 0.0,
+            "population": 0.0,
+            "prior": 0.0,
+            "flags": 0.0,
+            "passing_angle": 0.01,
+            "all_angle": 0.01,
+            "hindsight": 0.23
+          },
+          "passing_angle_minus_comparator_deg_and_ci": {
+            "default": [
+              0.1853,
+              0.0,
+              0.4701
+            ],
+            "population": [
+              0.1853,
+              0.0,
+              0.4701
+            ],
+            "prior": [
+              0.1853,
+              0.0,
+              0.4701
+            ],
+            "flags": [
+              0.1853,
+              0.0,
+              0.4701
+            ]
+          }
+        },
+        "all_pass": {
+          "schedules": 396,
+          "listeners": 20,
+          "az_error_deg": {
+            "default": 27.7241,
+            "population": 27.7241,
+            "prior": 27.7241,
+            "flags": 27.7241,
+            "passing_angle": 27.9113,
+            "all_angle": 27.9113,
+            "hindsight": 26.0355
+          },
+          "switch_from_default_fraction": {
+            "default": 0.0,
+            "population": 0.0,
+            "prior": 0.0,
+            "flags": 0.0,
+            "passing_angle": 0.0101,
+            "all_angle": 0.0101,
+            "hindsight": 0.2323
+          },
+          "passing_angle_minus_comparator_deg_and_ci": {
+            "default": [
+              0.1872,
+              0.0,
+              0.4701
+            ],
+            "population": [
+              0.1872,
+              0.0,
+              0.4701
+            ],
+            "prior": [
+              0.1872,
+              0.0,
+              0.4701
+            ],
+            "flags": [
+              0.1872,
+              0.0,
+              0.4701
+            ]
+          }
+        }
+      },
+      "6": {
+        "all": {
+          "schedules": 400,
+          "listeners": 20,
+          "az_error_deg": {
+            "default": 27.8078,
+            "population": 27.8078,
+            "prior": 27.8078,
+            "flags": 27.8078,
+            "passing_angle": 28.3891,
+            "all_angle": 28.3891,
+            "hindsight": 26.136
+          },
+          "switch_from_default_fraction": {
+            "default": 0.0,
+            "population": 0.0,
+            "prior": 0.0,
+            "flags": 0.0,
+            "passing_angle": 0.04,
+            "all_angle": 0.04,
+            "hindsight": 0.23
+          },
+          "passing_angle_minus_comparator_deg_and_ci": {
+            "default": [
+              0.5813,
+              0.0794,
+              1.1771
+            ],
+            "population": [
+              0.5813,
+              0.0794,
+              1.1771
+            ],
+            "prior": [
+              0.5813,
+              0.0794,
+              1.1771
+            ],
+            "flags": [
+              0.5813,
+              0.0794,
+              1.1771
+            ]
+          }
+        },
+        "all_pass": {
+          "schedules": 388,
+          "listeners": 20,
+          "az_error_deg": {
+            "default": 27.604,
+            "population": 27.604,
+            "prior": 27.604,
+            "flags": 27.604,
+            "passing_angle": 28.2033,
+            "all_angle": 28.2033,
+            "hindsight": 25.8806
+          },
+          "switch_from_default_fraction": {
+            "default": 0.0,
+            "population": 0.0,
+            "prior": 0.0,
+            "flags": 0.0,
+            "passing_angle": 0.0412,
+            "all_angle": 0.0412,
+            "hindsight": 0.2371
+          },
+          "passing_angle_minus_comparator_deg_and_ci": {
+            "default": [
+              0.5993,
+              0.0845,
+              1.2091
+            ],
+            "population": [
+              0.5993,
+              0.0845,
+              1.2091
+            ],
+            "prior": [
+              0.5993,
+              0.0845,
+              1.2091
+            ],
+            "flags": [
+              0.5993,
+              0.0845,
+              1.2091
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "front_back": {
+    "trials": 700,
+    "passes": {
+      "human": 381,
+      "dictionary": 700,
+      "unseen": 646,
+      "neighbors": 648
+    },
+    "person_minus_automatic": {
+      "dictionary": [
+        -0.45571,
+        -0.53183,
+        -0.37946
+      ],
+      "unseen": [
+        -0.37857,
+        -0.47207,
+        -0.28409
+      ],
+      "neighbors": [
+        -0.38143,
+        -0.47314,
+        -0.28917
+      ]
+    },
+    "first_in_condition": [
+      14,
+      4
+    ],
+    "timed": 686,
+    "pass_in_5s": 25,
+    "pass_in_10s": 181,
+    "median_interval": 10.576,
+    "median_source_duration": 2.3495937500000004,
+    "unseen_head_model_misses": 54,
+    "pass_on_misses": {
+      "human": 29,
+      "dictionary": 54,
+      "unseen": 0,
+      "neighbors": 16
+    },
+    "neighbor_misses": 52,
+    "pass_on_neighbor_misses": {
+      "human": 28,
+      "dictionary": 52,
+      "unseen": 14,
+      "neighbors": 0
+    }
+  },
+  "side": {
+    "trials": 808,
+    "passes": {
+      "human": 797,
+      "dictionary": 808,
+      "unseen": 808,
+      "neighbors": 808,
+      "itd": 808,
+      "ild": 808
+    },
+    "person_minus_automatic": {
+      "dictionary": [
+        -0.01361,
+        -0.04167,
+        0.0
+      ],
+      "unseen": [
+        -0.01361,
+        -0.04167,
+        0.0
+      ],
+      "neighbors": [
+        -0.01361,
+        -0.04167,
+        0.0
+      ],
+      "itd": [
+        -0.01361,
+        -0.04167,
+        0.0
+      ],
+      "ild": [
+        -0.01361,
+        -0.04167,
+        0.0
+      ]
+    },
+    "first_in_condition": [
+      19,
+      19
+    ],
+    "timed": 789,
+    "pass_in_5s": 62,
+    "pass_in_10s": 367,
+    "median_interval": 10.296,
+    "median_source_duration": 2.325927083333333,
+    "unseen_head_model_misses": 0,
+    "pass_on_misses": {
+      "human": 0,
+      "dictionary": 0,
+      "unseen": 0,
+      "neighbors": 0,
+      "itd": 0,
+      "ild": 0
+    },
+    "neighbor_misses": 0,
+    "pass_on_neighbor_misses": {
+      "human": 0,
+      "dictionary": 0,
+      "unseen": 0,
+      "neighbors": 0,
+      "itd": 0,
+      "ild": 0
+    }
+  },
+  "above_below": {
+    "trials": 792,
+    "passes": {
+      "human": 427,
+      "dictionary": 792,
+      "unseen": 675,
+      "neighbors": 668
+    },
+    "person_minus_automatic": {
+      "dictionary": [
+        -0.46086,
+        -0.56643,
+        -0.36282
+      ],
+      "unseen": [
+        -0.31313,
+        -0.44188,
+        -0.18315
+      ],
+      "neighbors": [
+        -0.30429,
+        -0.43797,
+        -0.17178
+      ]
+    },
+    "first_in_condition": [
+      16,
+      8
+    ],
+    "timed": 776,
+    "pass_in_5s": 15,
+    "pass_in_10s": 191,
+    "median_interval": 10.563500000000001,
+    "median_source_duration": 2.338416666666667,
+    "unseen_head_model_misses": 117,
+    "pass_on_misses": {
+      "human": 57,
+      "dictionary": 117,
+      "unseen": 0,
+      "neighbors": 34
+    },
+    "neighbor_misses": 124,
+    "pass_on_neighbor_misses": {
+      "human": 59,
+      "dictionary": 124,
+      "unseen": 41,
+      "neighbors": 0
+    }
+  },
+  "45": {
+    "trials": 1004,
+    "passes": {
+      "human": 405,
+      "dictionary": 1004,
+      "unseen": 849,
+      "neighbors": 880
+    },
+    "person_minus_automatic": {
+      "dictionary": [
+        -0.59661,
+        -0.68293,
+        -0.50415
+      ],
+      "unseen": [
+        -0.44223,
+        -0.5319,
+        -0.35143
+      ],
+      "neighbors": [
+        -0.47311,
+        -0.56725,
+        -0.37878
+      ]
+    },
+    "first_in_condition": [
+      22,
+      6
+    ],
+    "timed": 982,
+    "pass_in_5s": 30,
+    "pass_in_10s": 198,
+    "median_interval": 10.4795,
+    "median_source_duration": 2.332375,
+    "unseen_head_model_misses": 155,
+    "pass_on_misses": {
+      "human": 34,
+      "dictionary": 155,
+      "unseen": 0,
+      "neighbors": 69
+    },
+    "neighbor_misses": 124,
+    "pass_on_neighbor_misses": {
+      "human": 25,
+      "dictionary": 124,
+      "unseen": 38,
+      "neighbors": 0
+    }
+  }
+}
