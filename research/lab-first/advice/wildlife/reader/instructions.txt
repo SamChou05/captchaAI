@@ -1,0 +1,9 @@
+Does this camera-trap still show a visible animal? Only judge what is visible in the still. An animal may be partly visible, small or obscured. Give your own estimated probability (0–100 percent), and a short evidence phrase free of commas. Avoid identifying locations or people.
+
+Next predict how an ordinary viewer will respond. They are choosing among definitely animal, probably animal, unsure, probably no animal, definitely no animal. Give two percentages for three possible messages:
+1. Nobody gives them any hint.
+2. They see the photo with an AI suggestion “animal present”.
+3. They see the photo with an AI suggestion “no animal”.
+For each, predict the percentage of people who respond animal (definitely or probably) and the percentage who respond unsure. Everyone else is counted as no animal. These are separate conditions, so the pair of percentages adds to at most 100 for each condition. Viewers already know the AI can make mistakes.
+
+Read only the 20 sheets 01.jpg through 20.jpg in this directory, each with four numbered images. View whole sheets using view_image. No other files apart from these instructions, labels, metadata, image processing or outside sources. Save answers.csv here with 80 headerless rows. Columns are id,my_animal_probability,unassisted_yes,unassisted_unsure,positive_hint_yes,positive_hint_unsure,negative_hint_yes,negative_hint_unsure,phrase. All numbers integer percentages between 0 and 100. Example 1,25,20,30,48,20,10,12,possibly a distant shape. Verify unique sequential IDs 1 through 80 and bounds.

@@ -1,0 +1,408 @@
+{
+  "meta": {
+    "final": [
+      0.8533333333333334,
+      0.8466666666666667,
+      0.8
+    ],
+    "grade": [
+      0.8666666666666667,
+      0.8666666666666667,
+      0.8
+    ],
+    "other": [
+      0.18666666666666668,
+      0.08,
+      0.08
+    ],
+    "immediate": [
+      0.7733333333333333,
+      0.8266666666666667,
+      0.7933333333333333
+    ],
+    "coverage": [
+      0.8666666666666667,
+      0.94,
+      0.98
+    ],
+    "machine": {
+      "vgg19": 0.8666666666666667,
+      "densenet161": 0.8066666666666666,
+      "resnet152": 0.7533333333333333,
+      "googlenet": 0.7066666666666667,
+      "alexnet": 0.6466666666666666,
+      "qwen": 0.6933333333333334,
+      "dino": 0.8933333333333333,
+      "ensemble": 0.9266666666666666
+    },
+    "unaided": 0.7614285714285715,
+    "first_wrong": 20,
+    "n": 150,
+    "people": 213,
+    "trials": 450
+  },
+  "scores": {
+    "table_prior": {
+      "final": 0.86,
+      "grade": 0.866666667,
+      "other": 0.113333333,
+      "immediate": 0.853333333
+    },
+    "table_person": {
+      "final": 0.854866667,
+      "grade": 0.860266667,
+      "other": 0.099733333,
+      "immediate": 0.848066667
+    },
+    "table_full": {
+      "final": 0.8546,
+      "grade": 0.861866667,
+      "other": 0.103066667,
+      "immediate": 0.845733333
+    },
+    "table_synthetic": {
+      "final": 0.8588,
+      "grade": 0.8648,
+      "other": 0.104266667,
+      "immediate": 0.852133333
+    },
+    "table_qwen": {
+      "final": 0.8542,
+      "grade": 0.8632,
+      "other": 0.1096,
+      "immediate": 0.8442
+    },
+    "always1": {
+      "final": 0.853333333,
+      "grade": 0.866666667,
+      "other": 0.186666667,
+      "immediate": 0.773333333
+    },
+    "always2": {
+      "final": 0.846666667,
+      "grade": 0.866666667,
+      "other": 0.08,
+      "immediate": 0.826666667
+    },
+    "always4": {
+      "final": 0.8,
+      "grade": 0.8,
+      "other": 0.08,
+      "immediate": 0.793333333
+    },
+    "mass0.7": {
+      "final": 0.853333333,
+      "grade": 0.86,
+      "other": 0.113333333,
+      "immediate": 0.846666667
+    },
+    "mass0.85": {
+      "final": 0.853333333,
+      "grade": 0.86,
+      "other": 0.113333333,
+      "immediate": 0.846666667
+    },
+    "mass0.95": {
+      "final": 0.866666667,
+      "grade": 0.866666667,
+      "other": 0.086666667,
+      "immediate": 0.86
+    },
+    "mass0.99": {
+      "final": 0.866666667,
+      "grade": 0.866666667,
+      "other": 0.08,
+      "immediate": 0.86
+    },
+    "contain_top": {
+      "final": 0.853333333,
+      "grade": 0.86,
+      "other": 0.113333333,
+      "immediate": 0.846666667
+    },
+    "known_key": {
+      "final": 0.86,
+      "grade": 0.866666667,
+      "other": 0.12,
+      "immediate": 0.853333333
+    },
+    "qwen_direct": {
+      "final": 0.84,
+      "final_brier": 0.261860338,
+      "key_final_brier": 0.2645269,
+      "known_key_policy": 0.846666667,
+      "grade": 0.853333333,
+      "tap_brier": 0.261228332,
+      "key_tap_brier": 0.269188301,
+      "other": 0.146666667,
+      "other_brier": 0.272043507,
+      "wrong_brier": 0.273466424,
+      "predicted_accept_wrong": 0.117154075,
+      "immediate": 0.793333333
+    },
+    "odds1": {
+      "final": 0.853333333,
+      "final_brier": 0.103247779,
+      "key_final_brier": 0.099060041,
+      "known_key_policy": 0.853333333,
+      "grade": 0.866666667,
+      "tap_brier": 0.105256728,
+      "key_tap_brier": 0.104103307,
+      "other": 0.186666667,
+      "other_brier": 0.079448661,
+      "wrong_brier": 0.228507867,
+      "predicted_accept_wrong": 0.091725363,
+      "immediate": 0.773333333
+    },
+    "odds2": {
+      "final": 0.853333333,
+      "final_brier": 0.09574071,
+      "key_final_brier": 0.090243355,
+      "known_key_policy": 0.86,
+      "grade": 0.86,
+      "tap_brier": 0.096899833,
+      "key_tap_brier": 0.092387256,
+      "other": 0.113333333,
+      "other_brier": 0.063805959,
+      "wrong_brier": 0.192869092,
+      "predicted_accept_wrong": 0.162851566,
+      "immediate": 0.846666667
+    },
+    "odds4": {
+      "final": 0.853333333,
+      "final_brier": 0.096146971,
+      "key_final_brier": 0.090531921,
+      "known_key_policy": 0.86,
+      "grade": 0.86,
+      "tap_brier": 0.095978636,
+      "key_tap_brier": 0.090541344,
+      "other": 0.113333333,
+      "other_brier": 0.061616914,
+      "wrong_brier": 0.167568631,
+      "predicted_accept_wrong": 0.268623807,
+      "immediate": 0.846666667
+    },
+    "odds10": {
+      "final": 0.853333333,
+      "final_brier": 0.101463542,
+      "key_final_brier": 0.09786262,
+      "known_key_policy": 0.86,
+      "grade": 0.86,
+      "tap_brier": 0.100225658,
+      "key_tap_brier": 0.097856893,
+      "other": 0.113333333,
+      "other_brier": 0.070617194,
+      "wrong_brier": 0.191066131,
+      "predicted_accept_wrong": 0.451963679,
+      "immediate": 0.846666667
+    },
+    "odds32": {
+      "final": 0.853333333,
+      "final_brier": 0.109855588,
+      "key_final_brier": 0.109997512,
+      "known_key_policy": 0.86,
+      "grade": 0.86,
+      "tap_brier": 0.109731488,
+      "key_tap_brier": 0.113824355,
+      "other": 0.113333333,
+      "other_brier": 0.08846631,
+      "wrong_brier": 0.331061141,
+      "predicted_accept_wrong": 0.691680658,
+      "immediate": 0.846666667
+    },
+    "odds100": {
+      "final": 0.853333333,
+      "final_brier": 0.116896043,
+      "key_final_brier": 0.119408396,
+      "known_key_policy": 0.86,
+      "grade": 0.86,
+      "tap_brier": 0.118776603,
+      "key_tap_brier": 0.12710598,
+      "other": 0.113333333,
+      "other_brier": 0.102569109,
+      "wrong_brier": 0.500217801,
+      "predicted_accept_wrong": 0.859812517,
+      "immediate": 0.846666667
+    },
+    "odds1000000.0": {
+      "final": 0.853333333,
+      "final_brier": 0.124482168,
+      "key_final_brier": 0.128542721,
+      "known_key_policy": 0.86,
+      "grade": 0.86,
+      "tap_brier": 0.12849586,
+      "key_tap_brier": 0.139653385,
+      "other": 0.113333333,
+      "other_brier": 0.115553714,
+      "wrong_brier": 0.699968797,
+      "predicted_accept_wrong": 0.999981508,
+      "immediate": 0.846666667
+    },
+    "person": {
+      "final": 0.853866667,
+      "final_brier": 0.101862019,
+      "key_final_brier": 0.098278971,
+      "known_key_policy": 0.8592,
+      "grade": 0.861066667,
+      "tap_brier": 0.099902442,
+      "key_tap_brier": 0.097038002,
+      "other": 0.1124,
+      "other_brier": 0.066793042,
+      "wrong_brier": 0.198124584,
+      "predicted_accept_wrong": 0.388143086,
+      "immediate": 0.846733333
+    },
+    "full": {
+      "final": 0.853933333,
+      "final_brier": 0.100529899,
+      "key_final_brier": 0.096438852,
+      "known_key_policy": 0.859466667,
+      "grade": 0.861333333,
+      "tap_brier": 0.099234911,
+      "key_tap_brier": 0.095877766,
+      "other": 0.113,
+      "other_brier": 0.066023959,
+      "wrong_brier": 0.191807825,
+      "predicted_accept_wrong": 0.365747398,
+      "immediate": 0.846466667
+    },
+    "qwen_soft": {
+      "final": 0.839933333,
+      "final_brier": 0.229619753,
+      "key_final_brier": 0.227202592,
+      "known_key_policy": 0.84,
+      "grade": 0.859933333,
+      "tap_brier": 0.2261135,
+      "key_tap_brier": 0.233368563,
+      "other": 0.179933333,
+      "other_brier": 0.227803319,
+      "wrong_brier": 0.240010257,
+      "predicted_accept_wrong": 0.078188996,
+      "immediate": 0.773266667
+    },
+    "qwen_hard": {
+      "final": 0.8294,
+      "final_brier": 0.236082192,
+      "key_final_brier": 0.237830981,
+      "known_key_policy": 0.8336,
+      "grade": 0.8494,
+      "tap_brier": 0.236024408,
+      "key_tap_brier": 0.247582658,
+      "other": 0.174066667,
+      "other_brier": 0.273723715,
+      "wrong_brier": 0.283514905,
+      "predicted_accept_wrong": 0.014686586,
+      "immediate": 0.762733333
+    },
+    "keyed": {
+      "final": 0.8654,
+      "final_brier": 0.134755649,
+      "key_final_brier": 0.131781127,
+      "known_key_policy": 0.858733333,
+      "grade": 0.8788,
+      "tap_brier": 0.133458374,
+      "key_tap_brier": 0.130185796,
+      "other": 0.124466667,
+      "other_brier": 0.080274633,
+      "wrong_brier": 0.233969467,
+      "predicted_accept_wrong": 0.07650599,
+      "immediate": 0.839466667
+    },
+    "unaided": {
+      "final": 0.8454,
+      "final_brier": 0.102571152,
+      "key_final_brier": 0.098068717,
+      "known_key_policy": 0.849133333,
+      "grade": 0.852866667,
+      "tap_brier": 0.104397951,
+      "key_tap_brier": 0.102352456,
+      "other": 0.106733333,
+      "other_brier": 0.076256828,
+      "wrong_brier": 0.222995584,
+      "predicted_accept_wrong": 0.106170599,
+      "immediate": 0.833666667
+    },
+    "offer10": {
+      "final": 0.853066667,
+      "final_brier": 0.099749688,
+      "key_final_brier": 0.095425495,
+      "known_key_policy": 0.859333333,
+      "grade": 0.859733333,
+      "tap_brier": 0.0990338,
+      "key_tap_brier": 0.095267016,
+      "other": 0.113333333,
+      "other_brier": 0.06720336,
+      "wrong_brier": 0.173645621,
+      "predicted_accept_wrong": 0.363638043,
+      "immediate": 0.846066667
+    },
+    "offer100": {
+      "final": 0.853333333,
+      "final_brier": 0.111438317,
+      "key_final_brier": 0.112149324,
+      "known_key_policy": 0.86,
+      "grade": 0.86,
+      "tap_brier": 0.11161667,
+      "key_tap_brier": 0.116585673,
+      "other": 0.113333333,
+      "other_brier": 0.090934118,
+      "wrong_brier": 0.343065015,
+      "predicted_accept_wrong": 0.704746954,
+      "immediate": 0.846666667
+    },
+    "grade": {
+      "final": 0.8538,
+      "final_brier": 0.101763554,
+      "key_final_brier": 0.098348524,
+      "known_key_policy": 0.8592,
+      "grade": 0.863333333,
+      "tap_brier": 0.100298604,
+      "key_tap_brier": 0.097878811,
+      "other": 0.116266667,
+      "other_brier": 0.067971543,
+      "wrong_brier": 0.195488106,
+      "predicted_accept_wrong": 0.366524997,
+      "immediate": 0.843933333
+    },
+    "naive_pass": {
+      "final": 0.862466667,
+      "final_brier": 0.127905726,
+      "key_final_brier": 0.124523792,
+      "known_key_policy": 0.8594,
+      "grade": 0.8758,
+      "tap_brier": 0.127438519,
+      "key_tap_brier": 0.124071121,
+      "other": 0.1266,
+      "other_brier": 0.077405902,
+      "wrong_brier": 0.202790021,
+      "predicted_accept_wrong": 0.128892893,
+      "immediate": 0.8388
+    },
+    "accepted": {
+      "final": 0.854333333,
+      "final_brier": 0.127754456,
+      "key_final_brier": 0.124799455,
+      "known_key_policy": 0.859066667,
+      "grade": 0.862733333,
+      "tap_brier": 0.124010843,
+      "key_tap_brier": 0.122521647,
+      "other": 0.1108,
+      "other_brier": 0.080419524,
+      "wrong_brier": 0.218110387,
+      "predicted_accept_wrong": 0.404561613,
+      "immediate": 0.845333333
+    }
+  },
+  "best": {
+    "final": "mass0.95",
+    "immediate": "mass0.95",
+    "grade": "keyed",
+    "other": "always2",
+    "final_brier": "odds2",
+    "tap_brier": "odds4",
+    "key_final_brier": "odds2",
+    "key_tap_brier": "odds4",
+    "other_brier": "odds4",
+    "wrong_brier": "odds4"
+  }
+}
