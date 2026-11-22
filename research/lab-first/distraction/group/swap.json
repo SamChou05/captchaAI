@@ -1,0 +1,1005 @@
+{
+  "direct": {
+    "counts": {
+      "codex_own": 502,
+      "codex_own_fallback": 502,
+      "codex_own_same": 114,
+      "codex_other": 502,
+      "codex_other_fallback": 502,
+      "codex_other_same": 114,
+      "codex_own_valid": 373,
+      "codex_other_valid": 373,
+      "qwen_own": 502,
+      "qwen_own_fallback": 502,
+      "qwen_own_same": 114,
+      "qwen_other": 502,
+      "qwen_other_fallback": 502,
+      "qwen_other_same": 114,
+      "qwen_own_valid": 201,
+      "qwen_other_valid": 201
+    },
+    "metrics": {
+      "meta": {
+        "nonempty": 502,
+        "eligible": 179,
+        "strict": 137,
+        "photos": 251,
+        "workers": 121
+      },
+      "base": {
+        "rates": {
+          "codex_own": [
+            13.3466,
+            37.4302
+          ],
+          "codex_own_fallback": [
+            13.3466,
+            37.4302
+          ],
+          "codex_own_same": [
+            15.7895,
+            46.1538
+          ],
+          "codex_other": [
+            7.1713,
+            20.1117
+          ],
+          "codex_other_fallback": [
+            10.9562,
+            30.7263
+          ],
+          "codex_other_same": [
+            14.0351,
+            41.0256
+          ],
+          "codex_own_valid": [
+            12.8686,
+            36.3636
+          ],
+          "codex_other_valid": [
+            9.6515,
+            27.2727
+          ],
+          "qwen_own": [
+            2.5896,
+            7.2626
+          ],
+          "qwen_own_fallback": [
+            5.9761,
+            16.7598
+          ],
+          "qwen_own_same": [
+            4.386,
+            12.8205
+          ],
+          "qwen_other": [
+            6.5737,
+            18.4358
+          ],
+          "qwen_other_fallback": [
+            8.1673,
+            22.905
+          ],
+          "qwen_other_same": [
+            5.2632,
+            15.3846
+          ],
+          "qwen_own_valid": [
+            5.4726,
+            15.0685
+          ],
+          "qwen_other_valid": [
+            7.9602,
+            21.9178
+          ]
+        },
+        "effects": {
+          "codex_own−codex_other": {
+            "all": [
+              6.1753,
+              4.1833,
+              8.3665
+            ],
+            "eligible": [
+              17.3184,
+              11.7647,
+              23.418
+            ],
+            "photo_worker": [
+              6.1753,
+              2.604,
+              10.6455
+            ]
+          },
+          "codex_own_fallback−codex_other_fallback": {
+            "all": [
+              2.3904,
+              0.5976,
+              4.1833
+            ],
+            "eligible": [
+              6.7039,
+              1.7339,
+              11.8922
+            ],
+            "photo_worker": [
+              2.3904,
+              -0.677,
+              6.2509
+            ]
+          },
+          "codex_own_same−codex_other_same": {
+            "all": [
+              1.7544,
+              -1.5873,
+              5.3034
+            ],
+            "eligible": [
+              5.1282,
+              -4.4444,
+              16.129
+            ],
+            "photo_worker": [
+              1.7544,
+              -4.6797,
+              10.3889
+            ]
+          },
+          "codex_own_valid−codex_other_valid": {
+            "all": [
+              3.2172,
+              1.2853,
+              5.4054
+            ],
+            "eligible": [
+              9.0909,
+              3.5965,
+              15.2
+            ],
+            "photo_worker": [
+              3.2172,
+              -0.3035,
+              8.1843
+            ]
+          },
+          "qwen_own−qwen_other": {
+            "all": [
+              -3.9841,
+              -6.1753,
+              -1.992
+            ],
+            "eligible": [
+              -11.1732,
+              -16.763,
+              -5.851
+            ],
+            "photo_worker": [
+              -3.9841,
+              -8.6011,
+              -0.4048
+            ]
+          },
+          "qwen_own_fallback−qwen_other_fallback": {
+            "all": [
+              -2.1912,
+              -4.3825,
+              -0.1992
+            ],
+            "eligible": [
+              -6.1453,
+              -12.1795,
+              -0.5208
+            ],
+            "photo_worker": [
+              -2.1912,
+              -6.6405,
+              1.3883
+            ]
+          },
+          "qwen_own_same−qwen_other_same": {
+            "all": [
+              -0.8772,
+              -2.9412,
+              0.0
+            ],
+            "eligible": [
+              -2.5641,
+              -8.8235,
+              0.0
+            ],
+            "photo_worker": [
+              -0.8772,
+              -7.0494,
+              5.3396
+            ]
+          },
+          "qwen_own_valid−qwen_other_valid": {
+            "all": [
+              -2.4876,
+              -6.2827,
+              0.9756
+            ],
+            "eligible": [
+              -6.8493,
+              -16.9014,
+              2.6667
+            ],
+            "photo_worker": [
+              -2.4876,
+              -9.0206,
+              3.2378
+            ]
+          }
+        }
+      },
+      "strict": {
+        "rates": {
+          "codex_own": [
+            11.3546,
+            41.6058
+          ],
+          "codex_own_fallback": [
+            11.3546,
+            41.6058
+          ],
+          "codex_own_same": [
+            13.1579,
+            53.5714
+          ],
+          "codex_other": [
+            5.9761,
+            21.8978
+          ],
+          "codex_other_fallback": [
+            9.1633,
+            33.5766
+          ],
+          "codex_other_same": [
+            12.2807,
+            50.0
+          ],
+          "codex_own_valid": [
+            10.992,
+            41.0
+          ],
+          "codex_other_valid": [
+            8.0429,
+            30.0
+          ],
+          "qwen_own": [
+            2.3904,
+            8.7591
+          ],
+          "qwen_own_fallback": [
+            5.1793,
+            18.9781
+          ],
+          "qwen_own_same": [
+            3.5088,
+            14.2857
+          ],
+          "qwen_other": [
+            5.7769,
+            21.1679
+          ],
+          "qwen_other_fallback": [
+            7.1713,
+            26.2774
+          ],
+          "qwen_other_same": [
+            4.386,
+            17.8571
+          ],
+          "qwen_own_valid": [
+            4.9751,
+            18.5185
+          ],
+          "qwen_other_valid": [
+            6.9652,
+            25.9259
+          ]
+        },
+        "effects": {
+          "codex_own−codex_other": {
+            "all": [
+              5.3785,
+              3.3865,
+              7.5697
+            ],
+            "eligible": [
+              19.708,
+              12.6495,
+              27.2124
+            ]
+          },
+          "codex_own_fallback−codex_other_fallback": {
+            "all": [
+              2.1912,
+              0.3984,
+              3.9841
+            ],
+            "eligible": [
+              8.0292,
+              1.6949,
+              14.6559
+            ]
+          },
+          "codex_own_same−codex_other_same": {
+            "all": [
+              0.8772,
+              -1.9608,
+              3.969
+            ],
+            "eligible": [
+              3.5714,
+              -8.6957,
+              16.6667
+            ]
+          },
+          "codex_own_valid−codex_other_valid": {
+            "all": [
+              2.9491,
+              1.0667,
+              5.0992
+            ],
+            "eligible": [
+              11.0,
+              4.0816,
+              18.8119
+            ]
+          },
+          "qwen_own−qwen_other": {
+            "all": [
+              -3.3865,
+              -5.3785,
+              -1.5936
+            ],
+            "eligible": [
+              -12.4088,
+              -19.2863,
+              -5.7964
+            ]
+          },
+          "qwen_own_fallback−qwen_other_fallback": {
+            "all": [
+              -1.992,
+              -4.1833,
+              0.0
+            ],
+            "eligible": [
+              -7.2993,
+              -14.9606,
+              0.0
+            ]
+          },
+          "qwen_own_same−qwen_other_same": {
+            "all": [
+              -0.8772,
+              -2.9412,
+              0.0
+            ],
+            "eligible": [
+              -3.5714,
+              -12.5,
+              0.0
+            ]
+          },
+          "qwen_own_valid−qwen_other_valid": {
+            "all": [
+              -1.99,
+              -5.641,
+              1.163
+            ],
+            "eligible": [
+              -7.4074,
+              -20.3704,
+              4.8387
+            ]
+          }
+        }
+      }
+    }
+  },
+  "student": {
+    "cold_full": {
+      "metrics": {
+        "meta": {
+          "nonempty": 1218,
+          "eligible": 462,
+          "strict": 345,
+          "photos": 255,
+          "workers": 75
+        },
+        "base": {
+          "rates": {
+            "actual": [
+              11.4704,
+              30.2403
+            ],
+            "model": [
+              10.0493,
+              26.4935
+            ],
+            "sam_center": [
+              11.5172,
+              30.3636
+            ],
+            "all": [
+              9.9659,
+              26.3726
+            ],
+            "different_region": [
+              9.6072,
+              24.8169
+            ],
+            "same_region": [
+              12.5988,
+              36.7929
+            ],
+            "same_precise": [
+              12.6042,
+              36.8086
+            ],
+            "moved_precise": [
+              13.3534,
+              31.2079
+            ]
+          },
+          "effects": {
+            "actual−model": {
+              "all": [
+                1.4212,
+                0.8894,
+                2.0225
+              ],
+              "eligible": [
+                3.7468,
+                2.3655,
+                5.3007
+              ],
+              "photo_worker": [
+                1.4212,
+                0.6436,
+                2.4609
+              ]
+            },
+            "actual−sam_center": {
+              "all": [
+                -0.0468,
+                -0.1412,
+                0.0401
+              ],
+              "eligible": [
+                -0.1234,
+                -0.3737,
+                0.1044
+              ],
+              "photo_worker": [
+                -0.0468,
+                -0.2132,
+                0.0954
+              ]
+            },
+            "actual−all": {
+              "all": [
+                1.4615,
+                0.9531,
+                2.0125
+              ],
+              "eligible": [
+                3.8676,
+                2.5831,
+                5.2379
+              ],
+              "photo_worker": [
+                1.4615,
+                0.7171,
+                2.353
+              ]
+            },
+            "actual−different_region": {
+              "all": [
+                2.0142,
+                1.2827,
+                2.8719
+              ],
+              "eligible": [
+                5.2031,
+                3.3989,
+                7.2748
+              ],
+              "photo_worker": [
+                2.0142,
+                0.9992,
+                3.307
+              ]
+            },
+            "actual−same_region": {
+              "all": [
+                0.0058,
+                -0.0734,
+                0.0919
+              ],
+              "eligible": [
+                0.0168,
+                -0.2122,
+                0.2716
+              ],
+              "photo_worker": [
+                0.0058,
+                -0.1386,
+                0.1494
+              ]
+            },
+            "actual−same_precise": {
+              "all": [
+                0.0004,
+                -0.079,
+                0.0882
+              ],
+              "eligible": [
+                0.0011,
+                -0.2307,
+                0.2627
+              ],
+              "photo_worker": [
+                0.0004,
+                -0.1469,
+                0.1437
+              ]
+            },
+            "actual−moved_precise": {
+              "all": [
+                0.0457,
+                -0.3588,
+                0.4196
+              ],
+              "eligible": [
+                0.1067,
+                -0.827,
+                0.9861
+              ],
+              "photo_worker": [
+                0.0457,
+                -0.5413,
+                0.5615
+              ]
+            }
+          }
+        },
+        "strict": {
+          "rates": {
+            "actual": [
+              9.6897,
+              34.2087
+            ],
+            "model": [
+              8.4089,
+              29.687
+            ],
+            "sam_center": [
+              9.7611,
+              34.4609
+            ],
+            "all": [
+              8.3703,
+              29.663
+            ],
+            "different_region": [
+              7.9966,
+              27.7265
+            ],
+            "same_region": [
+              10.9518,
+              44.3448
+            ],
+            "same_precise": [
+              10.9557,
+              44.3604
+            ],
+            "moved_precise": [
+              12.0288,
+              44.6786
+            ]
+          },
+          "effects": {
+            "actual−model": {
+              "all": [
+                1.2808,
+                0.752,
+                1.8661
+              ],
+              "eligible": [
+                4.5217,
+                2.6987,
+                6.5298
+              ]
+            },
+            "actual−sam_center": {
+              "all": [
+                -0.0714,
+                -0.1736,
+                0.0173
+              ],
+              "eligible": [
+                -0.2522,
+                -0.6007,
+                0.0633
+              ]
+            },
+            "actual−all": {
+              "all": [
+                1.2989,
+                0.7959,
+                1.8293
+              ],
+              "eligible": [
+                4.603,
+                2.9561,
+                6.3501
+              ]
+            },
+            "actual−different_region": {
+              "all": [
+                1.7956,
+                1.1115,
+                2.5947
+              ],
+              "eligible": [
+                6.2259,
+                3.9662,
+                8.7616
+              ]
+            },
+            "actual−same_region": {
+              "all": [
+                0.0042,
+                -0.0613,
+                0.0826
+              ],
+              "eligible": [
+                0.0172,
+                -0.2497,
+                0.3392
+              ]
+            },
+            "actual−same_precise": {
+              "all": [
+                0.0004,
+                -0.0656,
+                0.0793
+              ],
+              "eligible": [
+                0.0016,
+                -0.2672,
+                0.3255
+              ]
+            },
+            "actual−moved_precise": {
+              "all": [
+                0.0288,
+                -0.352,
+                0.3769
+              ],
+              "eligible": [
+                0.1071,
+                -1.2434,
+                1.5062
+              ]
+            }
+          }
+        }
+      },
+      "counts": {
+        "actual": 1218,
+        "model": 1218,
+        "sam_center": 1218,
+        "all": 1212,
+        "different_region": 1165,
+        "same_region": 660,
+        "same_precise": 660,
+        "moved_precise": 208
+      }
+    },
+    "history_full": {
+      "metrics": {
+        "meta": {
+          "nonempty": 1218,
+          "eligible": 462,
+          "strict": 345,
+          "photos": 255,
+          "workers": 75
+        },
+        "base": {
+          "rates": {
+            "actual": [
+              13.853,
+              36.5216
+            ],
+            "model": [
+              12.8563,
+              33.8939
+            ],
+            "sam_center": [
+              13.9039,
+              36.6558
+            ],
+            "all": [
+              12.6925,
+              33.588
+            ],
+            "different_region": [
+              12.4171,
+              32.0751
+            ],
+            "same_region": [
+              16.322,
+              47.6659
+            ],
+            "same_precise": [
+              16.3307,
+              47.6914
+            ],
+            "moved_precise": [
+              17.7027,
+              41.3727
+            ]
+          },
+          "effects": {
+            "actual−model": {
+              "all": [
+                0.9967,
+                0.2975,
+                1.7266
+              ],
+              "eligible": [
+                2.6277,
+                0.7826,
+                4.5043
+              ],
+              "photo_worker": [
+                0.9967,
+                -0.1135,
+                2.2627
+              ]
+            },
+            "actual−sam_center": {
+              "all": [
+                -0.0509,
+                -0.2026,
+                0.0914
+              ],
+              "eligible": [
+                -0.1342,
+                -0.5385,
+                0.2398
+              ],
+              "photo_worker": [
+                -0.0509,
+                -0.3006,
+                0.1905
+              ]
+            },
+            "actual−all": {
+              "all": [
+                1.112,
+                0.4428,
+                1.8122
+              ],
+              "eligible": [
+                2.9426,
+                1.1892,
+                4.7361
+              ],
+              "photo_worker": [
+                1.112,
+                0.0246,
+                2.1952
+              ]
+            },
+            "actual−different_region": {
+              "all": [
+                1.6679,
+                0.5922,
+                2.8107
+              ],
+              "eligible": [
+                4.3085,
+                1.5546,
+                7.1704
+              ],
+              "photo_worker": [
+                1.6679,
+                0.1764,
+                3.388
+              ]
+            },
+            "actual−same_region": {
+              "all": [
+                -0.0598,
+                -0.2475,
+                0.1039
+              ],
+              "eligible": [
+                -0.1748,
+                -0.7406,
+                0.3062
+              ],
+              "photo_worker": [
+                -0.0598,
+                -0.4155,
+                0.2305
+              ]
+            },
+            "actual−same_precise": {
+              "all": [
+                -0.0686,
+                -0.2549,
+                0.095
+              ],
+              "eligible": [
+                -0.2002,
+                -0.7592,
+                0.2788
+              ],
+              "photo_worker": [
+                -0.0686,
+                -0.4118,
+                0.2221
+              ]
+            },
+            "actual−moved_precise": {
+              "all": [
+                -0.2027,
+                -1.16,
+                0.5243
+              ],
+              "eligible": [
+                -0.4738,
+                -2.7751,
+                1.2306
+              ],
+              "photo_worker": [
+                -0.2027,
+                -1.9145,
+                0.8994
+              ]
+            }
+          }
+        },
+        "strict": {
+          "rates": {
+            "actual": [
+              10.8407,
+              38.2725
+            ],
+            "model": [
+              10.1798,
+              35.9391
+            ],
+            "sam_center": [
+              10.8867,
+              38.4348
+            ],
+            "all": [
+              9.9681,
+              35.3257
+            ],
+            "different_region": [
+              9.6052,
+              33.3037
+            ],
+            "same_region": [
+              13.2447,
+              53.6288
+            ],
+            "same_precise": [
+              13.2356,
+              53.592
+            ],
+            "moved_precise": [
+              15.262,
+              56.6875
+            ]
+          },
+          "effects": {
+            "actual−model": {
+              "all": [
+                0.6609,
+                0.0275,
+                1.3084
+              ],
+              "eligible": [
+                2.3333,
+                0.0933,
+                4.5834
+              ]
+            },
+            "actual−sam_center": {
+              "all": [
+                -0.046,
+                -0.2052,
+                0.0967
+              ],
+              "eligible": [
+                -0.1623,
+                -0.7229,
+                0.3447
+              ]
+            },
+            "actual−all": {
+              "all": [
+                0.8091,
+                0.142,
+                1.4985
+              ],
+              "eligible": [
+                2.8673,
+                0.5221,
+                5.2679
+              ]
+            },
+            "actual−different_region": {
+              "all": [
+                1.3304,
+                0.3122,
+                2.4509
+              ],
+              "eligible": [
+                4.613,
+                1.1247,
+                8.2834
+              ]
+            },
+            "actual−same_region": {
+              "all": [
+                -0.0402,
+                -0.2015,
+                0.0932
+              ],
+              "eligible": [
+                -0.1626,
+                -0.8314,
+                0.3829
+              ]
+            },
+            "actual−same_precise": {
+              "all": [
+                -0.0311,
+                -0.1932,
+                0.1062
+              ],
+              "eligible": [
+                -0.1258,
+                -0.7925,
+                0.4256
+              ]
+            },
+            "actual−moved_precise": {
+              "all": [
+                -0.1274,
+                -1.0719,
+                0.5347
+              ],
+              "eligible": [
+                -0.4732,
+                -4.0782,
+                2.0369
+              ]
+            }
+          }
+        }
+      },
+      "counts": {
+        "actual": 1218,
+        "model": 1218,
+        "sam_center": 1218,
+        "all": 1212,
+        "different_region": 1165,
+        "same_region": 660,
+        "same_precise": 660,
+        "moved_precise": 208
+      }
+    }
+  }
+}

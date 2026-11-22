@@ -1,0 +1,342 @@
+{
+  "new_photo": {
+    "any": {
+      "comparators": {
+        "brier": {
+          "name": "prior",
+          "alpha": 0.05
+        },
+        "yield_pct": {
+          "name": "prior",
+          "alpha": 0.05
+        }
+      },
+      "dev_scores": {
+        "reader": {
+          "brier": 0.31280259176587305,
+          "yield_pct": 49.64962121212121
+        },
+        "qwen": {
+          "brier": 0.30749897436254625,
+          "yield_pct": 39.17224702380952
+        },
+        "reader_student": {
+          "brier": 0.3085175511072932,
+          "yield_pct": 49.66388268849206
+        },
+        "qwen_student": {
+          "brier": 0.3060441608884539,
+          "yield_pct": 39.737500000000004
+        },
+        "early_student": {
+          "brier": 0.2279243531591974,
+          "yield_pct": 49.646893601190484
+        },
+        "prior": {
+          "brier": 0.2264129009444395,
+          "yield_pct": 51.15265376984126
+        },
+        "prior_reader": {
+          "brier": 0.24452825794069477,
+          "yield_pct": 51.0342261904762
+        },
+        "constant": {
+          "brier": 0.23777309519385847,
+          "yield_pct": 33.41335492530345
+        },
+        "zero": {
+          "brier": 0.38609871031746035,
+          "yield_pct": 38.60987103174603
+        }
+      }
+    },
+    "both": {
+      "comparators": {
+        "brier": {
+          "name": "prior",
+          "alpha": 0.15
+        },
+        "yield_pct": {
+          "name": "prior",
+          "alpha": 0.15
+        }
+      },
+      "dev_scores": {
+        "reader": {
+          "brier": 0.19898634672619048,
+          "yield_pct": 23.63546981292517
+        },
+        "qwen": {
+          "brier": 0.14205589509799446,
+          "yield_pct": 17.24206349206349
+        },
+        "reader_student": {
+          "brier": 0.18737102342593687,
+          "yield_pct": 23.08225446428571
+        },
+        "qwen_student": {
+          "brier": 0.14076684118468608,
+          "yield_pct": 16.68626612103174
+        },
+        "early_student": {
+          "brier": 0.13484083118793821,
+          "yield_pct": 24.136799355158733
+        },
+        "prior": {
+          "brier": 0.1342797943438806,
+          "yield_pct": 24.59697420634921
+        },
+        "prior_reader": {
+          "brier": 0.14288494928425216,
+          "yield_pct": 23.277529761904763
+        },
+        "constant": {
+          "brier": 0.13813345274688488,
+          "yield_pct": 12.692966075319017
+        },
+        "zero": {
+          "brier": 0.16166139632936508,
+          "yield_pct": 16.166139632936506
+        }
+      }
+    },
+    "pair": {
+      "comparators": {
+        "brier": {
+          "name": "prior",
+          "alpha": 0.15
+        },
+        "yield_pct": {
+          "name": "prior_reader",
+          "alpha": 0.15
+        }
+      },
+      "dev_scores": {
+        "reader": {
+          "brier": 0.1064769779265873,
+          "yield_pct": 15.944320436507937
+        },
+        "qwen": {
+          "brier": 0.07702412618226184,
+          "yield_pct": 9.29563492063492
+        },
+        "reader_student": {
+          "brier": 0.10135786397921584,
+          "yield_pct": 15.99208209325397
+        },
+        "qwen_student": {
+          "brier": 0.07594306535471716,
+          "yield_pct": 9.247953869047619
+        },
+        "early_student": {
+          "brier": 0.07313292063258332,
+          "yield_pct": 15.357074652777778
+        },
+        "prior": {
+          "brier": 0.07273420931364002,
+          "yield_pct": 15.983382936507937
+        },
+        "prior_reader": {
+          "brier": 0.07596773410653804,
+          "yield_pct": 16.44035218253968
+        },
+        "constant": {
+          "brier": 0.07558233452560961,
+          "yield_pct": 4.111872179427327
+        },
+        "zero": {
+          "brier": 0.08087642609126984,
+          "yield_pct": 8.087642609126984
+        }
+      }
+    }
+  },
+  "historical": {
+    "any": {
+      "comparators": {
+        "brier": {
+          "name": "early_student",
+          "alpha": 0.05
+        },
+        "yield_pct": {
+          "name": "raw_reader",
+          "alpha": 0.15
+        }
+      },
+      "dev_scores": {
+        "reader": {
+          "brier": 0.31280259176587305,
+          "yield_pct": 49.64962121212121
+        },
+        "qwen": {
+          "brier": 0.30749897436254625,
+          "yield_pct": 39.17224702380952
+        },
+        "reader_student": {
+          "brier": 0.30602307334504264,
+          "yield_pct": 51.670262896825406
+        },
+        "qwen_student": {
+          "brier": 0.3058659561863109,
+          "yield_pct": 40.16034226190476
+        },
+        "early_student": {
+          "brier": 0.22143471958495553,
+          "yield_pct": 52.218315972222214
+        },
+        "prior": {
+          "brier": 0.2237470604290308,
+          "yield_pct": 52.18315972222223
+        },
+        "prior_reader": {
+          "brier": 0.237743242265274,
+          "yield_pct": 53.81510416666666
+        },
+        "constant": {
+          "brier": 0.23777309519385847,
+          "yield_pct": 33.41335492530345
+        },
+        "zero": {
+          "brier": 0.38609871031746035,
+          "yield_pct": 38.60987103174603
+        },
+        "raw": {
+          "brier": 0.23396168850100252,
+          "yield_pct": 52.974330357142854
+        },
+        "raw_reader": {
+          "brier": 0.2383855961206432,
+          "yield_pct": 54.52008928571428
+        },
+        "raw_prior": {
+          "brier": 0.22800422467193585,
+          "yield_pct": 52.127356150793645
+        }
+      }
+    },
+    "both": {
+      "comparators": {
+        "brier": {
+          "name": "early_student",
+          "alpha": 0.05
+        },
+        "yield_pct": {
+          "name": "early_student",
+          "alpha": 0
+        }
+      },
+      "dev_scores": {
+        "reader": {
+          "brier": 0.19898634672619048,
+          "yield_pct": 23.63546981292517
+        },
+        "qwen": {
+          "brier": 0.14205589509799446,
+          "yield_pct": 17.24206349206349
+        },
+        "reader_student": {
+          "brier": 0.18662727487464476,
+          "yield_pct": 23.459319196428567
+        },
+        "qwen_student": {
+          "brier": 0.14053527786579229,
+          "yield_pct": 17.26651165674603
+        },
+        "early_student": {
+          "brier": 0.1297769875899349,
+          "yield_pct": 30.250179811507934
+        },
+        "prior": {
+          "brier": 0.13046042823470372,
+          "yield_pct": 30.006820436507937
+        },
+        "prior_reader": {
+          "brier": 0.13795687860091238,
+          "yield_pct": 28.84982638888889
+        },
+        "constant": {
+          "brier": 0.13813345274688488,
+          "yield_pct": 12.692966075319017
+        },
+        "zero": {
+          "brier": 0.16166139632936508,
+          "yield_pct": 16.166139632936506
+        },
+        "raw": {
+          "brier": 0.13445805134867211,
+          "yield_pct": 29.102945665445663
+        },
+        "raw_reader": {
+          "brier": 0.1382263790154707,
+          "yield_pct": 27.842881944444443
+        },
+        "raw_prior": {
+          "brier": 0.1321390295315737,
+          "yield_pct": 30.18539186507937
+        }
+      }
+    },
+    "pair": {
+      "comparators": {
+        "brier": {
+          "name": "early_student",
+          "alpha": 0.05
+        },
+        "yield_pct": {
+          "name": "raw_reader",
+          "alpha": 0.15
+        }
+      },
+      "dev_scores": {
+        "reader": {
+          "brier": 0.1064769779265873,
+          "yield_pct": 15.944320436507937
+        },
+        "qwen": {
+          "brier": 0.07702412618226184,
+          "yield_pct": 9.29563492063492
+        },
+        "reader_student": {
+          "brier": 0.10037202352024369,
+          "yield_pct": 16.463510664682538
+        },
+        "qwen_student": {
+          "brier": 0.07581144501695622,
+          "yield_pct": 9.181113591269838
+        },
+        "early_student": {
+          "brier": 0.06961583653356428,
+          "yield_pct": 18.078745039682538
+        },
+        "prior": {
+          "brier": 0.06972639494072094,
+          "yield_pct": 18.203745039682538
+        },
+        "prior_reader": {
+          "brier": 0.07343223254746677,
+          "yield_pct": 18.14360119047619
+        },
+        "constant": {
+          "brier": 0.07558233452560961,
+          "yield_pct": 4.111872179427327
+        },
+        "zero": {
+          "brier": 0.08087642609126984,
+          "yield_pct": 8.087642609126984
+        },
+        "raw": {
+          "brier": 0.07085864792965797,
+          "yield_pct": 18.75920285499257
+        },
+        "raw_reader": {
+          "brier": 0.07308472641733198,
+          "yield_pct": 19.306175595238095
+        },
+        "raw_prior": {
+          "brier": 0.07007702846348857,
+          "yield_pct": 18.203745039682538
+        }
+      }
+    }
+  }
+}

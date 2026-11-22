@@ -1,0 +1,494 @@
+{
+  "all": {
+    "all": {
+      "n": 17165,
+      "workers": 412,
+      "empty": 7395,
+      "empty_assignment": 809,
+      "percentiles": [
+        0.0,
+        4.0,
+        15.0,
+        58.0,
+        3085.0
+      ],
+      "median_marked": 26.0,
+      "median_empty": 7.0,
+      "practical": {
+        "1": 3,
+        "2": 15,
+        "3": 41,
+        "5": 166,
+        "10": 1134
+      },
+      "completed": {
+        "1": 168,
+        "2": 764,
+        "3": 1532,
+        "5": 3185,
+        "10": 6617
+      }
+    },
+    "first_photo": {
+      "n": 357,
+      "workers": 357,
+      "empty": 66,
+      "empty_assignment": 6,
+      "percentiles": [
+        4.0,
+        15.0,
+        44.0,
+        116.40000000000003,
+        580.0
+      ],
+      "median_marked": 49.0,
+      "median_empty": 17.0,
+      "practical": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "5": 2,
+        "10": 2
+      },
+      "completed": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "5": 2,
+        "10": 16
+      }
+    },
+    "later_photos_first_assignment": {
+      "n": 3212,
+      "workers": 357,
+      "empty": 1094,
+      "empty_assignment": 54,
+      "percentiles": [
+        1.0,
+        6.0,
+        23.0,
+        76.90000000000009,
+        784.0
+      ],
+      "median_marked": 33.0,
+      "median_empty": 9.0,
+      "practical": {
+        "1": 0,
+        "2": 2,
+        "3": 6,
+        "5": 26,
+        "10": 165
+      },
+      "completed": {
+        "1": 10,
+        "2": 46,
+        "3": 116,
+        "5": 283,
+        "10": 774
+      }
+    },
+    "repeat_worker": {
+      "n": 13596,
+      "workers": 228,
+      "empty": 6235,
+      "empty_assignment": 749,
+      "percentiles": [
+        0.0,
+        3.0,
+        13.0,
+        51.0,
+        3085.0
+      ],
+      "median_marked": 23.0,
+      "median_empty": 6.0,
+      "practical": {
+        "1": 3,
+        "2": 13,
+        "3": 35,
+        "5": 138,
+        "10": 967
+      },
+      "completed": {
+        "1": 158,
+        "2": 718,
+        "3": 1416,
+        "5": 2900,
+        "10": 5827
+      }
+    },
+    "instruction_seconds_p10_median_p90": [
+      7.0,
+      27.0,
+      101.40000000000003
+    ]
+  },
+  "original_wave": {
+    "all": {
+      "n": 7107,
+      "workers": 169,
+      "empty": 3431,
+      "empty_assignment": 389,
+      "percentiles": [
+        0.0,
+        3.0,
+        13.0,
+        55.0,
+        3085.0
+      ],
+      "median_marked": 25.0,
+      "median_empty": 6.0,
+      "practical": {
+        "1": 3,
+        "2": 15,
+        "3": 35,
+        "5": 99,
+        "10": 502
+      },
+      "completed": {
+        "1": 120,
+        "2": 493,
+        "3": 888,
+        "5": 1666,
+        "10": 3110
+      }
+    },
+    "first_photo": {
+      "n": 141,
+      "workers": 141,
+      "empty": 31,
+      "empty_assignment": 2,
+      "percentiles": [
+        4.0,
+        12.0,
+        42.0,
+        103.0,
+        580.0
+      ],
+      "median_marked": 47.5,
+      "median_empty": 16.0,
+      "practical": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "5": 2,
+        "10": 2
+      },
+      "completed": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "5": 2,
+        "10": 9
+      }
+    },
+    "later_photos_first_assignment": {
+      "n": 1268,
+      "workers": 141,
+      "empty": 515,
+      "empty_assignment": 18,
+      "percentiles": [
+        1.0,
+        5.0,
+        21.0,
+        73.0,
+        605.0
+      ],
+      "median_marked": 34.0,
+      "median_empty": 9.0,
+      "practical": {
+        "1": 0,
+        "2": 2,
+        "3": 6,
+        "5": 17,
+        "10": 74
+      },
+      "completed": {
+        "1": 5,
+        "2": 21,
+        "3": 52,
+        "5": 141,
+        "10": 366
+      }
+    },
+    "repeat_worker": {
+      "n": 5698,
+      "workers": 94,
+      "empty": 2885,
+      "empty_assignment": 369,
+      "percentiles": [
+        0.0,
+        3.0,
+        11.0,
+        47.0,
+        3085.0
+      ],
+      "median_marked": 22.0,
+      "median_empty": 5.0,
+      "practical": {
+        "1": 3,
+        "2": 13,
+        "3": 29,
+        "5": 80,
+        "10": 426
+      },
+      "completed": {
+        "1": 115,
+        "2": 472,
+        "3": 836,
+        "5": 1523,
+        "10": 2735
+      }
+    },
+    "instruction_seconds_p10_median_p90": [
+      7.0,
+      28.0,
+      93.0
+    ]
+  },
+  "new_wave": {
+    "all": {
+      "n": 8688,
+      "workers": 243,
+      "empty": 3108,
+      "empty_assignment": 250,
+      "percentiles": [
+        0.0,
+        5.0,
+        17.0,
+        62.0,
+        2191.0
+      ],
+      "median_marked": 27.0,
+      "median_empty": 7.0,
+      "practical": {
+        "1": 0,
+        "2": 0,
+        "3": 6,
+        "5": 65,
+        "10": 586
+      },
+      "completed": {
+        "1": 19,
+        "2": 134,
+        "3": 384,
+        "5": 1080,
+        "10": 2789
+      }
+    },
+    "first_photo": {
+      "n": 216,
+      "workers": 216,
+      "empty": 35,
+      "empty_assignment": 4,
+      "percentiles": [
+        6.0,
+        17.0,
+        45.0,
+        129.5,
+        370.0
+      ],
+      "median_marked": 49.0,
+      "median_empty": 18.0,
+      "practical": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0
+      },
+      "completed": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "5": 0,
+        "10": 7
+      }
+    },
+    "later_photos_first_assignment": {
+      "n": 1944,
+      "workers": 216,
+      "empty": 579,
+      "empty_assignment": 36,
+      "percentiles": [
+        1.0,
+        7.0,
+        24.0,
+        79.0,
+        784.0
+      ],
+      "median_marked": 33.0,
+      "median_empty": 10.0,
+      "practical": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "5": 9,
+        "10": 91
+      },
+      "completed": {
+        "1": 5,
+        "2": 25,
+        "3": 64,
+        "5": 142,
+        "10": 408
+      }
+    },
+    "repeat_worker": {
+      "n": 6528,
+      "workers": 130,
+      "empty": 2494,
+      "empty_assignment": 210,
+      "percentiles": [
+        0.0,
+        5.0,
+        15.0,
+        55.0,
+        2191.0
+      ],
+      "median_marked": 24.0,
+      "median_empty": 7.0,
+      "practical": {
+        "1": 0,
+        "2": 0,
+        "3": 6,
+        "5": 56,
+        "10": 495
+      },
+      "completed": {
+        "1": 14,
+        "2": 109,
+        "3": 320,
+        "5": 938,
+        "10": 2374
+      }
+    },
+    "instruction_seconds_p10_median_p90": [
+      7.0,
+      26.5,
+      102.5
+    ]
+  },
+  "cohort": {
+    "all": {
+      "n": 7303,
+      "workers": 407,
+      "empty": 2499,
+      "empty_assignment": 245,
+      "percentiles": [
+        0.0,
+        5.0,
+        18.0,
+        65.0,
+        3085.0
+      ],
+      "median_marked": 27.0,
+      "median_empty": 7.0,
+      "practical": {
+        "1": 0,
+        "2": 1,
+        "3": 7,
+        "5": 67,
+        "10": 524
+      },
+      "completed": {
+        "1": 31,
+        "2": 161,
+        "3": 374,
+        "5": 949,
+        "10": 2305
+      }
+    },
+    "first_photo": {
+      "n": 171,
+      "workers": 171,
+      "empty": 22,
+      "empty_assignment": 4,
+      "percentiles": [
+        6.0,
+        17.0,
+        47.0,
+        116.0,
+        580.0
+      ],
+      "median_marked": 51.0,
+      "median_empty": 17.0,
+      "practical": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "5": 0,
+        "10": 0
+      },
+      "completed": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "5": 0,
+        "10": 4
+      }
+    },
+    "later_photos_first_assignment": {
+      "n": 1555,
+      "workers": 345,
+      "empty": 445,
+      "empty_assignment": 24,
+      "percentiles": [
+        1.0,
+        7.0,
+        25.0,
+        80.0,
+        784.0
+      ],
+      "median_marked": 34.0,
+      "median_empty": 10.0,
+      "practical": {
+        "1": 0,
+        "2": 0,
+        "3": 1,
+        "5": 10,
+        "10": 69
+      },
+      "completed": {
+        "1": 5,
+        "2": 21,
+        "3": 58,
+        "5": 115,
+        "10": 308
+      }
+    },
+    "repeat_worker": {
+      "n": 5577,
+      "workers": 224,
+      "empty": 2032,
+      "empty_assignment": 217,
+      "percentiles": [
+        0.0,
+        4.0,
+        15.0,
+        57.0,
+        3085.0
+      ],
+      "median_marked": 24.0,
+      "median_empty": 7.0,
+      "practical": {
+        "1": 0,
+        "2": 1,
+        "3": 6,
+        "5": 57,
+        "10": 455
+      },
+      "completed": {
+        "1": 26,
+        "2": 140,
+        "3": 316,
+        "5": 834,
+        "10": 1993
+      }
+    },
+    "instruction_seconds_p10_median_p90": [
+      6.0,
+      28.0,
+      94.0
+    ]
+  }
+}

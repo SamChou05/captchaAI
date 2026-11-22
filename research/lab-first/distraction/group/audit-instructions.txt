@@ -1,0 +1,6 @@
+The original viewer drew the cyan region and the magenta region on the same photo as potential changes for a photo editor. Assess whether the two highlighted regions are distinct. Supply one code per item.
+R = Clearly separate instances of the same kind (e.g. two signs, lights or trees).
+D = Clearly different items or details (e.g. a wire and a car, or two different nuisance regions).
+S = Parts of the same physical object or continuous mark (e.g. both ends of one cable).
+U = Unclear, overlap, empty background, or ambiguous if the marks show separate targets.
+Assess the largest eligible further region only. Additional masks may contain more regions. Labels are an exploratory model reading without original viewer confirmation. No identification of people.

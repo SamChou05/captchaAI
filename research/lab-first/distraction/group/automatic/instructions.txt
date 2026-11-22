@@ -1,0 +1,8 @@
+Review the photos on the 56 six-photo sheets in /private/tmp/lab-first/distraction/group/automatic/01.jpg through 56.jpg. The small cyan ring marks a proposed removal chosen by an automated photo editor. Imagine many people looking at the ORIGINAL unmarked photo and freely painting any regions they would like a professional to erase or tone down. Some mark nothing or a single region. Give a best guess of ONE OTHER distinct region people might want edited, even if unlikely. Choose a point firmly inside it, at a distance from the first object. Keep the main subject. Use integer 0–100 percent coordinates x,y of image width and height, with y increasing downward. Give THREE probabilities in integer percentages 0–100.
+
+p_any = fraction of ALL viewers likely to mark any separate region outside the ringed object, regardless of whether they mark the ringed point.
+p_both = fraction of ALL viewers likely to mark the ringed point AND any separate region.
+p_pair = fraction of ALL viewers likely to mark the ringed point AND your proposed second point in a separate region.
+These are unconditional estimates and must follow p_any >= p_both >= p_pair. Keep the different meanings in mind. A contiguous section of the same object counts as one object.
+
+Read only the whole sheets using view_image plus these instructions. No other files, image processing, outside sources, or identifying people. Save headerless 336 rows ID,x,y,p_any,p_both,p_pair to /private/tmp/lab-first/distraction/group/automatic/answers.csv. Example 1,50,36,42,18,8. Verify sequence, coordinates and probabilities. Only original unmarked-image judgments will be used to score your guesses.

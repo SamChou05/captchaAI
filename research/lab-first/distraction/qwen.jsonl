@@ -1,0 +1,256 @@
+{"id": "A001", "text": "[102, 200, 285, 955], [688, 121, 890, 896], [0, 355, 55, 655]"}
+{"id": "A002", "text": "[255, 0, 915, 115], [0, 0, 1000, 1000], [0, 0, 1000, 1000]"}
+{"id": "A003", "text": "[1, 35, 340, 985], [555, 35, 670, 255], [246, 345, 615, 935]"}
+{"id": "A004", "text": "```json\n[\n\t[462, 442, 628, 912],\n\t[0, 0, 120, 304],\n\t[376, 0, 772, 368]\n]\n```"}
+{"id": "A005", "text": "```json\n[\n\t[\"356,420,445,560\", \"495,420,585,560\", \"500,420,590,560\"],\n\t[\"0,0,1000,1000\", \"0,0,1000,1000\", \"0,0,1000,1000\"],\n\t[\"0,0,1000,1000"}
+{"id": "A006", "text": "```json\n[\n\t[366, 500, 550, 865],\n\t[655, 595, 945, 998],\n\t[115, 180, 215, 465]\n]\n```"}
+{"id": "A007", "text": "[198, 579, 742, 785], [0, 0, 385, 115], [780, 444, 1000, 1000]"}
+{"id": "A008", "text": "[196, 369, 835, 555], [0, 555, 250, 635], [845, 350, 1000, 540]"}
+{"id": "A009", "text": "[262, 640, 385, 755], [700, 845, 905, 925], [865, 70, 920, 150]"}
+{"id": "A010", "text": "```json\n[\n\t[\"659,56,842,895\", \"0,0,1000,1000\", \"0,0,1000,1000\"]\n]\n```"}
+{"id": "A011", "text": "```json\n[\n\t{\"bbox_2d\": [336, 310, 884, 998], \"label\": \"a large, round hot air balloon with a red logo on it\"},\n\t{\"bbox_2d\": [855, 335, 1000, 800], \"label\": \"a street sign with a brown background and white text\"},\n\t{\"bbox_2d\": [0, 0, 502, 955], \"label"}
+{"id": "A012", "text": "The main subject of the image is the white goat, which is the focal point of the scene. The two most distracting regions are:\n\n1. The large, textured earthen wall on the left side of the image, which dominates the foreground and draws attention away from the animals.\n2. The dense, dark green bamboo-like vegetation on the right side, which creates a heavy visual weight and obscures the background, making the scene feel cluttered.\n\nThese elements frame the central action but are overly prominent and detract from the natural, open feel of the dirt path where the goats are"}
+{"id": "A013", "text": "```json\n[\n\t{\"bbox_2d\": [0, 125, 1000, 998], \"label\": \"main subject\"},\n\t{\"bbox_2d\": [0, 0, 200, 365], \"label\": \"best removal suggestion\"},\n\t{\"bbox_2d\": [435, 0, 625, 210], \"label\": \"distinct second suggestion\"}\n]\n```"}
+{"id": "A014", "text": "[212,455,644,640],[0,0,525,1000],[696,335,860,478]]"}
+{"id": "A015", "text": "```json\n[\n\t[\"312,0,545,335\", \"The large, bold, three-dimensional letters on the building's facade are visually dominant and could be toned down or removed to create a cleaner, more modern aesthetic, allowing the architectural details and the surrounding environment to stand out more naturally.\"],\n\t[\"0,555,81,745\", \"The parked motorcycle on the left side of the image is somewhat out of place and draws attention away from the main subject of the building and its surroundings. Removing it would help"}
+{"id": "A016", "text": "[245, 104, 780, 975], [0, 0, 365, 805], [0, 0, 1000, 1000]"}
+{"id": "A017", "text": "```json\n[\n\t[\"459,635,930,812\", \"The large metallic railing in the foreground is somewhat obstructive and could be toned down or removed to provide a clearer view of the water and distant land.\"],\n\t[\"0,475,500,885\", \"The green deck with its railing and metal supports is a bit distracting and could be minimized to focus more on the serene water and sky.\"],\n\t[\"0,0,1000,435\", \"The sky"}
+{"id": "A018", "text": "```json\n[\n\t[\"275,335,312,455\", \"The tall, slender skyscraper on the left side of the skyline is a bit isolated and doesn't blend as well with the surrounding buildings, making it a focal point that could be toned down to create a more cohesive skyline.\", \"275,335,312,455\"],\n\t[\"0,0,312,555\", \"The tree branch in the top left corner is a bit distracting as it partially obscures the"}
+{"id": "A019", "text": "[285,315,515,615],[0,560,1000,925],[0,0,1000,315]]"}
+{"id": "A020", "text": "[10, 10, 990, 750], [0, 750, 1000, 1000], [0, 0, 1000, 750]"}
+{"id": "A021", "text": "```json\n[\n\t[290, 406, 515, 998],\n\t[0, 500, 292, 998],\n\t[150, 546, 235, 635]\n]\n```"}
+{"id": "A022", "text": "```json\n[\n\t[356, 175, 508, 825],\n\t[752, 295, 998, 715],\n\t[245, 445, 285, 665]\n]\n```"}
+{"id": "A023", "text": "[350,595,705,998],[698,625,750,685],[695,255,730,305]]"}
+{"id": "A024", "text": "[0, 181, 695, 989], [625, 68, 985, 316], [11, 181, 265, 835]"}
+{"id": "A025", "text": "```json\n[\n\t[\"266, 625, 340, 785\", \"The person in the foreground is partially obstructing the view of the people behind them, making it difficult to see the crowd clearly.\"],\n\t[\"885, 775, 955, 955\", \"The person standing on the right side is partially cut off by the edge of the image, which makes the composition feel incomplete.\"],\n\t[\"0, 545, 50, 85"}
+{"id": "A026", "text": "[195,62,999,999],[185,0,825,281],[185,565,245,935]]"}
+{"id": "A027", "text": "```json\n[\n\t[\"69,75,881,891\", \"891,75,905,891\", \"905,75,919,891\"],\n\t[\"891,75,919,891\", \"919,75,933,891\", \"933,75,947,891\"],\n\t[\"919,75,947,891"}
+{"id": "A028", "text": "```json\n[\n\t[\"475,65,892,281\", \"475,65,892,281\"],\n\t[\"155,105,355,985\", \"155,105,355,985\"],\n\t[\"480,755,535,815\", \"480,755,535,815\"]\n]\n```"}
+{"id": "A029", "text": "[630,161,925,675],[123,215,170,258],[244,732,258,745]]"}
+{"id": "A030", "text": "```json\n[\n\t[\"852, 59, 915, 1000\"],\n\t[\"678, 488, 790, 655\"],\n\t{\"bbox_2d\": [0, 0, 1000, 515], \"label\": \"distracting region\"}\n]\n```"}
+{"id": "A031", "text": "[375,155,860,735], [0,190,240,555], [0,725,1000,1000]"}
+{"id": "A032", "text": "[610, 845, 660, 905], [0, 0, 315, 650], [0, 615, 335, 665]"}
+{"id": "A033", "text": "```json\n[\n\t[81, 269, 650, 998],\n\t[730, 450, 992, 642],\n\t[0, 225, 100, 998]\n]\n```"}
+{"id": "A034", "text": "[220,130,395,415],[48,475,135,515],[0,0,1000,445]"}
+{"id": "A035", "text": "[24,426,860,999], [242,5,955,535], [785,0,1000,230]"}
+{"id": "A036", "text": "[375,675,478,948], [0,745,110,945], [818,810,999,998]"}
+{"id": "A037", "text": "```json\n[\n\t{\"bbox_2d\": [789, 435, 878, 745], \"label\": \"person leaning on railing\"},\n\t{\"bbox_2d\": [902, 455, 952, 635], \"label\": \"person standing on walkway\"},\n\t{\"bbox_2d\": [675, 450, 999, 545], \"label\": \"distant beach area\"}\n]\n```"}
+{"id": "A038", "text": "```json\n[\n\t{\"bbox_2d\": [595, 150, 988, 885], \"label\": \"man wearing a green jersey\"},\n\t{\"bbox_2d\": [0, 0, 1000, 1000], \"label\": \"background crowd and bar setting\"},\n\t{\"bbox_2d\": [0, 0, 438, 1000], \"label\": \"man holding a glass\"}\n]\n```"}
+{"id": "A039", "text": "[100, 215, 615, 530], [715, 445, 825, 525], [715, 535, 740, 615]"}
+{"id": "A040", "text": "```json\n[\n\t[\"440,420,615,545\", \"440,420,615,545\"],\n\t[\"0,0,1000,1000\", \"0,0,1000,1000\"],\n\t[\"0,0,1000,1000\", \"0,0,1000,1000\"]\n]\n```"}
+{"id": "A041", "text": "```json\n[\n\t[355, 500, 605, 700],\n\t[0, 500, 215, 650],\n\t[0, 0, 1000, 1000]\n]\n```"}
+{"id": "A042", "text": "```json\n[\n\t[\"100,0,225,380\", \"The main subject is the building's facade, which is the central focus of the image, showcasing the architectural details and the windows with their unique designs.\"],\n\t[\"855,165,918,465\", \"The figure hanging from the building on the right side is a bit unusual and might distract from the overall aesthetic of the building's facade.\"],\n\t[\"0,330,85,555\", \"The figure"}
+{"id": "A043", "text": "[585, 450, 735, 750], [750, 625, 965, 755], [585, 115, 785, 835]"}
+{"id": "A044", "text": "[100, 0, 1000, 1000], [0, 0, 1000, 1000], [0, 0, 1000, 1000]"}
+{"id": "A045", "text": "```json\n[\n\t[\"198,88,455,585\", \"265,69,455,585\"],\n\t[\"405,69,692,575\", \"405,69,692,575\"],\n\t[\"0,155,1000,255\", \"0,155,1000,255\"]\n]\n```"}
+{"id": "A046", "text": "```json\n[\n\t[462, 406, 968, 998],\n\t[0, 400, 382, 998],\n\t[0, 0, 1000, 350]\n]\n```"}
+{"id": "A047", "text": "[25, 0, 550, 985], [408, 205, 640, 345], [775, 185, 1000, 785]"}
+{"id": "A048", "text": "```json\n[\n\t{\"bbox_2d\": [322, 370, 705, 525], \"label\": \"the main subject is the illuminated bridge in the background\"},\n\t{\"bbox_2d\": [195, 412, 250, 475], \"label\": \"a bright, glowing orb that draws attention away from the bridge\"},\n\t{\"bbox_2d\": [775, 875, 975, 915],"}
+{"id": "A049", "text": "```json\n[\n\t[225, 345, 1000, 635],\n\t[73, 492, 227, 665],\n\t[0, 595, 1000, 1000]\n]\n```"}
+{"id": "A050", "text": "```json\n[\n\t[286, 235, 632, 565],\n\t[444, 585, 760, 745],\n\t[44, 558, 138, 633]\n]\n```"}
+{"id": "A051", "text": "```json\n[\n\t{\"bbox_2d\": [462, 460, 792, 998], \"label\": \"tall dark building\"},\n\t{\"bbox_2d\": [0, 395, 219, 998], \"label\": \"tall light building\"},\n\t{\"bbox_2d\": [565, 460, 625, 510], \"label\": \"small colorful sign on top of building\"}\n]\n```"}
+{"id": "A052", "text": "```json\n[\n\t{\"bbox_2d\": [475, 188, 685, 989], \"label\": \"a group of three standing statues\"},\n\t{\"bbox_2d\": [825, 525, 999, 999], \"label\": \"a vertical stone slab\"},\n\t{\"bbox_2d\": [0, 0, 1000, 255], \"label\": \"the ceiling with lighting\"}\n]\n```"}
+{"id": "A053", "text": "[386, 239, 610, 642], [784, 0, 1000, 285], [1000, 0, 1000, 1000]"}
+{"id": "A054", "text": "```json\n[\n\t{\"bbox_2d\": [432, 135, 750, 998], \"label\": \"main subject\"},\n\t{\"bbox_2d\": [175, 205, 468, 998], \"label\": \"main subject\"},\n\t{\"bbox_2d\": [0, 275, 55, 742], \"label\": \"distracting region\"}\n]\n```"}
+{"id": "A055", "text": "[210, 175, 635, 955], [0, 0, 1000, 1000], [0, 220, 215, 455]"}
+{"id": "A056", "text": "```json\n[\n\t[\"46,10,750,998\", \"478,0,650,300\", \"The blurry, out-of-focus object in the background is distracting and detracts from the main subject's presence.\"],\n\t[\"698,585,938,998\", \"698,585,938,998\", \"The blurry, out-of-focus person in the background is distracting and detracts from the main subject's presence.\"],"}
+{"id": "A057", "text": "```json\n[\n\t{\"bbox_2d\": [296, 66, 642, 781], \"label\": \"main subject\"},\n\t{\"bbox_2d\": [812, 655, 1000, 1000], \"label\": \"best removal suggestion\"},\n\t{\"bbox_2d\": [642, 575, 685, 625], \"label\": \"second suggestion\"}\n]\n```"}
+{"id": "A058", "text": "```json\n[\n\t{\"bbox_2d\": [545, 0, 675, 185], \"label\": \"main subject\"},\n\t{\"bbox_2d\": [0, 0, 75, 205], \"label\": \"best to remove\"},\n\t{\"bbox_2d\": [735, 240, 845, 355], \"label\": \"second best to remove\"}\n]\n```"}
+{"id": "A059", "text": "```json\n[\n\t[\"112,496,705,925\", \"The pomegranate display is the main subject, but the cluttered background with other market stalls and people is distracting and should be removed to focus attention on the fruit.\"],\n\t[\"605,11,1000,781\", \"The man in the foreground is a secondary subject that draws attention away from the pomegranates. Removing him would make the image cleaner and more focused on the main subject.\"],\n\t[\"0"}
+{"id": "A060", "text": "```json\n[\n\t{\"bbox_2d\": [0, 0, 881, 1000], \"label\": \"the main subject is the orchid plant\"},\n\t{\"bbox_2d\": [545, 215, 925, 1000], \"label\": \"the decorative vase with a grid pattern is distracting due to its bright, glowing appearance\"},\n\t{\"bbox_2d\": [855, 0, 1000, 1000],"}
+{"id": "A061", "text": "```json\n[\n\t[166, 475, 255, 544],\n\t[0, 600, 1000, 1000],\n\t[0, 0, 1000, 1000]\n]\n```"}
+{"id": "A062", "text": "```json\n[\n\t[\"737,438,859,998\", \"737,438,859,998\", \"737,438,859,998\"],\n\t[\"425,475,755,998\", \"425,475,755,998\", \"425,475,755,998\"],\n\t[\"0,0,666"}
+{"id": "A063", "text": "[83,636,278,985], [0,0,1000,396], [635,675,1000,1000]"}
+{"id": "A064", "text": "[115,219,395,992], [565,280,730,730], [865,0,1000,696]"}
+{"id": "A065", "text": "[330,185,600,330],[0,666,690,1000],[0,0,1000,1000]"}
+{"id": "A066", "text": "```json\n[\n\t[100, 395, 315, 525],\n\t[0, 0, 1000, 250],\n\t[0, 495, 1000, 1000]\n]\n```"}
+{"id": "A067", "text": "[1, 55, 988, 905], [855, 405, 999, 650], [795, 855, 999, 999]"}
+{"id": "A068", "text": "```json\n[\n\t[\"532,375,998,962\", \"515,375,700,962\"],\n\t[\"188,395,325,775\", \"190,395,325,775\"],\n\t[\"15,365,195,455\", \"15,365,195,455\"]\n]\n```"}
+{"id": "A069", "text": "```json\n[\n\t[\"62,462,405,725\", \"The bright yellow car in the foreground is the main subject, drawing attention with its vivid color and prominent position.\"],\n\t[\"618,479,762,608\", \"The blue car in the middle of the road is a secondary subject but could be toned down to reduce visual clutter and focus more on the primary yellow car.\"],\n\t[\"808,485,942,575\", \"The white"}
+{"id": "A070", "text": "[1, 0, 730, 865], [695, 0, 1000, 605], [695, 115, 1000, 605]"}
+{"id": "A071", "text": "```json\n[\n\t[\"608,258,672,456\", \"592,258,656,456\"],\n\t[\"564,0,664,456\", \"564,0,664,456\"],\n\t[\"132,288,504,998\", \"132,288,504,998\"]\n]\n```"}
+{"id": "A072", "text": "```json\n[\n\t[0, 0, 1000, 1000],\n\t[642, 350, 800, 450],\n\t[642, 350, 800, 450]\n]\n```"}
+{"id": "A073", "text": "```json\n[\n\t[732, 485, 796, 525],\n\t[0, 475, 45, 505],\n\t[145, 455, 455, 505]\n]\n```"}
+{"id": "A074", "text": "[117,468,243,655], [310,426,416,738], [535,418,700,742]"}
+{"id": "A075", "text": "```json\n[\n\t[226, 250, 785, 755],\n\t[0, 625, 1000, 1000],\n\t[785, 385, 1000, 785]\n]\n```"}
+{"id": "A076", "text": "```json\n[\n\t[\"145,269,685,719\", \"145,269,685,719\"],\n\t[\"0,0,285,998\", \"0,0,285,998\"],\n\t[\"785,0,998,785\", \"785,0,998,785\"]\n]\n```"}
+{"id": "A077", "text": "[126,270,442,998], [728,446,851,630], [726,294,1000,645]"}
+{"id": "A078", "text": "```json\n[\n\t[\"196,192,296,325\", \"The sign with the logo and text is slightly cluttered and could be simplified for a cleaner look.\"],\n\t[\"17,475,55,525\", \"The hanging plant on the far left is somewhat out of focus and doesn't contribute to the main subject.\"],\n\t[\"17,575,155,845\", \"The parked car on the left side is partially visible and distracts from the main"}
+{"id": "A079", "text": "```json\n[\n\t{\"bbox_2d\": [232, 215, 756, 325], \"label\": \"main subject\"},\n\t{\"bbox_2d\": [0, 335, 50, 425], \"label\": \"distracting region 1\"},\n\t{\"bbox_2d\": [0, 865, 100, 930], \"label\": \"distracting region 2\"}\n]\n```"}
+{"id": "A080", "text": "[1, 955, 51, 1000, 1, 955], [915, 285, 998, 355, 915, 285], [915, 415, 955, 460, 915, 415]"}
+{"id": "A081", "text": "```json\n[\n\t[\"1,185,996,855\", \"1,185,996,855\", \"1,185,996,855\"],\n\t[\"0,0,996,215\", \"0,0,996,215\", \"0,0,996,215\"],\n\t[\"0,0,996,185\", \"0,0,996,185\","}
+{"id": "A082", "text": "```json\n[\n\t[\"612,455,845,595\", \"612,455,845,595\"],\n\t[\"78,455,305,585\", \"78,455,305,585\"],\n\t[\"235,430,295,500\", \"235,430,295,500\"]\n]\n```"}
+{"id": "A083", "text": "```json\n[\n\t[240, 35, 905, 815],\n\t[0, 0, 245, 350],\n\t[25, 625, 215, 815]\n]\n```"}
+{"id": "A084", "text": "[125,256,655,735],[0,119,485,1000],[795,0,1000,150]]"}
+{"id": "A085", "text": "```json\n[\n\t{\"bbox_2d\": [125, 11, 438, 312], \"label\": \"main subject\"},\n\t{\"bbox_2d\": [0, 0, 1000, 1000], \"label\": \"distracting region\"},\n\t{\"bbox_2d\": [0, 0, 1000, 1000], \"label\": \"distracting region\"}\n]\n```"}
+{"id": "A086", "text": "```json\n[\n\t[\"305,685,655,875\", \"The large, uniquely shaped, beige chairs in the foreground are somewhat out of place and draw attention away from the main subject, which is the bustling cafe scene. Removing or toning down these chairs would help focus the viewer's attention on the people and the cafe itself.\"],\n\t[\"445,0,1000,915\", \"The tree on the right side of the image is quite prominent and partially obscures the view of the cafe and"}
+{"id": "A087", "text": "```json\n[\n\t{\"bbox_2d\": [325, 125, 735, 998], \"label\": \"a tall palm tree\"},\n\t{\"bbox_2d\": [0, 0, 1000, 1000], \"label\": \"the dark archway framing the scene\"},\n\t{\"bbox_2d\": [155, 265, 500, 998], \"label\": \"a leafy tree to the left\"}\n"}
+{"id": "A088", "text": "[159, 125, 640, 865], [755, 615, 1000, 1000], [765, 855, 975, 915]"}
+{"id": "A089", "text": "[115,378,958,999], [0,695,200,999], [0,0,640,705]"}
+{"id": "A090", "text": "```json\n[\n\t[\"0,0,1000,1000\", \"The main subject of the photo is the coastal landscape, featuring the sea, trees, and a road in the foreground, which captures the natural beauty of the scene.\"],\n\t[\"0,0,625,525\", \"The blurry and somewhat chaotic tree branches in the upper left corner are distracting and could be toned down or removed to improve the overall clarity and focus of the image.\"],\n\t[\"0,575,1000,1"}
+{"id": "A091", "text": "```json\n[\n\t[\"632,335,765,875\", \"The person playing the trumpet is slightly off-center and could be repositioned for better composition.\", \"632,335,765,875\"],\n\t[\"405,340,485,635\", \"The person in the background walking away is distracting from the main focus on the musicians.\", \"405,340,485,635\"],\n\t[\"1,4"}
+{"id": "A092", "text": "```json\n[\n\t[\"156,0,998,855\", \"0,145,156,250\"],\n\t[\"135,520,175,595\", \"135,520,175,595\"],\n\t[\"645,575,685,650\", \"645,575,685,650\"]\n]\n```"}
+{"id": "A093", "text": "```json\n[\n\t[\"0,0,981,875\", \"0,0,1000,1000\"],\n\t[\"0,0,1000,1000\", \"0,0,1000,1000\"],\n\t[\"0,0,1000,1000\", \"0,0,1000,1000\"]\n]\n```"}
+{"id": "A094", "text": "```json\n[\n\t[\"435,435,650,806\", \"The white horse in the foreground is a bit too prominent and could be toned down to focus more on the people and the background scenery.\"],\n\t[\"645,550,735,865\", \"The child standing in the foreground is slightly distracting and could be removed or blurred to draw more attention to the riders and the church.\"],\n\t[\"960,745,1000,998\", \""}
+{"id": "A095", "text": "The main subject of the image is the red circular object, which appears to be a coaster or a similar item. The two most distracting regions are the blurry text on the coaster and the small specks of dirt or debris on the surface. Here are the bounding boxes for these regions:\n\n```json\n[\n  [114, 81, 642, 636],\n  [205, 315, 517, 465],\n  [21, 525, 61,"}
+{"id": "A096", "text": "```json\n[\n\t{\"bbox_2d\": [416, 0, 919, 915], \"label\": \"a man wearing a lei and kneeling on the floor\"},\n\t{\"bbox_2d\": [0, 0, 185, 545], \"label\": \"a person standing in the background wearing black pants\"},\n\t{\"bbox_2d\": [82, 115, 265, 220], \"label\": \"a black bag on the floor"}
+{"id": "A097", "text": "[236, 435, 755, 556], [0, 0, 1000, 492], [786, 492, 845, 556]"}
+{"id": "A098", "text": "```json\n[\n\t[565, 0, 1000, 1000],\n\t[0, 0, 565, 1000],\n\t[115, 450, 225, 525]\n]\n```"}
+{"id": "A099", "text": "[475,85,718,650], [640,85,685,210], [62,120,145,305]"}
+{"id": "A100", "text": "```json\n[\n\t[\"415,0,1000,1000\", \"The large, detailed building on the right side of the image, which dominates the frame and draws attention away from the street scene.\"],\n\t[\"0,665,180,935\", \"The white van parked on the left side of the street, which is partially cut off and adds an unnecessary element to the composition.\"],\n\t[\"215,588,255,635\", \"The blue and red"}
+{"id": "A101", "text": "[275, 398, 732, 998], [255, 350, 334, 535], [745, 65, 868, 998]"}
+{"id": "A102", "text": "```json\n[\n\t[\"222,250,666,692\", \"222,250,666,692\"],\n\t[\"0,0,1000,492\", \"0,0,1000,492\"],\n\t[\"0,492,1000,1000\", \"0,492,1000,1000\"]\n]\n```"}
+{"id": "A103", "text": "[0, 516, 536, 975], [320, 0, 716, 796], [0, 0, 318, 666]"}
+{"id": "A104", "text": "[439,169,855,830],[255,465,425,728],[415,435,550,705]"}
+{"id": "A105", "text": "```json\n[\n\t[\"242,300,445,998\", \"435,235,615,998\", \"785,212,788,998\"],\n\t[\"810,600,845,685\", \"795,595,855,685\", \"815,600,850,685\"],\n\t[\"695,800"}
+{"id": "A106", "text": "```json\n[\n\t{\"bbox_2d\": [0, 218, 682, 780], \"label\": \"the main subject is the large piece of meat\"},\n\t{\"bbox_2d\": [392, 535, 842, 905], \"label\": \"the sliced meat in the foreground is slightly out of focus and draws attention away from the main piece\"},\n\t{\"bbox_2d\": [575, 595, 982, "}
+{"id": "A107", "text": "```json\n[\n\t[\"255,195,655,685\", \"100,105,305,295\", \"The orange boat in the background is less visually appealing and draws attention away from the main white yacht.\"],\n\t[\"0,310,100,695\", \"0,310,100,695\", \"The yellow boat on the left is partially visible and creates a visual distraction from the main subject.\"]\n]\n```"}
+{"id": "A108", "text": "[275, 555, 475, 997], [455, 545, 610, 855], [815, 455, 935, 975]"}
+{"id": "A109", "text": "[61, 125, 940, 806], [0, 0, 1000, 1000], [0, 0, 1000, 1000]"}
+{"id": "A110", "text": "[165, 0, 800, 785], [0, 555, 325, 1000], [825, 685, 975, 885]"}
+{"id": "A111", "text": "[646, 644, 685, 775], [696, 638, 740, 775], [0, 665, 92, 915]"}
+{"id": "A112", "text": "[285, 406, 468, 999], [0, 275, 325, 999], [758, 460, 999, 999]"}
+{"id": "A113", "text": "```json\n[\n\t[255, 210, 425, 615],\n\t[510, 208, 755, 615],\n\t[635, 640, 745, 815]\n]\n```"}
+{"id": "A114", "text": "```json\n[\n\t[\"315,242,400,685\", \"The man in the maroon shirt and cap, who is playing the keyboard, is the main subject of the image. He is positioned on the left side of the stage, and his presence is central to the scene, as he appears to be the primary performer. The focus on him suggests that he is the focal point of the image, with the other elements in the background serving to provide context and setting.\"],\n\t[\"685,335,74"}
+{"id": "A115", "text": "The main subject of the image is the large, colorful mascot character (Spudmuffin) standing on top of the trailer. The two most distracting regions are:\n\n1.  **The brick building in the upper left background:** This architectural element is out of focus and doesn't contribute to the story of the mascot or the tractor. It creates a cluttered background.\n2.  **The text on the side of the tractor cab:** The partially visible text \"MAS\" and \"S 836 RZ\" is blurry and irrelevant to the main subject, drawing the eye"}
+{"id": "A116", "text": "```json\n[\n\t[\"805, 435, 880, 850\", \"The person standing on the hillside is a bit isolated and could be more integrated into the scene, perhaps by adjusting their position or adding more context around them.\"],\n\t[\"0, 550, 150, 850\", \"The small stream of water on the left side of the hill is a bit distracting and could be toned down or removed to focus more on the hill and the person.\"],\n\t[\"0,"}
+{"id": "A117", "text": "[126, 158, 512, 998], [0, 0, 260, 998], [928, 455, 1000, 998]"}
+{"id": "A118", "text": "```json\n[\n\t[\"0,0,1000,1000\", \"The large, somewhat cluttered greenhouse structure with its complex metal framework and glass panels, which can be toned down to focus more on the vibrant plants and flowers in the foreground.\", \"0,0,1000,1000\"],\n\t[\"0,0,1000,1000\", \"The tall, somewhat out-of-focus palm tree on the left side of the image, which can be slightly cropped or blurred to draw more attention to the"}
+{"id": "A119", "text": "```json\n[\n\t[\"145,356,855,531\", \"The text on the signboard is cluttered and could be simplified for a cleaner look.\"],\n\t[\"145,531,435,865\", \"The window on the left side is slightly out of focus and detracts from the main storefront.\"],\n\t[\"575,531,855,865\", \"The window on the right side is also slightly out of focus and detracts from the"}
+{"id": "A120", "text": "```json\n[\n\t[390, 655, 475, 705],\n\t[725, 415, 1000, 855],\n\t[0, 0, 1000, 1000]\n]\n```"}
+{"id": "A121", "text": "[1, 230, 835, 999], [516, 0, 1000, 235], [0, 0, 465, 846]"}
+{"id": "A122", "text": "```json\n[\n\t{\"bbox_2d\": [225, 345, 800, 575], \"label\": \"a large fish sign\"},\n\t{\"bbox_2d\": [0, 115, 505, 585], \"label\": \"a dense tree\"},\n\t{\"bbox_2d\": [0, 575, 785, 1000], \"label\": \"a building with horizontal siding\"}\n]\n```"}
+{"id": "A123", "text": "```json\n[\n\t{\"bbox_2d\": [306, 438, 544, 888], \"label\": \"person walking on the beach\"},\n\t{\"bbox_2d\": [0, 336, 394, 432], \"label\": \"distant rocky outcrop\"},\n\t{\"bbox_2d\": [0, 464, 350, 588], \"label\": \"rocks in the water\"}\n]\n```"}
+{"id": "A124", "text": "```json\n[\n\t[\"445,675,635,998\", \"445,675,635,998\"],\n\t[\"645,645,910,998\", \"645,645,910,998\"],\n\t{\"bbox_2d\": [835, 567, 965, 935], \"label\": \"people in the foreground\"}\n]\n```"}
+{"id": "A125", "text": "```json\n[\n\t[0, 76, 865, 985],\n\t[0, 692, 116, 856],\n\t[810, 715, 1000, 985]\n]\n```"}
+{"id": "A126", "text": "```json\n[\n\t{\"bbox_2d\": [136, 0, 999, 916], \"label\": \"wall with drawings\"},\n\t{\"bbox_2d\": [0, 0, 295, 999], \"label\": \"distracting region 1\"},\n\t{\"bbox_2d\": [975, 375, 999, 455], \"label\": \"distracting region 2\"}\n]\n```"}
+{"id": "A127", "text": "[106,64,496,998],[475,469,660,825],[660,424,1000,998]"}
+{"id": "A128", "text": "```json\n[\n\t[445, 112, 852, 705],\n\t[0, 0, 450, 785],\n\t[665, 0, 1000, 935]\n]\n```"}
+{"id": "B001", "text": "```json\n[\n\t[630, 25, 1000, 650],\n\t[865, 585, 930, 785],\n\t[0, 265, 55, 605]\n]\n```"}
+{"id": "B002", "text": "[365, 395, 685, 635], [685, 0, 1000, 395], [0, 0, 645, 400]"}
+{"id": "B003", "text": "[1, 165, 998, 922], [0, 0, 1000, 1000], [0, 0, 1000, 225]"}
+{"id": "B004", "text": "```json\n[\n\t[\"500, 400, 850, 850\", \"The metallic horse-shaped object is a prominent decorative element that draws attention away from the concert ticket details, which are the main subject of the image.\"],\n\t[\"0, 0, 625, 250\", \"The top section of the image contains a promotional banner for 'The Parlotones' with a graphic of a person's legs and a red logo. This area is less relevant to the main subject, which is the concert"}
+{"id": "B005", "text": "```json\n[\n\t[\"322,345,385,875\", \"The woman standing by the pole is a bit isolated and doesn't add much to the overall scene, making her a less critical element compared to the train and other passengers.\"],\n\t[\"735,100,805,215\", \"The sign with the arrow is somewhat redundant as it doesn't provide additional context to the scene and could be removed to simplify the image.\"],\n\t[\"815,425,83"}
+{"id": "B006", "text": "```json\n[\n\t[165, 175, 355, 305],\n\t[575, 335, 785, 435],\n\t[785, 655, 895, 705]\n]\n```"}
+{"id": "B007", "text": "[15,169,395,885],[0,0,335,435],[0,835,225,1000]"}
+{"id": "B008", "text": "```json\n[\n  [356, 255, 885, 998],\n  [0, 825, 1000, 998],\n  [115, 815, 131, 835]\n]\n```"}
+{"id": "B009", "text": "```json\n[\n\t[\"465,185,1000,998\", \"0,0,1000,1000\", \"0,0,1000,1000\"]\n]\n```"}
+{"id": "B010", "text": "```json\n[\n\t[\"0,0,755,998\", \"0,0,1000,1000\", \"0,0,1000,1000\"]\n]\n```"}
+{"id": "B011", "text": "```json\n[\n\t{\"bbox_2d\": [298, 615, 390, 775], \"label\": \"a tree\"},\n\t{\"bbox_2d\": [29, 597, 110, 765], \"label\": \"a tree\"},\n\t{\"bbox_2d\": [555, 735, 628, 775], \"label\": \"a tree\"}\n]\n```"}
+{"id": "B012", "text": "```json\n[\n\t[585, 555, 618, 675],\n\t[0, 565, 105, 665],\n\t[100, 555, 135, 655]\n]\n```"}
+{"id": "B013", "text": "```json\n[\n\t[\"45,135,825,765\", \"45,135,825,765\"],\n\t[\"825,345,885,485\", \"825,345,885,485\"],\n\t[\"0,0,255,355\", \"0,0,255,355\"]\n]\n```"}
+{"id": "B014", "text": "```json\n[\n\t[\"292,265,925,606\", \"0,0,362,998\", \"698,606,1000,998\"]\n]\n```"}
+{"id": "B015", "text": "[465,232,940,972],[0,0,1000,1000],[0,545,1000,1000]]"}
+{"id": "B016", "text": "[675,618,814,744],[530,690,581,768],[0,785,335,1000]"}
+{"id": "B017", "text": "```json\n[\n\t[\"166,166,812,792\", \"The main subject is the signboard with text and an arrow, which is the focal point of the image.\"],\n\t[\"0,0,1000,575\", \"The grassy background is somewhat distracting as it takes up a significant portion of the image and doesn't contribute to the main subject.\"],\n\t[\"0,555,1000,1000\", \"The paved ground is also a bit distracting as"}
+{"id": "B018", "text": "[130,85,468,615],[0,0,450,525],[0,615,415,1000]"}
+{"id": "B019", "text": "```json\n[\n\t[16, 10, 650, 565],\n\t[508, 485, 640, 535],\n\t[765, 115, 800, 155]\n]\n```"}
+{"id": "B020", "text": "[100, 235, 428, 619], [770, 365, 892, 671], [0, 0, 1000, 165]"}
+{"id": "B021", "text": "```json\n[\n\t{\"bbox_2d\": [262, 1, 1000, 690], \"label\": \"the main fern leaf\"},\n\t{\"bbox_2d\": [0, 435, 230, 685], \"label\": \"the brown, withered leaf\"},\n\t{\"bbox_2d\": [0, 0, 1000, 1000], \"label\": \"the blurry background trees\"}\n]\n```"}
+{"id": "B022", "text": "[1, 295, 497, 984], [0, 0, 265, 615], [385, 40, 535, 295]"}
+{"id": "B023", "text": "[235,61,750,880],[25,0,130,388],[705,575,999,869]"}
+{"id": "B024", "text": "[1,596,75,988],[750,535,960,718],[642,575,805,735]"}
+{"id": "B025", "text": "```json\n[\n\t[\"340,158,1000,1000\", \"340,158,1000,1000\", \"340,158,1000,1000\"],\n\t[\"105,275,245,345\", \"105,275,245,345\", \"105,275,245,345\"],\n\t[\"0"}
+{"id": "B026", "text": "```json\n[\n\t{\"bbox_2d\": [10, 66, 842, 890], \"label\": \"main subject\"},\n\t{\"bbox_2d\": [742, 732, 1000, 1000], \"label\": \"distracting region 1\"},\n\t{\"bbox_2d\": [715, 0, 998, 275], \"label\": \"distracting region 2\"}\n]\n```"}
+{"id": "B027", "text": "[220, 385, 640, 605], [0, 0, 1000, 385], [0, 0, 1000, 1000]"}
+{"id": "B028", "text": "```json\n[\n\t{\"bbox_2d\": [230, 275, 762, 695], \"label\": \"main subject\"},\n\t{\"bbox_2d\": [0, 465, 310, 856], \"label\": \"best removal suggestion\"},\n\t{\"bbox_2d\": [715, 260, 985, 495], \"label\": \"second suggestion\"}\n]\n```"}
+{"id": "B029", "text": "```json\n[\n\t{\"bbox_2d\": [91, 0, 1000, 1000], \"label\": \"a steam locomotive\"},\n\t{\"bbox_2d\": [915, 489, 1000, 641], \"label\": \"a person standing in the background\"},\n\t{\"bbox_2d\": [1, 675, 175, 812], \"label\": \"a white cabinet\"}\n]\n```"}
+{"id": "B030", "text": "[329, 325, 710, 600], [0, 365, 330, 585], [745, 775, 865, 840]"}
+{"id": "B031", "text": "[35, 20, 976, 976], [0, 198, 50, 976], [971, 235, 1000, 800]"}
+{"id": "B032", "text": "```json\n[\n\t{\"bbox_2d\": [145, 225, 405, 635], \"label\": \"main subject\"},\n\t{\"bbox_2d\": [510, 0, 1000, 998], \"label\": \"distracting region 1\"},\n\t{\"bbox_2d\": [0, 0, 165, 998], \"label\": \"distracting region 2\"}\n]\n```"}
+{"id": "B033", "text": "[350, 333, 600, 660], [0, 875, 245, 1000], [0, 400, 85, 515]"}
+{"id": "B034", "text": "```json\n[\n\t[136, 135, 750, 855],\n\t[655, 485, 755, 655],\n\t[895, 415, 1000, 605]\n]\n```"}
+{"id": "B035", "text": "```json\n[\n\t{\"bbox_2d\": [295, 0, 865, 515], \"label\": \"main subject\"},\n\t{\"bbox_2d\": [645, 0, 1000, 1000], \"label\": \"best removal suggestion\"},\n\t{\"bbox_2d\": [0, 0, 300, 1000], \"label\": \"second suggestion\"}\n]\n```"}
+{"id": "B036", "text": "```json\n[\n\t[\"0,0,1000,1000\", \"825,0,1000,1000\", \"825,0,1000,1000\"]\n]\n```"}
+{"id": "B037", "text": "[315, 410, 475, 975], [705, 225, 855, 295], [0, 605, 85, 995]"}
+{"id": "B038", "text": "```json\n[\n\t[\"436,246,715,998\", \"585,365,655,450\"],\n\t[\"685,205,860,998\", \"685,345,715,400\"],\n\t{\"bbox_2d\": [875, 260, 905, 398], \"label\": \"speaker\"}\n]\n```"}
+{"id": "B039", "text": "```json\n[\n\t[\"48,225,675,865\", \"51,225,675,865\"],\n\t[\"675,395,785,655\", \"675,395,785,655\"],\n\t[\"755,415,795,595\", \"755,415,795,595\"]\n]\n```"}
+{"id": "B040", "text": "```json\n[\n\t[\"226,545,345,585\", \"The sun is the main subject, but it's too bright and can be toned down to reduce the glare and improve the overall balance of the image.\", \"226,545,345,585\"],\n\t[\"11,282,58,315\", \"The small cloud in the top left corner is a bit distracting and could be removed to clean up the sky and focus more on the sunset.\", \"11"}
+{"id": "B041", "text": "[505,15,985,935,505,15,985,935], [0,0,1000,1000,0,0,1000,1000], [0,0,1000,1000,0,0,1000,1000]"}
+{"id": "B042", "text": "```json\n[\n\t[\"126,56,305,565\", \"126,56,305,565\"],\n\t[\"665,0,855,185\", \"665,0,855,185\"],\n\t[\"825,450,1000,650\", \"825,450,1000,650\"]\n]\n```"}
+{"id": "B043", "text": "[438,31,655,700], [0,0,278,700], [178,688,1000,1000]"}
+{"id": "B044", "text": "```json\n[\n\t[\"126,250,322,950\", \"126,250,322,950\"],\n\t[\"315,100,495,400\", \"315,100,495,400\"],\n\t{\"bbox_2d\": [485, 267, 655, 960], \"label\": \"person wearing a green jacket\"}\n]\n```"}
+{"id": "B045", "text": "[105,165,660,885],[0,0,1000,650],[640,535,1000,815]]"}
+{"id": "B046", "text": "[529,230,758,998,855,655,998,998]"}
+{"id": "B047", "text": "```json\n[\n\t[\"475,100,750,500\", \"The graffiti on the wall is very colorful and busy, which can be toned down to make the image cleaner and more focused on the main subject.\", \"0,0,200,1000\", \"The graffiti on the left side of the image is very detailed and colorful, which can be toned down to make the image cleaner and more focused on the main subject.\"]\n]\n```"}
+{"id": "B048", "text": "```json\n[\n\t[\"565,0,815,375\", \"575,370,790,495\", \"675,535,815,660\"],\n\t[\"880,0,1000,555\", \"885,0,1000,155\", \"995,425,1000,555\"]\n]\n```"}
+{"id": "B049", "text": "```json\n[\n\t[\"355,135,698,335\", \"The text 'Sursum' is somewhat difficult to read due to the angle and lighting, and could be removed or made more legible to improve the overall clarity of the image.\", \"355,135,698,335\"],\n\t[\"565,65,865,175\", \"The text 'Corda' is also somewhat difficult to read and could be removed or made more legible to improve the"}
+{"id": "B050", "text": "```json\n[\n\t[\"76,85,976,855\", \"855,855,998,998\", \"998,998,998,998\"],\n\t[\"922,645,998,835\", \"835,835,998,998\", \"998,998,998,998\"],\n\t[\"240,905,4"}
+{"id": "B051", "text": "[1, 0, 575, 905], [765, 731, 1000, 999], [795, 705, 825, 731]"}
+{"id": "B052", "text": "[180, 666, 365, 815], [492, 0, 526, 446], [626, 181, 1000, 446]"}
+{"id": "B053", "text": "```json\n[\n\t[40, 178, 696, 745],\n\t[675, 285, 896, 505],\n\t[846, 0, 1000, 755]\n]\n```"}
+{"id": "B054", "text": "[106,615,206,666], [45,541,275,671], [206,615,310,666]"}
+{"id": "B055", "text": "[47,126,845,745], [0,425,150,765], [702,85,807,235]"}
+{"id": "B056", "text": "```json\n[\n\t[\"0,140,650,1000\", \"690,538,955,1000\", \"A man in a light-colored shirt standing in the crowd, his presence is somewhat obstructing the view of the main subject and the background.\"],\n\t[\"425,525,595,998\", \"535,585,605,895\", \"A person wearing a dark shirt and carrying a bag, standing in"}
+{"id": "B057", "text": "```json\n[\n\t[\"305,95,945,925\", \"0,0,305,1000\"],\n\t[\"305,445,495,935\", \"305,445,495,935\"]\n]\n```"}
+{"id": "B058", "text": "[90,65,492,350],[0,265,275,425],[0,745,750,1000]"}
+{"id": "B059", "text": "```json\n[\n\t[\"255,0,882,985\", \"535,185,998,415\", \"535,185,998,415\"],\n\t[\"875,665,965,805\", \"875,665,965,805\", \"875,665,965,805\"],\n\t[\"0,885,135"}
+{"id": "B060", "text": "```json\n[\n\t[\"0,395,542,1000\", \"The rocky foreground is cluttered and detracts from the grandeur of the snowy mountain peaks in the background. Removing or toning down this area would allow the viewer to focus more on the majestic mountains. The rocks are also somewhat out of focus, which can be distracting.\", \"0,395,542,1000\"],\n\t[\"0,0,1000,315\", \"The sky, while beautiful, is quite prominent"}
+{"id": "B061", "text": "```json\n[\n\t[\"296,0,530,945\", \"The main subject of the image is the row of historic buildings, showcasing their architectural details and storefronts, which are the focal point of the image.\"],\n\t[\"0,0,295,865\", \"The left side of the image contains a less detailed and somewhat plain building, which could be toned down or removed to focus more on the more architecturally interesting buildings in the center and right.\"],\n\t[\"530,0,100"}
+{"id": "B062", "text": "```json\n[\n\t[0, 0, 171, 1000],\n\t[140, 350, 212, 562],\n\t[485, 865, 535, 885]\n]\n```"}
+{"id": "B063", "text": "```json\n[\n\t{\"bbox_2d\": [145, 496, 805, 605], \"label\": \"the mountain in the background\"},\n\t{\"bbox_2d\": [0, 0, 955, 1000], \"label\": \"the reflection of the window frame\"},\n\t{\"bbox_2d\": [810, 450, 868, 685], \"label\": \"the utility pole\"}\n]\n```"}
+{"id": "B064", "text": "[376, 245, 442, 580], [485, 220, 595, 555], [815, 395, 845, 450]"}
+{"id": "B065", "text": "```json\n[\n\t[545, 338, 881, 838],\n\t[781, 50, 805, 110],\n\t[815, 740, 925, 845]\n]\n```"}
+{"id": "B066", "text": "[128,325,785,895],[245,142,455,222],[470,150,515,300]"}
+{"id": "B067", "text": "[166,410,305,936],[635,25,695,81],[625,215,730,365]"}
+{"id": "B068", "text": "[144, 325, 466, 600], [642, 479, 1000, 655], [698, 220, 765, 275]"}
+{"id": "B069", "text": "```json\n[\n\t[\"266,354,292,725\", \"The man standing in the foreground is slightly out of focus and draws attention away from the colorful hookahs, which are the main subject of the image. Removing or blurring him would help emphasize the hookahs more effectively.\", \"266,354,292,725\"],\n\t[\"0,354,60,831\", \"The person on the left side of the image is partially visible and somewhat distracting."}
+{"id": "B070", "text": "```json\n[\n\t[\"0,0,1000,1000\", \"550,630,650,680\", \"A small, blurry, and out-of-focus mark on the glass panel, likely a smudge or reflection, which detracts from the clean, modern aesthetic of the escalator.\"],\n\t[\"0,0,1000,1000\", \"0,0,1000,1000\", \"The repetitive, vertical lines of the escalator steps create"}
+{"id": "B071", "text": "```json\n[\n\t{\"bbox_2d\": [411, 145, 895, 684], \"label\": \"main subject\"},\n\t{\"bbox_2d\": [19, 388, 231, 781], \"label\": \"best removal suggestion\"},\n\t{\"bbox_2d\": [0, 305, 166, 762], \"label\": \"second removal suggestion\"}\n]\n```"}
+{"id": "B072", "text": "```json\n[\n\t[\"142,0,998,852\", \"0,785,69,998\", \"0,785,69,998\"],\n\t[\"155,825,265,998\", \"155,825,265,998\", \"155,825,265,998\"],\n\t[\"272,835,355,998"}
+{"id": "B073", "text": "```json\n[\n\t[\"166,105,822,312\", \"The large, bold, red text on the sign is a bit overwhelming and could be toned down to make the image less cluttered.\", \"166,105,822,312\"],\n\t[\"34,96,82,165\", \"The number '68' on the wall is a bit distracting and could be removed to focus more on the bar's entrance.\", \"34,96,82"}
+{"id": "B074", "text": "```json\n[\n\t[\"485,0,1000,1000\", \"The large tree on the right side of the image is somewhat obstructing the view of the background and could be cropped or removed to focus more on the street and the other trees.\", \"0,0,485,1000\"],\n\t[\"0,0,1000,1000\", \"The overcast sky and the general grayness of the image contribute to a somewhat dull and monotonous atmosphere. Adjusting the exposure or"}
+{"id": "B075", "text": "[100,226,650,999],[0,355,85,885],[450,285,1000,765]"}
+{"id": "B076", "text": "[88, 351, 445, 395], [830, 405, 965, 828], [888, 185, 998, 828]"}
+{"id": "B077", "text": "[212, 75, 645, 981], [645, 0, 1000, 100], [0, 0, 212, 1000]"}
+{"id": "B078", "text": "[125,175,385,715],[945,625,985,680],[25,890,65,985]"}
+{"id": "B079", "text": "[145,275,340,999], [0,130,130,999], [725,505,1000,999]"}
+{"id": "B080", "text": "[250, 142, 738, 897], [192, 155, 426, 265], [36, 255, 128, 515]"}
+{"id": "B081", "text": "[1, 471, 235, 855], [25, 0, 275, 855], [265, 125, 395, 215]"}
+{"id": "B082", "text": "```json\n[\n\t[0, 295, 1000, 1000],\n\t[0, 0, 1000, 300],\n\t[845, 260, 865, 305]\n]\n```"}
+{"id": "B083", "text": "```json\n[\n\t[\"296,175,704,998\", \"The main subject is the large, geometric, metallic structure that dominates the foreground, which is the primary focus of the image.\", \"0,0,1000,1000\", \"The entire background, including the tall buildings and the grid of windows, is somewhat distracting as it competes with the foreground structure for attention. Removing or toning down this area would help emphasize the main subject. The background spans the entire image, but focusing on the upper and"}
+{"id": "B084", "text": "```json\n[\n\t[74, 435, 348, 622],\n\t[275, 461, 440, 595],\n\t[450, 418, 660, 575]\n]\n```"}
+{"id": "B085", "text": "[1, 0, 1000, 256], [810, 0, 1000, 275], [0, 0, 1000, 256]"}
+{"id": "B086", "text": "```json\n[\n\t[\"215,250,650,912\", \"The main subject of the image is the storefront with the sign 'MC QUALITY STORES' and the produce displayed outside, which is the focal point of the image.\"],\n\t[\"312,0,1000,775\", \"The large, dark, and blurry object in the upper right corner is distracting and obscures part of the scene. Removing it would improve the composition by allowing a clearer view of the storefront and the surrounding area.\""}
+{"id": "B087", "text": "```json\n[\n\t{\"bbox_2d\": [230, 105, 895, 998], \"label\": \"the building\"},\n\t{\"bbox_2d\": [0, 805, 232, 998], \"label\": \"the distant cityscape\"},\n\t{\"bbox_2d\": [895, 805, 1000, 998], \"label\": \"the distant cityscape\"}\n]\n```"}
+{"id": "B088", "text": "```json\n[\n\t[10, 365, 998, 650],\n\t[0, 0, 1000, 312],\n\t[0, 650, 1000, 1000]\n]\n```"}
+{"id": "B089", "text": "```json\n[\n\t[0, 630, 1000, 1000],\n\t[0, 0, 1000, 620],\n\t[895, 530, 1000, 635]\n]\n```"}
+{"id": "B090", "text": "[45,135,385,895], [360,40,625,165], [485,495,585,855]"}
+{"id": "B091", "text": "[575,355,680,588],\n[128,0,1000,515],\n[0,0,135,250]"}
+{"id": "B092", "text": "```json\n[\n\t[\"356,335,598,521\", \"The sign 'SHARON PARK' is slightly tilted and could be straightened for a more professional look.\", \"356,335,598,521\"],\n\t[\"735,315,885,355\", \"The picnic table in the background is somewhat out of focus and could be removed to reduce visual clutter.\", \"735,315,885,355\"],"}
+{"id": "B093", "text": "[130,206,995,997,0,0,1000,1000],[0,435,1000,645,0,435,1000,645],[0,666,105,998,0,666,105,998]]"}
+{"id": "B094", "text": "[15,55,945,999],[0,0,1000,1000],[0,0,1000,1000]"}
+{"id": "B095", "text": "```json\n[\n\t[\"388,395,585,575\", \"The statue in the niche is the main subject, but the surrounding stone wall and niche frame are somewhat distracting and could be toned down to focus more on the statue itself.\", \"388,395,585,575\"],\n\t[\"855,0,1000,250\", \"The window on the right side of the image is a bit distracting as it draws attention away from the statue. Removing or toning"}
+{"id": "B096", "text": "```json\n[\n\t[\"335,395,650,885\", \"The baby is the main subject of the image, lying in the incubator with medical equipment attached. This is the central focus of the photo, capturing the infant's condition and the medical care they are receiving.\", \"335,395,650,885\"],\n\t[\"0,0,215,355\", \"The medical monitor in the top left corner is a bit distracting as it draws attention away from the baby."}
+{"id": "B097", "text": "```json\n[\n\t[125, 175, 745, 655],\n\t[0, 0, 1000, 1000],\n\t[0, 0, 1000, 1000]\n]\n```"}
+{"id": "B098", "text": "[222, 242, 368, 425], [388, 0, 455, 125], [695, 156, 815, 345]"}
+{"id": "B099", "text": "```json\n[\n\t[\"0,120,1000,956\", \"0,0,1000,1000\", \"672,108,868,108\"]\n]\n```"}
+{"id": "B100", "text": "```json\n[\n\t[0, 0, 375, 998],\n\t[465, 525, 534, 912],\n\t[598, 567, 665, 925]\n]\n```"}
+{"id": "B101", "text": "[125,75,650,998],[0,0,395,181],[395,0,588,60]"}
+{"id": "B102", "text": "```json\n[\n\t[\"0,0,715,998\", \"500,425,600,533\"],\n\t[\"0,0,715,998\", \"665,365,755,460\"]\n]\n```"}
+{"id": "B103", "text": "[173,115,860,998],[0,0,1000,1000],[0,0,525,1000]"}
+{"id": "B104", "text": "```json\n[\n\t[\"305,565,830,998\", \"The main subject is the DJ equipment, which is the central focus of the image.\", \"0,0,225,496\", \"The cluttered cables and equipment on the left side are distracting and could be removed to clean up the composition.\"],\n\t[\"335,315,620,565\", \"The 'HOT and SEXY' sign is a bit distracting and could be toned down or removed to focus more"}
+{"id": "B105", "text": "```json\n[\n\t[\"150,45,950,985\", \"150,45,950,985\"],\n\t[\"595,305,815,365\", \"595,305,815,365\"],\n\t[\"875,330,1000,595\", \"875,330,1000,595\"]\n]\n```"}
+{"id": "B106", "text": "```json\n[\n\t[\"690, 465, 835, 635\", \"The construction cranes and scaffolding around the cathedral are visually cluttering the scene and detract from the architectural beauty of the cathedral itself. Removing them would allow the cathedral's intricate design to stand out more clearly against the cityscape.\"],\n\t[\"0, 0, 545, 255\", \"The tree branch in the top left corner is an unnecessary element that obstructs the view of the sky and the city. Removing it"}
+{"id": "B107", "text": "[235, 365, 455, 450], [735, 365, 955, 450], [735, 450, 955, 535]"}
+{"id": "B108", "text": "```json\n[\n\t[\"122,425,532,700\", \"258,125,1000,250\", \"258,125,1000,250\"],\n\t[\"115,425,532,700\", \"0,0,1000,1000\", \"0,0,1000,1000\"],\n\t[\"115,425,5"}
+{"id": "B109", "text": "```json\n[\n\t[\"320,355,368,500\", \"The tall, isolated standing stone in the middle ground is a bit too prominent and draws the eye away from the more interesting group of stones in the distance. Softening or removing it would help focus attention on the main subject.\", \"810,415,888,465\"],\n\t[\"28,445,80,515\", \"The solitary, low-lying stone on the far left is somewhat out of place"}
+{"id": "B110", "text": "```json\n[\n\t[\"246,766,288,821\", \"The bright green object in the lower left foreground is a strong visual distraction that pulls the eye away from the geological formations.\"],\n\t[\"875,421,925,476\", \"The bright green object on the right side is a significant visual distraction that detracts from the natural, earthy tones of the rock face.\"],\n\t[\"335,531,370,576\", \"The bright"}
+{"id": "B111", "text": "[470, 335, 905, 835], [60, 745, 578, 999], [865, 755, 1000, 925]"}
+{"id": "B112", "text": "```json\n[\n\t{\"bbox_2d\": [48, 192, 965, 992], \"label\": \"bed\"},\n\t{\"bbox_2d\": [915, 475, 1000, 542], \"label\": \"distracting phone\"},\n\t{\"bbox_2d\": [275, 375, 405, 475], \"label\": \"distracting nightstand\"}\n]\n```"}
+{"id": "B113", "text": "```json\n[\n\t[\"325,595,650,998\", \"The person in the foreground is the main subject, but the bright light and overexposed sky above them are distracting and reduce the overall image quality. Removing or toning down the bright sky would help focus more on the person and the vineyard.\"],\n\t[\"0,0,605,295\", \"The bright, overexposed sky at the top of the image is very distracting and washes out the details of the vineyard. Removing or"}
+{"id": "B114", "text": "```json\n[\n\t[\"355,0,1000,675\", \"The bright, overexposed sky area at the top of the image, which washes out the details of the tree branches and leaves, making the scene look less vibrant and natural.\", \"550,0,1000,250\"],\n\t[\"0,0,550,595\", \"The dense, somewhat cluttered foliage on the left side of the image, which can distract from the main subject and the path, making the"}
+{"id": "B115", "text": "```json\n[\n\t{\"bbox_2d\": [845, 335, 999, 412], \"label\": \"the main subject\"},\n\t{\"bbox_2d\": [0, 752, 395, 998], \"label\": \"the car in the foreground\"},\n\t{\"bbox_2d\": [0, 615, 485, 785], \"label\": \"the blurry car\"}\n]\n```"}
+{"id": "B116", "text": "```json\n[\n\t[\"356,404,635,998\", \"295,0,500,650\"],\n\t[\"205,467,435,765\", \"0,0,435,998\"]\n]\n```"}
+{"id": "B117", "text": "```json\n[\n\t{\"bbox_2d\": [0, 675, 750, 999], \"label\": \"a white airplane with blue and red accents\"},\n\t{\"bbox_2d\": [731, 575, 778, 850], \"label\": \"a tall light pole\"},\n\t{\"bbox_2d\": [0, 0, 1000, 762], \"label\": \"a cloudy sky\"}\n]\n```"}
+{"id": "B118", "text": "[168,345,780,565],[0,0,55,740],[345,0,375,675]"}
+{"id": "B119", "text": "```json\n[\n\t[\"238,140,754,835\", \"238,140,754,835\"],\n\t[\"445,375,525,585\", \"445,375,525,585\"],\n\t[\"238,485,575,835\", \"238,485,575,835\"]\n]\n```"}
+{"id": "B120", "text": "[222, 189, 770, 950], [0, 535, 1000, 1000], [0, 0, 1000, 696]"}
+{"id": "B121", "text": "```json\n[\n\t[385, 445, 465, 795],\n\t[735, 835, 835, 985],\n\t[0, 785, 1000, 1000]\n]\n```"}
+{"id": "B122", "text": "[175, 355, 250, 450], [0, 250, 250, 650], [0, 0, 1000, 1000]"}
+{"id": "B123", "text": "```json\n[\n\t[\"330,306,656,865\", \"615,265,915,865\", \"785,550,998,865\"],\n\t[\"0,283,335,945\", \"0,0,565,350\", \"0,0,565,350\"],\n\t[\"775,195,1000,550\","}
+{"id": "B124", "text": "[175,50,792,999],[0,0,400,845],[625,795,685,999]"}
+{"id": "B125", "text": "```json\n[\n\t[\"0,130,725,855\", \"0,0,1000,1000\", \"0,0,1000,1000\"]\n]\n```"}
+{"id": "B126", "text": "```json\n[\n\t[\"336,171,771,825\", \"336,171,771,825\"],\n\t[\"212,0,690,425\", \"212,0,690,425\"],\n\t[\"212,0,690,425\"]\n]\n```"}
+{"id": "B127", "text": "[180,335,295,435], [0,380,50,455], [54,395,175,455]"}
+{"id": "B128", "text": "[256,524,465,748], [0,125,151,896], [864,125,1000,896]"}

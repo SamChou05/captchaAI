@@ -1,0 +1,865 @@
+{
+  "weights": {
+    "always": 1.0,
+    "bit": 0.3373015873015873,
+    "point_hit": 0.1388888888888889,
+    "conf_soft": 0.7876984126984127,
+    "conf_yes": 0.9087301587301587,
+    "conf_strict": 0.6666666666666666,
+    "old_mean": 0.33410021415973795,
+    "old_same": 0.3408002989555326,
+    "old_nearest": 0.38095238095238093,
+    "old_point": 0.09304210609684811
+  },
+  "metrics": {
+    "meta": {
+      "nonempty": 1218,
+      "eligible": 462,
+      "strict": 345,
+      "photos": 255,
+      "workers": 75
+    },
+    "base": {
+      "rates": {
+        "cold_always": [
+          10.078,
+          26.5693
+        ],
+        "cold_bit": [
+          10.9278,
+          28.8095
+        ],
+        "cold_point_hit": [
+          10.9713,
+          28.9242
+        ],
+        "cold_conf_soft": [
+          9.2635,
+          24.4221
+        ],
+        "cold_conf_yes": [
+          9.5337,
+          25.1342
+        ],
+        "cold_conf_strict": [
+          8.8399,
+          23.3052
+        ],
+        "cold_old_mean": [
+          10.6823,
+          28.1623
+        ],
+        "cold_old_same": [
+          11.0747,
+          29.197
+        ],
+        "cold_old_nearest": [
+          11.1199,
+          29.316
+        ],
+        "cold_old_point": [
+          10.3259,
+          27.2229
+        ],
+        "cold_shuffle": [
+          9.6847,
+          25.5325
+        ],
+        "cold_similar_shuffle": [
+          9.9713,
+          26.2879
+        ],
+        "history_always": [
+          11.6946,
+          30.8312
+        ],
+        "history_bit": [
+          13.8826,
+          36.5996
+        ],
+        "history_point_hit": [
+          14.069,
+          37.0909
+        ],
+        "history_conf_soft": [
+          11.5903,
+          30.5563
+        ],
+        "history_conf_yes": [
+          11.5501,
+          30.4502
+        ],
+        "history_conf_strict": [
+          11.6782,
+          30.7879
+        ],
+        "history_old_mean": [
+          13.6585,
+          36.0087
+        ],
+        "history_old_same": [
+          14.3768,
+          37.9026
+        ],
+        "history_old_nearest": [
+          14.523,
+          38.2879
+        ],
+        "history_old_point": [
+          12.7742,
+          33.6775
+        ],
+        "history_shuffle": [
+          11.0993,
+          29.2619
+        ],
+        "history_similar_shuffle": [
+          12.5443,
+          33.0714
+        ]
+      },
+      "effects": {
+        "cold_bit−cold_always": {
+          "all": [
+            0.8498,
+            0.0987,
+            1.6436
+          ],
+          "eligible": [
+            2.2403,
+            0.269,
+            4.3381
+          ],
+          "photo_worker": [
+            0.8498,
+            -0.2085,
+            2.1284
+          ]
+        },
+        "cold_bit−cold_point_hit": {
+          "all": [
+            -0.0435,
+            -0.8689,
+            0.7793
+          ],
+          "eligible": [
+            -0.1147,
+            -2.2649,
+            2.0667
+          ],
+          "photo_worker": [
+            -0.0435,
+            -1.2377,
+            1.2149
+          ]
+        },
+        "cold_bit−cold_conf_soft": {
+          "all": [
+            1.6642,
+            0.7593,
+            2.6536
+          ],
+          "eligible": [
+            4.3874,
+            2.0207,
+            6.9642
+          ],
+          "photo_worker": [
+            1.6642,
+            0.3309,
+            3.4433
+          ]
+        },
+        "cold_bit−cold_conf_yes": {
+          "all": [
+            1.3941,
+            0.55,
+            2.3029
+          ],
+          "eligible": [
+            3.6753,
+            1.4682,
+            6.0601
+          ],
+          "photo_worker": [
+            1.3941,
+            0.1541,
+            3.0063
+          ]
+        },
+        "cold_bit−cold_conf_strict": {
+          "all": [
+            2.0878,
+            1.0778,
+            3.1699
+          ],
+          "eligible": [
+            5.5043,
+            2.8741,
+            8.3297
+          ],
+          "photo_worker": [
+            2.0878,
+            0.5914,
+            4.0572
+          ]
+        },
+        "cold_bit−cold_old_mean": {
+          "all": [
+            0.2455,
+            -0.2705,
+            0.7909
+          ],
+          "eligible": [
+            0.6472,
+            -0.7165,
+            2.1025
+          ],
+          "photo_worker": [
+            0.2455,
+            -0.5344,
+            1.1495
+          ]
+        },
+        "cold_bit−cold_old_same": {
+          "all": [
+            -0.147,
+            -0.5985,
+            0.3012
+          ],
+          "eligible": [
+            -0.3874,
+            -1.5739,
+            0.7962
+          ],
+          "photo_worker": [
+            -0.147,
+            -0.8795,
+            0.5908
+          ]
+        },
+        "cold_bit−cold_old_nearest": {
+          "all": [
+            -0.1921,
+            -0.6848,
+            0.293
+          ],
+          "eligible": [
+            -0.5065,
+            -1.8115,
+            0.7769
+          ],
+          "photo_worker": [
+            -0.1921,
+            -1.0127,
+            0.5896
+          ]
+        },
+        "cold_bit−cold_old_point": {
+          "all": [
+            0.6018,
+            -0.2378,
+            1.4262
+          ],
+          "eligible": [
+            1.5866,
+            -0.6219,
+            3.7667
+          ],
+          "photo_worker": [
+            0.6018,
+            -0.5784,
+            1.9224
+          ]
+        },
+        "cold_bit−cold_shuffle": {
+          "all": [
+            1.243,
+            0.5929,
+            1.9408
+          ],
+          "eligible": [
+            3.2771,
+            1.5909,
+            5.103
+          ],
+          "photo_worker": [
+            1.243,
+            0.2846,
+            2.4559
+          ]
+        },
+        "cold_bit−cold_similar_shuffle": {
+          "all": [
+            0.9565,
+            0.3614,
+            1.6116
+          ],
+          "eligible": [
+            2.5216,
+            0.963,
+            4.1859
+          ],
+          "photo_worker": [
+            0.9565,
+            0.0612,
+            2.0822
+          ]
+        },
+        "history_bit−history_always": {
+          "all": [
+            2.188,
+            1.1442,
+            3.3469
+          ],
+          "eligible": [
+            5.7684,
+            3.0869,
+            8.6875
+          ],
+          "photo_worker": [
+            2.188,
+            0.7376,
+            3.8691
+          ]
+        },
+        "history_bit−history_point_hit": {
+          "all": [
+            -0.1864,
+            -0.9606,
+            0.583
+          ],
+          "eligible": [
+            -0.4913,
+            -2.5496,
+            1.5491
+          ],
+          "photo_worker": [
+            -0.1864,
+            -1.4067,
+            1.1557
+          ]
+        },
+        "history_bit−history_conf_soft": {
+          "all": [
+            2.2923,
+            1.2362,
+            3.4564
+          ],
+          "eligible": [
+            6.0433,
+            3.3542,
+            9.0043
+          ],
+          "photo_worker": [
+            2.2923,
+            0.8623,
+            4.0688
+          ]
+        },
+        "history_bit−history_conf_yes": {
+          "all": [
+            2.3325,
+            1.2625,
+            3.5004
+          ],
+          "eligible": [
+            6.1494,
+            3.3848,
+            9.1223
+          ],
+          "photo_worker": [
+            2.3325,
+            0.893,
+            4.1149
+          ]
+        },
+        "history_bit−history_conf_strict": {
+          "all": [
+            2.2044,
+            1.1807,
+            3.3518
+          ],
+          "eligible": [
+            5.8117,
+            3.1481,
+            8.7649
+          ],
+          "photo_worker": [
+            2.2044,
+            0.7412,
+            3.9846
+          ]
+        },
+        "history_bit−history_old_mean": {
+          "all": [
+            0.2241,
+            -0.2806,
+            0.7316
+          ],
+          "eligible": [
+            0.5909,
+            -0.7361,
+            1.9583
+          ],
+          "photo_worker": [
+            0.2241,
+            -0.5493,
+            1.0999
+          ]
+        },
+        "history_bit−history_old_same": {
+          "all": [
+            -0.4943,
+            -1.0398,
+            0.0369
+          ],
+          "eligible": [
+            -1.303,
+            -2.715,
+            0.0981
+          ],
+          "photo_worker": [
+            -0.4943,
+            -1.4066,
+            0.3542
+          ]
+        },
+        "history_bit−history_old_nearest": {
+          "all": [
+            -0.6404,
+            -1.1531,
+            -0.1239
+          ],
+          "eligible": [
+            -1.6883,
+            -3.0377,
+            -0.3373
+          ],
+          "photo_worker": [
+            -0.6404,
+            -1.5108,
+            0.1696
+          ]
+        },
+        "history_bit−history_old_point": {
+          "all": [
+            1.1084,
+            -0.1838,
+            2.446
+          ],
+          "eligible": [
+            2.9221,
+            -0.476,
+            6.5094
+          ],
+          "photo_worker": [
+            1.1084,
+            -0.8403,
+            3.4797
+          ]
+        },
+        "history_bit−history_shuffle": {
+          "all": [
+            2.7833,
+            1.8467,
+            3.8222
+          ],
+          "eligible": [
+            7.3377,
+            4.9538,
+            9.8572
+          ],
+          "photo_worker": [
+            2.7833,
+            1.4813,
+            4.3594
+          ]
+        },
+        "history_bit−history_similar_shuffle": {
+          "all": [
+            1.3383,
+            0.7516,
+            1.9822
+          ],
+          "eligible": [
+            3.5281,
+            2.0221,
+            5.185
+          ],
+          "photo_worker": [
+            1.3383,
+            0.4652,
+            2.3738
+          ]
+        }
+      }
+    },
+    "strict": {
+      "rates": {
+        "cold_always": [
+          8.7635,
+          30.9391
+        ],
+        "cold_bit": [
+          9.1297,
+          32.2319
+        ],
+        "cold_point_hit": [
+          8.821,
+          31.142
+        ],
+        "cold_conf_soft": [
+          8.142,
+          28.7449
+        ],
+        "cold_conf_yes": [
+          8.3719,
+          29.5565
+        ],
+        "cold_conf_strict": [
+          7.7529,
+          27.371
+        ],
+        "cold_old_mean": [
+          9.2192,
+          32.5478
+        ],
+        "cold_old_same": [
+          9.4532,
+          33.3739
+        ],
+        "cold_old_nearest": [
+          9.5057,
+          33.5594
+        ],
+        "cold_old_point": [
+          8.5903,
+          30.3275
+        ],
+        "cold_shuffle": [
+          8.3284,
+          29.4029
+        ],
+        "cold_similar_shuffle": [
+          8.61,
+          30.3971
+        ],
+        "history_always": [
+          9.8342,
+          34.7188
+        ],
+        "history_bit": [
+          11.0107,
+          38.8725
+        ],
+        "history_point_hit": [
+          10.9442,
+          38.6377
+        ],
+        "history_conf_soft": [
+          9.7455,
+          34.4058
+        ],
+        "history_conf_yes": [
+          9.7553,
+          34.4406
+        ],
+        "history_conf_strict": [
+          9.7397,
+          34.3855
+        ],
+        "history_old_mean": [
+          10.7668,
+          38.0116
+        ],
+        "history_old_same": [
+          11.3785,
+          40.171
+        ],
+        "history_old_nearest": [
+          11.5238,
+          40.6841
+        ],
+        "history_old_point": [
+          9.6839,
+          34.1884
+        ],
+        "history_shuffle": [
+          9.2397,
+          32.6203
+        ],
+        "history_similar_shuffle": [
+          10.2192,
+          36.0783
+        ]
+      },
+      "effects": {
+        "cold_bit−cold_always": {
+          "all": [
+            0.3662,
+            -0.2615,
+            1.0008
+          ],
+          "eligible": [
+            1.2928,
+            -0.9327,
+            3.5015
+          ]
+        },
+        "cold_bit−cold_point_hit": {
+          "all": [
+            0.3087,
+            -0.4675,
+            1.1212
+          ],
+          "eligible": [
+            1.0899,
+            -1.6321,
+            3.9272
+          ]
+        },
+        "cold_bit−cold_conf_soft": {
+          "all": [
+            0.9877,
+            0.2163,
+            1.8104
+          ],
+          "eligible": [
+            3.487,
+            0.7765,
+            6.2928
+          ]
+        },
+        "cold_bit−cold_conf_yes": {
+          "all": [
+            0.7578,
+            0.0312,
+            1.4971
+          ],
+          "eligible": [
+            2.6754,
+            0.1175,
+            5.236
+          ]
+        },
+        "cold_bit−cold_conf_strict": {
+          "all": [
+            1.3768,
+            0.5065,
+            2.2781
+          ],
+          "eligible": [
+            4.8609,
+            1.8098,
+            8.0221
+          ]
+        },
+        "cold_bit−cold_old_mean": {
+          "all": [
+            -0.0895,
+            -0.5144,
+            0.3292
+          ],
+          "eligible": [
+            -0.3159,
+            -1.8362,
+            1.1372
+          ]
+        },
+        "cold_bit−cold_old_same": {
+          "all": [
+            -0.3235,
+            -0.7135,
+            0.0326
+          ],
+          "eligible": [
+            -1.142,
+            -2.509,
+            0.115
+          ]
+        },
+        "cold_bit−cold_old_nearest": {
+          "all": [
+            -0.376,
+            -0.8071,
+            0.0231
+          ],
+          "eligible": [
+            -1.3275,
+            -2.8643,
+            0.0794
+          ]
+        },
+        "cold_bit−cold_old_point": {
+          "all": [
+            0.5394,
+            -0.2561,
+            1.3564
+          ],
+          "eligible": [
+            1.9043,
+            -0.9217,
+            4.7582
+          ]
+        },
+        "cold_bit−cold_shuffle": {
+          "all": [
+            0.8013,
+            0.2588,
+            1.3799
+          ],
+          "eligible": [
+            2.829,
+            0.9114,
+            4.8001
+          ]
+        },
+        "cold_bit−cold_similar_shuffle": {
+          "all": [
+            0.5197,
+            0.0474,
+            1.0035
+          ],
+          "eligible": [
+            1.8348,
+            0.1587,
+            3.5773
+          ]
+        },
+        "history_bit−history_always": {
+          "all": [
+            1.1765,
+            0.4057,
+            1.9579
+          ],
+          "eligible": [
+            4.1536,
+            1.4793,
+            6.7821
+          ]
+        },
+        "history_bit−history_point_hit": {
+          "all": [
+            0.0665,
+            -0.6736,
+            0.7896
+          ],
+          "eligible": [
+            0.2348,
+            -2.3552,
+            2.791
+          ]
+        },
+        "history_bit−history_conf_soft": {
+          "all": [
+            1.2652,
+            0.5128,
+            2.0217
+          ],
+          "eligible": [
+            4.4667,
+            1.8412,
+            7.0669
+          ]
+        },
+        "history_bit−history_conf_yes": {
+          "all": [
+            1.2553,
+            0.495,
+            2.0118
+          ],
+          "eligible": [
+            4.4319,
+            1.7846,
+            7.0332
+          ]
+        },
+        "history_bit−history_conf_strict": {
+          "all": [
+            1.2709,
+            0.5393,
+            2.0248
+          ],
+          "eligible": [
+            4.487,
+            1.9103,
+            7.14
+          ]
+        },
+        "history_bit−history_old_mean": {
+          "all": [
+            0.2438,
+            -0.2221,
+            0.7311
+          ],
+          "eligible": [
+            0.8609,
+            -0.7972,
+            2.5871
+          ]
+        },
+        "history_bit−history_old_same": {
+          "all": [
+            -0.3678,
+            -0.8509,
+            0.1028
+          ],
+          "eligible": [
+            -1.2986,
+            -3.006,
+            0.3625
+          ]
+        },
+        "history_bit−history_old_nearest": {
+          "all": [
+            -0.5131,
+            -0.9826,
+            -0.0642
+          ],
+          "eligible": [
+            -1.8116,
+            -3.4325,
+            -0.2361
+          ]
+        },
+        "history_bit−history_old_point": {
+          "all": [
+            1.3268,
+            0.1525,
+            2.544
+          ],
+          "eligible": [
+            4.6841,
+            0.5461,
+            9.0388
+          ]
+        },
+        "history_bit−history_shuffle": {
+          "all": [
+            1.7709,
+            1.0293,
+            2.5599
+          ],
+          "eligible": [
+            6.2522,
+            3.784,
+            8.7642
+          ]
+        },
+        "history_bit−history_similar_shuffle": {
+          "all": [
+            0.7915,
+            0.3194,
+            1.2751
+          ],
+          "eligible": [
+            2.7942,
+            1.1395,
+            4.4588
+          ]
+        }
+      }
+    }
+  }
+}

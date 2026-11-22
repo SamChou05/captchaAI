@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Photo cleanup · One tap</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#eff3f2;color:#142e2b;font:1rem/1.45 system-ui,sans-serif;color-scheme:light}
+  main{max-width:36rem;margin:clamp(0px,4vh,40px) auto;padding:clamp(14px,3vw,26px);background:white;border-radius:1.2rem;box-shadow:0 8px 40px #123b3010}
+  header{display:flex;align-items:center;justify-content:space-between;color:#365753;font-size:.875rem;font-weight:650}
+  .mark{display:inline-block;background:#136753;padding:3px;color:white;border-radius:6px;margin-right:6px}
+  h1{font-size:clamp(1.5rem,5vw,1.95rem);letter-spacing:-.035em;line-height:1.15;margin:1rem 0 .35rem}
+  #hint{margin:0 0 1rem;color:#365753}
+  #stage{display:flex;align-items:center;justify-content:center;background:#142320;border-radius:12px;overflow:hidden}
+  #frame{position:relative;width:fit-content;max-width:100%}
+  img{display:block;cursor:crosshair;max-width:100%;max-height:min(47vh,400px);max-height:min(47svh,400px);width:auto;height:auto;user-select:none}
+  img[aria-disabled=true]{cursor:default}
+  #ring{position:absolute;transform:translate(-50%,-50%);width:26px;height:26px;border:3px solid white;box-shadow:0 0 0 2px #142320,inset 0 0 0 1px #142320;border-radius:100%;pointer-events:none}
+  .row{display:flex;gap:8px;margin-top:12px}
+  [hidden]{display:none !important}
+  :focus-visible{outline:3px solid #145fe0;outline-offset:2px}
+  img:focus-visible{outline-offset:-3px}
+  button{flex:1;cursor:pointer;padding:.65rem .35rem;border:1px solid #a9bfb9;border-radius:9px;background:white;color:#173f37;font:600 1rem system-ui;min-height:44px}
+  #keep{flex:1.6}
+  button:hover{background:#eff8f5}
+  #another{background:#126555;color:white;border-color:#126555}
+  button:disabled{opacity:.55;cursor:default}
+  #note,#privacy,details{font-size:.875rem;color:#365753}
+  #privacy{margin:.95rem 0 0}
+  details{border-top:1px solid #d9e3df;margin-top:.75rem;padding-top:.6rem}
+  summary{cursor:pointer;padding:.25rem 0}
+  details p{margin:.5rem 0}
+  label{display:block}
+  #save{margin-top:.6rem;padding-inline:.85rem}
+  @media(max-width:600px){main{margin:0 auto;min-height:100svh;border-radius:0}}
+  @media(max-height:480px){main{margin:0 auto;padding:10px}h1{margin-top:.3rem}#hint{margin-bottom:.35rem}}
+</style>
+<main>
+  <header><span><span class="mark" aria-hidden="true">◩</span> Photo cleanup</span><span>One tap</span></header>
+  <div aria-live="polite"><h1 id="title">Tap one thing you’d remove.</h1>
+  <p id="hint">Like the photo as it is? Choose “Keep as is.”</p></div>
+  <div id="stage"><div id="frame">
+    <img id="photo" alt="" role="button" aria-label="Choose a spot. Arrow keys move the ring, Enter selects." tabindex="0" draggable="false">
+    <span id="ring" hidden></span>
+  </div></div>
+  <div id="choices" class="row">
+    <button id="keep" disabled>Keep as is</button><button id="unsure" disabled>Unsure</button><button id="skip" disabled>Skip</button>
+  </div>
+  <div id="done" class="row" hidden><button id="another">Try another photo</button></div>
+  <p id="privacy">Local preview. Nothing is sent or saved automatically.</p>
+  <details id="info">
+    <summary>Study details and optional export</summary>
+    <p>We’re testing which photo cleanup suggestions people want. There’s no correct answer. The photo stays unchanged. With a keyboard, focus the photo, aim with arrow keys and press Enter. You can skip any photo.</p>
+    <p>Choices, positions, order, input method, time and interruptions stay in this tab until you clear them or close it. This preview doesn’t check that you’re human or train a model.</p>
+    <label><input id="agree" type="checkbox"> I want to save my responses to a file on my device.</label>
+    <button id="save" disabled>Save responses</button> <button id="clear">Clear responses</button>
+    <p id="note" role="status"></p>
+  </details>
+</main>
+<script>
+const photos = /*PHOTOS*/[];
+const $ = id => document.getElementById(id);
+const img = $('photo'), ring = $('ring'), choices = $('choices'), responses = [];
+const promptText = $('title').textContent, promptHint = $('hint').textContent;
+const clamp = v => Math.max(0,Math.min(1,v));
+let i = 0, started = null, interrupted = false, aim = null;
+for(let j=photos.length-1;j>0;j--){
+  const k=Math.floor(Math.random()*(j+1));
+  [photos[j],photos[k]]=[photos[k],photos[j]];
+}
+function showRing(x,y){
+  ring.style.left=x*100+'%';ring.style.top=y*100+'%';ring.hidden=false;
+}
+function updateSave(){ $('save').disabled=!$('agree').checked || responses.length===0 }
+function present(){
+  started=null;aim=null;ring.hidden=true;
+  $('title').textContent=promptText;$('hint').textContent=promptHint;
+  choices.hidden=false;$('done').hidden=true;
+  for(const b of choices.children)b.disabled=true;
+  img.setAttribute('aria-disabled','true');
+  img.onload=()=>requestAnimationFrame(()=>{
+    started=performance.now();interrupted=document.hidden || $('info').open;
+    for(const b of choices.children)b.disabled=false;
+    img.setAttribute('aria-disabled','false');img.tabIndex=0;
+  });
+  img.onerror=()=>{ $('hint').textContent='Couldn’t load this photo. Reopen the preview.' };
+  img.src=photos[i].data;
+}
+function answer(action,method,point=null){
+  if(started===null)return;
+  const ms=Math.round(performance.now()-started);started=null;
+  responses.push({photo:photos[i].name,round:i+1,action,point,method,ms,interrupted});
+  if(point)showRing(...point);else ring.hidden=true;
+  choices.hidden=true;$('done').hidden=false;img.setAttribute('aria-disabled','true');img.tabIndex=-1;
+  $('title').textContent={remove:'You picked this spot.',keep:'Keep it as is.',unsure:'Marked as unsure.',skip:'Photo skipped.'}[action];
+  const last=i===photos.length-1;
+  $('hint').textContent=last?'That’s the last photo. You’re done.':'That’s the whole task. Another photo is optional.';
+  $('another').hidden=last;
+  if(method==='keyboard') (last?document.querySelector('summary'):$('another')).focus();
+  updateSave();
+}
+img.onclick=e=>{
+  if(!e.detail && !e.pointerType){answer('remove','keyboard',aim || [.5,.5]);return}
+  const r=img.getBoundingClientRect();
+  answer('remove',e.pointerType || 'pointer',[clamp((e.clientX-r.left)/r.width),clamp((e.clientY-r.top)/r.height)]);
+};
+img.onkeydown=e=>{
+  if(started===null)return;
+  const v={ArrowUp:[0,-1],ArrowDown:[0,1],ArrowLeft:[-1,0],ArrowRight:[1,0]}[e.key];
+  if(v){e.preventDefault();aim=(aim||[.5,.5]).map((n,j)=>clamp(n+.025*v[j]));showRing(...aim)}
+  if(e.key==='Enter'||e.key===' '){e.preventDefault();answer('remove','keyboard',aim||[.5,.5])}
+};
+for(const b of choices.children)b.onclick=e=>answer(b.id,e.detail?(e.pointerType||'pointer'):'keyboard');
+$('another').onclick=e=>{if(started===null&&i<photos.length-1){i++;present();if(!e.detail)img.focus()}};
+document.addEventListener('visibilitychange',()=>{if(document.hidden)interrupted=true});
+window.addEventListener('blur',()=>{interrupted=true});
+$('info').ontoggle=()=>{if($('info').open)interrupted=true};
+$('agree').onchange=updateSave;
+$('save').onclick=()=>{
+  if(!$('agree').checked||!responses.length)return;
+  const data=JSON.stringify({study:'photo-cleanup-preview-v1',responses},null,2);
+  const url=URL.createObjectURL(new Blob([data],{type:'application/json'}));
+  const a=document.createElement('a');a.href=url;a.download='photo-cleanup.json';a.click();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+};
+$('clear').onclick=()=>{
+  responses.length=0;$('agree').checked=false;updateSave();
+  if(choices.hidden){ring.hidden=true;$('title').textContent='Responses cleared.'}
+  $('note').textContent='Cleared responses in this tab. Files already saved on your device are unchanged.';
+};
+if(photos.length)present();else $('hint').textContent='Open the packaged photo preview to play.';
+</script>
+</html>

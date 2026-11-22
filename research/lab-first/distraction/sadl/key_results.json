@@ -1,0 +1,99 @@
+{
+  "n": 29,
+  "n_positive": [
+    0,
+    10,
+    12,
+    7
+  ],
+  "identify": 12,
+  "changed": 5,
+  "counts": {
+    "always_leave": {
+      "passed": 29.0,
+      "correct": 0.0,
+      "abstain": 29.0,
+      "valid_pick": 0.0,
+      "mixed_passed": 22.0,
+      "mixed_correct": 0.0,
+      "correct_no_d": 0.0
+    },
+    "random": {
+      "passed": 23.20000000000001,
+      "correct": 11.0,
+      "abstain": 5.8000000000000025,
+      "valid_pick": 11.0,
+      "mixed_passed": 17.600000000000005,
+      "mixed_correct": 6.800000000000002,
+      "correct_no_d": 0.0
+    },
+    "uniform_objects": {
+      "passed": 21.75,
+      "correct": 13.75,
+      "abstain": 0.0,
+      "valid_pick": 13.75,
+      "mixed_passed": 16.5,
+      "mixed_correct": 8.5,
+      "correct_no_d": 0.0
+    },
+    "smallest": {
+      "passed": 27.0,
+      "correct": 15.0,
+      "abstain": 0.0,
+      "valid_pick": 15.0,
+      "mixed_passed": 20.0,
+      "mixed_correct": 8.0,
+      "correct_no_d": 0.0
+    },
+    "named": {
+      "passed": 20.0,
+      "correct": 7.0,
+      "abstain": 2.0,
+      "valid_pick": 7.0,
+      "mixed_passed": 17.0,
+      "mixed_correct": 4.0,
+      "correct_no_d": 0.0
+    },
+    "unnamed": {
+      "passed": 20.0,
+      "correct": 8.0,
+      "abstain": 1.0,
+      "valid_pick": 8.0,
+      "mixed_passed": 17.0,
+      "mixed_correct": 5.0,
+      "correct_no_d": 0.0
+    },
+    "codex": {
+      "passed": 28.0,
+      "correct": 24.0,
+      "abstain": 1.0,
+      "valid_pick": 24.0,
+      "mixed_passed": 22.0,
+      "mixed_correct": 18.0,
+      "correct_no_d": 0.0
+    },
+    "graded_subject_supplied": {
+      "passed": 29.0,
+      "correct": 27.0,
+      "abstain": 1.0,
+      "valid_pick": 27.0,
+      "mixed_passed": 22.0,
+      "mixed_correct": 20.0,
+      "correct_no_d": 0.0
+    },
+    "top3_subject_supplied": {
+      "passed": 29.0,
+      "correct": 24.0,
+      "abstain": 4.0,
+      "valid_pick": 24.0,
+      "mixed_passed": 22.0,
+      "mixed_correct": 17.0,
+      "correct_no_d": 0.0
+    }
+  },
+  "codex_omit_example": {
+    "n": 28,
+    "passed": 27.0,
+    "correct": 23.0
+  }
+}

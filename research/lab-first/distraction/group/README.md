@@ -1,0 +1,56 @@
+# Should an editor offer to remove both?
+
+**Keep the first click as input to a photo editor. Pass on grouped cleanup as a source of new CAPTCHA training labels.** Knowing which object someone selected helped predict a different region that same person marked. Another person's click on the same object worked equally well. For a standalone task, we let two vision models pick the objects and projected “Would you remove both?” from individual, unprompted brush marks. On 80 fresh photos, training on 128 new binary responses yielded 11.13% support for the pairs the model recommended. Reusing existing annotations on the same 128 training photos yielded 14.47%. Adding the 128 responses to all existing training labels changed yield by −0.08 percentage points [−1.88, 1.23].
+
+## What a lab could do with the answer
+
+An editor could present a photo with two outlined distractions and ask **“Remove both?”** with Yes, No and Skip. A yes-or-no tap supplies a preference about a specific proposed group. The lab could use it to decide which photos warrant a group suggestion. After a user has already selected their first object, **“Remove this too?”** would supply a more personalized label. Adobe's SimpSON predicts similar objects after one user click and trains its grouping model on synthetic repetitions. Photoshop already supports reviewing proposed removals. A measured preference for the group would address a real editing decision. [SimpSON](https://research.adobe.com/publication/simpson/), [Photoshop review flow](https://helpx.adobe.com/photoshop/desktop/repair-retouch/remove-objects-fill-space/review-and-refine-general-distractions.html)
+
+In Princeton and Adobe's public study, people freely **painted** areas they wanted erased or toned down. A separate private app study evaluated actual saved edits and found that a model learned from the public marks transferred to those edits. The public data supply multiple regions from the same person, including blank responses, so we can evaluate a proposed group against that person's freely expressed wishes. Showing the outlines, offering buttons and rendering the edit could each change what a person accepts. Response time, first-attempt comprehension, skips and satisfaction for the proposed one-tap task are open. [Original study and data](https://gfx.cs.princeton.edu/pubs/Fried_2015_FDI/index.php), [source audit and personalized study](DETAILS.md)
+
+## First identify the user's object
+
+In 1,827 original reviews of the first 256 photos, 1,218 contained a mark and 462 contained a second separated mark. We projected the first click from the largest painted component, a choice that uses the entire mask. After excluding the SAM2 segment around that click for every method, a 128-image learner using the selected object's appearance and the point hit a secondary region in 11.47% of the nonempty reviews versus 10.11% using static image features. In 660 reviews where another viewer selected the same segment, substituting the other viewer's precise click changed performance by 0.0004 pp [−0.079, 0.088]. A current Codex reader benefited from the right person's ring, with a +2.39 pp crossover advantage [0.60, 4.18] over a different person's ring, or [−0.68, 6.25] accounting for recurring workers. The marks primarily identify the object of interest. [Conditional study, model inputs and controls](DETAILS.md)
+
+As a training label, the binary answer “Is there a second region?” was informative compared with always proposing a second location. With earlier reviews of the same photos available, using 128 new existence bits yielded 13.88% secondary hits. Reserving the same locations and using a prior viewer whose selected object matched best yielded 14.52%. That comparison already assumes a first human selection at inference. The automatic study below removes that prerequisite. [Conditional label comparison](gate.json)
+
+## Can a visitor supply the label in a single standalone response?
+
+We had one vision model choose the first point, and a second reader suggest another point after seeing only the photo and first ring. Both points were fixed before we linked them to outcomes. The reader and Qwen3.5-9B estimated how many unprompted viewers would mark a second region. The second Codex reader recognized some development photos from a previous session with a viewer's inferred first mark. The prospective 80 photos were new to this reader. The earlier curation study had already assessed those images on a different, single-location outcome. Workers in the 80-photo evaluation panel were disjoint from the training and development panels. Both photo cohorts were screened for high agreement on the presence of distractions.
+
+We projected three possible binary labels from the untouched source annotations. In 569 reviews of the additional 80 photos by 73 workers, 210 included the automatically proposed first point. Of all 569 reviews, 204 contained a region outside the first object, 80 included the first point and a separate region, and 41 included both specific points in separate qualifying regions. The 41 positive reviews came from 18 distinct workers. Requiring larger regions and wider separation left 38. Equal weighting of photos gives 7.73% support for the two specific points. An unconditional “No” agrees with 92.27% of the projected pair labels. Agreement on this subjective choice provides little information about the respondent’s identity.
+
+### Training a predictor for new photos
+
+For each of 100 draws, use 128 distinct photos from the original 256, one panel-1 review per photo including blanks, with identical image features for the real and synthetic training targets. The lab then selects the 20 most promising photos among the 80 new ones. Yield is the average fraction of independent panel-3 viewers who painted both proposed points on those 20 photos. Brier score measures the squared error of the predicted probability against each person's binary outcome over all 80 photos. Lower is better. All entries in this table use an automatic first and second point and only machine inputs on the test photo.
+
+| Training signal | Yield on 20 of 80 | Brier |
+|---|---:|---:|
+| 128 Codex probabilities | 10.04% | 0.10799 |
+| 128 Qwen probabilities | 12.41% | 0.07311 |
+| 128 fresh human bits | 11.13% | 0.07177 |
+| Existing paint frequencies on those 128 photos | 14.47% | 0.06971 |
+| Existing paint frequencies on all 256 training photos | 16.95% | 0.06933 |
+| Add 128 fresh bits to the 256-photo archive | 16.87% | 0.06939 |
+
+The human student’s yield difference is −1.28 pp [−8.25, 6.23] against the Qwen student and −3.35 pp [−7.86, −0.21] against the reused data on the same 128 photos. The existing data contain multiple earlier people per training photo, an advantage available to a lab already holding them. With historical marks also available on the test photo, the new-label learner yields 16.23% versus 19.50% using existing labels on 128 training photos. The stricter mask definition gives 10.85% vs 14.45% on new images. The automatic proposals rarely coincide with two regions the same viewer spontaneously chooses. The sampled human training set contains about seven positives per 128 labels on average.
+
+The prespecified development procedure selected an older-data model for Brier and a blend with the Codex reader for yield. That blend dropped to 9.38% yield on the additional photos. The fresh-bit model gained 1.75 pp [−4.69, 6.03] against the blend and had 0.00243 higher Brier [0.00130, 0.00430] than the selected probability model. We included the stronger unblended model above and calculated matched comparisons after seeing the replication. Intervals jointly resample photos and weight recurring evaluation workers, recomputing top-quarter selection. They condition on the available training people. The 256-photo discovery, 80-photo replication and extra two-panel sensitivity retain every comparator. [Frozen selection](frozen.json), [prospective estimates](auto-results.json), [matched comparisons](matched.json)
+
+### Buying one opinion about the exact photo under review
+
+A related question did show a small repeatable effect. For **“Is there anything outside the highlighted object that you’d remove?”**, adding one new response on each photo to the prior improved prediction of other people's answers on that photo. The Brier change was −0.00121 [−0.00204, −0.00022] on discovery and −0.00215 [−0.00416, −0.00043] on the additional 80, from 0.21955 to 0.21740. This costs one new label per photo being assessed. It is an improvement in estimating support on that particular image. On the 80, the top-quarter yield changed by −1.33 pp [−8.85, 10.93]. A simpler bit indicating that a viewer marked something while leaving the first point alone had similar predictive value, with Brier difference −0.00059 [−0.00223, 0.00102]. Once earlier reviews on that same photo are available, the Brier effect of the extra opinion also spans zero. The business-relevant decision to offer a particular grouped edit remains unresolved.
+
+## The human test that would change the decision
+
+Use consenting first-time viewers and photos cleared for this purpose. Freeze an automatic pair per photo. Randomize independent viewers between unmarked free selection and the outlined “Remove both?” question. Have a third group judge a rendered two-object removal alongside the original and a one-object edit in random order. Record comprehension, time, skip and subsequent preference. Compare 128 prompted votes with the same machine predictions and standing labels on fresh photos and people, using the rendered choice as the outcome. A repeatable increase in acceptance among recommended groups would establish a reason to collect the votes. A host’s access decision would need independent verification evidence.
+
+## Reproduce
+
+The shared numerical inputs live one level up and in its `confirm/` directory. The study includes point forecasts and response codes. The source images are available through the original study. Python 3.12.16, NumPy 2.5.4, SciPy 1.18.1 and Pillow 13.0.0 were used. From this directory, run the audit and numerical rerun with the existing cached observations.
+
+```sh
+PYTHONPATH=. OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 python verify.py --rerun
+```
+
+The full rerun checks packet mappings, stated exclusions, worker and photo boundaries, label budgets, frozen control selection and every reported numerical file. `primary.py`, `swap.py`, `gate.py` and `conditional.py` analyze personalization. `automatic.py select` checks the development choices saved before confirmation in `frozen.json` (SHA-256 `93dc99d4a2cac783f98228c677622178097638577a31260b9c49441661d4684a`). `automatic.py` reproduces the primary standalone comparison and `matched.py` the post-result control checks. `packet.py`, `autopacket.py` and `diagnostic.py` recreate the blinded sheets with the original images in `../ALLSTIMULI/`. `qwen.py` and `autojudge.py` take a local path to the MLX Qwen3.5-9B-4bit model at revision `938d8919941c6e7efd3c7150eff7fe9d12afa631`. The numerical rerun uses the saved model outputs. [Protocol and amendments](PLAN.md), [model release](https://huggingface.co/mlx-community/Qwen3.5-9B-4bit), [shared data extraction](../marks.py)
