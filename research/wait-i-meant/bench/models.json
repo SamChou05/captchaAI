@@ -1,0 +1,28 @@
+{
+  "qwen2": {
+    "source": "https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct-GGUF/tree/52d6c8ffea26cc873ac5ad116f8631268d7eb503",
+    "weights": {
+      "Qwen3VL-2B-Instruct-Q4_K_M.gguf": "089d75c52f4b7ffc56ba998ffc50aae89fcafc755f9e7208aacca281dca6c2ae",
+      "mmproj-Qwen3VL-2B-Instruct-Q8_0.gguf": "f9a68fabba69c3b81e153367b2c7521030b0fa8bb0de400c9599c8e6725f9c82"
+    }
+  },
+  "gemma4": {
+    "source": "https://huggingface.co/ggml-org/gemma-4-E2B-it-GGUF/tree/2a8538c2e2d4687953a86c422c7c623cfd022880",
+    "weights": {
+      "gemma-4-E2B-it-Q4_0.gguf": "8e30dff3ac4c8434c49a7036fa15564bdbb6044e42bf04550bf1a096ad7e6a52",
+      "mmproj-gemma-4-E2B-it-Q8_0.gguf": "042cc2561806cd3b5cb5efb25cab76911e3100c43cc09d854904f921924b1429"
+    }
+  },
+  "qwen9": {
+    "source": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/tree/3885219b6810b007914f3a7950a8d1b469d598a5",
+    "weights": {
+      "Qwen3.5-9B-Q4_K_M.gguf": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+      "mmproj-F16.gguf": "f70dc3509053962b0d0d3ee8a7eacebf5d60aa560cad78254ae8698516ae029f"
+    }
+  },
+  "runtime": {
+    "source": "https://github.com/ggml-org/llama.cpp/releases/tag/b12556",
+    "archive": "llama-b12556-bin-macos-arm64.tar.gz",
+    "sha256": "eb92254d5ada74c6753bd6ef0d23f498ffe2872b7222043eb48743abcaac8333"
+  }
+}

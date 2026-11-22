@@ -1,0 +1,145 @@
+{
+  "url": "https://huggingface.co/datasets/HAL-9001/spider-databases/resolve/4a01bbac6520cd35b216db9e1724e5e1ada60aa4/spider_data.zip",
+  "members": [
+    {
+      "db_id": "voter_1",
+      "member": "spider_data/test_database/voter_1/voter_1.sqlite",
+      "offset": 95331076,
+      "bytes": 2508,
+      "sha256": "815bf1611b8a32f649d292a6138562f1761a0c10cb256e20f6561199cff31531"
+    },
+    {
+      "db_id": "museum_visit",
+      "member": "spider_data/test_database/museum_visit/museum_visit.sqlite",
+      "offset": 95379130,
+      "bytes": 1089,
+      "sha256": "3217aee38d8e3661d374bf025591b7164a1179c568ef5d20f3c338035fc6e1dd"
+    },
+    {
+      "db_id": "tvshow",
+      "member": "spider_data/test_database/tvshow/tvshow.sqlite",
+      "offset": 96132445,
+      "bytes": 2213,
+      "sha256": "1212c2e75cf1dcf3aeb4055331a85298b073d8a613ead77975b13bd3346b9fc4"
+    },
+    {
+      "db_id": "dog_kennels",
+      "member": "spider_data/test_database/dog_kennels/dog_kennels.sqlite",
+      "offset": 96166401,
+      "bytes": 5559,
+      "sha256": "ea5fbc6cf6aaf500371c5c121c339d9802ba6f5fbecd948a5274c0b487a9f486"
+    },
+    {
+      "db_id": "wta_1",
+      "member": "spider_data/test_database/wta_1/wta_1.sqlite",
+      "offset": 96208085,
+      "bytes": 30989558,
+      "sha256": "8f20747456d7748674b4f05432f3de96446ced95b8bd5a6fd01284f6c28f727c"
+    },
+    {
+      "db_id": "pets_1",
+      "member": "spider_data/test_database/pets_1/pets_1.sqlite",
+      "offset": 128354288,
+      "bytes": 1239,
+      "sha256": "8ffe0ea9b3b034ca8860a2f18300a98c7583ce2522ea195726a04803f675e5bb"
+    },
+    {
+      "db_id": "cre_Doc_Template_Mgt",
+      "member": "spider_data/test_database/cre_Doc_Template_Mgt/cre_Doc_Template_Mgt.sqlite",
+      "offset": 128407343,
+      "bytes": 1950,
+      "sha256": "9c3fdd03d8795ecde60aae782ce50c4fb1d6c03de1401fcdd6dc177342a53df5"
+    },
+    {
+      "db_id": "course_teach",
+      "member": "spider_data/test_database/course_teach/course_teach.sqlite",
+      "offset": 129427310,
+      "bytes": 1057,
+      "sha256": "da45fcdde64ac2b9330146506b7653ad4417489d8e496e509045e1b02245d793"
+    },
+    {
+      "db_id": "orchestra",
+      "member": "spider_data/test_database/orchestra/orchestra.sqlite",
+      "offset": 138302708,
+      "bytes": 1905,
+      "sha256": "13b64af1cf6fcbd34953a44f951b2bf79bedc000b344549212dac1a9345e2f86"
+    },
+    {
+      "db_id": "car_1",
+      "member": "spider_data/test_database/car_1/car_1.sqlite",
+      "offset": 138309383,
+      "bytes": 13127,
+      "sha256": "9d851e396e02997a1de073ae982fe1e4b1769fdffce2fac6e325857a3a938709"
+    },
+    {
+      "db_id": "flight_2",
+      "member": "spider_data/test_database/flight_2/flight_2.sqlite",
+      "offset": 173061888,
+      "bytes": 22863,
+      "sha256": "db777ba6488ae2b515cb138d71ff23c4533e5fd0355854648a1102faff3fb7af"
+    },
+    {
+      "db_id": "poker_player",
+      "member": "spider_data/test_database/poker_player/poker_player.sqlite",
+      "offset": 173087918,
+      "bytes": 843,
+      "sha256": "63fffd7b68524f07a742a74b74b95a4ba178e6419f3574b9ee78b8dda1df46ba"
+    },
+    {
+      "db_id": "concert_singer",
+      "member": "spider_data/test_database/concert_singer/concert_singer.sqlite",
+      "offset": 173099031,
+      "bytes": 1553,
+      "sha256": "4fa1ba5ab4577e895271088b1dc44aa94be88e25a54293317a67584112ef059d"
+    },
+    {
+      "db_id": "network_1",
+      "member": "spider_data/test_database/network_1/network_1.sqlite",
+      "offset": 194337177,
+      "bytes": 1233,
+      "sha256": "bec92cd9a68d6f23469a0df246429299f44caaf75eab12275784e0bb7d0aa9ca"
+    },
+    {
+      "db_id": "employee_hire_evaluation",
+      "member": "spider_data/test_database/employee_hire_evaluation/employee_hire_evaluation.sqlite",
+      "offset": 195058759,
+      "bytes": 1594,
+      "sha256": "760fec5cc872ef0cdf99242614f05c93dbd00d422ac9da87ea64fcf555be7373"
+    },
+    {
+      "db_id": "battle_death",
+      "member": "spider_data/test_database/battle_death/battle_death.sqlite",
+      "offset": 195077457,
+      "bytes": 1495,
+      "sha256": "12569f4493a9655639c4ea86ba4bd8a4ea6411e1b8ae0e1fdf3d6a995344265d"
+    },
+    {
+      "db_id": "singer",
+      "member": "spider_data/test_database/singer/singer.sqlite",
+      "offset": 195100185,
+      "bytes": 944,
+      "sha256": "5c1b72755d148c294b26d7b479307e8799b93485ac918720f953e2ab84d59a0a"
+    },
+    {
+      "db_id": "world_1",
+      "member": "spider_data/test_database/world_1/world_1.sqlite",
+      "offset": 195455899,
+      "bytes": 133034,
+      "sha256": "17b986695f16786d58d66f85e49dba87bdfe72953207ab9b1b49da9d2301ef65"
+    },
+    {
+      "db_id": "real_estate_properties",
+      "member": "spider_data/test_database/real_estate_properties/real_estate_properties.sqlite",
+      "offset": 195611328,
+      "bytes": 3002,
+      "sha256": "5d0bd83afa93a843e68f892d8430fe625d7ed2508aae00a341926b0b5b478a29"
+    },
+    {
+      "db_id": "student_transcripts_tracking",
+      "member": "spider_data/test_database/student_transcripts_tracking/student_transcripts_tracking.sqlite",
+      "offset": 195614752,
+      "bytes": 4782,
+      "sha256": "5a1f4928a1fd36f6edb31c4f054203b2e2fab6b18e5951c4f5633628f82a8e56"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Read your goal and the current details. Then review the assistant’s proposed edit. Treat the details as complete and every item outside the proposal as untouched. Choose “Go ahead” (accept) if the edit does exactly what you asked. Choose “Wait” (correct) to stop an edit that needs a correction. Choose “Unsure” (unsure) if you cannot decide.

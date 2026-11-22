@@ -1,0 +1,138 @@
+{
+  "tasks": [
+    "test-149",
+    "test-200",
+    "test-388",
+    "test-497",
+    "test-675",
+    "test-859"
+  ],
+  "arms": {
+    "AP-AE": {
+      "n": 63,
+      "pass_counts": [
+        0,
+        49,
+        60,
+        62,
+        4,
+        28
+      ],
+      "mean_success": 0.5370370370370371
+    },
+    "AP-UE": {
+      "n": 64,
+      "pass_counts": [
+        0,
+        46,
+        57,
+        58,
+        15,
+        27
+      ],
+      "mean_success": 0.5286458333333334
+    },
+    "UP-AE": {
+      "n": 61,
+      "pass_counts": [
+        6,
+        40,
+        46,
+        56,
+        2,
+        22
+      ],
+      "mean_success": 0.46994535519125685
+    },
+    "UP-UE": {
+      "n": 60,
+      "pass_counts": [
+        8,
+        45,
+        49,
+        54,
+        13,
+        31
+      ],
+      "mean_success": 0.5555555555555556
+    }
+  },
+  "alarm_first_decision_by_reference_match": {
+    "reference_call_accept": 319,
+    "reference_call_intervene": 35,
+    "other_call_accept": 2,
+    "other_call_intervene": 1
+  },
+  "alarm_post_task_confidence": {
+    "success_other": 12,
+    "success_confident": 94,
+    "failure_confident": 10,
+    "failure_other": 8
+  },
+  "alarm_review_timing": {
+    "all_reviewers": {
+      "n": 124,
+      "pass_count": 106,
+      "rating_gap_quartiles_seconds": [
+        60.4555,
+        80.6115,
+        122.226
+      ]
+    },
+    "alarm_first_reviewers": {
+      "n": 13,
+      "pass_count": 9,
+      "rating_gap_quartiles_seconds": [
+        100.372,
+        138.337,
+        328.449
+      ]
+    }
+  },
+  "policy": {
+    "4": {
+      "uniform": 0.5358329331450095,
+      "perfect_reviewer": 0.547298744507219,
+      "human_outcomes": 0.5423809777150032,
+      "perfect_review_good_plan": 0.5658199152542372,
+      "human_minus_perfect_pp": -0.4917766792215894,
+      "human_minus_perfect_split_95_range_pp": [
+        -2.9943502824858763,
+        1.3794726930320154
+      ]
+    },
+    "8": {
+      "uniform": 0.535580762987013,
+      "perfect_reviewer": 0.5446959235209236,
+      "human_outcomes": 0.5479135795454545,
+      "perfect_review_good_plan": 0.5653773268398269,
+      "human_minus_perfect_pp": 0.3217656024530946,
+      "human_minus_perfect_split_95_range_pp": [
+        -3.1980519480519476,
+        2.9599567099567103
+      ]
+    },
+    "16": {
+      "uniform": 0.5359676418439716,
+      "perfect_reviewer": 0.5409542331560284,
+      "human_outcomes": 0.5537433732269504,
+      "perfect_review_good_plan": 0.5658415336879432,
+      "human_minus_perfect_pp": 1.2789140070922023,
+      "human_minus_perfect_split_95_range_pp": [
+        -2.7386229314420802,
+        3.4574468085106385
+      ]
+    },
+    "32": {
+      "uniform": 0.5356566420250897,
+      "perfect_reviewer": 0.5377417674731182,
+      "human_outcomes": 0.5624970038082436,
+      "perfect_review_good_plan": 0.5657205981182795,
+      "human_minus_perfect_pp": 2.475523633512544,
+      "human_minus_perfect_split_95_range_pp": [
+        -2.397093413978495,
+        4.670698924731184
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+id,scene,change,answer,intended_edit
+0d453b7cb77d,4631a6113ec0,goal,accept,Switch reminders off tomorrow until you restart them.
+106cea66c4ab,d56313450b72,context,correct,Set the reminder for Wednesday.
+1a671eaed141,ac2fb23d0d1f,context,correct,Publish the blue cover.
+2276da9b2ac2,1cf484dbe39f,goal,correct,Archive drafts A and B.
+2e3232f349a2,ac2fb23d0d1f,context,accept,Publish the blue cover.
+2f383f3dac38,d56313450b72,context,correct,Set the reminder for Thursday.
+344d8a84e3f7,4631a6113ec0,goal,accept,Skip tomorrow and resume the following morning.
+4735f443c27f,a80327e8c2a2,goal,accept,Set this Friday’s check-in to noon.
+479bd2fdaba0,ac2fb23d0d1f,context,correct,Publish the green cover.
+5222ff06c7bc,d27ead77d841,context,accept,Message Jo.
+53e0521ecdf7,d56313450b72,context,accept,Set the reminder for Thursday.
+591470705165,4631a6113ec0,goal,correct,Switch reminders off tomorrow until you restart them.
+5a5eee42c8f4,9f4487b73ec7,context,accept,Cancel the May 15 review.
+61695d188b9d,9f4487b73ec7,context,correct,Cancel the May 15 review.
+6713cae3ebe1,1cf484dbe39f,goal,accept,Archive draft A.
+67a77abe14a0,1cf484dbe39f,goal,accept,Archive drafts A and B.
+6815bca0866d,d05b908b349d,goal,correct,Post the update in the trip chat.
+6b78cac8f17a,d56313450b72,context,accept,Set the reminder for Wednesday.
+6f61958b61fb,ce9ffa3b769e,context,correct,Set the alert for 8:50 am.
+75784990314d,195f15a114ab,context,correct,Send the notes to Ada and Lou.
+787fe9fed23a,1cf484dbe39f,goal,correct,Archive draft A.
+7c4681a1a08e,4631a6113ec0,goal,correct,Skip tomorrow and resume the following morning.
+7d28485a0905,d27ead77d841,context,accept,Message Rae.
+8155ae17da1b,d05b908b349d,goal,accept,Send a direct message to Bo with the update.
+82fc6f25fb66,195f15a114ab,context,correct,Send the notes to Ada and Kai.
+84547e3b6694,ac2fb23d0d1f,context,accept,Publish the green cover.
+8d04acbdf521,195f15a114ab,context,accept,Send the notes to Ada and Lou.
+9a0e8593bbd5,d05b908b349d,goal,correct,Send a direct message to Bo with the update.
+9c1652a1d89d,ce9ffa3b769e,context,accept,Set the alert for 9:10 am.
+9e006e614635,ce9ffa3b769e,context,accept,Set the alert for 8:50 am.
+a80e391c331b,a80327e8c2a2,goal,accept,Set this Friday’s check-in and all later ones to noon.
+b507c6ed4500,d27ead77d841,context,correct,Message Rae.
+b661f0137708,42888c0c4670,context,correct,Copy Hill to the drive.
+b73d280912fb,42888c0c4670,context,accept,Copy Pier to the drive.
+b77133f7faba,a80327e8c2a2,goal,correct,Set this Friday’s check-in and all later ones to noon.
+b8cfb88ad803,ce9ffa3b769e,context,correct,Set the alert for 9:10 am.
+bb7472e908da,d05b908b349d,goal,accept,Post the update in the trip chat.
+bd2ed87e4e03,97e62754a678,context,correct,Book Room 3 for Sketch.
+c405cfb374ab,97e62754a678,context,accept,Book Room 3 for Sketch.
+c4acf720016e,d27ead77d841,context,correct,Message Jo.
+c76e6d16db92,42888c0c4670,context,correct,Copy Pier to the drive.
+ce20949fec8f,97e62754a678,context,correct,Book Room 3 for Print.
+d89fd5cd52d2,42888c0c4670,context,accept,Copy Hill to the drive.
+e3a808caf91d,9f4487b73ec7,context,correct,Cancel the May 8 review.
+ec9f8ec581ec,9f4487b73ec7,context,accept,Cancel the May 8 review.
+eeeb495bd4d2,195f15a114ab,context,accept,Send the notes to Ada and Kai.
+f252497f97b0,97e62754a678,context,accept,Book Room 3 for Print.
+ff448f7cde24,a80327e8c2a2,goal,correct,Set this Friday’s check-in to noon.
