@@ -1,0 +1,328 @@
+{
+  "primary": {
+    "all": {
+      "count": 7786215,
+      "timed": 7786167,
+      "q25_median_q75": [
+        1.7179999351501465,
+        3.0429999828338623,
+        5.406000137329102
+      ]
+    },
+    "first": {
+      "count": 166259,
+      "timed": 166258,
+      "q25_median_q75": [
+        5.711000025272369,
+        10.023000001907349,
+        17.59674996137619
+      ]
+    },
+    "panel_first": {
+      "count": 3095,
+      "timed": 3095,
+      "q25_median_q75": [
+        6.958000063896179,
+        11.489000082015991,
+        19.0110000371933
+      ]
+    },
+    "coverage": [
+      {
+        "contest": 536,
+        "ratings": 402067,
+        "raters": 8782,
+        "eligible": 876
+      },
+      {
+        "contest": 537,
+        "ratings": 659803,
+        "raters": 11758,
+        "eligible": 3388
+      },
+      {
+        "contest": 543,
+        "ratings": 436257,
+        "raters": 7577,
+        "eligible": 1314
+      },
+      {
+        "contest": 544,
+        "ratings": 186689,
+        "raters": 3287,
+        "eligible": 119
+      },
+      {
+        "contest": 545,
+        "ratings": 331219,
+        "raters": 5705,
+        "eligible": 797
+      },
+      {
+        "contest": 548,
+        "ratings": 481017,
+        "raters": 8324,
+        "eligible": 2207
+      },
+      {
+        "contest": 550,
+        "ratings": 453733,
+        "raters": 8563,
+        "eligible": 1965
+      },
+      {
+        "contest": 551,
+        "ratings": 566886,
+        "raters": 10328,
+        "eligible": 2682
+      },
+      {
+        "contest": 553,
+        "ratings": 544310,
+        "raters": 15024,
+        "eligible": 2826
+      },
+      {
+        "contest": 557,
+        "ratings": 154667,
+        "raters": 1574,
+        "eligible": 17
+      },
+      {
+        "contest": 558,
+        "ratings": 95046,
+        "raters": 1748,
+        "eligible": 45
+      },
+      {
+        "contest": 561,
+        "ratings": 135358,
+        "raters": 1843,
+        "eligible": 126
+      },
+      {
+        "contest": 564,
+        "ratings": 155214,
+        "raters": 1863,
+        "eligible": 137
+      },
+      {
+        "contest": 567,
+        "ratings": 162050,
+        "raters": 3902,
+        "eligible": 239
+      },
+      {
+        "contest": 568,
+        "ratings": 210376,
+        "raters": 4038,
+        "eligible": 277
+      },
+      {
+        "contest": 573,
+        "ratings": 301148,
+        "raters": 6801,
+        "eligible": 278
+      },
+      {
+        "contest": 574,
+        "ratings": 363674,
+        "raters": 9379,
+        "eligible": 369
+      },
+      {
+        "contest": 575,
+        "ratings": 533767,
+        "raters": 15103,
+        "eligible": 459
+      },
+      {
+        "contest": 576,
+        "ratings": 209543,
+        "raters": 3818,
+        "eligible": 220
+      },
+      {
+        "contest": 578,
+        "ratings": 526266,
+        "raters": 16599,
+        "eligible": 492
+      },
+      {
+        "contest": 579,
+        "ratings": 446951,
+        "raters": 9538,
+        "eligible": 466
+      },
+      {
+        "contest": 586,
+        "ratings": 430174,
+        "raters": 10705,
+        "eligible": 605
+      }
+    ]
+  },
+  "cold": {
+    "all": {
+      "count": 7786215,
+      "timed": 7786167,
+      "q25_median_q75": [
+        1.7179999351501465,
+        3.0429999828338623,
+        5.406000137329102
+      ]
+    },
+    "first": {
+      "count": 166259,
+      "timed": 166258,
+      "q25_median_q75": [
+        5.711000025272369,
+        10.023000001907349,
+        17.59674996137619
+      ]
+    },
+    "panel_first": {
+      "count": 11582,
+      "timed": 11582,
+      "q25_median_q75": [
+        7.36299991607666,
+        12.074999928474426,
+        19.833249866962433
+      ]
+    },
+    "coverage": [
+      {
+        "contest": 536,
+        "ratings": 402067,
+        "raters": 8782,
+        "eligible": 3
+      },
+      {
+        "contest": 537,
+        "ratings": 659803,
+        "raters": 11758,
+        "eligible": 18
+      },
+      {
+        "contest": 543,
+        "ratings": 436257,
+        "raters": 7577,
+        "eligible": 6
+      },
+      {
+        "contest": 544,
+        "ratings": 186689,
+        "raters": 3287,
+        "eligible": 8
+      },
+      {
+        "contest": 545,
+        "ratings": 331219,
+        "raters": 5705,
+        "eligible": 6
+      },
+      {
+        "contest": 548,
+        "ratings": 481017,
+        "raters": 8324,
+        "eligible": 8
+      },
+      {
+        "contest": 550,
+        "ratings": 453733,
+        "raters": 8563,
+        "eligible": 4
+      },
+      {
+        "contest": 551,
+        "ratings": 566886,
+        "raters": 10328,
+        "eligible": 37
+      },
+      {
+        "contest": 553,
+        "ratings": 544310,
+        "raters": 15024,
+        "eligible": 19
+      },
+      {
+        "contest": 557,
+        "ratings": 154667,
+        "raters": 1574,
+        "eligible": 0
+      },
+      {
+        "contest": 558,
+        "ratings": 95046,
+        "raters": 1748,
+        "eligible": 1
+      },
+      {
+        "contest": 561,
+        "ratings": 135358,
+        "raters": 1843,
+        "eligible": 19
+      },
+      {
+        "contest": 564,
+        "ratings": 155214,
+        "raters": 1863,
+        "eligible": 14
+      },
+      {
+        "contest": 567,
+        "ratings": 162050,
+        "raters": 3902,
+        "eligible": 37
+      },
+      {
+        "contest": 568,
+        "ratings": 210376,
+        "raters": 4038,
+        "eligible": 39
+      },
+      {
+        "contest": 573,
+        "ratings": 301148,
+        "raters": 6801,
+        "eligible": 56
+      },
+      {
+        "contest": 574,
+        "ratings": 363674,
+        "raters": 9379,
+        "eligible": 58
+      },
+      {
+        "contest": 575,
+        "ratings": 533767,
+        "raters": 15103,
+        "eligible": 85
+      },
+      {
+        "contest": 576,
+        "ratings": 209543,
+        "raters": 3818,
+        "eligible": 26
+      },
+      {
+        "contest": 578,
+        "ratings": 526266,
+        "raters": 16599,
+        "eligible": 66
+      },
+      {
+        "contest": 579,
+        "ratings": 446951,
+        "raters": 9538,
+        "eligible": 60
+      },
+      {
+        "contest": 586,
+        "ratings": 430174,
+        "raters": 10705,
+        "eligible": 69
+      }
+    ]
+  }
+}
