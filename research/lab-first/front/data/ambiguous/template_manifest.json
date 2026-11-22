@@ -1,0 +1,152 @@
+[
+  {
+    "id": "T001",
+    "category": "backpack",
+    "views": [
+      "templates/T001/0.png",
+      "templates/T001/1.png",
+      "templates/T001/2.png",
+      "templates/T001/3.png"
+    ]
+  },
+  {
+    "id": "T002",
+    "category": "bicycle",
+    "views": [
+      "templates/T002/0.png",
+      "templates/T002/1.png",
+      "templates/T002/2.png",
+      "templates/T002/3.png"
+    ]
+  },
+  {
+    "id": "T003",
+    "category": "boat",
+    "views": [
+      "templates/T003/0.png",
+      "templates/T003/1.png",
+      "templates/T003/2.png",
+      "templates/T003/3.png"
+    ]
+  },
+  {
+    "id": "T004",
+    "category": "boot",
+    "views": [
+      "templates/T004/0.png",
+      "templates/T004/1.png",
+      "templates/T004/2.png",
+      "templates/T004/3.png"
+    ]
+  },
+  {
+    "id": "T005",
+    "category": "cup",
+    "views": [
+      "templates/T005/0.png",
+      "templates/T005/1.png",
+      "templates/T005/2.png",
+      "templates/T005/3.png"
+    ]
+  },
+  {
+    "id": "T006",
+    "category": "fish",
+    "views": [
+      "templates/T006/0.png",
+      "templates/T006/1.png",
+      "templates/T006/2.png",
+      "templates/T006/3.png"
+    ]
+  },
+  {
+    "id": "T007",
+    "category": "kettle",
+    "views": [
+      "templates/T007/0.png",
+      "templates/T007/1.png",
+      "templates/T007/2.png",
+      "templates/T007/3.png"
+    ]
+  },
+  {
+    "id": "T008",
+    "category": "ladle",
+    "views": [
+      "templates/T008/0.png",
+      "templates/T008/1.png",
+      "templates/T008/2.png",
+      "templates/T008/3.png"
+    ]
+  },
+  {
+    "id": "T009",
+    "category": "mug",
+    "views": [
+      "templates/T009/0.png",
+      "templates/T009/1.png",
+      "templates/T009/2.png",
+      "templates/T009/3.png"
+    ]
+  },
+  {
+    "id": "T010",
+    "category": "pen",
+    "views": [
+      "templates/T010/0.png",
+      "templates/T010/1.png",
+      "templates/T010/2.png",
+      "templates/T010/3.png"
+    ]
+  },
+  {
+    "id": "T011",
+    "category": "pencil",
+    "views": [
+      "templates/T011/0.png",
+      "templates/T011/1.png",
+      "templates/T011/2.png",
+      "templates/T011/3.png"
+    ]
+  },
+  {
+    "id": "T012",
+    "category": "shoe",
+    "views": [
+      "templates/T012/0.png",
+      "templates/T012/1.png",
+      "templates/T012/2.png",
+      "templates/T012/3.png"
+    ]
+  },
+  {
+    "id": "T013",
+    "category": "teapot",
+    "views": [
+      "templates/T013/0.png",
+      "templates/T013/1.png",
+      "templates/T013/2.png",
+      "templates/T013/3.png"
+    ]
+  },
+  {
+    "id": "T014",
+    "category": "telephone",
+    "views": [
+      "templates/T014/0.png",
+      "templates/T014/1.png",
+      "templates/T014/2.png",
+      "templates/T014/3.png"
+    ]
+  },
+  {
+    "id": "T015",
+    "category": "toothbrush",
+    "views": [
+      "templates/T015/0.png",
+      "templates/T015/1.png",
+      "templates/T015/2.png",
+      "templates/T015/3.png"
+    ]
+  }
+]

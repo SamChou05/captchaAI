@@ -1,0 +1,246 @@
+{
+  "primary": {
+    "n": 121,
+    "correct": 91,
+    "pct": 75.20661157024794
+  },
+  "category_bootstrap_95": [
+    61.46788990825688,
+    86.77685950413223
+  ],
+  "category_macro_pct": 69.44444444444443,
+  "constrained": {
+    "n": 121,
+    "correct": 87,
+    "pct": 71.900826446281
+  },
+  "decisions_changed": 6,
+  "nearest_argmax_yaw": {
+    "n": 121,
+    "correct": 70,
+    "pct": 57.85123966942148
+  },
+  "review_by_margin": {
+    "10": {
+      "mistakes_in_lowest_margins": 6,
+      "random_review_expected": 2.479338842975207,
+      "remaining": {
+        "n": 111,
+        "correct": 87,
+        "pct": 78.37837837837837
+      }
+    },
+    "20": {
+      "mistakes_in_lowest_margins": 12,
+      "random_review_expected": 4.958677685950414,
+      "remaining": {
+        "n": 101,
+        "correct": 83,
+        "pct": 82.17821782178217
+      }
+    },
+    "31": {
+      "mistakes_in_lowest_margins": 19,
+      "random_review_expected": 7.685950413223141,
+      "remaining": {
+        "n": 90,
+        "correct": 79,
+        "pct": 87.77777777777777
+      }
+    },
+    "60": {
+      "mistakes_in_lowest_margins": 26,
+      "random_review_expected": 14.87603305785124,
+      "remaining": {
+        "n": 61,
+        "correct": 57,
+        "pct": 93.44262295081968
+      }
+    }
+  },
+  "v1_exposed": {
+    "n": 13,
+    "correct": 9,
+    "pct": 69.23076923076923
+  },
+  "v1_direction_labeled": {
+    "n": 9,
+    "correct": 7,
+    "pct": 77.77777777777779
+  },
+  "v1_absent": {
+    "n": 108,
+    "correct": 82,
+    "pct": 75.92592592592592
+  },
+  "errors": [
+    "A001",
+    "A002",
+    "A003",
+    "A008",
+    "A013",
+    "A022",
+    "A023",
+    "A031",
+    "A034",
+    "A036",
+    "A037",
+    "A040",
+    "A041",
+    "A046",
+    "A052",
+    "A055",
+    "A061",
+    "A067",
+    "A068",
+    "A072",
+    "A075",
+    "A079",
+    "A081",
+    "A087",
+    "A093",
+    "A104",
+    "A106",
+    "A107",
+    "A114",
+    "A117"
+  ],
+  "by_category": {
+    "backpack": {
+      "n": 10,
+      "correct": 7,
+      "pct": 70.0
+    },
+    "bicycle": {
+      "n": 10,
+      "correct": 9,
+      "pct": 90.0
+    },
+    "boat": {
+      "n": 8,
+      "correct": 6,
+      "pct": 75.0
+    },
+    "boot": {
+      "n": 8,
+      "correct": 8,
+      "pct": 100.0
+    },
+    "cup": {
+      "n": 8,
+      "correct": 4,
+      "pct": 50.0
+    },
+    "fish": {
+      "n": 10,
+      "correct": 10,
+      "pct": 100.0
+    },
+    "kettle": {
+      "n": 9,
+      "correct": 9,
+      "pct": 100.0
+    },
+    "ladle": {
+      "n": 4,
+      "correct": 0,
+      "pct": 0.0
+    },
+    "mug": {
+      "n": 10,
+      "correct": 6,
+      "pct": 60.0
+    },
+    "pen": {
+      "n": 5,
+      "correct": 3,
+      "pct": 60.0
+    },
+    "pencil": {
+      "n": 6,
+      "correct": 1,
+      "pct": 16.666666666666664
+    },
+    "shoe": {
+      "n": 10,
+      "correct": 10,
+      "pct": 100.0
+    },
+    "teapot": {
+      "n": 9,
+      "correct": 9,
+      "pct": 100.0
+    },
+    "telephone": {
+      "n": 10,
+      "correct": 7,
+      "pct": 70.0
+    },
+    "toothbrush": {
+      "n": 4,
+      "correct": 2,
+      "pct": 50.0
+    }
+  },
+  "primary_margin_thresholds": {
+    "0.25": {
+      "cutoff": 0.0374464523488475,
+      "automatic": {
+        "n": 85,
+        "correct": 76,
+        "pct": 89.41176470588236
+      },
+      "review": {
+        "n": 36,
+        "correct": 15,
+        "pct": 41.66666666666667
+      }
+    },
+    "0.5": {
+      "cutoff": 0.09620520603505181,
+      "automatic": {
+        "n": 63,
+        "correct": 59,
+        "pct": 93.65079365079364
+      },
+      "review": {
+        "n": 58,
+        "correct": 32,
+        "pct": 55.172413793103445
+      }
+    }
+  },
+  "qwen": {
+    "overall": {
+      "n": 121,
+      "correct": 62,
+      "pct": 51.2396694214876
+    },
+    "no_v1_id": {
+      "n": 108,
+      "correct": 56,
+      "pct": 51.85185185185185
+    },
+    "agree": {
+      "n": 71,
+      "correct": 56,
+      "pct": 78.87323943661971
+    },
+    "different_v2": {
+      "n": 50,
+      "correct": 35,
+      "pct": 70.0
+    },
+    "different_qwen": {
+      "n": 50,
+      "correct": 6,
+      "pct": 12.0
+    },
+    "both_wrong": 24,
+    "accuracy_minus_v2_pp": -23.96694214876034,
+    "delta_95": [
+      -36.97561701846092,
+      -11.11111111111111
+    ]
+  }
+}

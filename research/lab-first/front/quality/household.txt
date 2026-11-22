@@ -1,0 +1,64 @@
+2d766f8aa03629d5 1 bulb
+a75f6f51a5daeef0 3 lamp
+966127d47890504d 2 clock
+030095f55532dffb 4 telephone
+64b8af17fe62bb3c 3 stuffed toy
+ce0c778bc8d018c6 3 lamp
+0c337878262430ba 3 wallet
+50fe94955d68c3e5 1 chair
+7c9e1074be64f0d3 0 camera
+314c151b2056e388 2 headphones
+dde090c3392ce43c 0 perfume bottle
+db55ef5f2ca3f2f5 3 candle holder
+2788ac6ae506f1e0 3 stuffed toy
+a0de00f76b24bf09 1 chair
+2f4a86b9c3669a27 1 kitchen slicer
+5e7d95ef0d31472a 2 vase
+f13be18e4e189618 1 hourglass
+5dddd6832bb4bd41 0 pan
+c79d8ec75373926e 1 chair
+8d7085a88669ccd0 2 beanbag
+be4a3a2a90ac7784 3 lamp
+cf89cfced28ff498 3 stuffed toy
+7bb089a0d952ccbc 0 cupboard
+beec14f3389382ad 4 loom
+8801871177846fbd 2 clock
+2e3c69f98622ef2f 1 chair
+847fa02850e1f1ac 2 lantern
+b8283eced8a769db 1 mug
+5afe61b004ae3f3a 1 radio
+03ebe4d16f792c75 3 lamp
+cfed7249a6acc91e 0 wire basket
+2eb0bd89c71abee8 2 headphones
+07d5452dc2b62e00 0 bowl
+b47569b0fd4ae8c4 2 rack
+ced87d1c60303273 2 bottle
+b472f808c852d83f 1 fountain
+78f513eeca4c60d4 2 wall shelf
+189a54789c52697f 3 table
+2cede10a83487448 3 lamp
+d9fe2fb2e26c6307 0 curtain
+2f3d51f7f4240fd0 1 bell
+e0ab0c3b4bd677b4 1 chair
+54960391dd897ba2 1 kettle
+452c3bcd4045e61d 0 pan
+360d12996cfef7d7 2 parasol
+52171072c6ef945a 3 table
+7d3eafb4bf16ae78 1 chair
+62f0f767065d1df1 2 clock
+2f89e1874232c21c 2 teapot
+5d197885fbcb15c4 1 wardrobe
+ad1bfc4131ee05fb 1 chair
+3dad14e30275e9a6 0 cart
+7cf8d51062692c81 3 disco ball
+97d79c16cdb05d6a 0 cat tree
+63766a329b249ad4 3 stool
+dfc6f1004a8a5f5f 1 chair
+1cb14143ecd2e561 2 cocktail shaker
+a2200abcd5cb5623 4 door handle
+1d05ecf5626773f6 0 birdhouse
+41e6c8c825ed77d6 3 handbag
+e94831bdf5fae85d 2 lantern
+d44af3a278821f68 3 table
+d1d5fd19005ed772 3 table
+e8c6d9fefc321959 0 glass

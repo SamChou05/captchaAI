@@ -1,0 +1,17 @@
+{
+  "backpack": "templates/T001/1.png",
+  "bicycle": "templates/T002/0.png",
+  "boat": "templates/T003/3.png",
+  "boot": "templates/T004/1.png",
+  "cup": "templates/T005/0.png",
+  "fish": "templates/T006/2.png",
+  "kettle": "templates/T007/2.png",
+  "ladle": "templates/T008/0.png",
+  "mug": "templates/T009/1.png",
+  "pen": "templates/T010/2.png",
+  "pencil": "templates/T011/3.png",
+  "shoe": "templates/T012/3.png",
+  "teapot": "templates/T013/0.png",
+  "telephone": "templates/T014/1.png",
+  "toothbrush": "templates/T015/2.png"
+}

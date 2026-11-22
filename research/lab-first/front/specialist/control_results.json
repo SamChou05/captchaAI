@@ -1,0 +1,27 @@
+{
+  "strict_8class": {
+    "n": 160,
+    "correct": 120,
+    "pct": 75.0
+  },
+  "within_one_bin": {
+    "n": 160,
+    "correct": 139,
+    "pct": 86.875
+  },
+  "front_sensitivity": {
+    "n": 27,
+    "correct": 27,
+    "pct": 100.0
+  },
+  "front_specificity": {
+    "n": 133,
+    "correct": 119,
+    "pct": 89.47368421052632
+  },
+  "four_photos": {
+    "front_images": 27,
+    "possible_distractor_sets": 13868,
+    "equal_positive_weight_pct": 90.32835356364767
+  }
+}

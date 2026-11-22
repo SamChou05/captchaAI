@@ -1,0 +1,223 @@
+{
+  "primary": {
+    "n": 122,
+    "correct": 112,
+    "pct": 91.80327868852459
+  },
+  "category_bootstrap_95": [
+    86.06509721692717,
+    97.1704725797919
+  ],
+  "category_macro_pct": 94.02976190476193,
+  "constrained": {
+    "n": 122,
+    "correct": 112,
+    "pct": 91.80327868852459
+  },
+  "decisions_changed": 0,
+  "nearest_argmax_yaw": {
+    "n": 122,
+    "correct": 93,
+    "pct": 76.22950819672131
+  },
+  "review_by_margin": {
+    "10": {
+      "mistakes_in_lowest_margins": 5,
+      "random_review_expected": 0.8196721311475409,
+      "remaining": {
+        "n": 112,
+        "correct": 107,
+        "pct": 95.53571428571429
+      }
+    },
+    "20": {
+      "mistakes_in_lowest_margins": 6,
+      "random_review_expected": 1.6393442622950818,
+      "remaining": {
+        "n": 102,
+        "correct": 98,
+        "pct": 96.07843137254902
+      }
+    },
+    "31": {
+      "mistakes_in_lowest_margins": 8,
+      "random_review_expected": 2.540983606557377,
+      "remaining": {
+        "n": 91,
+        "correct": 89,
+        "pct": 97.8021978021978
+      }
+    },
+    "61": {
+      "mistakes_in_lowest_margins": 10,
+      "random_review_expected": 5.0,
+      "remaining": {
+        "n": 61,
+        "correct": 61,
+        "pct": 100.0
+      }
+    }
+  },
+  "v1_exposed": {
+    "n": 26,
+    "correct": 25,
+    "pct": 96.15384615384616
+  },
+  "v1_direction_labeled": {
+    "n": 23,
+    "correct": 23,
+    "pct": 100.0
+  },
+  "v1_absent": {
+    "n": 96,
+    "correct": 87,
+    "pct": 90.625
+  },
+  "errors": [
+    "F003",
+    "F033",
+    "F039",
+    "F054",
+    "F055",
+    "F068",
+    "F084",
+    "F091",
+    "F104",
+    "F111"
+  ],
+  "by_category": {
+    "alarm_clock": {
+      "n": 4,
+      "correct": 4,
+      "pct": 100.0
+    },
+    "armchair": {
+      "n": 8,
+      "correct": 6,
+      "pct": 75.0
+    },
+    "bookcase": {
+      "n": 9,
+      "correct": 6,
+      "pct": 66.66666666666666
+    },
+    "cabinet": {
+      "n": 8,
+      "correct": 8,
+      "pct": 100.0
+    },
+    "camera": {
+      "n": 8,
+      "correct": 8,
+      "pct": 100.0
+    },
+    "chair": {
+      "n": 6,
+      "correct": 6,
+      "pct": 100.0
+    },
+    "dresser": {
+      "n": 7,
+      "correct": 7,
+      "pct": 100.0
+    },
+    "fireplace": {
+      "n": 8,
+      "correct": 7,
+      "pct": 87.5
+    },
+    "laptop_computer": {
+      "n": 7,
+      "correct": 7,
+      "pct": 100.0
+    },
+    "microwave_oven": {
+      "n": 7,
+      "correct": 6,
+      "pct": 85.71428571428571
+    },
+    "oven": {
+      "n": 4,
+      "correct": 4,
+      "pct": 100.0
+    },
+    "piano": {
+      "n": 4,
+      "correct": 4,
+      "pct": 100.0
+    },
+    "printer": {
+      "n": 1,
+      "correct": 1,
+      "pct": 100.0
+    },
+    "refrigerator": {
+      "n": 7,
+      "correct": 6,
+      "pct": 85.71428571428571
+    },
+    "sofa": {
+      "n": 5,
+      "correct": 5,
+      "pct": 100.0
+    },
+    "stove": {
+      "n": 4,
+      "correct": 4,
+      "pct": 100.0
+    },
+    "television_set": {
+      "n": 10,
+      "correct": 8,
+      "pct": 80.0
+    },
+    "toilet": {
+      "n": 1,
+      "correct": 1,
+      "pct": 100.0
+    },
+    "wall_clock": {
+      "n": 8,
+      "correct": 8,
+      "pct": 100.0
+    },
+    "wardrobe": {
+      "n": 6,
+      "correct": 6,
+      "pct": 100.0
+    }
+  },
+  "qwen": {
+    "overall": {
+      "n": 122,
+      "correct": 107,
+      "pct": 87.70491803278688
+    },
+    "no_v1_id": {
+      "n": 96,
+      "correct": 81,
+      "pct": 84.375
+    },
+    "agree": {
+      "n": 106,
+      "correct": 103,
+      "pct": 97.16981132075472
+    },
+    "different_v2": {
+      "n": 16,
+      "correct": 9,
+      "pct": 56.25
+    },
+    "different_qwen": {
+      "n": 16,
+      "correct": 4,
+      "pct": 25.0
+    },
+    "both_wrong": 6,
+    "accuracy_minus_v2_pp": -4.098360655737709,
+    "delta_95": [
+      -11.60766196013289,
+      2.127659574468085
+    ]
+  }
+}

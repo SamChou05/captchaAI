@@ -1,0 +1,14 @@
+{
+  "primary": {
+    "verified_views": 488,
+    "manifest_order_rgb_sha256": "964fc3b6448f0426cbdce2b2280187cbb382bd517599c984956a80e22feb7582"
+  },
+  "ambiguous": {
+    "verified_views": 484,
+    "manifest_order_rgb_sha256": "cbae944af5cd654ee253d9b56e741fb0cfdbbce9ccada2dfbc312a13669e9fa2"
+  },
+  "templates": {
+    "verified_views": 60,
+    "manifest_order_rgb_sha256": "33d30c1b945df5a199849a31ac6d866611eb603f618c2fa980f44e96ff09621e"
+  }
+}
