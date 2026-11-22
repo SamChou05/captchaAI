@@ -1,0 +1,1458 @@
+[
+  {
+    "item": "Scene3_CON.png",
+    "a": "scegram/Scene3_CON.png",
+    "b": "scegram/Scene3_SEM.png",
+    "box": [
+      391,
+      289,
+      682,
+      478
+    ],
+    "easy": false,
+    "code": "S01",
+    "study": "S"
+  },
+  {
+    "item": "Scene41_CON.png",
+    "a": "scegram/Scene41_CON.png",
+    "b": "scegram/Scene41_SEM.png",
+    "box": [
+      238,
+      544,
+      580,
+      733
+    ],
+    "easy": false,
+    "code": "S02",
+    "study": "S"
+  },
+  {
+    "item": "Scene16_CON.png",
+    "a": "scegram/Scene16_CON.png",
+    "b": "scegram/Scene16_SEM.png",
+    "box": [
+      391,
+      442,
+      478,
+      580
+    ],
+    "easy": false,
+    "code": "S03",
+    "study": "S"
+  },
+  {
+    "item": "Scene40_CON.png",
+    "a": "scegram/Scene40_CON.png",
+    "b": "scegram/Scene40_SEM.png",
+    "box": [
+      136,
+      391,
+      325,
+      580
+    ],
+    "easy": false,
+    "code": "S04",
+    "study": "S"
+  },
+  {
+    "item": "Scene61_CON.png",
+    "a": "scegram/Scene61_CON.png",
+    "b": "scegram/Scene61_SEM.png",
+    "box": [
+      748,
+      544,
+      937,
+      682
+    ],
+    "easy": false,
+    "code": "S05",
+    "study": "S"
+  },
+  {
+    "item": "Scene25_CON.png",
+    "a": "scegram/Scene25_CON.png",
+    "b": "scegram/Scene25_SEM.png",
+    "box": [
+      799,
+      187,
+      988,
+      376
+    ],
+    "easy": false,
+    "code": "S06",
+    "study": "S"
+  },
+  {
+    "item": "Scene21_CON.png",
+    "a": "scegram/Scene21_CON.png",
+    "b": "scegram/Scene21_SEM.png",
+    "box": [
+      748,
+      493,
+      886,
+      631
+    ],
+    "easy": false,
+    "code": "S07",
+    "study": "S"
+  },
+  {
+    "item": "Scene19_CON.png",
+    "a": "scegram/Scene19_CON.png",
+    "b": "scegram/Scene19_SEM.png",
+    "box": [
+      544,
+      544,
+      733,
+      682
+    ],
+    "easy": false,
+    "code": "S08",
+    "study": "S"
+  },
+  {
+    "item": "Scene39_CON.png",
+    "a": "scegram/Scene39_CON.png",
+    "b": "scegram/Scene39_SEM.png",
+    "box": [
+      187,
+      442,
+      427,
+      733
+    ],
+    "easy": false,
+    "code": "S09",
+    "study": "S"
+  },
+  {
+    "item": "Scene50_CON.png",
+    "a": "scegram/Scene50_CON.png",
+    "b": "scegram/Scene50_SEM.png",
+    "box": [
+      -16,
+      289,
+      223,
+      733
+    ],
+    "easy": false,
+    "code": "S10",
+    "study": "S"
+  },
+  {
+    "item": "Scene28_CON.png",
+    "a": "scegram/Scene28_CON.png",
+    "b": "scegram/Scene28_SEM.png",
+    "box": [
+      136,
+      340,
+      580,
+      478
+    ],
+    "easy": false,
+    "code": "S11",
+    "study": "S"
+  },
+  {
+    "item": "Scene10_CON.png",
+    "a": "scegram/Scene10_CON.png",
+    "b": "scegram/Scene10_SEM.png",
+    "box": [
+      187,
+      187,
+      376,
+      376
+    ],
+    "easy": false,
+    "code": "S12",
+    "study": "S"
+  },
+  {
+    "item": "Scene14_CON.png",
+    "a": "scegram/Scene14_CON.png",
+    "b": "scegram/Scene14_SEM.png",
+    "box": [
+      289,
+      238,
+      427,
+      478
+    ],
+    "easy": false,
+    "code": "S13",
+    "study": "S"
+  },
+  {
+    "item": "Scene27_CON.png",
+    "a": "scegram/Scene27_CON.png",
+    "b": "scegram/Scene27_SEM.png",
+    "box": [
+      391,
+      442,
+      580,
+      580
+    ],
+    "easy": false,
+    "code": "S14",
+    "study": "S"
+  },
+  {
+    "item": "Scene34_CON.png",
+    "a": "scegram/Scene34_CON.png",
+    "b": "scegram/Scene34_SEM.png",
+    "box": [
+      646,
+      493,
+      835,
+      631
+    ],
+    "easy": false,
+    "code": "S15",
+    "study": "S"
+  },
+  {
+    "item": "Scene4_CON.png",
+    "a": "scegram/Scene4_CON.png",
+    "b": "scegram/Scene4_SEM.png",
+    "box": [
+      340,
+      -16,
+      631,
+      121
+    ],
+    "easy": false,
+    "code": "S16",
+    "study": "S"
+  },
+  {
+    "item": "Scene23_CON.png",
+    "a": "scegram/Scene23_CON.png",
+    "b": "scegram/Scene23_SEM.png",
+    "box": [
+      136,
+      544,
+      427,
+      733
+    ],
+    "easy": false,
+    "code": "S17",
+    "study": "S"
+  },
+  {
+    "item": "Scene57_CON.png",
+    "a": "scegram/Scene57_CON.png",
+    "b": "scegram/Scene57_SEM.png",
+    "box": [
+      595,
+      391,
+      886,
+      580
+    ],
+    "easy": false,
+    "code": "S18",
+    "study": "S"
+  },
+  {
+    "item": "Scene60_CON.png",
+    "a": "scegram/Scene60_CON.png",
+    "b": "scegram/Scene60_SEM.png",
+    "box": [
+      -16,
+      595,
+      580,
+      733
+    ],
+    "easy": false,
+    "code": "S19",
+    "study": "S"
+  },
+  {
+    "item": "Scene17_CON.png",
+    "a": "scegram/Scene17_CON.png",
+    "b": "scegram/Scene17_SEM.png",
+    "box": [
+      595,
+      391,
+      784,
+      529
+    ],
+    "easy": false,
+    "code": "S20",
+    "study": "S"
+  },
+  {
+    "item": "Scene29_CON.png",
+    "a": "scegram/Scene29_CON.png",
+    "b": "scegram/Scene29_SEM.png",
+    "box": [
+      85,
+      289,
+      376,
+      784
+    ],
+    "easy": false,
+    "code": "S21",
+    "study": "S"
+  },
+  {
+    "item": "Scene58_CON.png",
+    "a": "scegram/Scene58_CON.png",
+    "b": "scegram/Scene58_SEM.png",
+    "box": [
+      289,
+      391,
+      682,
+      580
+    ],
+    "easy": false,
+    "code": "S22",
+    "study": "S"
+  },
+  {
+    "item": "Scene12_CON.png",
+    "a": "scegram/Scene12_CON.png",
+    "b": "scegram/Scene12_SEM.png",
+    "box": [
+      391,
+      340,
+      682,
+      682
+    ],
+    "easy": false,
+    "code": "S23",
+    "study": "S"
+  },
+  {
+    "item": "Scene7_CON.png",
+    "a": "scegram/Scene7_CON.png",
+    "b": "scegram/Scene7_SEM.png",
+    "box": [
+      697,
+      289,
+      1039,
+      478
+    ],
+    "easy": false,
+    "code": "S24",
+    "study": "S"
+  },
+  {
+    "item": "Scene36_CON.png",
+    "a": "scegram/Scene36_CON.png",
+    "b": "scegram/Scene36_SEM.png",
+    "box": [
+      544,
+      238,
+      682,
+      376
+    ],
+    "easy": false,
+    "code": "S25",
+    "study": "S"
+  },
+  {
+    "item": "Scene6_CON.png",
+    "a": "scegram/Scene6_CON.png",
+    "b": "scegram/Scene6_SEM.png",
+    "box": [
+      493,
+      391,
+      631,
+      529
+    ],
+    "easy": false,
+    "code": "S26",
+    "study": "S"
+  },
+  {
+    "item": "Scene49_CON.png",
+    "a": "scegram/Scene49_CON.png",
+    "b": "scegram/Scene49_SEM.png",
+    "box": [
+      238,
+      442,
+      427,
+      682
+    ],
+    "easy": false,
+    "code": "S27",
+    "study": "S"
+  },
+  {
+    "item": "Scene48_CON.png",
+    "a": "scegram/Scene48_CON.png",
+    "b": "scegram/Scene48_SEM.png",
+    "box": [
+      493,
+      391,
+      631,
+      580
+    ],
+    "easy": false,
+    "code": "S28",
+    "study": "S"
+  },
+  {
+    "item": "Scene9_CON.png",
+    "a": "scegram/Scene9_CON.png",
+    "b": "scegram/Scene9_SEM.png",
+    "box": [
+      748,
+      -16,
+      937,
+      172
+    ],
+    "easy": false,
+    "code": "S29",
+    "study": "S"
+  },
+  {
+    "item": "Scene2_CON.png",
+    "a": "scegram/Scene2_CON.png",
+    "b": "scegram/Scene2_SEM.png",
+    "box": [
+      799,
+      391,
+      1039,
+      580
+    ],
+    "easy": false,
+    "code": "S30",
+    "study": "S"
+  },
+  {
+    "item": "Scene15_CON.png",
+    "a": "scegram/Scene15_CON.png",
+    "b": "scegram/Scene15_SEM.png",
+    "box": [
+      646,
+      187,
+      733,
+      376
+    ],
+    "easy": false,
+    "code": "S31",
+    "study": "S"
+  },
+  {
+    "item": "Scene24_CON.png",
+    "a": "scegram/Scene24_CON.png",
+    "b": "scegram/Scene24_SEM.png",
+    "box": [
+      238,
+      493,
+      529,
+      733
+    ],
+    "easy": false,
+    "code": "S32",
+    "study": "S"
+  },
+  {
+    "item": "Scene47_CON.png",
+    "a": "scegram/Scene47_CON.png",
+    "b": "scegram/Scene47_SEM.png",
+    "box": [
+      697,
+      187,
+      886,
+      529
+    ],
+    "easy": false,
+    "code": "S33",
+    "study": "S"
+  },
+  {
+    "item": "Scene11_CON.png",
+    "a": "scegram/Scene11_CON.png",
+    "b": "scegram/Scene11_SEM.png",
+    "box": [
+      238,
+      544,
+      529,
+      784
+    ],
+    "easy": false,
+    "code": "S34",
+    "study": "S"
+  },
+  {
+    "item": "Scene20_CON.png",
+    "a": "scegram/Scene20_CON.png",
+    "b": "scegram/Scene20_SEM.png",
+    "box": [
+      289,
+      493,
+      478,
+      580
+    ],
+    "easy": false,
+    "code": "S35",
+    "study": "S"
+  },
+  {
+    "item": "Scene5_CON.png",
+    "a": "scegram/Scene5_CON.png",
+    "b": "scegram/Scene5_SEM.png",
+    "box": [
+      34,
+      289,
+      274,
+      529
+    ],
+    "easy": false,
+    "code": "S36",
+    "study": "S"
+  },
+  {
+    "item": "Scene56_CON.png",
+    "a": "scegram/Scene56_CON.png",
+    "b": "scegram/Scene56_SEM.png",
+    "box": [
+      187,
+      289,
+      529,
+      580
+    ],
+    "easy": false,
+    "code": "S37",
+    "study": "S"
+  },
+  {
+    "item": "Scene53_CON.png",
+    "a": "scegram/Scene53_CON.png",
+    "b": "scegram/Scene53_SEM.png",
+    "box": [
+      136,
+      391,
+      376,
+      733
+    ],
+    "easy": false,
+    "code": "S38",
+    "study": "S"
+  },
+  {
+    "item": "Scene38_CON.png",
+    "a": "scegram/Scene38_CON.png",
+    "b": "scegram/Scene38_SEM.png",
+    "box": [
+      697,
+      442,
+      1039,
+      682
+    ],
+    "easy": false,
+    "code": "S39",
+    "study": "S"
+  },
+  {
+    "item": "Scene44_CON.png",
+    "a": "scegram/Scene44_CON.png",
+    "b": "scegram/Scene44_SEM.png",
+    "box": [
+      442,
+      340,
+      784,
+      580
+    ],
+    "easy": false,
+    "code": "S40",
+    "study": "S"
+  },
+  {
+    "item": "Scene46_CON.png",
+    "a": "scegram/Scene46_CON.png",
+    "b": "scegram/Scene46_SEM.png",
+    "box": [
+      646,
+      340,
+      835,
+      427
+    ],
+    "easy": false,
+    "code": "S41",
+    "study": "S"
+  },
+  {
+    "item": "Scene32_CON.png",
+    "a": "scegram/Scene32_CON.png",
+    "b": "scegram/Scene32_SEM.png",
+    "box": [
+      85,
+      187,
+      325,
+      376
+    ],
+    "easy": false,
+    "code": "S42",
+    "study": "S"
+  },
+  {
+    "item": "Scene35_CON.png",
+    "a": "scegram/Scene35_CON.png",
+    "b": "scegram/Scene35_SEM.png",
+    "box": [
+      -16,
+      340,
+      121,
+      427
+    ],
+    "easy": false,
+    "code": "S43",
+    "study": "S"
+  },
+  {
+    "item": "Scene51_CON.png",
+    "a": "scegram/Scene51_CON.png",
+    "b": "scegram/Scene51_SEM.png",
+    "box": [
+      493,
+      238,
+      631,
+      427
+    ],
+    "easy": false,
+    "code": "S44",
+    "study": "S"
+  },
+  {
+    "item": "Scene62_CON.png",
+    "a": "scegram/Scene62_CON.png",
+    "b": "scegram/Scene62_SEM.png",
+    "box": [
+      34,
+      595,
+      325,
+      784
+    ],
+    "easy": false,
+    "code": "S45",
+    "study": "S"
+  },
+  {
+    "item": "Scene30_CON.png",
+    "a": "scegram/Scene30_CON.png",
+    "b": "scegram/Scene30_SEM.png",
+    "box": [
+      -16,
+      34,
+      223,
+      784
+    ],
+    "easy": false,
+    "code": "S46",
+    "study": "S"
+  },
+  {
+    "item": "Scene45_CON.png",
+    "a": "scegram/Scene45_CON.png",
+    "b": "scegram/Scene45_SEM.png",
+    "box": [
+      85,
+      442,
+      376,
+      733
+    ],
+    "easy": false,
+    "code": "S47",
+    "study": "S"
+  },
+  {
+    "item": "Scene33_CON.png",
+    "a": "scegram/Scene33_CON.png",
+    "b": "scegram/Scene33_SEM.png",
+    "box": [
+      595,
+      442,
+      784,
+      580
+    ],
+    "easy": false,
+    "code": "S48",
+    "study": "S"
+  },
+  {
+    "item": "Scene8_CON.png",
+    "a": "scegram/Scene8_CON.png",
+    "b": "scegram/Scene8_SEM.png",
+    "box": [
+      289,
+      340,
+      886,
+      580
+    ],
+    "easy": false,
+    "code": "S49",
+    "study": "S"
+  },
+  {
+    "item": "Scene1_CON.png",
+    "a": "scegram/Scene1_CON.png",
+    "b": "scegram/Scene1_SEM.png",
+    "box": [
+      697,
+      289,
+      886,
+      427
+    ],
+    "easy": false,
+    "code": "S50",
+    "study": "S"
+  },
+  {
+    "item": "Scene55_CON.png",
+    "a": "scegram/Scene55_CON.png",
+    "b": "scegram/Scene55_SEM.png",
+    "box": [
+      544,
+      391,
+      784,
+      580
+    ],
+    "easy": false,
+    "code": "S51",
+    "study": "S"
+  },
+  {
+    "item": "Scene52_CON.png",
+    "a": "scegram/Scene52_CON.png",
+    "b": "scegram/Scene52_SEM.png",
+    "box": [
+      289,
+      493,
+      427,
+      784
+    ],
+    "easy": false,
+    "code": "S52",
+    "study": "S"
+  },
+  {
+    "item": "Scene43_CON.png",
+    "a": "scegram/Scene43_CON.png",
+    "b": "scegram/Scene43_SEM.png",
+    "box": [
+      238,
+      442,
+      631,
+      784
+    ],
+    "easy": false,
+    "code": "S53",
+    "study": "S"
+  },
+  {
+    "item": "Scene26_CON.png",
+    "a": "scegram/Scene26_CON.png",
+    "b": "scegram/Scene26_SEM.png",
+    "box": [
+      799,
+      187,
+      988,
+      325
+    ],
+    "easy": false,
+    "code": "S54",
+    "study": "S"
+  },
+  {
+    "item": "Scene59_CON.png",
+    "a": "scegram/Scene59_CON.png",
+    "b": "scegram/Scene59_SEM.png",
+    "box": [
+      544,
+      391,
+      1039,
+      631
+    ],
+    "easy": false,
+    "code": "S55",
+    "study": "S"
+  },
+  {
+    "item": "Scene18_CON.png",
+    "a": "scegram/Scene18_CON.png",
+    "b": "scegram/Scene18_SEM.png",
+    "box": [
+      187,
+      340,
+      478,
+      478
+    ],
+    "easy": false,
+    "code": "S56",
+    "study": "S"
+  },
+  {
+    "item": "Scene13_CON.png",
+    "a": "scegram/Scene13_CON.png",
+    "b": "scegram/Scene13_SEM.png",
+    "box": [
+      85,
+      340,
+      172,
+      529
+    ],
+    "easy": false,
+    "code": "S57",
+    "study": "S"
+  },
+  {
+    "item": "Scene42_CON.png",
+    "a": "scegram/Scene42_CON.png",
+    "b": "scegram/Scene42_SEM.png",
+    "box": [
+      493,
+      289,
+      631,
+      376
+    ],
+    "easy": false,
+    "code": "S58",
+    "study": "S"
+  },
+  {
+    "item": "Scene22_CON.png",
+    "a": "scegram/Scene22_CON.png",
+    "b": "scegram/Scene22_SEM.png",
+    "box": [
+      544,
+      340,
+      682,
+      529
+    ],
+    "easy": false,
+    "code": "S59",
+    "study": "S"
+  },
+  {
+    "item": "Scene31_CON.png",
+    "a": "scegram/Scene31_CON.png",
+    "b": "scegram/Scene31_SEM.png",
+    "box": [
+      442,
+      187,
+      733,
+      376
+    ],
+    "easy": false,
+    "code": "S60",
+    "study": "S"
+  },
+  {
+    "item": "Scene54_CON.png",
+    "a": "scegram/Scene54_CON.png",
+    "b": "scegram/Scene54_SEM.png",
+    "box": [
+      442,
+      85,
+      631,
+      376
+    ],
+    "easy": false,
+    "code": "S61",
+    "study": "S"
+  },
+  {
+    "item": "Scene37_CON.png",
+    "a": "scegram/Scene37_CON.png",
+    "b": "scegram/Scene37_SEM.png",
+    "box": [
+      34,
+      391,
+      325,
+      631
+    ],
+    "easy": false,
+    "code": "S62",
+    "study": "S"
+  },
+  {
+    "item": "0146W.jpg",
+    "a": "AFFT Database/All Images/0018W.jpg",
+    "b": "AFFT Database/All Images/0018WO.jpg",
+    "box": [
+      340,
+      200,
+      400,
+      285
+    ],
+    "easy": false,
+    "code": "R01",
+    "study": "R"
+  },
+  {
+    "item": "0163W_E.jpg",
+    "a": "AFFT Database/Easy Images/Easy2W.jpg",
+    "b": "AFFT Database/Easy Images/Easy2WO.jpg",
+    "box": [
+      770,
+      345,
+      910,
+      505
+    ],
+    "easy": true,
+    "code": "R02",
+    "study": "R"
+  },
+  {
+    "item": "0221W.jpg",
+    "a": "AFFT Database/All Images/0093W.jpg",
+    "b": "AFFT Database/All Images/0093WO.jpg",
+    "box": [
+      875,
+      620,
+      950,
+      660
+    ],
+    "easy": false,
+    "code": "R03",
+    "study": "R"
+  },
+  {
+    "item": "0192W.jpg",
+    "a": "AFFT Database/All Images/0064W.jpg",
+    "b": "AFFT Database/All Images/0064WO.jpg",
+    "box": [
+      835,
+      445,
+      960,
+      540
+    ],
+    "easy": false,
+    "code": "R04",
+    "study": "R"
+  },
+  {
+    "item": "0179W_E.jpg",
+    "a": "AFFT Database/Easy Images/Easy4W.jpg",
+    "b": "AFFT Database/Easy Images/Easy4WO.jpg",
+    "box": [
+      95,
+      540,
+      255,
+      640
+    ],
+    "easy": true,
+    "code": "R05",
+    "study": "R"
+  },
+  {
+    "item": "0226W.jpg",
+    "a": "AFFT Database/All Images/0098W.jpg",
+    "b": "AFFT Database/All Images/0098WO.jpg",
+    "box": [
+      0,
+      380,
+      155,
+      480
+    ],
+    "easy": false,
+    "code": "R06",
+    "study": "R"
+  },
+  {
+    "item": "0193W.jpg",
+    "a": "AFFT Database/All Images/0065W.jpg",
+    "b": "AFFT Database/All Images/0065WO.jpg",
+    "box": [
+      355,
+      325,
+      380,
+      385
+    ],
+    "easy": false,
+    "code": "R07",
+    "study": "R"
+  },
+  {
+    "item": "0182W.jpg",
+    "a": "AFFT Database/All Images/0054W.jpg",
+    "b": "AFFT Database/All Images/0054WO.jpg",
+    "box": [
+      560,
+      180,
+      675,
+      275
+    ],
+    "easy": false,
+    "code": "R08",
+    "study": "R"
+  },
+  {
+    "item": "0165W.jpg",
+    "a": "AFFT Database/All Images/0037W.jpg",
+    "b": "AFFT Database/All Images/0037WO.jpg",
+    "box": [
+      80,
+      90,
+      135,
+      130
+    ],
+    "easy": false,
+    "code": "R09",
+    "study": "R"
+  },
+  {
+    "item": "0198W.jpg",
+    "a": "AFFT Database/All Images/0070W.jpg",
+    "b": "AFFT Database/All Images/0070WO.jpg",
+    "box": [
+      795,
+      565,
+      850,
+      610
+    ],
+    "easy": false,
+    "code": "R10",
+    "study": "R"
+  },
+  {
+    "item": "0139W.jpg",
+    "a": "AFFT Database/All Images/0011W.jpg",
+    "b": "AFFT Database/All Images/0011WO.jpg",
+    "box": [
+      545,
+      180,
+      715,
+      235
+    ],
+    "easy": false,
+    "code": "R11",
+    "study": "R"
+  },
+  {
+    "item": "0211W.jpg",
+    "a": "AFFT Database/All Images/0083W.jpg",
+    "b": "AFFT Database/All Images/0083WO.jpg",
+    "box": [
+      875,
+      460,
+      975,
+      535
+    ],
+    "easy": false,
+    "code": "R12",
+    "study": "R"
+  },
+  {
+    "item": "0144W.jpg",
+    "a": "AFFT Database/All Images/0016W.jpg",
+    "b": "AFFT Database/All Images/0016WO.jpg",
+    "box": [
+      650,
+      525,
+      715,
+      580
+    ],
+    "easy": false,
+    "code": "R13",
+    "study": "R"
+  },
+  {
+    "item": "0200W.jpg",
+    "a": "AFFT Database/All Images/0072W.jpg",
+    "b": "AFFT Database/All Images/0072WO.jpg",
+    "box": [
+      520,
+      280,
+      620,
+      330
+    ],
+    "easy": false,
+    "code": "R14",
+    "study": "R"
+  },
+  {
+    "item": "0204W.jpg",
+    "a": "AFFT Database/All Images/0076W.jpg",
+    "b": "AFFT Database/All Images/0076WO.jpg",
+    "box": [
+      0,
+      105,
+      95,
+      190
+    ],
+    "easy": false,
+    "code": "R15",
+    "study": "R"
+  },
+  {
+    "item": "0228W.jpg",
+    "a": "AFFT Database/All Images/0100W.jpg",
+    "b": "AFFT Database/All Images/0100WO.jpg",
+    "box": [
+      280,
+      240,
+      350,
+      310
+    ],
+    "easy": false,
+    "code": "R16",
+    "study": "R"
+  },
+  {
+    "item": "0131W.jpg",
+    "a": "AFFT Database/All Images/0003W.jpg",
+    "b": "AFFT Database/All Images/0003WO.jpg",
+    "box": [
+      75,
+      120,
+      155,
+      160
+    ],
+    "easy": false,
+    "code": "R17",
+    "study": "R"
+  },
+  {
+    "item": "0187W.jpg",
+    "a": "AFFT Database/All Images/0059W.jpg",
+    "b": "AFFT Database/All Images/0059WO.jpg",
+    "box": [
+      65,
+      205,
+      100,
+      275
+    ],
+    "easy": false,
+    "code": "R18",
+    "study": "R"
+  },
+  {
+    "item": "0142W.jpg",
+    "a": "AFFT Database/All Images/0014W.jpg",
+    "b": "AFFT Database/All Images/0014WO.jpg",
+    "box": [
+      215,
+      440,
+      290,
+      475
+    ],
+    "easy": false,
+    "code": "R19",
+    "study": "R"
+  },
+  {
+    "item": "0205W.jpg",
+    "a": "AFFT Database/All Images/0077W.jpg",
+    "b": "AFFT Database/All Images/0077WO.jpg",
+    "box": [
+      915,
+      600,
+      980,
+      645
+    ],
+    "easy": false,
+    "code": "R20",
+    "study": "R"
+  },
+  {
+    "item": "0138W_E.jpg",
+    "a": "AFFT Database/Easy Images/Easy1W.jpg",
+    "b": "AFFT Database/Easy Images/Easy1WO.jpg",
+    "box": [
+      270,
+      190,
+      430,
+      310
+    ],
+    "easy": true,
+    "code": "R21",
+    "study": "R"
+  },
+  {
+    "item": "0197W.jpg",
+    "a": "AFFT Database/All Images/0069W.jpg",
+    "b": "AFFT Database/All Images/0069WO.jpg",
+    "box": [
+      660,
+      280,
+      705,
+      310
+    ],
+    "easy": false,
+    "code": "R22",
+    "study": "R"
+  },
+  {
+    "item": "0196W.jpg",
+    "a": "AFFT Database/All Images/0068W.jpg",
+    "b": "AFFT Database/All Images/0068WO.jpg",
+    "box": [
+      185,
+      520,
+      270,
+      550
+    ],
+    "easy": false,
+    "code": "R23",
+    "study": "R"
+  },
+  {
+    "item": "0134W.jpg",
+    "a": "AFFT Database/All Images/0006W.jpg",
+    "b": "AFFT Database/All Images/0006WO.jpg",
+    "box": [
+      830,
+      100,
+      1024,
+      170
+    ],
+    "easy": false,
+    "code": "R24",
+    "study": "R"
+  },
+  {
+    "item": "0162W.jpg",
+    "a": "AFFT Database/All Images/0034W.jpg",
+    "b": "AFFT Database/All Images/0034WO.jpg",
+    "box": [
+      755,
+      180,
+      790,
+      215
+    ],
+    "easy": false,
+    "code": "R25",
+    "study": "R"
+  },
+  {
+    "item": "0147W.jpg",
+    "a": "AFFT Database/All Images/0019W.jpg",
+    "b": "AFFT Database/All Images/0019WO.jpg",
+    "box": [
+      635,
+      60,
+      680,
+      110
+    ],
+    "easy": false,
+    "code": "R26",
+    "study": "R"
+  },
+  {
+    "item": "0153W.jpg",
+    "a": "AFFT Database/All Images/0025W.jpg",
+    "b": "AFFT Database/All Images/0025WO.jpg",
+    "box": [
+      850,
+      630,
+      900,
+      690
+    ],
+    "easy": false,
+    "code": "R27",
+    "study": "R"
+  },
+  {
+    "item": "0145W.jpg",
+    "a": "AFFT Database/All Images/0017W.jpg",
+    "b": "AFFT Database/All Images/0017WO.jpg",
+    "box": [
+      140,
+      520,
+      215,
+      595
+    ],
+    "easy": false,
+    "code": "R28",
+    "study": "R"
+  },
+  {
+    "item": "0156W.jpg",
+    "a": "AFFT Database/All Images/0028W.jpg",
+    "b": "AFFT Database/All Images/0028WO.jpg",
+    "box": [
+      915,
+      445,
+      965,
+      530
+    ],
+    "easy": false,
+    "code": "R29",
+    "study": "R"
+  },
+  {
+    "item": "0177W.jpg",
+    "a": "AFFT Database/All Images/0049W.jpg",
+    "b": "AFFT Database/All Images/0049WO.jpg",
+    "box": [
+      900,
+      540,
+      1000,
+      615
+    ],
+    "easy": false,
+    "code": "R30",
+    "study": "R"
+  },
+  {
+    "item": "0202W.jpg",
+    "a": "AFFT Database/All Images/0074W.jpg",
+    "b": "AFFT Database/All Images/0074WO.jpg",
+    "box": [
+      685,
+      230,
+      815,
+      315
+    ],
+    "easy": false,
+    "code": "R31",
+    "study": "R"
+  },
+  {
+    "item": "0170W_E.jpg",
+    "a": "AFFT Database/Easy Images/Easy3W.jpg",
+    "b": "AFFT Database/Easy Images/Easy3WO.jpg",
+    "box": [
+      905,
+      70,
+      1024,
+      215
+    ],
+    "easy": true,
+    "code": "R32",
+    "study": "R"
+  },
+  {
+    "item": "0136W.jpg",
+    "a": "AFFT Database/All Images/0008W.jpg",
+    "b": "AFFT Database/All Images/0008WO.jpg",
+    "box": [
+      285,
+      400,
+      375,
+      510
+    ],
+    "easy": false,
+    "code": "R33",
+    "study": "R"
+  },
+  {
+    "item": "0154W.jpg",
+    "a": "AFFT Database/All Images/0026W.jpg",
+    "b": "AFFT Database/All Images/0026WO.jpg",
+    "box": [
+      130,
+      295,
+      160,
+      350
+    ],
+    "easy": false,
+    "code": "R34",
+    "study": "R"
+  },
+  {
+    "item": "0218W.jpg",
+    "a": "AFFT Database/All Images/0090W.jpg",
+    "b": "AFFT Database/All Images/0090WO.jpg",
+    "box": [
+      465,
+      525,
+      550,
+      570
+    ],
+    "easy": false,
+    "code": "R35",
+    "study": "R"
+  },
+  {
+    "item": "0199W.jpg",
+    "a": "AFFT Database/All Images/0071W.jpg",
+    "b": "AFFT Database/All Images/0071WO.jpg",
+    "box": [
+      720,
+      290,
+      780,
+      395
+    ],
+    "easy": false,
+    "code": "R36",
+    "study": "R"
+  },
+  {
+    "item": "0132W.jpg",
+    "a": "AFFT Database/All Images/0004W.jpg",
+    "b": "AFFT Database/All Images/0004WO.jpg",
+    "box": [
+      760,
+      200,
+      825,
+      265
+    ],
+    "easy": false,
+    "code": "R37",
+    "study": "R"
+  },
+  {
+    "item": "0168W.jpg",
+    "a": "AFFT Database/All Images/0040W.jpg",
+    "b": "AFFT Database/All Images/0040WO.jpg",
+    "box": [
+      295,
+      550,
+      335,
+      585
+    ],
+    "easy": false,
+    "code": "R38",
+    "study": "R"
+  },
+  {
+    "item": "0149W.jpg",
+    "a": "AFFT Database/All Images/0021W.jpg",
+    "b": "AFFT Database/All Images/0021WO.jpg",
+    "box": [
+      55,
+      560,
+      110,
+      600
+    ],
+    "easy": false,
+    "code": "R39",
+    "study": "R"
+  },
+  {
+    "item": "0172W.jpg",
+    "a": "AFFT Database/All Images/0044W.jpg",
+    "b": "AFFT Database/All Images/0044WO.jpg",
+    "box": [
+      335,
+      545,
+      370,
+      580
+    ],
+    "easy": false,
+    "code": "R40",
+    "study": "R"
+  },
+  {
+    "item": "0188W.jpg",
+    "a": "AFFT Database/All Images/0060W.jpg",
+    "b": "AFFT Database/All Images/0060WO.jpg",
+    "box": [
+      460,
+      380,
+      505,
+      435
+    ],
+    "easy": false,
+    "code": "R41",
+    "study": "R"
+  },
+  {
+    "item": "0207W.jpg",
+    "a": "AFFT Database/All Images/0079W.jpg",
+    "b": "AFFT Database/All Images/0079WO.jpg",
+    "box": [
+      155,
+      0,
+      250,
+      110
+    ],
+    "easy": false,
+    "code": "R42",
+    "study": "R"
+  }
+]
