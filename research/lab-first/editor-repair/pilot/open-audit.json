@@ -1,0 +1,114 @@
+[
+  {
+    "name": "basket",
+    "center": [
+      168,
+      132
+    ],
+    "crop_anchor": [
+      0.5,
+      0.5
+    ],
+    "changed_pixels": 20452,
+    "pristine_rgb_sha256": "3b97fe7dec823ef249711da7ecefc43311b3deb3b073f3e6941b6f06fa8470aa",
+    "filled_rgb_sha256": "8e6c945b18c8eb53a8532f97ee6db675515970a7341d18565459945c070504da"
+  },
+  {
+    "name": "chairs",
+    "center": [
+      180,
+      300
+    ],
+    "crop_anchor": [
+      0.5,
+      0.5
+    ],
+    "changed_pixels": 20681,
+    "pristine_rgb_sha256": "e18f2d7dfd515f3bbbad0de9864bd8361d7324226e142a2d2dbd9766decc80d9",
+    "filled_rgb_sha256": "9b0a4c76a51296699ea469b9bb7bdf86b8edd59fb7568cbf75cf76071251fac9"
+  },
+  {
+    "name": "bridge",
+    "center": [
+      216,
+      276
+    ],
+    "crop_anchor": [
+      0.5,
+      0.5
+    ],
+    "changed_pixels": 20726,
+    "pristine_rgb_sha256": "e953e96883d7a2c02dce313905af33ae044e4267b789a259808f43a38937e923",
+    "filled_rgb_sha256": "65c2ad1d215bdd96eb4ff79bc7d38065e50a273a608c178107a978beea5f1638"
+  },
+  {
+    "name": "fence",
+    "center": [
+      234,
+      154
+    ],
+    "crop_anchor": [
+      0.5,
+      0.5
+    ],
+    "changed_pixels": 20734,
+    "pristine_rgb_sha256": "3cdeb489dad526e7e7fdfd34e933f617954b0b76636e8a149c9199eb97c88695",
+    "filled_rgb_sha256": "5688e5bf4bbe788d44b906a056af444f4278d73f4b713be8589f63725472cb26"
+  },
+  {
+    "name": "plant",
+    "center": [
+      150,
+      356
+    ],
+    "crop_anchor": [
+      0.5,
+      0.5
+    ],
+    "changed_pixels": 20732,
+    "pristine_rgb_sha256": "38a45e7be1b7ca6c0e9e48a742dfdf1f45c17ca56edb9e3d508653133f0b3d0a",
+    "filled_rgb_sha256": "d7f63148eebfae6105f0cb6f3983f78266557bd403992ae6ad441217cb4a0a44"
+  },
+  {
+    "name": "coffee",
+    "center": [
+      334,
+      250
+    ],
+    "crop_anchor": [
+      0.5,
+      0.5
+    ],
+    "changed_pixels": 20630,
+    "pristine_rgb_sha256": "625d851c3ab7ea0b2999c462c4b1e26fe92eaaa7be278691bd5b9d8e374bdcbc",
+    "filled_rgb_sha256": "4446cd538b782b68267d60f9ddf2964b1acd716e69869f0d09b2fdc5e9f6ff15"
+  },
+  {
+    "name": "bench",
+    "center": [
+      154,
+      262
+    ],
+    "crop_anchor": [
+      0,
+      0.5
+    ],
+    "changed_pixels": 20729,
+    "pristine_rgb_sha256": "ceaf417e14d2d572dcbac7cb4e286a112851f785c470b72232d2fe5ed9002ab0",
+    "filled_rgb_sha256": "3fd802fc257e11315fc19990ca972686a2b873847bd9a8e312fcbf3cbe68eb2e"
+  },
+  {
+    "name": "fruit",
+    "center": [
+      238,
+      212
+    ],
+    "crop_anchor": [
+      0.5,
+      0.5
+    ],
+    "changed_pixels": 20734,
+    "pristine_rgb_sha256": "e081ca43fc45359fc1e358b008e3d1cc86414fc08cc7959aa6e2eca884da38a4",
+    "filled_rgb_sha256": "caea225905ef63c4eac5d25ef5385a077a9a0c74513b1940c01b6f29fda101af"
+  }
+]

@@ -1,0 +1,492 @@
+{
+  "n": 58,
+  "reader_summaries": [
+    {
+      "top_share_by_letter": {
+        "A": 0.29310344827586204,
+        "B": 0.23275862068965517,
+        "C": 0.23275862068965517,
+        "D": 0.2413793103448276
+      },
+      "top_share_by_arm": {
+        "input": 0.9655172413793104,
+        "human": 0.017241379310344827,
+        "pal": 0.008620689655172414,
+        "qwen": 0.008620689655172414
+      },
+      "any_top_tie": 2,
+      "all_four_tied": 0
+    },
+    {
+      "top_share_by_letter": {
+        "A": 0.25862068965517243,
+        "B": 0.2413793103448276,
+        "C": 0.2672413793103448,
+        "D": 0.23275862068965517
+      },
+      "top_share_by_arm": {
+        "input": 0.9913793103448276,
+        "human": 0.008620689655172414,
+        "pal": 0.0,
+        "qwen": 0.0
+      },
+      "any_top_tie": 1,
+      "all_four_tied": 0
+    }
+  ],
+  "pooled_top_share": {
+    "input": 0.978448275862069,
+    "human": 0.01293103448275862,
+    "pal": 0.004310344827586207,
+    "qwen": 0.004310344827586207
+  },
+  "pairwise": {
+    "human_vs_input": {
+      "reader1": {
+        "win": 1,
+        "tie": 0,
+        "loss": 57
+      },
+      "reader2": {
+        "win": 0,
+        "tie": 1,
+        "loss": 57
+      },
+      "pooled": {
+        "win": 1,
+        "tie": 1,
+        "loss": 114
+      },
+      "net_win": -0.9741379310344828,
+      "net_ci": [
+        -1.0,
+        -0.9224137931034483
+      ],
+      "both_win": 0,
+      "both_loss": 57,
+      "same_relation": 57,
+      "opposing_strict": 0
+    },
+    "pal_vs_input": {
+      "reader1": {
+        "win": 0,
+        "tie": 1,
+        "loss": 57
+      },
+      "reader2": {
+        "win": 0,
+        "tie": 0,
+        "loss": 58
+      },
+      "pooled": {
+        "win": 0,
+        "tie": 1,
+        "loss": 115
+      },
+      "net_win": -0.9913793103448276,
+      "net_ci": [
+        -1.0,
+        -0.9741379310344828
+      ],
+      "both_win": 0,
+      "both_loss": 57,
+      "same_relation": 57,
+      "opposing_strict": 0
+    },
+    "qwen_vs_input": {
+      "reader1": {
+        "win": 0,
+        "tie": 1,
+        "loss": 57
+      },
+      "reader2": {
+        "win": 0,
+        "tie": 0,
+        "loss": 58
+      },
+      "pooled": {
+        "win": 0,
+        "tie": 1,
+        "loss": 115
+      },
+      "net_win": -0.9913793103448276,
+      "net_ci": [
+        -1.0,
+        -0.9741379310344828
+      ],
+      "both_win": 0,
+      "both_loss": 57,
+      "same_relation": 57,
+      "opposing_strict": 0
+    },
+    "human_vs_pal": {
+      "reader1": {
+        "win": 28,
+        "tie": 0,
+        "loss": 30
+      },
+      "reader2": {
+        "win": 26,
+        "tie": 1,
+        "loss": 31
+      },
+      "pooled": {
+        "win": 54,
+        "tie": 1,
+        "loss": 61
+      },
+      "net_win": -0.0603448275862069,
+      "net_ci": [
+        -0.3017241379310345,
+        0.1810344827586207
+      ],
+      "both_win": 23,
+      "both_loss": 27,
+      "same_relation": 50,
+      "opposing_strict": 7
+    },
+    "human_vs_qwen": {
+      "reader1": {
+        "win": 32,
+        "tie": 1,
+        "loss": 25
+      },
+      "reader2": {
+        "win": 33,
+        "tie": 3,
+        "loss": 22
+      },
+      "pooled": {
+        "win": 65,
+        "tie": 4,
+        "loss": 47
+      },
+      "net_win": 0.15517241379310345,
+      "net_ci": [
+        -0.0603448275862069,
+        0.3706896551724138
+      ],
+      "both_win": 24,
+      "both_loss": 16,
+      "same_relation": 40,
+      "opposing_strict": 14
+    },
+    "pal_vs_qwen": {
+      "reader1": {
+        "win": 35,
+        "tie": 0,
+        "loss": 23
+      },
+      "reader2": {
+        "win": 33,
+        "tie": 0,
+        "loss": 25
+      },
+      "pooled": {
+        "win": 68,
+        "tie": 0,
+        "loss": 48
+      },
+      "net_win": 0.1724137931034483,
+      "net_ci": [
+        -0.034482758620689655,
+        0.3793103448275862
+      ],
+      "both_win": 24,
+      "both_loss": 14,
+      "same_relation": 38,
+      "opposing_strict": 20
+    }
+  },
+  "agreement": {
+    "same_ranking": 24,
+    "same_top_set": 55,
+    "top_overlap": 58
+  },
+  "human_sole_best_both_ids": [],
+  "menu": {
+    "auto": {
+      "vs_unchanged": {
+        "reader1": {
+          "win": 0,
+          "tie": 58,
+          "loss": 0
+        },
+        "reader2": {
+          "win": 0,
+          "tie": 58,
+          "loss": 0
+        },
+        "pooled": {
+          "win": 0,
+          "tie": 116,
+          "loss": 0
+        },
+        "net_win": 0.0,
+        "net_ci": [
+          0.0,
+          0.0
+        ],
+        "both_win": 0,
+        "both_loss": 0,
+        "same_relation": 58,
+        "opposing_strict": 0
+      },
+      "selection_counts": {
+        "input": 116,
+        "human": 0,
+        "pal": 0,
+        "qwen": 0
+      }
+    },
+    "replace": {
+      "vs_unchanged": {
+        "reader1": {
+          "win": 0,
+          "tie": 58,
+          "loss": 0
+        },
+        "reader2": {
+          "win": 0,
+          "tie": 58,
+          "loss": 0
+        },
+        "pooled": {
+          "win": 0,
+          "tie": 116,
+          "loss": 0
+        },
+        "net_win": 0.0,
+        "net_ci": [
+          0.0,
+          0.0
+        ],
+        "both_win": 0,
+        "both_loss": 0,
+        "same_relation": 58,
+        "opposing_strict": 0
+      },
+      "selection_counts": {
+        "input": 115,
+        "human": 1,
+        "pal": 0,
+        "qwen": 0
+      },
+      "vs_auto": {
+        "reader1": {
+          "win": 0,
+          "tie": 58,
+          "loss": 0
+        },
+        "reader2": {
+          "win": 0,
+          "tie": 58,
+          "loss": 0
+        },
+        "pooled": {
+          "win": 0,
+          "tie": 116,
+          "loss": 0
+        },
+        "net_win": 0.0,
+        "net_ci": [
+          0.0,
+          0.0
+        ],
+        "both_win": 0,
+        "both_loss": 0,
+        "same_relation": 58,
+        "opposing_strict": 0
+      },
+      "changed_choices": 1
+    },
+    "expand": {
+      "vs_unchanged": {
+        "reader1": {
+          "win": 0,
+          "tie": 58,
+          "loss": 0
+        },
+        "reader2": {
+          "win": 0,
+          "tie": 58,
+          "loss": 0
+        },
+        "pooled": {
+          "win": 0,
+          "tie": 116,
+          "loss": 0
+        },
+        "net_win": 0.0,
+        "net_ci": [
+          0.0,
+          0.0
+        ],
+        "both_win": 0,
+        "both_loss": 0,
+        "same_relation": 58,
+        "opposing_strict": 0
+      },
+      "selection_counts": {
+        "input": 115,
+        "human": 1,
+        "pal": 0,
+        "qwen": 0
+      },
+      "vs_auto": {
+        "reader1": {
+          "win": 0,
+          "tie": 58,
+          "loss": 0
+        },
+        "reader2": {
+          "win": 0,
+          "tie": 58,
+          "loss": 0
+        },
+        "pooled": {
+          "win": 0,
+          "tie": 116,
+          "loss": 0
+        },
+        "net_win": 0.0,
+        "net_ci": [
+          0.0,
+          0.0
+        ],
+        "both_win": 0,
+        "both_loss": 0,
+        "same_relation": 58,
+        "opposing_strict": 0
+      },
+      "changed_choices": 1
+    }
+  },
+  "isolated": {
+    "unchanged_unique_rgb_medoid": 58,
+    "musiq": {
+      "human_vs_input": {
+        "win": 22,
+        "tie": 0,
+        "loss": 36,
+        "mean": -0.10497573326373923,
+        "ci": [
+          -0.2291714224322089,
+          0.016846880419500932
+        ]
+      },
+      "pal_vs_input": {
+        "win": 22,
+        "tie": 0,
+        "loss": 36,
+        "mean": -0.24653480792867727,
+        "ci": [
+          -0.5080485787884943,
+          -0.03411874277838352
+        ]
+      },
+      "qwen_vs_input": {
+        "win": 27,
+        "tie": 0,
+        "loss": 31,
+        "mean": -0.09106609739106276,
+        "ci": [
+          -0.2664436406102674,
+          0.07617397472776213
+        ]
+      },
+      "human_vs_pal": {
+        "win": 29,
+        "tie": 0,
+        "loss": 29,
+        "mean": 0.14155907466493803,
+        "ci": [
+          -0.11320811140126195,
+          0.43229177573631544
+        ]
+      },
+      "human_vs_qwen": {
+        "win": 30,
+        "tie": 0,
+        "loss": 28,
+        "mean": -0.013909635872676455,
+        "ci": [
+          -0.20660536371428392,
+          0.18958114591138114
+        ]
+      },
+      "pal_vs_qwen": {
+        "win": 29,
+        "tie": 0,
+        "loss": 29,
+        "mean": -0.1554687105376145,
+        "ci": [
+          -0.36475661212000354,
+          0.03310025807084701
+        ]
+      }
+    },
+    "topiq_nr": {
+      "human_vs_input": {
+        "win": 10,
+        "tie": 0,
+        "loss": 48,
+        "mean": -0.005229851295208109,
+        "ci": [
+          -0.007132541259814953,
+          -0.0035474492044284436
+        ]
+      },
+      "pal_vs_input": {
+        "win": 10,
+        "tie": 0,
+        "loss": 48,
+        "mean": -0.005553085228492473,
+        "ci": [
+          -0.008835374307015845,
+          -0.002908806759735634
+        ]
+      },
+      "qwen_vs_input": {
+        "win": 13,
+        "tie": 0,
+        "loss": 45,
+        "mean": -0.006075844682496169,
+        "ci": [
+          -0.008426581014846933,
+          -0.0038283041582025334
+        ]
+      },
+      "human_vs_pal": {
+        "win": 26,
+        "tie": 0,
+        "loss": 32,
+        "mean": 0.0003232339332843649,
+        "ci": [
+          -0.002892807794028315,
+          0.004021570754462275
+        ]
+      },
+      "human_vs_qwen": {
+        "win": 33,
+        "tie": 0,
+        "loss": 25,
+        "mean": 0.0008459933872880606,
+        "ci": [
+          -0.0019745051346976177,
+          0.0035336635492998975
+        ]
+      },
+      "pal_vs_qwen": {
+        "win": 29,
+        "tie": 0,
+        "loss": 29,
+        "mean": 0.0005227594540036958,
+        "ci": [
+          -0.0020079399234262003,
+          0.0030769032907897024
+        ]
+      }
+    }
+  }
+}
