@@ -1,0 +1,16 @@
+{
+  "intuitive-game-reasoning-9e52b3acf1a95f81e20d2e4644b01c219557e81e/human-data/play-exp/human-v-human/final-play/final_agg.json": "ec6e500c1aad9c8f6c84ef06c1e7329c88034f0f80abf738ec3b705348b0d459",
+  "intuitive-game-reasoning-9e52b3acf1a95f81e20d2e4644b01c219557e81e/human-data/watch-exp/final_res.json": "8711b90a942dea157b553dcf14f8c685a694df8937c84840037b2368a07d195d",
+  "intuitive-game-reasoning-9e52b3acf1a95f81e20d2e4644b01c219557e81e/stimuli/game2idx.json": "7388bbe444ebaab000fae6f99e14890f9d7f468d5ada45ecf6408b5894eb1fb2",
+  "intuitive-game-reasoning-9e52b3acf1a95f81e20d2e4644b01c219557e81e/stimuli/parsable_stimuli_labels.csv": "cc7d168e9b93f66deb0311e238b771a22ff37387d843d2ae12b7935d30964259",
+  "intuitive-game-reasoning-9e52b3acf1a95f81e20d2e4644b01c219557e81e/analysis/final_processed_res/think/model_payoff.json": "597576c836c8685c5572e0f2354e4e89ea04d1f82469c53fccab162c633e3cab",
+  "intuitive-game-reasoning-9e52b3acf1a95f81e20d2e4644b01c219557e81e/analysis/final_processed_res/think/llm_funness.json": "4180461ee54186db8881921a0650838d466bfaf42f5ca04e47aefbc172fad854",
+  "intuitive-game-reasoning-9e52b3acf1a95f81e20d2e4644b01c219557e81e/analysis/final_processed_res/think/human_processed_minimal_filter.json": "212fe1623a7558100e0218e1882a11e219f7d5e9a03be31fdc194273b5c65765",
+  "intuitive-game-reasoning-9e52b3acf1a95f81e20d2e4644b01c219557e81e/human-data/think-exp/human_data_minimal_filter.csv": "e1ab844ee44a9a01b03422c33892fe87513d6073c1dd54b11040fbe9906441db",
+  "model-data-paper/play-exp/final_data/heuristics.txt": "b58240932759bc790882f7ec2f7c6ccba0ece3e6d5edd2c2d9d03c049b554b0c",
+  "model-data-paper/play-exp/2025-07-02_heuristic_search_eg.pickle": "515113424cbbf9cde462a75fc356e2cb239e73e1a5fc6707859a502be3274484",
+  "model-data-paper/play-exp/final_data/depth3-new-may24.pickle": "06627d2098bf00a7fbc14d652add096e3342b1fef1f2cb7f797d9256d5d6fdb2",
+  "model-data-paper/local_model_readout_fun_features.csv": "c1d6929f050bbb3046cb7f0f8d74fe1015bd164334a8b8f0963f2ef65c887068",
+  "model-data-paper/expert_model_readout_fun_features.csv": "cb65c3dfdbbb8e40b99ab38785a9b753f0279365774487af0f4f82481d022b9c",
+  "model-data-paper/random_model_readout_fun_features.csv": "ac28f92078cab3ed0f767ef0a897ed1fff9caff2cc37ca0078ebe544723abe27"
+}
