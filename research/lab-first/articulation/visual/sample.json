@@ -1,0 +1,2122 @@
+[
+  {
+    "source": "A004p4",
+    "asset": "A004",
+    "object_key": "wall_cabinet/3dw/16d4177524ad115929a50a2b3c5e5b6",
+    "pid": 4,
+    "glb_bytes": 918940,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/wall_cabinet/3dw/16d4177524ad115929a50a2b3c5e5b6/16d4177524ad115929a50a2b3c5e5b6.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          -0.2410712325336333,
+          9.180780691231405e-09,
+          0.23097632277662966
+        ],
+        "rotation": -0.7853981633974483
+      },
+      {
+        "pivot": [
+          0.24107134049802745,
+          9.180780691231405e-09,
+          0.23097632277662966
+        ],
+        "rotation": 0.7853981633974483
+      }
+    ],
+    "width": 0.48214257303166075,
+    "outward": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      5.3982197073532134e-08,
+      9.180780691231405e-09,
+      0.23097632277662966
+    ],
+    "outer_offset": 1.1196314138802942e-07,
+    "handle_offset": -1.2917102376221135e-07,
+    "hinge_offset": 0.0,
+    "handle_count": 1,
+    "outer_pred": 0,
+    "pred": 0,
+    "cause": "default",
+    "flat": {
+      "id": "V023",
+      "a_pose": 1
+    },
+    "texture": {
+      "id": "T036",
+      "a_pose": 1
+    }
+  },
+  {
+    "source": "A014p2",
+    "asset": "A014",
+    "object_key": "wall_cabinet/wss/21fb701c200d18894da5feafe6f1c8fc",
+    "pid": 2,
+    "glb_bytes": 645768,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/wall_cabinet/wss/21fb701c200d18894da5feafe6f1c8fc/21fb701c200d18894da5feafe6f1c8fc.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          -0.47652934849832373,
+          0.2382646444468402,
+          0.22530572326255857
+        ],
+        "rotation": -0.7853981633974483
+      },
+      {
+        "pivot": [
+          -0.005016128413438494,
+          0.2382646444468402,
+          0.22530572326255857
+        ],
+        "rotation": 0.7853981633974483
+      }
+    ],
+    "width": 0.4715132200848852,
+    "outward": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      -0.24077273845588112,
+      0.2382646444468402,
+      0.22530572326255857
+    ],
+    "outer_offset": -0.5106382989860047,
+    "handle_offset": 0.4148936180595404,
+    "hinge_offset": 0.0,
+    "handle_count": 1,
+    "outer_pred": 0,
+    "pred": 0,
+    "cause": "handle",
+    "flat": {
+      "id": "V004",
+      "a_pose": 1
+    },
+    "texture": {
+      "id": "T002",
+      "a_pose": 0
+    }
+  },
+  {
+    "source": "A015p2",
+    "asset": "A015",
+    "object_key": "wall_cabinet/fpModel/fdf7479cc9da8f4486359f66965869b5c58c74ed",
+    "pid": 2,
+    "glb_bytes": 6760,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/wall_cabinet/fpModel/fdf7479cc9da8f4486359f66965869b5c58c74ed/fdf7479cc9da8f4486359f66965869b5c58c74ed.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          -0.24639996967690075,
+          -3.5136938211194346e-05,
+          0.17571700072980306
+        ],
+        "rotation": -0.7853981633974483
+      },
+      {
+        "pivot": [
+          0.2462223031313993,
+          -3.5136938211194346e-05,
+          0.17571700072980306
+        ],
+        "rotation": 0.7853981633974483
+      }
+    ],
+    "width": 0.49262227280830007,
+    "outward": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      -8.883327275072128e-05,
+      -3.5136938211194346e-05,
+      0.17571700072980306
+    ],
+    "outer_offset": -0.0001803273576005972,
+    "handle_offset": 0.0,
+    "hinge_offset": 0.0,
+    "handle_count": 0,
+    "outer_pred": 0,
+    "pred": 0,
+    "cause": "default",
+    "flat": {
+      "id": "V017",
+      "a_pose": 1
+    },
+    "texture": {
+      "id": "T026",
+      "a_pose": 0
+    }
+  },
+  {
+    "source": "A016p2",
+    "asset": "A016",
+    "object_key": "wall_cabinet/3dw/2c1bd27c5e6f175f5914dcffc6513243",
+    "pid": 2,
+    "glb_bytes": 88156,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/wall_cabinet/3dw/2c1bd27c5e6f175f5914dcffc6513243/2c1bd27c5e6f175f5914dcffc6513243.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          -0.454114648172949,
+          1.6974120836676931e-07,
+          0.1847246031488701
+        ],
+        "rotation": -0.7853981633974483
+      },
+      {
+        "pivot": [
+          -1.498340074235216e-08,
+          1.6974120836676931e-07,
+          0.1847246031488701
+        ],
+        "rotation": 0.7853981633974483
+      }
+    ],
+    "width": 0.45411463318954826,
+    "outward": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      -0.22705733157817487,
+      1.6974120836676931e-07,
+      0.1847246031488701
+    ],
+    "outer_offset": -0.5000000658084093,
+    "handle_offset": 0.0,
+    "hinge_offset": 0.0,
+    "handle_count": 0,
+    "outer_pred": 0,
+    "pred": 0,
+    "cause": "outer",
+    "flat": {
+      "id": "V024",
+      "a_pose": 0
+    },
+    "texture": {
+      "id": "T006",
+      "a_pose": 0
+    }
+  },
+  {
+    "source": "A016p3",
+    "asset": "A016",
+    "object_key": "wall_cabinet/3dw/2c1bd27c5e6f175f5914dcffc6513243",
+    "pid": 3,
+    "glb_bytes": 88156,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/wall_cabinet/3dw/2c1bd27c5e6f175f5914dcffc6513243/2c1bd27c5e6f175f5914dcffc6513243.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          6.968204513402299e-08,
+          1.6974120836676931e-07,
+          0.1847246031488701
+        ],
+        "rotation": -0.7853981633974483
+      },
+      {
+        "pivot": [
+          0.4541146797810174,
+          1.6974120836676931e-07,
+          0.1847246031488701
+        ],
+        "rotation": 0.7853981633974483
+      }
+    ],
+    "width": 0.45411461009897225,
+    "outward": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      0.22705737473153126,
+      1.6974120836676931e-07,
+      0.1847246031488701
+    ],
+    "outer_offset": 0.5000001206322876,
+    "handle_offset": 0.0,
+    "hinge_offset": 0.0,
+    "handle_count": 0,
+    "outer_pred": 1,
+    "pred": 1,
+    "cause": "outer",
+    "flat": {
+      "id": "V039",
+      "a_pose": 1
+    },
+    "texture": {
+      "id": "T013",
+      "a_pose": 1
+    }
+  },
+  {
+    "source": "A017p2",
+    "asset": "A017",
+    "object_key": "wall_cabinet/fpModel/3afc8b6d8935dc7a3cf7003c4ed073ce13a9bce8",
+    "pid": 2,
+    "glb_bytes": 623064,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/wall_cabinet/fpModel/3afc8b6d8935dc7a3cf7003c4ed073ce13a9bce8/3afc8b6d8935dc7a3cf7003c4ed073ce13a9bce8.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          -0.3199999928474426,
+          -1.4901161193847656e-08,
+          0.08230117708444595
+        ],
+        "rotation": -0.7853981633974483
+      },
+      {
+        "pivot": [
+          -0.0009015899267978966,
+          -1.4901161193847656e-08,
+          0.08230117708444595
+        ],
+        "rotation": 0.7853981633974483
+      }
+    ],
+    "width": 0.31909840292064473,
+    "outward": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      -0.16045079138712026,
+      -1.4901161193847656e-08,
+      0.08230117708444595
+    ],
+    "outer_offset": -0.5028254291420634,
+    "handle_offset": 0.4475792536562099,
+    "hinge_offset": 0.0,
+    "handle_count": 1,
+    "outer_pred": 0,
+    "pred": 0,
+    "cause": "handle",
+    "flat": {
+      "id": "V001",
+      "a_pose": 1
+    },
+    "texture": {
+      "id": "T019",
+      "a_pose": 1
+    }
+  },
+  {
+    "source": "A018p2",
+    "asset": "A018",
+    "object_key": "wall_cabinet/fpModel/2b888cc70c8193c8fcb04f4b9cdc1eeb2d82087a",
+    "pid": 2,
+    "glb_bytes": 16336,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/wall_cabinet/fpModel/2b888cc70c8193c8fcb04f4b9cdc1eeb2d82087a/2b888cc70c8193c8fcb04f4b9cdc1eeb2d82087a.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          -0.24706882238388062,
+          -0.00022517144680023193,
+          0.17571698129177094
+        ],
+        "rotation": -0.7853981633974483
+      },
+      {
+        "pivot": [
+          0.24634000658988953,
+          -0.00022517144680023193,
+          0.17571698129177094
+        ],
+        "rotation": 0.7853981633974483
+      }
+    ],
+    "width": 0.49340882897377014,
+    "outward": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      -0.00036440789699554443,
+      -0.00022517144680023193,
+      0.17571698129177094
+    ],
+    "outer_offset": -0.0007385516342572713,
+    "handle_offset": 0.0,
+    "hinge_offset": 0.0,
+    "handle_count": 0,
+    "outer_pred": 0,
+    "pred": 0,
+    "cause": "default",
+    "flat": {
+      "id": "V020",
+      "a_pose": 1
+    },
+    "texture": {
+      "id": "T028",
+      "a_pose": 0
+    }
+  },
+  {
+    "source": "A019p2",
+    "asset": "A019",
+    "object_key": "wall_cabinet/fpModel/fca90fe43f5e272a58e8d20c5e205447250fb231",
+    "pid": 2,
+    "glb_bytes": 623588,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/wall_cabinet/fpModel/fca90fe43f5e272a58e8d20c5e205447250fb231/fca90fe43f5e272a58e8d20c5e205447250fb231.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          -0.3756614327430725,
+          -0.040770769119262695,
+          0.13263076543807983
+        ],
+        "rotation": -0.7853981633974483
+      },
+      {
+        "pivot": [
+          -0.002536273095756769,
+          -0.040770769119262695,
+          0.13263076543807983
+        ],
+        "rotation": 0.7853981633974483
+      }
+    ],
+    "width": 0.37312515964731574,
+    "outward": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      -0.18909885291941464,
+      -0.040770769119262695,
+      0.13263076543807983
+    ],
+    "outer_offset": -0.50679737892281,
+    "handle_offset": 0.4506911115044567,
+    "hinge_offset": 0.0,
+    "handle_count": 1,
+    "outer_pred": 0,
+    "pred": 0,
+    "cause": "handle",
+    "flat": {
+      "id": "V036",
+      "a_pose": 0
+    },
+    "texture": {
+      "id": "T035",
+      "a_pose": 1
+    }
+  },
+  {
+    "source": "A023p2",
+    "asset": "A023",
+    "object_key": "wall_cabinet/fpModel/64b9b1d3c8e1484f496fe8b0a566bb1a2d098e19",
+    "pid": 2,
+    "glb_bytes": 58996,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/wall_cabinet/fpModel/64b9b1d3c8e1484f496fe8b0a566bb1a2d098e19/64b9b1d3c8e1484f496fe8b0a566bb1a2d098e19.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          -0.25432276725769043,
+          -0.00012814998626708984,
+          0.09008389338850975
+        ],
+        "rotation": -0.7853981633974483
+      },
+      {
+        "pivot": [
+          -0.0010872649727389216,
+          -0.00012814998626708984,
+          0.09008389338850975
+        ],
+        "rotation": 0.7853981633974483
+      }
+    ],
+    "width": 0.2532355022849515,
+    "outward": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      -0.12770501611521468,
+      -0.00012814998626708984,
+      0.09008389338850975
+    ],
+    "outer_offset": -0.5042934934593629,
+    "handle_offset": 0.44158000751464044,
+    "hinge_offset": 0.0,
+    "handle_count": 1,
+    "outer_pred": 0,
+    "pred": 0,
+    "cause": "handle",
+    "flat": {
+      "id": "V018",
+      "a_pose": 0
+    },
+    "texture": {
+      "id": "T022",
+      "a_pose": 1
+    }
+  },
+  {
+    "source": "A026p2",
+    "asset": "A026",
+    "object_key": "wall_cabinet/3dw/c0b055d5060f7f6b4470f9a1ecf7bbc",
+    "pid": 2,
+    "glb_bytes": 1491908,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/wall_cabinet/3dw/c0b055d5060f7f6b4470f9a1ecf7bbc/c0b055d5060f7f6b4470f9a1ecf7bbc.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          0.21444198681014956,
+          0.0008930489500777045,
+          0.13870518778661495
+        ],
+        "rotation": -0.7853981633974483
+      },
+      {
+        "pivot": [
+          0.41706884280400686,
+          0.0008930489500777045,
+          0.13870518778661495
+        ],
+        "rotation": 0.7853981633974483
+      }
+    ],
+    "width": 0.2026268559938573,
+    "outward": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      0.3157554148070782,
+      0.0008930489500777045,
+      0.13870518778661495
+    ],
+    "outer_offset": 1.5583098704241445,
+    "handle_offset": 0.0,
+    "hinge_offset": 0.0,
+    "handle_count": 0,
+    "outer_pred": 1,
+    "pred": 1,
+    "cause": "outer",
+    "flat": {
+      "id": "V029",
+      "a_pose": 0
+    },
+    "texture": {
+      "id": "T020",
+      "a_pose": 1
+    }
+  },
+  {
+    "source": "A032p3",
+    "asset": "A032",
+    "object_key": "wall_cabinet/3dw/fc3b0dddbae1cf7a29a50a2b3c5e5b6",
+    "pid": 3,
+    "glb_bytes": 2520624,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/wall_cabinet/3dw/fc3b0dddbae1cf7a29a50a2b3c5e5b6/fc3b0dddbae1cf7a29a50a2b3c5e5b6.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          -0.16071415408837447,
+          6.1205203127912e-09,
+          0.1539842142894855
+        ],
+        "rotation": -0.7853981633974483
+      },
+      {
+        "pivot": [
+          0.1607142260646368,
+          6.1205203127912e-09,
+          0.1539842142894855
+        ],
+        "rotation": 0.7853981633974483
+      }
+    ],
+    "width": 0.3214283801530113,
+    "outward": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      3.598813116956201e-08,
+      6.1205203127912e-09,
+      0.1539842142894855
+    ],
+    "outer_offset": 1.2952230465509984e-07,
+    "handle_offset": -1.2952230463351215e-07,
+    "hinge_offset": 0.0,
+    "handle_count": 1,
+    "outer_pred": 0,
+    "pred": 0,
+    "cause": "default",
+    "flat": {
+      "id": "V012",
+      "a_pose": 0
+    },
+    "texture": {
+      "id": "T011",
+      "a_pose": 1
+    }
+  },
+  {
+    "source": "A036p16",
+    "asset": "A036",
+    "object_key": "sink_cabinet/fpModel/f637f110fbed653b7983d9fc6a6d53795b384461",
+    "pid": 16,
+    "glb_bytes": 832196,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/sink_cabinet/fpModel/f637f110fbed653b7983d9fc6a6d53795b384461/f637f110fbed653b7983d9fc6a6d53795b384461.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          0.4191219027135303,
+          -0.06593656000443265,
+          0.14863257204471247
+        ],
+        "rotation": -0.7853981633974483
+      },
+      {
+        "pivot": [
+          0.6903013284787649,
+          -0.06593656000443265,
+          0.14863257204471247
+        ],
+        "rotation": 0.7853981633974483
+      }
+    ],
+    "width": 0.2711794257652346,
+    "outward": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      0.5547116155961476,
+      -0.06593656000443265,
+      0.14863257204471247
+    ],
+    "outer_offset": 2.0455519958080166,
+    "handle_offset": -0.4158856720410013,
+    "hinge_offset": 0.0,
+    "handle_count": 1,
+    "outer_pred": 1,
+    "pred": 1,
+    "cause": "handle",
+    "flat": {
+      "id": "V035",
+      "a_pose": 0
+    },
+    "texture": {
+      "id": "T001",
+      "a_pose": 1
+    }
+  },
+  {
+    "source": "A044p5",
+    "asset": "A044",
+    "object_key": "sink_cabinet/3dw/ef282eda82375dcf680888d67e947065",
+    "pid": 5,
+    "glb_bytes": 2624976,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/sink_cabinet/3dw/ef282eda82375dcf680888d67e947065/ef282eda82375dcf680888d67e947065.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          -0.17035210132598874,
+          -0.0579712837934494,
+          0.0895075723528862
+        ],
+        "rotation": -0.7853981633974483
+      },
+      {
+        "pivot": [
+          0.17072190344333654,
+          -0.0579712837934494,
+          0.0895075723528862
+        ],
+        "rotation": 0.7853981633974483
+      }
+    ],
+    "width": 0.34107400476932526,
+    "outward": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      0.00018490105867390028,
+      -0.0579712837934494,
+      0.0895075723528862
+    ],
+    "outer_offset": 0.0005422015703642254,
+    "handle_offset": -0.004540402962302246,
+    "hinge_offset": 0.0,
+    "handle_count": 1,
+    "outer_pred": 0,
+    "pred": 0,
+    "cause": "default",
+    "flat": {
+      "id": "V032",
+      "a_pose": 0
+    },
+    "texture": {
+      "id": "T017",
+      "a_pose": 1
+    }
+  },
+  {
+    "source": "A047p9",
+    "asset": "A047",
+    "object_key": "sink_cabinet/fpModel/d34aca2483aff11d473b2d8f23a3e6a9fbc1ddf9",
+    "pid": 9,
+    "glb_bytes": 92988,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/sink_cabinet/fpModel/d34aca2483aff11d473b2d8f23a3e6a9fbc1ddf9/d34aca2483aff11d473b2d8f23a3e6a9fbc1ddf9.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          -0.600250037135006,
+          -0.09888671849950587,
+          0.28833900410907504
+        ],
+        "rotation": -0.7853981633974483
+      },
+      {
+        "pivot": [
+          -0.0019999620154336054,
+          -0.09888671849950587,
+          0.28833900410907504
+        ],
+        "rotation": 0.7853981633974483
+      }
+    ],
+    "width": 0.5982500751195724,
+    "outward": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      -0.3011249995752198,
+      -0.09888671849950587,
+      0.28833900410907504
+    ],
+    "outer_offset": -0.5033430200824194,
+    "handle_offset": 0.0,
+    "hinge_offset": 0.0,
+    "handle_count": 0,
+    "outer_pred": 0,
+    "pred": 0,
+    "cause": "outer",
+    "flat": {
+      "id": "V010",
+      "a_pose": 1
+    },
+    "texture": {
+      "id": "T030",
+      "a_pose": 0
+    }
+  },
+  {
+    "source": "A051p6",
+    "asset": "A051",
+    "object_key": "sink_cabinet/3dw/c6618eb19509a0b143a20833008e56b9",
+    "pid": 6,
+    "glb_bytes": 306388,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/sink_cabinet/3dw/c6618eb19509a0b143a20833008e56b9/c6618eb19509a0b143a20833008e56b9.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          -0.6928246662849977,
+          -0.11684323940098873,
+          0.38782811059754635
+        ],
+        "rotation": -0.7853981633974483
+      },
+      {
+        "pivot": [
+          -0.00027446854345580807,
+          -0.11684323940098873,
+          0.38782811059754635
+        ],
+        "rotation": 0.7853981633974483
+      }
+    ],
+    "width": 0.6925501977415419,
+    "outward": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      -0.34654956741422677,
+      -0.11684323940098873,
+      0.38782811059754635
+    ],
+    "outer_offset": -0.5003962727063364,
+    "handle_offset": 0.3403286894307431,
+    "hinge_offset": 0.0,
+    "handle_count": 1,
+    "outer_pred": 0,
+    "pred": 0,
+    "cause": "handle",
+    "flat": {
+      "id": "V003",
+      "a_pose": 1
+    },
+    "texture": {
+      "id": "T018",
+      "a_pose": 1
+    }
+  },
+  {
+    "source": "A053p8",
+    "asset": "A053",
+    "object_key": "sink_cabinet/fpModel/eb6a73a8cbd7df887187a2b9fad7fae1e5753d93",
+    "pid": 8,
+    "glb_bytes": 1602928,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/sink_cabinet/fpModel/eb6a73a8cbd7df887187a2b9fad7fae1e5753d93/eb6a73a8cbd7df887187a2b9fad7fae1e5753d93.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          -0.3002500061962233,
+          -0.09888675917525783,
+          0.28833900092278275
+        ],
+        "rotation": -0.7853981633974483
+      },
+      {
+        "pivot": [
+          0.3002500359985469,
+          -0.09888675917525783,
+          0.28833900092278275
+        ],
+        "rotation": 0.7853981633974483
+      }
+    ],
+    "width": 0.6005000421947702,
+    "outward": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      1.490116180447032e-08,
+      -0.09888675917525783,
+      0.28833900092278275
+    ],
+    "outer_offset": 1.4493934083545456e-08,
+    "handle_offset": 0.0,
+    "hinge_offset": 0.0,
+    "handle_count": 0,
+    "outer_pred": 0,
+    "pred": 0,
+    "cause": "default",
+    "flat": {
+      "id": "V006",
+      "a_pose": 1
+    },
+    "texture": {
+      "id": "T032",
+      "a_pose": 0
+    }
+  },
+  {
+    "source": "A055p4",
+    "asset": "A055",
+    "object_key": "sink_cabinet/fpModel/3ab3c52f671a0d7079eb20c05538265054549064",
+    "pid": 4,
+    "glb_bytes": 1545968,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/sink_cabinet/fpModel/3ab3c52f671a0d7079eb20c05538265054549064/3ab3c52f671a0d7079eb20c05538265054549064.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          -0.35000000102964374,
+          -0.057562456104960025,
+          0.2126802099503552
+        ],
+        "rotation": -0.7853981633974483
+      },
+      {
+        "pivot": [
+          0.3484055469477356,
+          -0.057562456104960025,
+          0.2126802099503552
+        ],
+        "rotation": 0.7853981633974483
+      }
+    ],
+    "width": 0.6984055479773794,
+    "outward": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      -0.0007972270409540572,
+      -0.057562456104960025,
+      0.2126802099503552
+    ],
+    "outer_offset": -0.0011414958590504761,
+    "handle_offset": 0.0011414425191205563,
+    "hinge_offset": 0.0,
+    "handle_count": 1,
+    "outer_pred": 0,
+    "pred": 0,
+    "cause": "default",
+    "flat": {
+      "id": "V034",
+      "a_pose": 0
+    },
+    "texture": {
+      "id": "T015",
+      "a_pose": 1
+    }
+  },
+  {
+    "source": "A057p3",
+    "asset": "A057",
+    "object_key": "sink_cabinet/fpModel/6219ef05f4a7b56419749e45a45143df8af44495",
+    "pid": 3,
+    "glb_bytes": 530884,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/sink_cabinet/fpModel/6219ef05f4a7b56419749e45a45143df8af44495/6219ef05f4a7b56419749e45a45143df8af44495.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          0.0015520112318210039,
+          -0.13395600546914316,
+          0.1803664591796121
+        ],
+        "rotation": -0.7853981633974483
+      },
+      {
+        "pivot": [
+          0.4545514572469676,
+          -0.13395600546914316,
+          0.1803664591796121
+        ],
+        "rotation": 0.7853981633974483
+      }
+    ],
+    "width": 0.4529994460151466,
+    "outward": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      0.22805173423939432,
+      -0.13395600546914316,
+      0.1803664591796121
+    ],
+    "outer_offset": 0.5034260763187551,
+    "handle_offset": -0.3410223442493513,
+    "hinge_offset": 0.0,
+    "handle_count": 1,
+    "outer_pred": 1,
+    "pred": 1,
+    "cause": "handle",
+    "flat": {
+      "id": "V015",
+      "a_pose": 0
+    },
+    "texture": {
+      "id": "T023",
+      "a_pose": 1
+    }
+  },
+  {
+    "source": "A058p14",
+    "asset": "A058",
+    "object_key": "sink_cabinet/3dw/d8b2ff8448f76d0be9fd48d90f019222",
+    "pid": 14,
+    "glb_bytes": 1290620,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/sink_cabinet/3dw/d8b2ff8448f76d0be9fd48d90f019222/d8b2ff8448f76d0be9fd48d90f019222.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          0.006211183476620308,
+          -0.12900323543055747,
+          0.19635281020565093
+        ],
+        "rotation": -0.7853981633974483
+      },
+      {
+        "pivot": [
+          0.29937888448258926,
+          -0.12900323543055747,
+          0.19635281020565093
+        ],
+        "rotation": 0.7853981633974483
+      }
+    ],
+    "width": 0.29316770100596895,
+    "outward": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      0.15279503397960478,
+      -0.12900323543055747,
+      0.19635281020565093
+    ],
+    "outer_offset": 0.521186452175009,
+    "handle_offset": -0.4112368850965079,
+    "hinge_offset": 0.0,
+    "handle_count": 1,
+    "outer_pred": 1,
+    "pred": 1,
+    "cause": "handle",
+    "flat": {
+      "id": "V022",
+      "a_pose": 0
+    },
+    "texture": {
+      "id": "T021",
+      "a_pose": 0
+    }
+  },
+  {
+    "source": "A058p15",
+    "asset": "A058",
+    "object_key": "sink_cabinet/3dw/d8b2ff8448f76d0be9fd48d90f019222",
+    "pid": 15,
+    "glb_bytes": 1290620,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/sink_cabinet/3dw/d8b2ff8448f76d0be9fd48d90f019222/d8b2ff8448f76d0be9fd48d90f019222.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          -0.2919254616141952,
+          -0.12900323543055733,
+          0.19635281020565107
+        ],
+        "rotation": -0.7853981633974483
+      },
+      {
+        "pivot": [
+          0.001242239391773703,
+          -0.12900323543055733,
+          0.19635281020565107
+        ],
+        "rotation": 0.7853981633974483
+      }
+    ],
+    "width": 0.2931677010059689,
+    "outward": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      -0.14534161111121074,
+      -0.12900323543055733,
+      0.19635281020565107
+    ],
+    "outer_offset": -0.49576270036736275,
+    "handle_offset": 0.41927159481374243,
+    "hinge_offset": 0.0,
+    "handle_count": 1,
+    "outer_pred": 0,
+    "pred": 0,
+    "cause": "handle",
+    "flat": {
+      "id": "V021",
+      "a_pose": 1
+    },
+    "texture": {
+      "id": "T007",
+      "a_pose": 0
+    }
+  },
+  {
+    "source": "A065p2",
+    "asset": "A065",
+    "object_key": "refrigerator/3dw/407a2863f370172cfc350be62d126bad",
+    "pid": 2,
+    "glb_bytes": 4214348,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/refrigerator/3dw/407a2863f370172cfc350be62d126bad/407a2863f370172cfc350be62d126bad.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          -0.31176952898565546,
+          -0.23836141515634002,
+          0.2951675712255842
+        ],
+        "rotation": -0.7853981633974483
+      },
+      {
+        "pivot": [
+          0.31176955064957135,
+          -0.23836141515634002,
+          0.2951675712255842
+        ],
+        "rotation": 0.7853981633974483
+      }
+    ],
+    "width": 0.6235390796352268,
+    "outward": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      1.0831957941714876e-08,
+      -0.23836141515634002,
+      0.2951675712255842
+    ],
+    "outer_offset": 0.0,
+    "handle_offset": 0.0,
+    "hinge_offset": 0.0,
+    "handle_count": 0,
+    "outer_pred": 0,
+    "pred": 0,
+    "cause": "default",
+    "flat": {
+      "id": "V019",
+      "a_pose": 0
+    },
+    "texture": {
+      "id": "T029",
+      "a_pose": 1
+    }
+  },
+  {
+    "source": "A065p3",
+    "asset": "A065",
+    "object_key": "refrigerator/3dw/407a2863f370172cfc350be62d126bad",
+    "pid": 3,
+    "glb_bytes": 4214348,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/refrigerator/3dw/407a2863f370172cfc350be62d126bad/407a2863f370172cfc350be62d126bad.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          -0.31176952898565546,
+          0.6736615818773883,
+          0.29644166944391803
+        ],
+        "rotation": -0.7853981633974483
+      },
+      {
+        "pivot": [
+          0.31176955064957135,
+          0.6736615818773883,
+          0.29644166944391803
+        ],
+        "rotation": 0.7853981633974483
+      }
+    ],
+    "width": 0.6235390796352268,
+    "outward": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      1.0831957941714876e-08,
+      0.6736615818773883,
+      0.29644166944391803
+    ],
+    "outer_offset": 0.0,
+    "handle_offset": 0.0,
+    "hinge_offset": 0.0,
+    "handle_count": 0,
+    "outer_pred": 0,
+    "pred": 0,
+    "cause": "default",
+    "flat": {
+      "id": "V002",
+      "a_pose": 1
+    },
+    "texture": {
+      "id": "T024",
+      "a_pose": 0
+    }
+  },
+  {
+    "source": "A068p2",
+    "asset": "A068",
+    "object_key": "refrigerator/3dw/93fbad933d12daea191c3762b497eca9",
+    "pid": 2,
+    "glb_bytes": 6024496,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/refrigerator/3dw/93fbad933d12daea191c3762b497eca9/93fbad933d12daea191c3762b497eca9.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          -0.34657187139462686,
+          0.582175001854171,
+          0.36023875602417765
+        ],
+        "rotation": -0.7853981633974483
+      },
+      {
+        "pivot": [
+          0.3463291916569402,
+          0.582175001854171,
+          0.36023875602417765
+        ],
+        "rotation": 0.7853981633974483
+      }
+    ],
+    "width": 0.6929010630515671,
+    "outward": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      -0.0001213398688433287,
+      0.582175001854171,
+      0.36023875602417765
+    ],
+    "outer_offset": -0.00017511860684546004,
+    "handle_offset": 0.0,
+    "hinge_offset": 0.0,
+    "handle_count": 0,
+    "outer_pred": 0,
+    "pred": 0,
+    "cause": "default",
+    "flat": {
+      "id": "V005",
+      "a_pose": 1
+    },
+    "texture": {
+      "id": "T025",
+      "a_pose": 1
+    }
+  },
+  {
+    "source": "A068p3",
+    "asset": "A068",
+    "object_key": "refrigerator/3dw/93fbad933d12daea191c3762b497eca9",
+    "pid": 3,
+    "glb_bytes": 6024496,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/refrigerator/3dw/93fbad933d12daea191c3762b497eca9/93fbad933d12daea191c3762b497eca9.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          -0.34657046207779524,
+          -0.28164414823744566,
+          0.3450044338352577
+        ],
+        "rotation": -0.7853981633974483
+      },
+      {
+        "pivot": [
+          0.34657187139462686,
+          -0.28164414823744566,
+          0.3450044338352577
+        ],
+        "rotation": 0.7853981633974483
+      }
+    ],
+    "width": 0.693142333472422,
+    "outward": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      7.046584158121316e-07,
+      -0.28164414823744566,
+      0.3450044338352577
+    ],
+    "outer_offset": 1.016614311063671e-06,
+    "handle_offset": 0.0,
+    "hinge_offset": 0.0,
+    "handle_count": 0,
+    "outer_pred": 0,
+    "pred": 0,
+    "cause": "default",
+    "flat": {
+      "id": "V007",
+      "a_pose": 0
+    },
+    "texture": {
+      "id": "T027",
+      "a_pose": 0
+    }
+  },
+  {
+    "source": "A077p2",
+    "asset": "A077",
+    "object_key": "refrigerator/3dw/6e5c65632c38fa37fcff3f0bf2219ec7",
+    "pid": 2,
+    "glb_bytes": 813044,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/refrigerator/3dw/6e5c65632c38fa37fcff3f0bf2219ec7/6e5c65632c38fa37fcff3f0bf2219ec7.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          -0.24835507162992337,
+          0.2773297385441431,
+          0.24545758664243067
+        ],
+        "rotation": -0.7853981633974483
+      },
+      {
+        "pivot": [
+          0.2483550418276011,
+          0.2773297385441431,
+          0.24545758664243067
+        ],
+        "rotation": 0.7853981633974483
+      }
+    ],
+    "width": 0.49671011345752447,
+    "outward": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      -1.4901161138336505e-08,
+      0.2773297385441431,
+      0.24545758664243067
+    ],
+    "outer_offset": -2.0261517236121686e-09,
+    "handle_offset": 0.0,
+    "hinge_offset": 0.0,
+    "handle_count": 0,
+    "outer_pred": 0,
+    "pred": 0,
+    "cause": "default",
+    "flat": {
+      "id": "V009",
+      "a_pose": 0
+    },
+    "texture": {
+      "id": "T012",
+      "a_pose": 0
+    }
+  },
+  {
+    "source": "A077p3",
+    "asset": "A077",
+    "object_key": "refrigerator/3dw/6e5c65632c38fa37fcff3f0bf2219ec7",
+    "pid": 3,
+    "glb_bytes": 813044,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/refrigerator/3dw/6e5c65632c38fa37fcff3f0bf2219ec7/6e5c65632c38fa37fcff3f0bf2219ec7.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          -0.24835506599816862,
+          -0.5521761283630842,
+          0.2446297347184785
+        ],
+        "rotation": -0.7853981633974483
+      },
+      {
+        "pivot": [
+          0.2483550438404212,
+          -0.5521761283630842,
+          0.2446297347184785
+        ],
+        "rotation": 0.7853981633974483
+      }
+    ],
+    "width": 0.4967101098385898,
+    "outward": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      -1.1078873707326409e-08,
+      -0.5521761283630842,
+      0.2446297347184785
+    ],
+    "outer_offset": 5.669055899441186e-09,
+    "handle_offset": 0.0,
+    "hinge_offset": 0.0,
+    "handle_count": 0,
+    "outer_pred": 0,
+    "pred": 0,
+    "cause": "default",
+    "flat": {
+      "id": "V026",
+      "a_pose": 1
+    },
+    "texture": {
+      "id": "T008",
+      "a_pose": 1
+    }
+  },
+  {
+    "source": "A084p2",
+    "asset": "A084",
+    "object_key": "refrigerator/3dfModel/9f1020e0-b35b-402d-93ef-392ecfc2b022",
+    "pid": 2,
+    "glb_bytes": 1091176,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/refrigerator/3dfModel/9f1020e0-b35b-402d-93ef-392ecfc2b022/9f1020e0-b35b-402d-93ef-392ecfc2b022.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          -0.08008000254631042,
+          0.019724935293197632,
+          0.19833499938249588
+        ],
+        "rotation": -0.7853981633974483
+      },
+      {
+        "pivot": [
+          0.45592001080513,
+          0.019724935293197632,
+          0.19833499938249588
+        ],
+        "rotation": 0.7853981633974483
+      }
+    ],
+    "width": 0.5360000133514404,
+    "outward": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      0.1879200041294098,
+      0.019724935293197632,
+      0.19833499938249588
+    ],
+    "outer_offset": 0.3505970138963333,
+    "handle_offset": -0.45481342870928815,
+    "hinge_offset": 0.0,
+    "handle_count": 1,
+    "outer_pred": 1,
+    "pred": 1,
+    "cause": "handle",
+    "flat": {
+      "id": "V038",
+      "a_pose": 1
+    },
+    "texture": {
+      "id": "T004",
+      "a_pose": 0
+    }
+  },
+  {
+    "source": "A087p3",
+    "asset": "A087",
+    "object_key": "refrigerator/objaverse_xl/f18d2c343ea4e982ad82435be6a10c8a1d42d1e5d4e919c5b8ac1d3fadc39dd0",
+    "pid": 3,
+    "glb_bytes": 189096,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/refrigerator/objaverse_xl/f18d2c343ea4e982ad82435be6a10c8a1d42d1e5d4e919c5b8ac1d3fadc39dd0/f18d2c343ea4e982ad82435be6a10c8a1d42d1e5d4e919c5b8ac1d3fadc39dd0.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          -0.3361325660012061,
+          0.5608202773690346,
+          0.2934264298070902
+        ],
+        "rotation": -0.7853981633974483
+      },
+      {
+        "pivot": [
+          0.3361325660012061,
+          0.5608202773690346,
+          0.2934264298070902
+        ],
+        "rotation": 0.7853981633974483
+      }
+    ],
+    "width": 0.6722651320024122,
+    "outward": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      0.0,
+      0.5608202773690346,
+      0.2934264298070902
+    ],
+    "outer_offset": 0.0,
+    "handle_offset": -0.41974013940134014,
+    "hinge_offset": 0.0,
+    "handle_count": 1,
+    "outer_pred": 0,
+    "pred": 1,
+    "cause": "handle",
+    "flat": {
+      "id": "V033",
+      "a_pose": 0
+    },
+    "texture": {
+      "id": "T039",
+      "a_pose": 0
+    }
+  },
+  {
+    "source": "A088p2",
+    "asset": "A088",
+    "object_key": "refrigerator/fpModel/821a2d741626ea190a2ed794c681a51dbcda48fa",
+    "pid": 2,
+    "glb_bytes": 485032,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/refrigerator/fpModel/821a2d741626ea190a2ed794c681a51dbcda48fa/821a2d741626ea190a2ed794c681a51dbcda48fa.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          -0.3050000071525574,
+          0.4504900276660919,
+          0.29475001990795135
+        ],
+        "rotation": -0.7853981633974483
+      },
+      {
+        "pivot": [
+          0.3050000071525574,
+          0.4504900276660919,
+          0.29475001990795135
+        ],
+        "rotation": 0.7853981633974483
+      }
+    ],
+    "width": 0.6100000143051147,
+    "outward": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      0.0,
+      0.4504900276660919,
+      0.29475001990795135
+    ],
+    "outer_offset": 0.0,
+    "handle_offset": 0.0,
+    "hinge_offset": 0.0,
+    "handle_count": 0,
+    "outer_pred": 0,
+    "pred": 0,
+    "cause": "default",
+    "flat": {
+      "id": "V031",
+      "a_pose": 1
+    },
+    "texture": {
+      "id": "T037",
+      "a_pose": 1
+    }
+  },
+  {
+    "source": "A088p3",
+    "asset": "A088",
+    "object_key": "refrigerator/fpModel/821a2d741626ea190a2ed794c681a51dbcda48fa",
+    "pid": 3,
+    "glb_bytes": 485032,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/refrigerator/fpModel/821a2d741626ea190a2ed794c681a51dbcda48fa/821a2d741626ea190a2ed794c681a51dbcda48fa.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          -0.3050000071525574,
+          -0.4630986489355564,
+          0.29475001990795135
+        ],
+        "rotation": -0.7853981633974483
+      },
+      {
+        "pivot": [
+          0.3050000071525574,
+          -0.4630986489355564,
+          0.29475001990795135
+        ],
+        "rotation": 0.7853981633974483
+      }
+    ],
+    "width": 0.6100000143051147,
+    "outward": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      0.0,
+      -0.4630986489355564,
+      0.29475001990795135
+    ],
+    "outer_offset": 0.0,
+    "handle_offset": 0.0,
+    "hinge_offset": 0.0,
+    "handle_count": 0,
+    "outer_pred": 0,
+    "pred": 0,
+    "cause": "default",
+    "flat": {
+      "id": "V016",
+      "a_pose": 0
+    },
+    "texture": {
+      "id": "T034",
+      "a_pose": 1
+    }
+  },
+  {
+    "source": "A091p3",
+    "asset": "A091",
+    "object_key": "refrigerator/3dfModel/0c154399-aa2b-40a5-9fdc-4f551f30de1e",
+    "pid": 3,
+    "glb_bytes": 1346624,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/refrigerator/3dfModel/0c154399-aa2b-40a5-9fdc-4f551f30de1e/0c154399-aa2b-40a5-9fdc-4f551f30de1e.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          0.006193002976928579,
+          0.4072143872021068,
+          0.34579229021896374
+        ],
+        "rotation": -0.7853981633974483
+      },
+      {
+        "pivot": [
+          0.34591927387036403,
+          0.4072143872021068,
+          0.34579229021896374
+        ],
+        "rotation": 0.7853981633974483
+      }
+    ],
+    "width": 0.33972627089343543,
+    "outward": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      0.1760561384236463,
+      0.4072143872021068,
+      0.34579229021896374
+    ],
+    "outer_offset": 0.5182293908582395,
+    "handle_offset": 0.0,
+    "hinge_offset": 0.0,
+    "handle_count": 0,
+    "outer_pred": 1,
+    "pred": 1,
+    "cause": "outer",
+    "flat": {
+      "id": "V011",
+      "a_pose": 1
+    },
+    "texture": {
+      "id": "T016",
+      "a_pose": 0
+    }
+  },
+  {
+    "source": "A092p2",
+    "asset": "A092",
+    "object_key": "refrigerator/fpModel/0bb1cdb98fbdfda5b41abaa39aa7f82321e58b72",
+    "pid": 2,
+    "glb_bytes": 1586152,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/refrigerator/fpModel/0bb1cdb98fbdfda5b41abaa39aa7f82321e58b72/0bb1cdb98fbdfda5b41abaa39aa7f82321e58b72.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          -0.3474998474121094,
+          0.8496193289756775,
+          0.3984312415122986
+        ],
+        "rotation": -0.7853981633974483
+      },
+      {
+        "pivot": [
+          0.3475000858306885,
+          0.8496193289756775,
+          0.3984312415122986
+        ],
+        "rotation": 0.7853981633974483
+      }
+    ],
+    "width": 0.6949999332427979,
+    "outward": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      1.1920928955078125e-07,
+      0.8496193289756775,
+      0.3984312415122986
+    ],
+    "outer_offset": 1.715241741025255e-07,
+    "handle_offset": 0.0,
+    "hinge_offset": 0.0,
+    "handle_count": 0,
+    "outer_pred": 0,
+    "pred": 0,
+    "cause": "default",
+    "flat": {
+      "id": "V008",
+      "a_pose": 1
+    },
+    "texture": {
+      "id": "T005",
+      "a_pose": 1
+    }
+  },
+  {
+    "source": "A092p4",
+    "asset": "A092",
+    "object_key": "refrigerator/fpModel/0bb1cdb98fbdfda5b41abaa39aa7f82321e58b72",
+    "pid": 4,
+    "glb_bytes": 1586152,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/refrigerator/fpModel/0bb1cdb98fbdfda5b41abaa39aa7f82321e58b72/0bb1cdb98fbdfda5b41abaa39aa7f82321e58b72.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          -0.34749986231327057,
+          -0.14521732577122748,
+          0.39676693081855774
+        ],
+        "rotation": -0.7853981633974483
+      },
+      {
+        "pivot": [
+          0.3475000709295273,
+          -0.14521732577122748,
+          0.39676693081855774
+        ],
+        "rotation": 0.7853981633974483
+      }
+    ],
+    "width": 0.6949999332427979,
+    "outward": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      1.043081283569336e-07,
+      -0.14521732577122748,
+      0.39676693081855774
+    ],
+    "outer_offset": 1.500836523397098e-07,
+    "handle_offset": 0.0,
+    "hinge_offset": 0.0,
+    "handle_count": 0,
+    "outer_pred": 0,
+    "pred": 0,
+    "cause": "default",
+    "flat": {
+      "id": "V040",
+      "a_pose": 1
+    },
+    "texture": {
+      "id": "T033",
+      "a_pose": 0
+    }
+  },
+  {
+    "source": "A093p2",
+    "asset": "A093",
+    "object_key": "refrigerator/3dw/8b2c2cb1b569841e589577ccf07b31e7",
+    "pid": 2,
+    "glb_bytes": 3895000,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/refrigerator/3dw/8b2c2cb1b569841e589577ccf07b31e7/8b2c2cb1b569841e589577ccf07b31e7.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          -0.16816903650772688,
+          0.20181741824469315,
+          0.15629468099930074
+        ],
+        "rotation": -0.7853981633974483
+      },
+      {
+        "pivot": [
+          0.1681690481393593,
+          0.20181741824469315,
+          0.15629468099930074
+        ],
+        "rotation": 0.7853981633974483
+      }
+    ],
+    "width": 0.33633808464708614,
+    "outward": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      5.815816203624813e-09,
+      0.20181741824469315,
+      0.15629468099930074
+    ],
+    "outer_offset": 0.0,
+    "handle_offset": 0.0,
+    "hinge_offset": 0.0,
+    "handle_count": 0,
+    "outer_pred": 0,
+    "pred": 0,
+    "cause": "default",
+    "flat": {
+      "id": "V013",
+      "a_pose": 1
+    },
+    "texture": {
+      "id": "T009",
+      "a_pose": 1
+    }
+  },
+  {
+    "source": "A093p3",
+    "asset": "A093",
+    "object_key": "refrigerator/3dw/8b2c2cb1b569841e589577ccf07b31e7",
+    "pid": 3,
+    "glb_bytes": 3895000,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/refrigerator/3dw/8b2c2cb1b569841e589577ccf07b31e7/8b2c2cb1b569841e589577ccf07b31e7.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          -0.16543233440056998,
+          -0.265060456043847,
+          0.15531158124306949
+        ],
+        "rotation": -0.7853981633974483
+      },
+      {
+        "pivot": [
+          0.1654026621062693,
+          -0.265060456043847,
+          0.15531158124306949
+        ],
+        "rotation": 0.7853981633974483
+      }
+    ],
+    "width": 0.3308349965068393,
+    "outward": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      -1.4836147150337764e-05,
+      -0.265060456043847,
+      0.15531158124306949
+    ],
+    "outer_offset": -4.4862131041915226e-05,
+    "handle_offset": 0.0,
+    "hinge_offset": 0.0,
+    "handle_count": 0,
+    "outer_pred": 0,
+    "pred": 0,
+    "cause": "default",
+    "flat": {
+      "id": "V028",
+      "a_pose": 0
+    },
+    "texture": {
+      "id": "T014",
+      "a_pose": 0
+    }
+  },
+  {
+    "source": "A094p2",
+    "asset": "A094",
+    "object_key": "refrigerator/3dw/d7f031a63775f9f6f9702e673573a443",
+    "pid": 2,
+    "glb_bytes": 397784,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/refrigerator/3dw/d7f031a63775f9f6f9702e673573a443/d7f031a63775f9f6f9702e673573a443.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          -0.3330241528904876,
+          0.585515600213099,
+          0.3638904385708017
+        ],
+        "rotation": -0.7853981633974483
+      },
+      {
+        "pivot": [
+          0.33302398815577927,
+          0.585515600213099,
+          0.3638904385708017
+        ],
+        "rotation": 0.7853981633974483
+      }
+    ],
+    "width": 0.6660481410462669,
+    "outward": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      -8.236735415945162e-08,
+      0.585515600213099,
+      0.3638904385708017
+    ],
+    "outer_offset": -1.6196020862665047e-07,
+    "handle_offset": 0.3965471041040741,
+    "hinge_offset": 0.0,
+    "handle_count": 1,
+    "outer_pred": 0,
+    "pred": 0,
+    "cause": "handle",
+    "flat": {
+      "id": "V027",
+      "a_pose": 0
+    },
+    "texture": {
+      "id": "T010",
+      "a_pose": 0
+    }
+  },
+  {
+    "source": "A099p2",
+    "asset": "A099",
+    "object_key": "door/3dw/663533e1ba65816423a0043bb9ea7f10",
+    "pid": 2,
+    "glb_bytes": 279684,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/door/3dw/663533e1ba65816423a0043bb9ea7f10/663533e1ba65816423a0043bb9ea7f10.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          -0.3322917004025285,
+          -0.03437510120758547,
+          -0.013749892783214122
+        ],
+        "rotation": 0.7853981633974483
+      },
+      {
+        "pivot": [
+          0.5843749907993105,
+          -0.03437510120758547,
+          -0.013749892783214122
+        ],
+        "rotation": -0.7853981633974483
+      }
+    ],
+    "width": 0.9166666912018391,
+    "outward": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      0.12604164519839103,
+      -0.03437510120758547,
+      -0.013749892783214122
+    ],
+    "outer_offset": 0.1374999728997878,
+    "handle_offset": 0.0,
+    "hinge_offset": 0.0,
+    "handle_count": 0,
+    "outer_pred": 1,
+    "pred": 1,
+    "cause": "outer",
+    "flat": {
+      "id": "V025",
+      "a_pose": 1
+    },
+    "texture": {
+      "id": "T003",
+      "a_pose": 1
+    }
+  },
+  {
+    "source": "A110p2",
+    "asset": "A110",
+    "object_key": "door/3dw/1398476e9bcf89c19923f29a73f1a8cf",
+    "pid": 2,
+    "glb_bytes": 782136,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/door/3dw/1398476e9bcf89c19923f29a73f1a8cf/1398476e9bcf89c19923f29a73f1a8cf.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          -0.4141062958798947,
+          -0.013441619428919638,
+          -0.011770770304634501
+        ],
+        "rotation": 0.7853981633974483
+      },
+      {
+        "pivot": [
+          0.418125419193285,
+          -0.013441619428919638,
+          -0.011770770304634501
+        ],
+        "rotation": -0.7853981633974483
+      }
+    ],
+    "width": 0.8322317150731797,
+    "outward": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      0.0020095616566951358,
+      -0.013441619428919638,
+      -0.011770770304634501
+    ],
+    "outer_offset": 0.002414549050888838,
+    "handle_offset": -0.42172810652040094,
+    "hinge_offset": 0.0,
+    "handle_count": 4,
+    "outer_pred": 0,
+    "pred": 1,
+    "cause": "handle",
+    "flat": {
+      "id": "V030",
+      "a_pose": 0
+    },
+    "texture": {
+      "id": "T031",
+      "a_pose": 0
+    }
+  },
+  {
+    "source": "A121p2",
+    "asset": "A121",
+    "object_key": "door/3dw/9bef525c49272db567f499300bd67b90",
+    "pid": 2,
+    "glb_bytes": 164536,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/door/3dw/9bef525c49272db567f499300bd67b90/9bef525c49272db567f499300bd67b90.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          -0.4192320047849825,
+          -5.312696899628655e-07,
+          2.226525549541157e-16
+        ],
+        "rotation": -0.7853981633974483
+      },
+      {
+        "pivot": [
+          0.4192310750630251,
+          -5.312696899628655e-07,
+          2.226525549541157e-16
+        ],
+        "rotation": 0.7853981633974483
+      }
+    ],
+    "width": 0.8384630798480076,
+    "outward": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      -4.648609787105684e-07,
+      -5.312696899628655e-07,
+      2.226525549541157e-16
+    ],
+    "outer_offset": -5.544203315366445e-07,
+    "handle_offset": 0.0,
+    "hinge_offset": 0.0,
+    "handle_count": 0,
+    "outer_pred": 0,
+    "pred": 0,
+    "cause": "default",
+    "flat": {
+      "id": "V014",
+      "a_pose": 1
+    },
+    "texture": {
+      "id": "T038",
+      "a_pose": 0
+    }
+  },
+  {
+    "source": "A124p2",
+    "asset": "A124",
+    "object_key": "door/3dw/3bb6fef20cbfcbaa3e350b5043f1742",
+    "pid": 2,
+    "glb_bytes": 788708,
+    "url": "https://aspis.cmpt.sfu.ca/artiverse_viewer/data/door/3dw/3bb6fef20cbfcbaa3e350b5043f1742/3bb6fef20cbfcbaa3e350b5043f1742.segmented.glb",
+    "poses": [
+      {
+        "pivot": [
+          -0.39024383391759365,
+          -0.024390221447701088,
+          -2.907543722452388e-08
+        ],
+        "rotation": 0.7853981633974483
+      },
+      {
+        "pivot": [
+          0.3902440083702181,
+          -0.024390221447701088,
+          -2.907543722452388e-08
+        ],
+        "rotation": -0.7853981633974483
+      }
+    ],
+    "width": 0.7804878422878118,
+    "outward": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "axis_dim": 0,
+    "center": [
+      8.722631222868316e-08,
+      -0.024390221447701088,
+      -2.907543722452388e-08
+    ],
+    "outer_offset": 3.7252902442837366e-08,
+    "handle_offset": 0.4218750011641532,
+    "hinge_offset": 0.0,
+    "handle_count": 2,
+    "outer_pred": 0,
+    "pred": 0,
+    "cause": "handle",
+    "flat": {
+      "id": "V037",
+      "a_pose": 0
+    },
+    "texture": {
+      "id": "T040",
+      "a_pose": 1
+    }
+  }
+]

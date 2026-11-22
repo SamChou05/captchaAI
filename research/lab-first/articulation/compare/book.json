@@ -1,0 +1,23 @@
+{
+  "pairs": 9,
+  "n_votes": 27,
+  "seconds_min_q1_median_q3_max": [
+    5.259,
+    10.1815,
+    19.533,
+    28.759999999999998,
+    61.725
+  ],
+  "matching_of_27": {
+    "other_human": 14,
+    "qwen": 19,
+    "more_motion": 8,
+    "larger_change": 12,
+    "choose_exported_A": 18
+  },
+  "votes": {
+    "A": 18,
+    "B": 4,
+    "Tie": 5
+  }
+}

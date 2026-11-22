@@ -1,0 +1,38 @@
+{
+  "Gemini 3.0": {
+    "picked_panel_best": 0.6222222222222222,
+    "regret_0_to_10": 0.9722222222222222,
+    "selected_PPO_success_pct": 75.30888888888889,
+    "concordance_non_tied_pairs": 0.6781481481481478
+  },
+  "Qwen3-VL 32B": {
+    "picked_panel_best": 0.8222222222222222,
+    "regret_0_to_10": 0.6055555555555555,
+    "selected_PPO_success_pct": 90.12333333333332,
+    "concordance_non_tied_pairs": 0.7448148148148149
+  },
+  "VLM mean": {
+    "picked_panel_best": 0.7333333333333333,
+    "regret_0_to_10": 0.7722222222222223,
+    "selected_PPO_success_pct": 97.5311111111111,
+    "concordance_non_tied_pairs": 0.7666666666666668
+  },
+  "other objects method mean": {
+    "picked_panel_best": 0.8444444444444444,
+    "regret_0_to_10": 0.19444444444444445,
+    "selected_PPO_success_pct": 97.5311111111111,
+    "concordance_non_tied_pairs": 0.8474074074074076
+  },
+  "PPO success": {
+    "picked_panel_best": 0.65,
+    "regret_0_to_10": 0.8833333333333333,
+    "selected_PPO_success_pct": 97.5311111111111,
+    "concordance_non_tied_pairs": 0.725185185185185
+  },
+  "one operator": {
+    "picked_panel_best": 0.7833333333333333,
+    "regret_0_to_10": 0.18194444444444444,
+    "selected_PPO_success_pct": 87.71599999999998,
+    "concordance_non_tied_pairs": 0.8507407407407409
+  }
+}

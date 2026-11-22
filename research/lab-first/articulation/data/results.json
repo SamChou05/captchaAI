@@ -1,0 +1,305 @@
+{
+  "objects": 96,
+  "joints": 360,
+  "glbs": 55,
+  "stages": {
+    "correction": {
+      "objects": 96,
+      "with_log": 68,
+      "n_entries": 176,
+      "final_isCorrected": 44,
+      "final_required_postcorrection": null,
+      "last_record_time_n": 68,
+      "time_mean": 92.33823529411765,
+      "p10_median_p90": [
+        13.0,
+        35.0,
+        228.1000000000001
+      ],
+      "fields": {
+        "isCorrected,time": 176
+      }
+    },
+    "verification": {
+      "objects": 96,
+      "with_log": 92,
+      "n_entries": 136,
+      "final_isCorrected": 92,
+      "final_required_postcorrection": 50,
+      "last_record_time_n": 92,
+      "time_mean": 113.73913043478261,
+      "p10_median_p90": [
+        13.0,
+        55.0,
+        272.8000000000002
+      ],
+      "fields": {
+        "isCorrected,required_postcorrection,time": 136
+      }
+    }
+  },
+  "paired": {
+    "initial False, final postcorrection False": 16,
+    "initial None, final postcorrection None": 4,
+    "initial None, final postcorrection True": 15,
+    "initial True, final postcorrection False": 17,
+    "initial True, final postcorrection True": 27,
+    "initial False, final postcorrection True": 8,
+    "initial None, final postcorrection False": 9
+  },
+  "types": {
+    "door_revolute": 103,
+    "drawer_prismatic": 88,
+    "lid_revolute": 16,
+    "door_prismatic": 4
+  },
+  "hinges": {
+    "joints": 103,
+    "objects": 61,
+    "valid": 95,
+    "near_pivot": 97,
+    "range_valid": 100,
+    "low_side_matches": 41,
+    "outer_matches": 70,
+    "rule_matches": 97,
+    "rule_valid": 90
+  },
+  "eligible": {
+    "joints": 95,
+    "objects": 55,
+    "valid": 95,
+    "near_pivot": 95,
+    "range_valid": 95,
+    "low_side_matches": 37,
+    "outer_matches": 64,
+    "rule_matches": 90,
+    "rule_valid": 90
+  },
+  "by_cue": {
+    "handle": {
+      "joints": 74,
+      "objects": 45,
+      "valid": 67,
+      "near_pivot": 68,
+      "range_valid": 72,
+      "low_side_matches": 28,
+      "outer_matches": 47,
+      "rule_matches": 74,
+      "rule_valid": 67
+    },
+    "outer": {
+      "joints": 20,
+      "objects": 10,
+      "valid": 20,
+      "near_pivot": 20,
+      "range_valid": 20,
+      "low_side_matches": 10,
+      "outer_matches": 20,
+      "rule_matches": 20,
+      "rule_valid": 20
+    },
+    "default": {
+      "joints": 9,
+      "objects": 7,
+      "valid": 8,
+      "near_pivot": 9,
+      "range_valid": 8,
+      "low_side_matches": 3,
+      "outer_matches": 3,
+      "rule_matches": 3,
+      "rule_valid": 3
+    }
+  },
+  "by_verification_flag": {
+    "True": {
+      "joints": 54,
+      "objects": 34,
+      "valid": 48,
+      "near_pivot": 49,
+      "range_valid": 52,
+      "low_side_matches": 19,
+      "outer_matches": 30,
+      "rule_matches": 48,
+      "rule_valid": 43
+    },
+    "False": {
+      "joints": 49,
+      "objects": 27,
+      "valid": 47,
+      "near_pivot": 48,
+      "range_valid": 48,
+      "low_side_matches": 22,
+      "outer_matches": 40,
+      "rule_matches": 49,
+      "rule_valid": 47
+    }
+  },
+  "reader": {
+    "all": {
+      "joints": 59,
+      "objects": 39,
+      "rule": 53,
+      "qwen": 25,
+      "qwen_brier": 0.35310053393775476,
+      "codex": 55,
+      "reader_reports_cue": 52
+    },
+    "eligible": {
+      "joints": 53,
+      "objects": 34,
+      "rule": 48,
+      "qwen": 22,
+      "qwen_brier": 0.3586471769392065,
+      "codex": 49,
+      "reader_reports_cue": 47
+    },
+    "cued": {
+      "joints": 45,
+      "objects": 29,
+      "rule": 45,
+      "qwen": 20,
+      "qwen_brier": 0.35457370248278547,
+      "codex": 45,
+      "reader_reports_cue": 45
+    },
+    "uncued": {
+      "joints": 8,
+      "objects": 6,
+      "rule": 3,
+      "qwen": 2,
+      "qwen_brier": 0.3815604707565745,
+      "codex": 4,
+      "reader_reports_cue": 2
+    },
+    "uncued_cases": [
+      {
+        "uid": "J012",
+        "asset": "A026",
+        "source": "A026p8",
+        "gold": true,
+        "eligible": true,
+        "uncued": true,
+        "rule": true,
+        "qwen": 0.44149890542030334,
+        "reader": true,
+        "cue": false
+      },
+      {
+        "uid": "J016",
+        "asset": "A031",
+        "source": "A031p2",
+        "gold": true,
+        "eligible": true,
+        "uncued": true,
+        "rule": false,
+        "qwen": 0.25162340700626373,
+        "reader": false,
+        "cue": false
+      },
+      {
+        "uid": "J017",
+        "asset": "A032",
+        "source": "A032p9",
+        "gold": false,
+        "eligible": true,
+        "uncued": true,
+        "rule": false,
+        "qwen": 0.6767589598894119,
+        "reader": false,
+        "cue": false
+      },
+      {
+        "uid": "J024",
+        "asset": "A045",
+        "source": "A045p2",
+        "gold": false,
+        "eligible": true,
+        "uncued": true,
+        "rule": true,
+        "qwen": 0.14804723113775253,
+        "reader": false,
+        "cue": true
+      },
+      {
+        "uid": "J025",
+        "asset": "A045",
+        "source": "A045p3",
+        "gold": true,
+        "eligible": true,
+        "uncued": true,
+        "rule": true,
+        "qwen": 0.8078805953264236,
+        "reader": false,
+        "cue": true
+      },
+      {
+        "uid": "J033",
+        "asset": "A056",
+        "source": "A056p3",
+        "gold": false,
+        "eligible": true,
+        "uncued": true,
+        "rule": false,
+        "qwen": 0.6180051267147064,
+        "reader": true,
+        "cue": false
+      },
+      {
+        "uid": "J035",
+        "asset": "A057",
+        "source": "A057p2",
+        "gold": true,
+        "eligible": true,
+        "uncued": true,
+        "rule": false,
+        "qwen": 0.04469944816082716,
+        "reader": true,
+        "cue": false
+      },
+      {
+        "uid": "J036",
+        "asset": "A057",
+        "source": "A057p3",
+        "gold": true,
+        "eligible": true,
+        "uncued": true,
+        "rule": false,
+        "qwen": 0.39243704080581665,
+        "reader": true,
+        "cue": false
+      },
+      {
+        "uid": "J050",
+        "asset": "A082",
+        "source": "A082p2",
+        "gold": false,
+        "eligible": false,
+        "uncued": true,
+        "rule": false,
+        "qwen": 0.18537365645170212,
+        "reader": true,
+        "cue": false
+      }
+    ]
+  },
+  "transfer": {
+    "budget": 16,
+    "repeats": 100,
+    "test_joints": 95,
+    "test_assets": 55,
+    "test_sources": 6,
+    "approved_accuracy_pct": 95.30526315789473,
+    "pseudo_accuracy_pct": 94.85263157894737,
+    "direct_rule_pct": 94.73684210526315,
+    "gain_vs_pseudo_pp": 0.45263157894736866,
+    "interval_vs_pseudo": [
+      -3.885533997252747,
+      4.255176102699145
+    ],
+    "gain_vs_direct_pp": 0.5684210526315789,
+    "interval_vs_direct": [
+      -5.581797719087635,
+      5.990316977854974
+    ]
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "A026p8": {
+    "leaf": {
+      "area_q95": 9.441552581815505e-17,
+      "sampled_max": 1.888310516363101e-16,
+      "vertices_tested": 8,
+      "triangles": 24
+    },
+    "moving": {
+      "area_q95": 9.441552581815505e-17,
+      "sampled_max": 1.888310516363101e-16,
+      "vertices_tested": 8,
+      "triangles": 24
+    },
+    "fixed": {
+      "area_q95": 6.830253273165095e-08,
+      "sampled_max": 0.0061637374891122115,
+      "vertices_tested": 3506,
+      "triangles": 13868
+    }
+  },
+  "A031p2": {
+    "leaf": {
+      "area_q95": 2.0816681784717862e-16,
+      "sampled_max": 8.58293777732629e-16,
+      "vertices_tested": 17,
+      "triangles": 60
+    },
+    "moving": {
+      "area_q95": 2.0816681784717862e-16,
+      "sampled_max": 8.58293777732629e-16,
+      "vertices_tested": 17,
+      "triangles": 60
+    },
+    "fixed": {
+      "area_q95": 2.5677574739926465e-09,
+      "sampled_max": 0.02404991861324874,
+      "vertices_tested": 4096,
+      "triangles": 19304
+    }
+  },
+  "A032p9": {
+    "leaf": {
+      "area_q95": 3.502444096404732e-08,
+      "sampled_max": 5.263969275042361e-08,
+      "vertices_tested": 24,
+      "triangles": 44
+    },
+    "moving": {
+      "area_q95": 3.502444096404732e-08,
+      "sampled_max": 5.263969275042361e-08,
+      "vertices_tested": 24,
+      "triangles": 44
+    },
+    "fixed": {
+      "area_q95": 0.002005713608772371,
+      "sampled_max": 0.012280938668410454,
+      "vertices_tested": 1392,
+      "triangles": 2723
+    }
+  },
+  "A045p2": {
+    "leaf": {
+      "area_q95": 0.055555536272353226,
+      "sampled_max": 0.05598785620937281,
+      "vertices_tested": 42,
+      "triangles": 74
+    },
+    "moving": {
+      "area_q95": 0.04861109837752062,
+      "sampled_max": 0.05598785620937281,
+      "vertices_tested": 4079,
+      "triangles": 8074
+    },
+    "fixed": {
+      "area_q95": 2.3444211851961997e-07,
+      "sampled_max": 0.05831151582218193,
+      "vertices_tested": 3394,
+      "triangles": 7151
+    }
+  },
+  "A045p3": {
+    "leaf": {
+      "area_q95": 0.05555553627235329,
+      "sampled_max": 0.05555553627235372,
+      "vertices_tested": 45,
+      "triangles": 75
+    },
+    "moving": {
+      "area_q95": 0.05555553627235329,
+      "sampled_max": 0.05555553627235372,
+      "vertices_tested": 45,
+      "triangles": 75
+    },
+    "fixed": {
+      "area_q95": 2.576549194521947e-07,
+      "sampled_max": 0.05831151582218193,
+      "vertices_tested": 4096,
+      "triangles": 15150
+    }
+  },
+  "A056p3": {
+    "leaf": {
+      "area_q95": 1.2306956811210272e-16,
+      "sampled_max": 2.4613913622420543e-16,
+      "vertices_tested": 8,
+      "triangles": 24
+    },
+    "moving": {
+      "area_q95": 1.2306956811210272e-16,
+      "sampled_max": 0.014486570819959046,
+      "vertices_tested": 24,
+      "triangles": 80
+    },
+    "fixed": {
+      "area_q95": 0.009766865600963839,
+      "sampled_max": 0.013836863701050021,
+      "vertices_tested": 2143,
+      "triangles": 8322
+    }
+  },
+  "A057p2": {
+    "leaf": {
+      "area_q95": 1.8440938172201655e-08,
+      "sampled_max": 0.00011947388002170995,
+      "vertices_tested": 1716,
+      "triangles": 3428
+    },
+    "moving": {
+      "area_q95": 0.0005840419706122212,
+      "sampled_max": 0.0428062643497866,
+      "vertices_tested": 4096,
+      "triangles": 18020
+    },
+    "fixed": {
+      "area_q95": 0.01333469311497384,
+      "sampled_max": 0.07703950034324274,
+      "vertices_tested": 4096,
+      "triangles": 14332
+    }
+  },
+  "A057p3": {
+    "leaf": {
+      "area_q95": 1.967090805415485e-08,
+      "sampled_max": 2.7198673857777893e-05,
+      "vertices_tested": 1604,
+      "triangles": 3204
+    },
+    "moving": {
+      "area_q95": 1.967090805415485e-08,
+      "sampled_max": 2.7198673857777893e-05,
+      "vertices_tested": 1604,
+      "triangles": 3204
+    },
+    "fixed": {
+      "area_q95": 0.01419164560648713,
+      "sampled_max": 0.08271609772121001,
+      "vertices_tested": 4096,
+      "triangles": 29148
+    }
+  },
+  "A082p2": {
+    "leaf": {
+      "area_q95": 3.954877125259043e-16,
+      "sampled_max": 7.413167430170927e-16,
+      "vertices_tested": 8,
+      "triangles": 4
+    },
+    "moving": {
+      "area_q95": 3.954877125259043e-16,
+      "sampled_max": 7.413167430170927e-16,
+      "vertices_tested": 8,
+      "triangles": 4
+    },
+    "fixed": {
+      "area_q95": 9.584222681243089e-08,
+      "sampled_max": 0.016129000825936355,
+      "vertices_tested": 66,
+      "triangles": 128
+    }
+  }
+}

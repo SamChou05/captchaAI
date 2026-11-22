@@ -1,0 +1,780 @@
+{
+  "targets": {
+    "A004p4": {
+      "key": 0,
+      "candidate_valid": true,
+      "reference_error": [
+        0.03249034022939182,
+        1.0005276536318766
+      ],
+      "range_valid": [
+        true,
+        false
+      ]
+    },
+    "A014p2": {
+      "key": 0,
+      "candidate_valid": true,
+      "reference_error": [
+        0.021606113267043217,
+        0.9964682077890453
+      ],
+      "range_valid": [
+        true,
+        false
+      ]
+    },
+    "A015p2": {
+      "key": 1,
+      "candidate_valid": true,
+      "reference_error": [
+        0.9942812413925721,
+        0.019422926422321497
+      ],
+      "range_valid": [
+        false,
+        true
+      ]
+    },
+    "A016p2": {
+      "key": 0,
+      "candidate_valid": true,
+      "reference_error": [
+        0.02538089619346349,
+        1.0003220376890087
+      ],
+      "range_valid": [
+        true,
+        false
+      ]
+    },
+    "A016p3": {
+      "key": 1,
+      "candidate_valid": true,
+      "reference_error": [
+        1.0002919547749145,
+        0.024166372204647586
+      ],
+      "range_valid": [
+        false,
+        true
+      ]
+    },
+    "A017p2": {
+      "key": 0,
+      "candidate_valid": true,
+      "reference_error": [
+        0.03169774523234716,
+        0.9957333086987423
+      ],
+      "range_valid": [
+        true,
+        false
+      ]
+    },
+    "A018p2": {
+      "key": 1,
+      "candidate_valid": true,
+      "reference_error": [
+        0.9956263872522282,
+        0.019029293361090802
+      ],
+      "range_valid": [
+        false,
+        true
+      ]
+    },
+    "A019p2": {
+      "key": 0,
+      "candidate_valid": true,
+      "reference_error": [
+        0.022531664806387387,
+        0.9860311921481165
+      ],
+      "range_valid": [
+        true,
+        false
+      ]
+    },
+    "A023p2": {
+      "key": 0,
+      "candidate_valid": true,
+      "reference_error": [
+        0.023940817338507524,
+        1.0002865403147418
+      ],
+      "range_valid": [
+        true,
+        false
+      ]
+    },
+    "A026p2": {
+      "key": 1,
+      "candidate_valid": true,
+      "reference_error": [
+        1.0009013857101419,
+        0.04246905627718512
+      ],
+      "range_valid": [
+        false,
+        true
+      ]
+    },
+    "A032p3": {
+      "key": 1,
+      "candidate_valid": true,
+      "reference_error": [
+        0.9991857256396453,
+        0.03268349862452449
+      ],
+      "range_valid": [
+        false,
+        true
+      ]
+    },
+    "A036p16": {
+      "key": 1,
+      "candidate_valid": true,
+      "reference_error": [
+        1.0007518856699336,
+        0.038788572823262805
+      ],
+      "range_valid": [
+        false,
+        true
+      ]
+    },
+    "A044p5": {
+      "key": 1,
+      "candidate_valid": true,
+      "reference_error": [
+        0.9934721702308991,
+        0.016158410342625745
+      ],
+      "range_valid": [
+        false,
+        true
+      ]
+    },
+    "A047p9": {
+      "key": 0,
+      "candidate_valid": true,
+      "reference_error": [
+        0.014649364060535668,
+        1.0001072436750107
+      ],
+      "range_valid": [
+        true,
+        false
+      ]
+    },
+    "A051p6": {
+      "key": 0,
+      "candidate_valid": true,
+      "reference_error": [
+        0.01800000438996333,
+        1.0001619677280247
+      ],
+      "range_valid": [
+        true,
+        false
+      ]
+    },
+    "A053p8": {
+      "key": 1,
+      "candidate_valid": true,
+      "reference_error": [
+        0.9973229264901647,
+        0.019629274703703858
+      ],
+      "range_valid": [
+        false,
+        true
+      ]
+    },
+    "A055p4": {
+      "key": 0,
+      "candidate_valid": true,
+      "reference_error": [
+        0.017366464561970985,
+        0.9976844565064891
+      ],
+      "range_valid": [
+        true,
+        false
+      ]
+    },
+    "A057p3": {
+      "key": 1,
+      "candidate_valid": true,
+      "reference_error": [
+        1.0002537344698474,
+        0.022528391249134586
+      ],
+      "range_valid": [
+        false,
+        true
+      ]
+    },
+    "A058p14": {
+      "key": 1,
+      "candidate_valid": true,
+      "reference_error": [
+        1.0003231620468542,
+        0.025423762178310518
+      ],
+      "range_valid": [
+        false,
+        true
+      ]
+    },
+    "A058p15": {
+      "key": 0,
+      "candidate_valid": true,
+      "reference_error": [
+        0.02542376217830406,
+        1.0003231067242166
+      ],
+      "range_valid": [
+        true,
+        false
+      ]
+    },
+    "A065p2": {
+      "key": 1,
+      "candidate_valid": true,
+      "reference_error": [
+        0.9784028369477479,
+        0.032597264232715084
+      ],
+      "range_valid": [
+        false,
+        true
+      ]
+    },
+    "A065p3": {
+      "key": 1,
+      "candidate_valid": true,
+      "reference_error": [
+        0.9784187287478658,
+        0.03307081874774119
+      ],
+      "range_valid": [
+        false,
+        true
+      ]
+    },
+    "A068p2": {
+      "key": 1,
+      "candidate_valid": true,
+      "reference_error": [
+        0.9989978643933839,
+        0.03500024368986383
+      ],
+      "range_valid": [
+        false,
+        true
+      ]
+    },
+    "A068p3": {
+      "key": 1,
+      "candidate_valid": true,
+      "reference_error": [
+        1.000082514074761,
+        0.0128465932485804
+      ],
+      "range_valid": [
+        false,
+        true
+      ]
+    },
+    "A077p2": {
+      "key": 1,
+      "candidate_valid": true,
+      "reference_error": [
+        1.0008658296957065,
+        0.0416220205660462
+      ],
+      "range_valid": [
+        false,
+        true
+      ]
+    },
+    "A077p3": {
+      "key": 1,
+      "candidate_valid": true,
+      "reference_error": [
+        1.000839788123232,
+        0.0409911348792339
+      ],
+      "range_valid": [
+        false,
+        true
+      ]
+    },
+    "A084p2": {
+      "key": 1,
+      "candidate_valid": true,
+      "reference_error": [
+        0.9935166882748262,
+        0.044870392370535424
+      ],
+      "range_valid": [
+        false,
+        true
+      ]
+    },
+    "A087p3": {
+      "key": 1,
+      "candidate_valid": true,
+      "reference_error": [
+        0.9905624524422084,
+        0.0656839131323988
+      ],
+      "range_valid": [
+        false,
+        true
+      ]
+    },
+    "A088p2": {
+      "key": 1,
+      "candidate_valid": true,
+      "reference_error": [
+        0.9930020029946561,
+        0.01825739331140034
+      ],
+      "range_valid": [
+        false,
+        true
+      ]
+    },
+    "A088p3": {
+      "key": 1,
+      "candidate_valid": true,
+      "reference_error": [
+        0.9992029005712657,
+        0.01682946430888336
+      ],
+      "range_valid": [
+        false,
+        true
+      ]
+    },
+    "A091p3": {
+      "key": 1,
+      "candidate_valid": true,
+      "reference_error": [
+        1.0006520046482277,
+        0.07394210600902229
+      ],
+      "range_valid": [
+        false,
+        true
+      ]
+    },
+    "A092p2": {
+      "key": 1,
+      "candidate_valid": true,
+      "reference_error": [
+        1.0004924291128552,
+        0.033608258967450885
+      ],
+      "range_valid": [
+        false,
+        true
+      ]
+    },
+    "A092p4": {
+      "key": 1,
+      "candidate_valid": true,
+      "reference_error": [
+        0.9925438751732587,
+        0.036873731631239304
+      ],
+      "range_valid": [
+        false,
+        true
+      ]
+    },
+    "A093p2": {
+      "key": 1,
+      "candidate_valid": true,
+      "reference_error": [
+        1.000973385948584,
+        0.04413395428261415
+      ],
+      "range_valid": [
+        false,
+        true
+      ]
+    },
+    "A093p3": {
+      "key": 1,
+      "candidate_valid": true,
+      "reference_error": [
+        1.0007483414215255,
+        0.03869393913029818
+      ],
+      "range_valid": [
+        false,
+        true
+      ]
+    },
+    "A094p2": {
+      "key": 0,
+      "candidate_valid": true,
+      "reference_error": [
+        1.5025026515346114e-06,
+        0.9999999869122562
+      ],
+      "range_valid": [
+        true,
+        false
+      ]
+    },
+    "A099p2": {
+      "key": 1,
+      "candidate_valid": false,
+      "reference_error": [
+        0.9764453572216972,
+        0.031056592376520725
+      ],
+      "range_valid": [
+        true,
+        false
+      ]
+    },
+    "A110p2": {
+      "key": 1,
+      "candidate_valid": true,
+      "reference_error": [
+        0.9856095775491831,
+        0.028746925324306463
+      ],
+      "range_valid": [
+        false,
+        true
+      ]
+    },
+    "A121p2": {
+      "key": 1,
+      "candidate_valid": true,
+      "reference_error": [
+        0.9934462984765867,
+        0.006553701523413243
+      ],
+      "range_valid": [
+        false,
+        true
+      ]
+    },
+    "A124p2": {
+      "key": 0,
+      "candidate_valid": false,
+      "reference_error": [
+        0.023448604878917,
+        1.00027488902317
+      ],
+      "range_valid": [
+        false,
+        true
+      ]
+    }
+  },
+  "legacy": [
+    {
+      "id": "A004p2",
+      "asset": "A004",
+      "category": "door",
+      "default": false,
+      "right": true
+    },
+    {
+      "id": "A008p3",
+      "asset": "A008",
+      "category": "sink_cabinet",
+      "default": false,
+      "right": true
+    },
+    {
+      "id": "A008p4",
+      "asset": "A008",
+      "category": "sink_cabinet",
+      "default": false,
+      "right": false
+    },
+    {
+      "id": "A014p1",
+      "asset": "A014",
+      "category": "sink_cabinet",
+      "default": false,
+      "right": true
+    },
+    {
+      "id": "A015p4",
+      "asset": "A015",
+      "category": "refrigerator",
+      "default": false,
+      "right": true
+    },
+    {
+      "id": "A015p5",
+      "asset": "A015",
+      "category": "refrigerator",
+      "default": false,
+      "right": true
+    },
+    {
+      "id": "A016p2",
+      "asset": "A016",
+      "category": "door",
+      "default": false,
+      "right": true
+    },
+    {
+      "id": "A021p2",
+      "asset": "A021",
+      "category": "refrigerator",
+      "default": false,
+      "right": true
+    },
+    {
+      "id": "A021p175",
+      "asset": "A021",
+      "category": "refrigerator",
+      "default": false,
+      "right": true
+    },
+    {
+      "id": "A022p2",
+      "asset": "A022",
+      "category": "door",
+      "default": false,
+      "right": false
+    },
+    {
+      "id": "A026p8",
+      "asset": "A026",
+      "category": "sink_cabinet",
+      "default": true,
+      "right": false
+    },
+    {
+      "id": "A028p2",
+      "asset": "A028",
+      "category": "door",
+      "default": false,
+      "right": true
+    },
+    {
+      "id": "A031p2",
+      "asset": "A031",
+      "category": "wall_cabinet",
+      "default": true,
+      "right": true
+    },
+    {
+      "id": "A032p9",
+      "asset": "A032",
+      "category": "sink_cabinet",
+      "default": true,
+      "right": true
+    },
+    {
+      "id": "A034p2",
+      "asset": "A034",
+      "category": "door",
+      "default": false,
+      "right": true
+    },
+    {
+      "id": "A039p2",
+      "asset": "A039",
+      "category": "refrigerator",
+      "default": false,
+      "right": true
+    },
+    {
+      "id": "A039p3",
+      "asset": "A039",
+      "category": "refrigerator",
+      "default": false,
+      "right": true
+    },
+    {
+      "id": "A040p2",
+      "asset": "A040",
+      "category": "door",
+      "default": false,
+      "right": true
+    },
+    {
+      "id": "A045p2",
+      "asset": "A045",
+      "category": "refrigerator",
+      "default": true,
+      "right": false
+    },
+    {
+      "id": "A045p3",
+      "asset": "A045",
+      "category": "refrigerator",
+      "default": true,
+      "right": false
+    },
+    {
+      "id": "A049p2",
+      "asset": "A049",
+      "category": "wall_cabinet",
+      "default": false,
+      "right": true
+    },
+    {
+      "id": "A050p8",
+      "asset": "A050",
+      "category": "sink_cabinet",
+      "default": false,
+      "right": false
+    },
+    {
+      "id": "A051p2",
+      "asset": "A051",
+      "category": "refrigerator",
+      "default": false,
+      "right": true
+    },
+    {
+      "id": "A051p3",
+      "asset": "A051",
+      "category": "refrigerator",
+      "default": false,
+      "right": true
+    },
+    {
+      "id": "A052p2",
+      "asset": "A052",
+      "category": "door",
+      "default": false,
+      "right": true
+    },
+    {
+      "id": "A056p3",
+      "asset": "A056",
+      "category": "sink_cabinet",
+      "default": true,
+      "right": true
+    },
+    {
+      "id": "A057p2",
+      "asset": "A057",
+      "category": "refrigerator",
+      "default": true,
+      "right": true
+    },
+    {
+      "id": "A057p3",
+      "asset": "A057",
+      "category": "refrigerator",
+      "default": true,
+      "right": true
+    },
+    {
+      "id": "A058p2",
+      "asset": "A058",
+      "category": "door",
+      "default": false,
+      "right": true
+    },
+    {
+      "id": "A061p3",
+      "asset": "A061",
+      "category": "wall_cabinet",
+      "default": false,
+      "right": true
+    },
+    {
+      "id": "A064p2",
+      "asset": "A064",
+      "category": "door",
+      "default": false,
+      "right": true
+    },
+    {
+      "id": "A070p2",
+      "asset": "A070",
+      "category": "door",
+      "default": false,
+      "right": true
+    },
+    {
+      "id": "A073p2",
+      "asset": "A073",
+      "category": "wall_cabinet",
+      "default": false,
+      "right": true
+    },
+    {
+      "id": "A076p2",
+      "asset": "A076",
+      "category": "door",
+      "default": false,
+      "right": false
+    },
+    {
+      "id": "A080p5",
+      "asset": "A080",
+      "category": "sink_cabinet",
+      "default": false,
+      "right": true
+    },
+    {
+      "id": "A081p2",
+      "asset": "A081",
+      "category": "refrigerator",
+      "default": false,
+      "right": true
+    },
+    {
+      "id": "A081p3",
+      "asset": "A081",
+      "category": "refrigerator",
+      "default": false,
+      "right": true
+    },
+    {
+      "id": "A082p2",
+      "asset": "A082",
+      "category": "door",
+      "default": true,
+      "right": false
+    },
+    {
+      "id": "A092p3",
+      "asset": "A092",
+      "category": "sink_cabinet",
+      "default": false,
+      "right": true
+    },
+    {
+      "id": "A093p2",
+      "asset": "A093",
+      "category": "refrigerator",
+      "default": false,
+      "right": false
+    },
+    {
+      "id": "A093p3",
+      "asset": "A093",
+      "category": "refrigerator",
+      "default": false,
+      "right": false
+    },
+    {
+      "id": "A094p2",
+      "asset": "A094",
+      "category": "door",
+      "default": false,
+      "right": true
+    }
+  ]
+}

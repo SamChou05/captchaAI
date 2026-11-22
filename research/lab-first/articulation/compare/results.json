@@ -1,0 +1,169 @@
+{
+  "all": {
+    "n": 225,
+    "omitted": 10,
+    "secondary_flagged": 20,
+    "flagged_and_omitted": 9,
+    "flagged_and_released": 11,
+    "unflagged_and_omitted": 1,
+    "accuracy_if_keep_all": 0.9555555555555556,
+    "accuracy_if_follow_secondary": 0.9466666666666667,
+    "distinct_rater_accounts": 4
+  },
+  "compiled": {
+    "n": 203,
+    "omitted": 8,
+    "secondary_flagged": 16,
+    "flagged_and_omitted": 7,
+    "flagged_and_released": 9,
+    "unflagged_and_omitted": 1,
+    "accuracy_if_keep_all": 0.9605911330049262,
+    "accuracy_if_follow_secondary": 0.9507389162561576,
+    "distinct_rater_accounts": 3
+  },
+  "training": {
+    "n": 243,
+    "omitted": 8
+  },
+  "automated": {
+    "random": {
+      "caught_at_matched_k": 0.6305418719211823,
+      "caught_at_10pct": 0.7881773399014779,
+      "auroc": 0.5,
+      "average_precision": 0.03940886699507389
+    },
+    "native_failed": {
+      "caught_at_matched_k": 0.7272727272727273,
+      "caught_at_10pct": 0.9090909090909091,
+      "auroc": 0.5086538461538461,
+      "average_precision": 0.04016457680250784
+    },
+    "sweep_penetration": {
+      "caught_at_matched_k": 3.0,
+      "caught_at_10pct": 5.0,
+      "auroc": 0.8365384615384616,
+      "average_precision": 0.4065942355815279
+    },
+    "sweep_mean_depth": {
+      "caught_at_matched_k": 4.0,
+      "caught_at_10pct": 4.0,
+      "auroc": 0.7615384615384615,
+      "average_precision": 0.2593294002745222
+    },
+    "rest_depth": {
+      "caught_at_matched_k": 3.0,
+      "caught_at_10pct": 3.0,
+      "auroc": 0.5724358974358974,
+      "average_precision": 0.20951396878084175
+    },
+    "sweep_gap": {
+      "caught_at_matched_k": 1.0,
+      "caught_at_10pct": 1.0,
+      "auroc": 0.564102564102564,
+      "average_precision": 0.06253563446451377
+    },
+    "qwen_grade": {
+      "caught_at_matched_k": 1.0,
+      "caught_at_10pct": 1.0,
+      "auroc": 0.48333333333333334,
+      "average_precision": 0.05325515915850933
+    },
+    "qwen_motion": {
+      "caught_at_matched_k": 1.0,
+      "caught_at_10pct": 1.0,
+      "auroc": 0.5737179487179487,
+      "average_precision": 0.0615385961339629
+    },
+    "qwen_discard": {
+      "caught_at_matched_k": 1.0,
+      "caught_at_10pct": 1.4,
+      "auroc": 0.6676282051282051,
+      "average_precision": 0.0840538265207598
+    },
+    "fit_physics": {
+      "caught_at_matched_k": 2.0,
+      "caught_at_10pct": 2.0,
+      "auroc": 0.6942307692307692,
+      "average_precision": 0.12264005621605903
+    },
+    "fit_visual": {
+      "caught_at_matched_k": 0.0,
+      "caught_at_10pct": 0.0,
+      "auroc": 0.5166666666666666,
+      "average_precision": 0.043734182354284716
+    },
+    "fit_all": {
+      "caught_at_matched_k": 3.0,
+      "caught_at_10pct": 3.0,
+      "auroc": 0.6916666666666667,
+      "average_precision": 0.16951107676460234
+    },
+    "ordinal": {
+      "caught_at_matched_k": 3.0,
+      "caught_at_10pct": 3.0,
+      "auroc": 0.7615384615384616,
+      "average_precision": 0.30220658132795813
+    },
+    "trees": {
+      "caught_at_matched_k": 0.0,
+      "caught_at_10pct": 0.0,
+      "auroc": 0.6692307692307693,
+      "average_precision": 0.06404286658201933
+    },
+    "ensemble": {
+      "caught_at_matched_k": 2.0,
+      "caught_at_10pct": 2.0,
+      "auroc": 0.7057692307692307,
+      "average_precision": 0.11830700601815475
+    }
+  },
+  "human_flag": {
+    "caught_at_matched_k": 7.0,
+    "caught_at_10pct": 7.021390374331551,
+    "auroc": 0.9144230769230769,
+    "average_precision": 0.38773860837438423
+  },
+  "human_stars": {
+    "caught_at_matched_k": 7.0,
+    "caught_at_10pct": 7.0,
+    "auroc": 0.8987179487179489,
+    "average_precision": 0.5283636083743842
+  },
+  "gain_per_100_interval": {
+    "ensemble": [
+      0.0,
+      5.0761421319796955
+    ],
+    "sweep_mean_depth": [
+      0.0,
+      4.5
+    ]
+  },
+  "query_10pct": {
+    "ensemble": {
+      "queried": 20.0,
+      "target_reject_in_queue": 2.0,
+      "after_human_caught": 1.0,
+      "after_human_false_flags": 3.0,
+      "automatic_at_same_final_count": 0.0
+    },
+    "sweep_penetration": {
+      "queried": 20.0,
+      "target_reject_in_queue": 5.0,
+      "after_human_caught": 4.0,
+      "after_human_false_flags": 1.0,
+      "automatic_at_same_final_count": 2.0
+    },
+    "sweep_mean_depth": {
+      "queried": 20.0,
+      "target_reject_in_queue": 4.0,
+      "after_human_caught": 3.0,
+      "after_human_false_flags": 2.0,
+      "automatic_at_same_final_count": 1.0
+    }
+  },
+  "native": {
+    "failed_QC": 22,
+    "omitted_failed_QC": 1
+  }
+}
