@@ -1,0 +1,456 @@
+{
+  "released_ab": {
+    "ssp": {
+      "n": 1581,
+      "old": 1161,
+      "new": 1088,
+      "gained": 75,
+      "lost": 148,
+      "delta": {
+        "points": -4.617330803289057,
+        "ci95_points": [
+          -6.964378194780737,
+          -2.231727097480958
+        ]
+      }
+    },
+    "osw": {
+      "n": 510,
+      "old": 409,
+      "new": 398,
+      "gained": 18,
+      "lost": 29
+    },
+    "i2e": {
+      "n": 1477,
+      "old": 1252,
+      "new": 1256,
+      "gained": 66,
+      "lost": 62
+    }
+  },
+  "top_two": {
+    "n_source": 1581,
+    "all_cases_hits": {
+      "direct_zoom": 1260,
+      "direct_single": 1189
+    },
+    "n_tasks": 502,
+    "unique_image_paths": 502,
+    "applications": [
+      "android_studio",
+      "autocad",
+      "blender",
+      "davinci",
+      "eviews",
+      "excel",
+      "fruitloops",
+      "illustrator",
+      "inventor",
+      "linux_common",
+      "macos_common",
+      "matlab",
+      "origin",
+      "photoshop",
+      "powerpoint",
+      "premiere",
+      "pycharm",
+      "quartus",
+      "solidworks",
+      "stata",
+      "unreal_engine",
+      "vivado",
+      "vmware",
+      "vscode",
+      "windows_common",
+      "word"
+    ],
+    "valid_count_distribution": [
+      215,
+      273,
+      14
+    ],
+    "direct_hits": {
+      "default": 222,
+      "verifier_pair": 225,
+      "automatic_point_choice": 234,
+      "expert_center_choice": 287,
+      "any_valid": 287,
+      "every_valid_tap_maps_to_hit": 273,
+      "direct_zoom": 275,
+      "direct_single": 228,
+      "original_greedy": 223
+    },
+    "max_minus_direct_zoom": {
+      "points": 2.3904382470119523,
+      "ci95_points": [
+        -2.4440973300961564,
+        7.576116957046743
+      ]
+    },
+    "human_choice_vs_automatic_choice": {
+      "points": 10.557768924302788,
+      "ci95_points": [
+        7.48437212722927,
+        13.899905810188065
+      ]
+    },
+    "pair_rescues_zoom_miss": 71,
+    "seed": 1816,
+    "repeats": 200,
+    "experiments": [
+      {
+        "n_per_fold": 5,
+        "rates": {
+          "expert_pair": 0.39340637450199184,
+          "expert_center": 0.3968027888446214,
+          "automatic_point": 0.410458167330677
+        },
+        "pair_vs_auto": {
+          "points": -1.7051792828685262,
+          "ci95_points": [
+            -2.4142130532795782,
+            -0.9939393374273711
+          ]
+        },
+        "center_vs_auto": {
+          "points": -1.3655378486055783,
+          "ci95_points": [
+            -1.8740748045831928,
+            -0.8784876985580973
+          ]
+        },
+        "pair_vs_default": {
+          "points": -4.882470119521912,
+          "ci95_points": [
+            -6.580366408705451,
+            -3.170057246233148
+          ]
+        },
+        "draw_sd_pair_vs_auto_points": 2.472097909693287
+      },
+      {
+        "n_per_fold": 20,
+        "rates": {
+          "expert_pair": 0.42780876494023884,
+          "expert_center": 0.4310458167330678,
+          "automatic_point": 0.4344123505976099
+        },
+        "pair_vs_auto": {
+          "points": -0.6603585657370522,
+          "ci95_points": [
+            -1.1577959346496371,
+            -0.15388122553036607
+          ]
+        },
+        "center_vs_auto": {
+          "points": -0.33665338645418347,
+          "ci95_points": [
+            -0.7325834400429594,
+            0.02972570216205247
+          ]
+        },
+        "pair_vs_default": {
+          "points": -1.4422310756972117,
+          "ci95_points": [
+            -2.7024023365448144,
+            -0.0977477477477516
+          ]
+        },
+        "draw_sd_pair_vs_auto_points": 1.4445428276410472
+      },
+      {
+        "n_per_fold": 100,
+        "rates": {
+          "expert_pair": 0.4424302788844621,
+          "expert_center": 0.4442031872509961,
+          "automatic_point": 0.43940239043824714
+        },
+        "pair_vs_auto": {
+          "points": 0.30278884462151395,
+          "ci95_points": [
+            -0.6573038670047203,
+            1.1771532835356364
+          ]
+        },
+        "center_vs_auto": {
+          "points": 0.4800796812749003,
+          "ci95_points": [
+            -0.14772749741078992,
+            1.003463273612128
+          ]
+        },
+        "pair_vs_default": {
+          "points": 0.019920318725099532,
+          "ci95_points": [
+            -1.2804940523790485,
+            1.471206581441224
+          ]
+        },
+        "draw_sd_pair_vs_auto_points": 0.8507538787380883
+      }
+    ],
+    "illustrations": [
+      {
+        "id": "macos_common_macos_2",
+        "prompt": "I am watching the video. Pause the music.",
+        "clicks": [
+          [
+            1732.608,
+            842.616
+          ],
+          [
+            4481.92,
+            196.272
+          ]
+        ],
+        "expert_box": [
+          4473,
+          174,
+          4502,
+          210
+        ],
+        "auto_point": [
+          1735.616,
+          846.0
+        ]
+      },
+      {
+        "id": "powerpoint_windows_68",
+        "prompt": "Add comment to the slide",
+        "clicks": [
+          [
+            2666.88,
+            219.6
+          ],
+          [
+            912.9599999999999,
+            104.4
+          ]
+        ],
+        "expert_box": [
+          2636,
+          205,
+          2696,
+          231
+        ],
+        "auto_point": [
+          914.4,
+          99.9
+        ]
+      }
+    ]
+  },
+  "zoom_and_alternate": {
+    "n_source": 1581,
+    "all_cases_hits": {
+      "direct_zoom": 1260,
+      "direct_single": 1189
+    },
+    "n_tasks": 502,
+    "unique_image_paths": 502,
+    "applications": [
+      "android_studio",
+      "autocad",
+      "blender",
+      "davinci",
+      "eviews",
+      "excel",
+      "fruitloops",
+      "illustrator",
+      "inventor",
+      "linux_common",
+      "macos_common",
+      "matlab",
+      "origin",
+      "photoshop",
+      "powerpoint",
+      "premiere",
+      "pycharm",
+      "quartus",
+      "solidworks",
+      "stata",
+      "unreal_engine",
+      "vivado",
+      "vmware",
+      "vscode",
+      "windows_common",
+      "word"
+    ],
+    "valid_count_distribution": [
+      173,
+      316,
+      13
+    ],
+    "direct_hits": {
+      "default": 275,
+      "verifier_pair": 276,
+      "automatic_point_choice": 275,
+      "expert_center_choice": 329,
+      "any_valid": 329,
+      "every_valid_tap_maps_to_hit": 312,
+      "direct_zoom": 275,
+      "direct_single": 228,
+      "original_greedy": 223
+    },
+    "max_minus_direct_zoom": {
+      "points": 10.756972111553784,
+      "ci95_points": [
+        7.587480680662022,
+        14.145477016006339
+      ]
+    },
+    "human_choice_vs_automatic_choice": {
+      "points": 10.756972111553784,
+      "ci95_points": [
+        7.587480680662022,
+        14.145477016006339
+      ]
+    },
+    "pair_rescues_zoom_miss": 54,
+    "seed": 1816,
+    "repeats": 200,
+    "experiments": [
+      {
+        "n_per_fold": 5,
+        "rates": {
+          "expert_pair": 0.4846015936254978,
+          "expert_center": 0.47595617529880485,
+          "automatic_point": 0.547808764940239
+        },
+        "pair_vs_auto": {
+          "points": -6.320717131474103,
+          "ci95_points": [
+            -7.932706622176592,
+            -4.680864045733267
+          ]
+        },
+        "center_vs_auto": {
+          "points": -7.185258964143426,
+          "ci95_points": [
+            -8.848923097251586,
+            -5.539366421324846
+          ]
+        },
+        "pair_vs_default": {
+          "points": -6.320717131474103,
+          "ci95_points": [
+            -7.932706622176592,
+            -4.680864045733267
+          ]
+        },
+        "draw_sd_pair_vs_auto_points": 2.414364817853941
+      },
+      {
+        "n_per_fold": 20,
+        "rates": {
+          "expert_pair": 0.5215039840637454,
+          "expert_center": 0.514073705179283,
+          "automatic_point": 0.547808764940239
+        },
+        "pair_vs_auto": {
+          "points": -2.6304780876494025,
+          "ci95_points": [
+            -3.996544762096023,
+            -1.2460866013071912
+          ]
+        },
+        "center_vs_auto": {
+          "points": -3.373505976095618,
+          "ci95_points": [
+            -5.155415375689352,
+            -1.6127845574176145
+          ]
+        },
+        "pair_vs_default": {
+          "points": -2.6304780876494025,
+          "ci95_points": [
+            -3.996544762096023,
+            -1.2460866013071912
+          ]
+        },
+        "draw_sd_pair_vs_auto_points": 1.2208892604086463
+      },
+      {
+        "n_per_fold": 100,
+        "rates": {
+          "expert_pair": 0.5367828685258965,
+          "expert_center": 0.5314143426294824,
+          "automatic_point": 0.547808764940239
+        },
+        "pair_vs_auto": {
+          "points": -1.102589641434263,
+          "ci95_points": [
+            -1.957521205586363,
+            -0.25798518518518554
+          ]
+        },
+        "center_vs_auto": {
+          "points": -1.6394422310756975,
+          "ci95_points": [
+            -3.0370632640867723,
+            -0.2379375318648044
+          ]
+        },
+        "pair_vs_default": {
+          "points": -1.102589641434263,
+          "ci95_points": [
+            -1.957521205586363,
+            -0.25798518518518554
+          ]
+        },
+        "draw_sd_pair_vs_auto_points": 0.6482150989899101
+      }
+    ],
+    "illustrations": [
+      {
+        "id": "macos_common_macos_2",
+        "prompt": "I am watching the video. Pause the music.",
+        "clicks": [
+          [
+            1735.616,
+            846.0
+          ],
+          [
+            4481.92,
+            196.272
+          ]
+        ],
+        "expert_box": [
+          4473,
+          174,
+          4502,
+          210
+        ],
+        "auto_point": [
+          1735.616,
+          846.0
+        ]
+      },
+      {
+        "id": "powerpoint_windows_68",
+        "prompt": "Add comment to the slide",
+        "clicks": [
+          [
+            914.4,
+            99.9
+          ],
+          [
+            2666.88,
+            219.6
+          ]
+        ],
+        "expert_box": [
+          2636,
+          205,
+          2696,
+          231
+        ],
+        "auto_point": [
+          914.4,
+          99.9
+        ]
+      }
+    ]
+  }
+}

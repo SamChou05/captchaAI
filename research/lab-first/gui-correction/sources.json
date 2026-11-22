@@ -1,0 +1,230 @@
+[
+  {
+    "local": "bbon_full_shard0.json",
+    "url": "https://huggingface.co/datasets/duvoai/duvo-eye-1.5-evals/resolve/a747a1a29d417da26ee73db890b1e8e0a3c64725/bbon-verifier-run-2026-07-01/bbon_full_shard0.json",
+    "sha": "3287053af4adf7169f56ff06dfcc34af46d68a9e",
+    "algo": "git"
+  },
+  {
+    "local": "bbon_full_shard1.json",
+    "url": "https://huggingface.co/datasets/duvoai/duvo-eye-1.5-evals/resolve/a747a1a29d417da26ee73db890b1e8e0a3c64725/bbon-verifier-run-2026-07-01/bbon_full_shard1.json",
+    "sha": "092973131f841d59f4488048a31ba4f34189b4cf",
+    "algo": "git"
+  },
+  {
+    "local": "bbon_full_shard2.json",
+    "url": "https://huggingface.co/datasets/duvoai/duvo-eye-1.5-evals/resolve/a747a1a29d417da26ee73db890b1e8e0a3c64725/bbon-verifier-run-2026-07-01/bbon_full_shard2.json",
+    "sha": "7632c718094b2945798b3f3af68733574fec7a53",
+    "algo": "git"
+  },
+  {
+    "local": "bbon_full_shard3.json",
+    "url": "https://huggingface.co/datasets/duvoai/duvo-eye-1.5-evals/resolve/a747a1a29d417da26ee73db890b1e8e0a3c64725/bbon-verifier-run-2026-07-01/bbon_full_shard3.json",
+    "sha": "f88846f8b453f7e260a71c8c6f88fe17261bb362",
+    "algo": "git"
+  },
+  {
+    "local": "i2e_single.json",
+    "url": "https://huggingface.co/datasets/duvoai/duvo-eye-1.5-evals/resolve/a747a1a29d417da26ee73db890b1e8e0a3c64725/i2e_single.json",
+    "sha": "23360e1a1256db540d091d60066105f29d2d1bff",
+    "algo": "git"
+  },
+  {
+    "local": "osw_single.json",
+    "url": "https://huggingface.co/datasets/duvoai/duvo-eye-1.5-evals/resolve/a747a1a29d417da26ee73db890b1e8e0a3c64725/osw_single.json",
+    "sha": "b85414a8dd0883722741c83a448f647a64d633df",
+    "algo": "git"
+  },
+  {
+    "local": "ssp_single.json",
+    "url": "https://huggingface.co/datasets/duvoai/duvo-eye-1.5-evals/resolve/a747a1a29d417da26ee73db890b1e8e0a3c64725/ssp_single.json",
+    "sha": "3e3617f189db991f961a4f43c88a6f493fa1cd87",
+    "algo": "git"
+  },
+  {
+    "local": "v1_i2e_single.json",
+    "url": "https://huggingface.co/datasets/duvoai/duvo-eye-1.5-evals/resolve/a747a1a29d417da26ee73db890b1e8e0a3c64725/v1_i2e_single.json",
+    "sha": "2cb60ccb821a7490a5d0cb8e57e647d443f4f91b",
+    "algo": "git"
+  },
+  {
+    "local": "v1_osw_single.json",
+    "url": "https://huggingface.co/datasets/duvoai/duvo-eye-1.5-evals/resolve/a747a1a29d417da26ee73db890b1e8e0a3c64725/v1_osw_single.json",
+    "sha": "b9963aa87d829373b7ab12d23a581d455237c249",
+    "algo": "git"
+  },
+  {
+    "local": "v1_ssp_single.json",
+    "url": "https://huggingface.co/datasets/duvoai/duvo-eye-1.5-evals/resolve/a747a1a29d417da26ee73db890b1e8e0a3c64725/v1_ssp_single.json",
+    "sha": "9a65ea9a16b868a0392b70f6c10b676661c9f1f6",
+    "algo": "git"
+  },
+  {
+    "local": "official_harness_single.json",
+    "url": "https://huggingface.co/datasets/duvoai/duvo-eye-2-evals/resolve/2142f82bd5990c1aade7aed4b5ba0595d3adb534/screenspot_pro/official_harness_single.json",
+    "sha": "bf6e20c7a9829585e94bded41ea3c00acce45970",
+    "algo": "git"
+  },
+  {
+    "local": "official_harness_zoom.json",
+    "url": "https://huggingface.co/datasets/duvoai/duvo-eye-2-evals/resolve/2142f82bd5990c1aade7aed4b5ba0595d3adb534/screenspot_pro/official_harness_zoom.json",
+    "sha": "2a9f31f4c09cb438f7c7654aaa3477b4cc1ae143",
+    "algo": "git"
+  },
+  {
+    "local": "anno-android_studio_macos.json",
+    "url": "https://huggingface.co/datasets/likaixin/ScreenSpot-Pro/resolve/210e78d3844251110bff86c95835ebd37a6930fa/annotations/android_studio_macos.json",
+    "sha": "5c74808363180964dc0eaf6561558825cd2ce4b8",
+    "algo": "git"
+  },
+  {
+    "local": "anno-autocad_windows.json",
+    "url": "https://huggingface.co/datasets/likaixin/ScreenSpot-Pro/resolve/210e78d3844251110bff86c95835ebd37a6930fa/annotations/autocad_windows.json",
+    "sha": "531cacea843fb7c242beb5dcfb54583d0ef1d05c",
+    "algo": "git"
+  },
+  {
+    "local": "anno-blender_windows.json",
+    "url": "https://huggingface.co/datasets/likaixin/ScreenSpot-Pro/resolve/210e78d3844251110bff86c95835ebd37a6930fa/annotations/blender_windows.json",
+    "sha": "869eef566bcb35301f61b3c570fdf2ec6be050e5",
+    "algo": "git"
+  },
+  {
+    "local": "anno-davinci_macos.json",
+    "url": "https://huggingface.co/datasets/likaixin/ScreenSpot-Pro/resolve/210e78d3844251110bff86c95835ebd37a6930fa/annotations/davinci_macos.json",
+    "sha": "cf9a980115e245011264e782991386c36372df06",
+    "algo": "git"
+  },
+  {
+    "local": "anno-eviews_windows.json",
+    "url": "https://huggingface.co/datasets/likaixin/ScreenSpot-Pro/resolve/210e78d3844251110bff86c95835ebd37a6930fa/annotations/eviews_windows.json",
+    "sha": "5d5ffb291099842bb9983ef4cc07f16eae37fb01",
+    "algo": "git"
+  },
+  {
+    "local": "anno-excel_macos.json",
+    "url": "https://huggingface.co/datasets/likaixin/ScreenSpot-Pro/resolve/210e78d3844251110bff86c95835ebd37a6930fa/annotations/excel_macos.json",
+    "sha": "d54fa29cce17822dee4fb7d5659f326ba907b16d",
+    "algo": "git"
+  },
+  {
+    "local": "anno-fruitloops_windows.json",
+    "url": "https://huggingface.co/datasets/likaixin/ScreenSpot-Pro/resolve/210e78d3844251110bff86c95835ebd37a6930fa/annotations/fruitloops_windows.json",
+    "sha": "76355fcf0b3a84baf6c00924c2c77b6c24814828",
+    "algo": "git"
+  },
+  {
+    "local": "anno-illustrator_windows.json",
+    "url": "https://huggingface.co/datasets/likaixin/ScreenSpot-Pro/resolve/210e78d3844251110bff86c95835ebd37a6930fa/annotations/illustrator_windows.json",
+    "sha": "b4dba633dd5d66e6fca884ae5d2851516e8ab20f",
+    "algo": "git"
+  },
+  {
+    "local": "anno-inventor_windows.json",
+    "url": "https://huggingface.co/datasets/likaixin/ScreenSpot-Pro/resolve/210e78d3844251110bff86c95835ebd37a6930fa/annotations/inventor_windows.json",
+    "sha": "deb10d49321100fca74daf505b4b7b714375eede",
+    "algo": "git"
+  },
+  {
+    "local": "anno-linux_common_linux.json",
+    "url": "https://huggingface.co/datasets/likaixin/ScreenSpot-Pro/resolve/210e78d3844251110bff86c95835ebd37a6930fa/annotations/linux_common_linux.json",
+    "sha": "d60b229936b95690c6b8db06b23d9de6875a11f4",
+    "algo": "git"
+  },
+  {
+    "local": "anno-macos_common_macos.json",
+    "url": "https://huggingface.co/datasets/likaixin/ScreenSpot-Pro/resolve/210e78d3844251110bff86c95835ebd37a6930fa/annotations/macos_common_macos.json",
+    "sha": "8c903d4409853a062f5de51de606ec53bf663c2d",
+    "algo": "git"
+  },
+  {
+    "local": "anno-matlab_macos.json",
+    "url": "https://huggingface.co/datasets/likaixin/ScreenSpot-Pro/resolve/210e78d3844251110bff86c95835ebd37a6930fa/annotations/matlab_macos.json",
+    "sha": "7307729e1b9c9481ef537fdb6c6d2762970bf926",
+    "algo": "git"
+  },
+  {
+    "local": "anno-origin_windows.json",
+    "url": "https://huggingface.co/datasets/likaixin/ScreenSpot-Pro/resolve/210e78d3844251110bff86c95835ebd37a6930fa/annotations/origin_windows.json",
+    "sha": "9912d85aa7a81309d2ba643a316189cc959abbc1",
+    "algo": "git"
+  },
+  {
+    "local": "anno-photoshop_windows.json",
+    "url": "https://huggingface.co/datasets/likaixin/ScreenSpot-Pro/resolve/210e78d3844251110bff86c95835ebd37a6930fa/annotations/photoshop_windows.json",
+    "sha": "24dd06c4f0762bc99e58f0805f216cc3c5842e87",
+    "algo": "git"
+  },
+  {
+    "local": "anno-powerpoint_windows.json",
+    "url": "https://huggingface.co/datasets/likaixin/ScreenSpot-Pro/resolve/210e78d3844251110bff86c95835ebd37a6930fa/annotations/powerpoint_windows.json",
+    "sha": "f4980844ba7a8c3f2c1d475ba9397f5705932260",
+    "algo": "git"
+  },
+  {
+    "local": "anno-premiere_windows.json",
+    "url": "https://huggingface.co/datasets/likaixin/ScreenSpot-Pro/resolve/210e78d3844251110bff86c95835ebd37a6930fa/annotations/premiere_windows.json",
+    "sha": "6f9a6a047995d03669b22e16a18cc8b9f365f175",
+    "algo": "git"
+  },
+  {
+    "local": "anno-pycharm_macos.json",
+    "url": "https://huggingface.co/datasets/likaixin/ScreenSpot-Pro/resolve/210e78d3844251110bff86c95835ebd37a6930fa/annotations/pycharm_macos.json",
+    "sha": "5e1c1f81ad06b913a631e88e8cb85bbdb2343bdb",
+    "algo": "git"
+  },
+  {
+    "local": "anno-quartus_windows.json",
+    "url": "https://huggingface.co/datasets/likaixin/ScreenSpot-Pro/resolve/210e78d3844251110bff86c95835ebd37a6930fa/annotations/quartus_windows.json",
+    "sha": "d33490cd0d3e9010692061b555e77bbe6f017926",
+    "algo": "git"
+  },
+  {
+    "local": "anno-solidworks_windows.json",
+    "url": "https://huggingface.co/datasets/likaixin/ScreenSpot-Pro/resolve/210e78d3844251110bff86c95835ebd37a6930fa/annotations/solidworks_windows.json",
+    "sha": "be61a75ec6f94a1fe73c8f7f915c6968f848d4c9",
+    "algo": "git"
+  },
+  {
+    "local": "anno-stata_windows.json",
+    "url": "https://huggingface.co/datasets/likaixin/ScreenSpot-Pro/resolve/210e78d3844251110bff86c95835ebd37a6930fa/annotations/stata_windows.json",
+    "sha": "630739fc3b2ab21f82144732b14a2737901c8971",
+    "algo": "git"
+  },
+  {
+    "local": "anno-unreal_engine_windows.json",
+    "url": "https://huggingface.co/datasets/likaixin/ScreenSpot-Pro/resolve/210e78d3844251110bff86c95835ebd37a6930fa/annotations/unreal_engine_windows.json",
+    "sha": "01c14e398c64559275efa06d666b383fcd04bb8d",
+    "algo": "git"
+  },
+  {
+    "local": "anno-vivado_windows.json",
+    "url": "https://huggingface.co/datasets/likaixin/ScreenSpot-Pro/resolve/210e78d3844251110bff86c95835ebd37a6930fa/annotations/vivado_windows.json",
+    "sha": "c06dfe88ec8d2cf65903ec8ec5743949024dfce6",
+    "algo": "git"
+  },
+  {
+    "local": "anno-vmware_macos.json",
+    "url": "https://huggingface.co/datasets/likaixin/ScreenSpot-Pro/resolve/210e78d3844251110bff86c95835ebd37a6930fa/annotations/vmware_macos.json",
+    "sha": "9e7fe3293faae5bdaa710c15924e9a642cf8df1f",
+    "algo": "git"
+  },
+  {
+    "local": "anno-vscode_macos.json",
+    "url": "https://huggingface.co/datasets/likaixin/ScreenSpot-Pro/resolve/210e78d3844251110bff86c95835ebd37a6930fa/annotations/vscode_macos.json",
+    "sha": "8405e710a42b8de30a2879a4430c864ca5e72ea8",
+    "algo": "git"
+  },
+  {
+    "local": "anno-windows_common_windows.json",
+    "url": "https://huggingface.co/datasets/likaixin/ScreenSpot-Pro/resolve/210e78d3844251110bff86c95835ebd37a6930fa/annotations/windows_common_windows.json",
+    "sha": "8e2811ef2670a7f32e39d7c6919c446dba1246bc",
+    "algo": "git"
+  },
+  {
+    "local": "anno-word_macos.json",
+    "url": "https://huggingface.co/datasets/likaixin/ScreenSpot-Pro/resolve/210e78d3844251110bff86c95835ebd37a6930fa/annotations/word_macos.json",
+    "sha": "964b5e02d9052a4279d48f2abdb274b389002b69",
+    "algo": "git"
+  }
+]
