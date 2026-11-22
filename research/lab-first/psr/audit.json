@@ -1,0 +1,40 @@
+{
+  "release_sha256": "edf289dc4f2cfe1aea7cecc5d18fb4ff32f77298e757aee646092a0bf372704f",
+  "votes": 4359,
+  "winners": {
+    "Human": 2877,
+    "AI": 1124,
+    "Tie": 358
+  },
+  "request_ids": 393,
+  "votes_per_pair": {
+    "1": 2819,
+    "2": 615,
+    "3": 90,
+    "4": 10
+  },
+  "autorater_modes": {
+    "Human": 366,
+    "AI": 78,
+    "Tie": 8
+  },
+  "repeated_starts": 2,
+  "forecasts_sha256": "12064b62c32fd17eeecbd50bf7e0f4a74229901dd9ae158fcad976d38214831b",
+  "duration_seconds_q1_median_q3": [
+    12.327678322792053,
+    21.25111484527588,
+    30.297343254089355
+  ],
+  "release_duration_seconds_q1_median_q3": [
+    11.65640914440155,
+    19.384197473526,
+    32.08406066894531
+  ],
+  "panel_yes_two_seconds": 0,
+  "panel_yes_five_seconds": 5,
+  "panel_winners": {
+    "Human": 110,
+    "AI": 55,
+    "Tie": 18
+  }
+}

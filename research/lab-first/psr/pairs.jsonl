@@ -1,0 +1,86 @@
+{"id": "002", "request": 384, "type": "object", "family": "Other", "creativity": "Low", "model_pct_human": 96, "votes": [1.0, 1.0]}
+{"id": "003", "request": 19, "type": "graphic", "family": "Other", "creativity": "Medium", "model_pct_human": 98, "votes": [1.0, 1.0]}
+{"id": "005", "request": 320, "type": "animal", "family": "Other", "creativity": "High", "model_pct_human": 36, "votes": [1.0, 1.0]}
+{"id": "006", "request": 309, "type": "graphic", "family": "Seed", "creativity": "Low", "model_pct_human": 17, "votes": [1.0, 1.0]}
+{"id": "007", "request": 317, "type": "animal", "family": "GPT", "creativity": "Low", "model_pct_human": 9, "votes": [0.0, 0.0]}
+{"id": "008", "request": 377, "type": "object", "family": "GPT", "creativity": "Low", "model_pct_human": 60, "votes": [1.0, 0.0]}
+{"id": "009", "request": 16, "type": "animal", "family": "GPT", "creativity": "Medium", "model_pct_human": 66, "votes": [0.0, 0.0]}
+{"id": "010", "request": 310, "type": "scene", "family": "Gemini", "creativity": "High", "model_pct_human": 87, "votes": [1.0, 1.0]}
+{"id": "011", "request": 230, "type": "graphic", "family": "Other", "creativity": "High", "model_pct_human": 99, "votes": [1.0, 1.0, 1.0]}
+{"id": "012", "request": 219, "type": "scene", "family": "Other", "creativity": "Low", "model_pct_human": 99, "votes": [1.0, 1.0]}
+{"id": "013", "request": 282, "type": "animal", "family": "Gemini", "creativity": "High", "model_pct_human": 84, "votes": [1.0, 1.0]}
+{"id": "014", "request": 263, "type": "animal", "family": "Other", "creativity": "High", "model_pct_human": 98, "votes": [1.0, 1.0]}
+{"id": "015", "request": 179, "type": "graphic", "family": "Seed", "creativity": "Low", "model_pct_human": 95, "votes": [1.0, 1.0]}
+{"id": "016", "request": 219, "type": "scene", "family": "Seed", "creativity": "Low", "model_pct_human": 19, "votes": [0.0, 0.0]}
+{"id": "017", "request": 308, "type": "scene", "family": "Seed", "creativity": "Low", "model_pct_human": 84, "votes": [1.0, 1.0, 1.0]}
+{"id": "018", "request": 227, "type": "animal", "family": "Gemini", "creativity": "High", "model_pct_human": 60, "votes": [1.0, 1.0]}
+{"id": "019", "request": 159, "type": "animal", "family": "Seed", "creativity": "High", "model_pct_human": 42, "votes": [0.0, 0.0]}
+{"id": "021", "request": 309, "type": "graphic", "family": "Gemini", "creativity": "Low", "model_pct_human": 94, "votes": [0.5, 1.0]}
+{"id": "023", "request": 121, "type": "scene", "family": "Other", "creativity": "Medium", "model_pct_human": 83, "votes": [0.0, 0.5]}
+{"id": "024", "request": 215, "type": "animal", "family": "Other", "creativity": "High", "model_pct_human": 93, "votes": [1.0, 1.0]}
+{"id": "025", "request": 212, "type": "animal", "family": "Seed", "creativity": "Medium", "model_pct_human": 16, "votes": [0.0, 0.0]}
+{"id": "026", "request": 159, "type": "animal", "family": "GPT", "creativity": "High", "model_pct_human": 53, "votes": [1.0, 0.0]}
+{"id": "027", "request": 180, "type": "animal", "family": "Other", "creativity": "High", "model_pct_human": 79, "votes": [0.5, 0.5]}
+{"id": "029", "request": 307, "type": "animal", "family": "Gemini", "creativity": "High", "model_pct_human": 86, "votes": [0.5, 0.5, 1.0]}
+{"id": "031", "request": 221, "type": "animal", "family": "Gemini", "creativity": "High", "model_pct_human": 86, "votes": [1.0, 1.0]}
+{"id": "032", "request": 94, "type": "scene", "family": "GPT", "creativity": "Low", "model_pct_human": 73, "votes": [1.0, 1.0]}
+{"id": "033", "request": 230, "type": "graphic", "family": "GPT", "creativity": "High", "model_pct_human": 43, "votes": [0.5, 0.0]}
+{"id": "034", "request": 188, "type": "animal", "family": "GPT", "creativity": "High", "model_pct_human": 1, "votes": [0.0, 0.0]}
+{"id": "035", "request": 290, "type": "graphic", "family": "Gemini", "creativity": "Low", "model_pct_human": 84, "votes": [1.0, 1.0]}
+{"id": "036", "request": 210, "type": "animal", "family": "GPT", "creativity": "Low", "model_pct_human": 9, "votes": [1.0, 0.0]}
+{"id": "037", "request": 320, "type": "animal", "family": "Seed", "creativity": "High", "model_pct_human": 34, "votes": [0.0, 0.0]}
+{"id": "038", "request": 237, "type": "scene", "family": "Other", "creativity": "High", "model_pct_human": 20, "votes": [1.0, 1.0]}
+{"id": "039", "request": 362, "type": "graphic", "family": "Other", "creativity": "Medium", "model_pct_human": 74, "votes": [1.0, 0.0]}
+{"id": "040", "request": 221, "type": "animal", "family": "Gemini", "creativity": "High", "model_pct_human": 91, "votes": [1.0, 1.0, 1.0]}
+{"id": "041", "request": 301, "type": "graphic", "family": "Other", "creativity": "High", "model_pct_human": 53, "votes": [0.0, 1.0]}
+{"id": "042", "request": 194, "type": "graphic", "family": "Seed", "creativity": "Low", "model_pct_human": 79, "votes": [0.5, 1.0]}
+{"id": "043", "request": 25, "type": "scene", "family": "GPT", "creativity": "Medium", "model_pct_human": 54, "votes": [0.0, 1.0]}
+{"id": "044", "request": 385, "type": "object", "family": "Seed", "creativity": "Medium", "model_pct_human": 84, "votes": [1.0, 0.0]}
+{"id": "045", "request": 25, "type": "scene", "family": "GPT", "creativity": "Medium", "model_pct_human": 46, "votes": [0.0, 1.0]}
+{"id": "046", "request": 282, "type": "animal", "family": "Seed", "creativity": "High", "model_pct_human": 3, "votes": [0.0, 0.0]}
+{"id": "047", "request": 388, "type": "scene", "family": "GPT", "creativity": "Low", "model_pct_human": 68, "votes": [1.0, 1.0]}
+{"id": "048", "request": 159, "type": "animal", "family": "Other", "creativity": "High", "model_pct_human": 91, "votes": [1.0, 1.0]}
+{"id": "049", "request": 57, "type": "scene", "family": "GPT", "creativity": "High", "model_pct_human": 7, "votes": [0.0, 0.0]}
+{"id": "051", "request": 212, "type": "animal", "family": "Seed", "creativity": "Medium", "model_pct_human": 10, "votes": [0.0, 0.0]}
+{"id": "052", "request": 221, "type": "animal", "family": "Seed", "creativity": "High", "model_pct_human": 60, "votes": [0.0, 0.5]}
+{"id": "053", "request": 222, "type": "graphic", "family": "Seed", "creativity": "Low", "model_pct_human": 98, "votes": [1.0, 1.0]}
+{"id": "054", "request": 159, "type": "animal", "family": "Other", "creativity": "High", "model_pct_human": 88, "votes": [1.0, 1.0]}
+{"id": "055", "request": 153, "type": "object", "family": "Seed", "creativity": "High", "model_pct_human": 34, "votes": [0.5, 1.0]}
+{"id": "056", "request": 167, "type": "graphic", "family": "Seed", "creativity": "Low", "model_pct_human": 85, "votes": [1.0, 1.0, 1.0]}
+{"id": "058", "request": 121, "type": "scene", "family": "Seed", "creativity": "Medium", "model_pct_human": 76, "votes": [0.0, 0.5]}
+{"id": "060", "request": 252, "type": "scene", "family": "GPT", "creativity": "Low", "model_pct_human": 87, "votes": [0.0, 1.0]}
+{"id": "063", "request": 235, "type": "animal", "family": "GPT", "creativity": "High", "model_pct_human": 21, "votes": [0.0, 0.0]}
+{"id": "064", "request": 309, "type": "graphic", "family": "GPT", "creativity": "Low", "model_pct_human": 98, "votes": [0.5, 0.5]}
+{"id": "065", "request": 235, "type": "animal", "family": "Other", "creativity": "High", "model_pct_human": 88, "votes": [1.0, 0.0]}
+{"id": "066", "request": 301, "type": "graphic", "family": "Seed", "creativity": "High", "model_pct_human": 18, "votes": [0.0, 1.0]}
+{"id": "067", "request": 210, "type": "animal", "family": "Other", "creativity": "Low", "model_pct_human": 73, "votes": [1.0, 1.0]}
+{"id": "068", "request": 304, "type": "animal", "family": "Seed", "creativity": "High", "model_pct_human": 31, "votes": [1.0, 0.0]}
+{"id": "069", "request": 263, "type": "animal", "family": "Seed", "creativity": "High", "model_pct_human": 34, "votes": [1.0, 1.0]}
+{"id": "072", "request": 282, "type": "animal", "family": "Other", "creativity": "High", "model_pct_human": 58, "votes": [1.0, 0.0, 1.0]}
+{"id": "073", "request": 301, "type": "graphic", "family": "Other", "creativity": "High", "model_pct_human": 84, "votes": [1.0, 1.0]}
+{"id": "074", "request": 388, "type": "scene", "family": "Seed", "creativity": "Low", "model_pct_human": 3, "votes": [0.0, 0.0]}
+{"id": "075", "request": 212, "type": "animal", "family": "Seed", "creativity": "Medium", "model_pct_human": 51, "votes": [0.0, 1.0]}
+{"id": "077", "request": 179, "type": "graphic", "family": "Other", "creativity": "Low", "model_pct_human": 85, "votes": [0.0, 1.0]}
+{"id": "079", "request": 282, "type": "animal", "family": "Seed", "creativity": "High", "model_pct_human": 24, "votes": [0.5, 0.5]}
+{"id": "080", "request": 297, "type": "object", "family": "Seed", "creativity": "High", "model_pct_human": 79, "votes": [1.0, 1.0, 1.0]}
+{"id": "081", "request": 153, "type": "object", "family": "Other", "creativity": "High", "model_pct_human": 54, "votes": [1.0, 1.0]}
+{"id": "082", "request": 385, "type": "object", "family": "Other", "creativity": "Medium", "model_pct_human": 85, "votes": [1.0, 0.0]}
+{"id": "083", "request": 212, "type": "animal", "family": "Gemini", "creativity": "Medium", "model_pct_human": 99, "votes": [1.0, 1.0]}
+{"id": "084", "request": 112, "type": "animal", "family": "GPT", "creativity": "Medium", "model_pct_human": 8, "votes": [1.0, 1.0]}
+{"id": "085", "request": 388, "type": "scene", "family": "Other", "creativity": "Low", "model_pct_human": 2, "votes": [0.0, 0.0]}
+{"id": "086", "request": 184, "type": "graphic", "family": "GPT", "creativity": "Low", "model_pct_human": 25, "votes": [0.5, 1.0, 1.0]}
+{"id": "087", "request": 121, "type": "scene", "family": "Seed", "creativity": "Medium", "model_pct_human": 84, "votes": [1.0, 1.0, 1.0]}
+{"id": "088", "request": 301, "type": "graphic", "family": "Other", "creativity": "High", "model_pct_human": 91, "votes": [1.0, 1.0]}
+{"id": "089", "request": 252, "type": "scene", "family": "GPT", "creativity": "Low", "model_pct_human": 9, "votes": [0.0, 0.0]}
+{"id": "090", "request": 343, "type": "animal", "family": "GPT", "creativity": "Medium", "model_pct_human": 32, "votes": [0.5, 0.0]}
+{"id": "091", "request": 159, "type": "animal", "family": "GPT", "creativity": "High", "model_pct_human": 27, "votes": [0.0, 1.0]}
+{"id": "092", "request": 235, "type": "animal", "family": "Seed", "creativity": "High", "model_pct_human": 74, "votes": [0.0, 1.0]}
+{"id": "094", "request": 179, "type": "graphic", "family": "Other", "creativity": "Low", "model_pct_human": 97, "votes": [1.0, 1.0]}
+{"id": "095", "request": 212, "type": "animal", "family": "Other", "creativity": "Medium", "model_pct_human": 88, "votes": [1.0, 1.0]}
+{"id": "096", "request": 19, "type": "graphic", "family": "GPT", "creativity": "Medium", "model_pct_human": 42, "votes": [0.0, 1.0, 1.0]}
+{"id": "098", "request": 384, "type": "object", "family": "Other", "creativity": "Low", "model_pct_human": 99, "votes": [1.0, 1.0, 1.0]}
+{"id": "099", "request": 212, "type": "animal", "family": "GPT", "creativity": "Medium", "model_pct_human": 37, "votes": [1.0, 0.0]}
+{"id": "100", "request": 362, "type": "graphic", "family": "Seed", "creativity": "Medium", "model_pct_human": 30, "votes": [1.0, 0.0]}
+{"id": "101", "request": 290, "type": "graphic", "family": "Other", "creativity": "Low", "model_pct_human": 57, "votes": [1.0, 1.0]}
+{"id": "103", "request": 194, "type": "graphic", "family": "Seed", "creativity": "Low", "model_pct_human": 68, "votes": [0.0, 0.5]}
+{"id": "105", "request": 159, "type": "animal", "family": "Other", "creativity": "High", "model_pct_human": 77, "votes": [1.0, 1.0]}
