@@ -1,0 +1,71 @@
+{
+  "source": "Scripted contributors on the pinned flight.Alaska-auto browser task",
+  "design": {
+    "trainStart": 101,
+    "trainCount": 32,
+    "testStart": 23001,
+    "testCount": 48,
+    "segmentLength": 2,
+    "actionBudget": 20
+  },
+  "collection": {
+    "solo": {
+      "count": 32,
+      "exact": 30,
+      "budgetFailures": 0,
+      "meanReward": 0.9903273809523809,
+      "segments": 32,
+      "handoffs": 0,
+      "actions": 202
+    },
+    "relay": {
+      "count": 32,
+      "exact": 30,
+      "budgetFailures": 0,
+      "meanReward": 0.9903273809523809,
+      "segments": 108,
+      "handoffs": 76,
+      "actions": 202
+    }
+  },
+  "evaluation": {
+    "noData": {
+      "count": 48,
+      "exact": 0,
+      "budgetFailures": 0,
+      "meanReward": -1
+    },
+    "solo": {
+      "count": 48,
+      "exact": 40,
+      "budgetFailures": 0,
+      "meanReward": 0.9747023809523809
+    },
+    "relayJoined": {
+      "count": 48,
+      "exact": 40,
+      "budgetFailures": 0,
+      "meanReward": 0.9747023809523809
+    },
+    "relaySeparate": {
+      "count": 48,
+      "exact": 3,
+      "budgetFailures": 0,
+      "meanReward": -0.7256944444444445
+    }
+  },
+  "pairedExactSuccess": {
+    "soloVsJoined": {
+      "bothPass": 40,
+      "leftOnly": 0,
+      "rightOnly": 0,
+      "bothFail": 8
+    },
+    "joinedVsSeparate": {
+      "bothPass": 3,
+      "leftOnly": 37,
+      "rightOnly": 0,
+      "bothFail": 8
+    }
+  }
+}

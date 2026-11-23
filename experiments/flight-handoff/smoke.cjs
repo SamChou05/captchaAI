@@ -1,51 +1,11 @@
 'use strict';
 
 const assert = require('node:assert/strict');
-const {execFileSync} = require('node:child_process');
-const {createServer} = require('node:http');
-const path = require('node:path');
 const {once} = require('node:events');
 const {playwright, listen, closeServer} = require('../../relay/tests/browser_fixture.cjs');
+const {benchmarkServer, taskPath} = require('./browser.cjs');
 
-const revision = 'bed526657a62a64a163f80deb4a8627cb63871a3';
 const preview = process.argv[2] === '--preview';
-const checkout = path.resolve(process.argv[preview ? 3 : 2] || path.join(__dirname, '.local', 'wge'));
-const html = 'third-party/miniwob-sandbox/html';
-const taskPath = '/flight/Alaska-auto/wrapper.html';
-const types = {
-  '.html': 'text/html', '.css': 'text/css', '.js': 'application/javascript',
-  '.json': 'application/json', '.png': 'image/png', '.woff': 'font/woff'
-};
-
-// Serve only tracked files from the pinned tree. Working-copy edits and other
-// local files cannot change the benchmark that this test exercises.
-function benchmarkServer() {
-  const tree = execFileSync('git', ['-C', checkout, 'ls-tree', '-r', revision + ':' + html], {encoding: 'utf8'});
-  const blobs = new Map();
-  for (const entry of tree.trimEnd().split('\n')) {
-    const match = /^100(?:644|755) blob ([0-9a-f]{40})\t(.+)$/.exec(entry);
-    if (match) blobs.set('/' + match[2], match[1]);
-  }
-  assert.ok(blobs.has(taskPath), 'Missing flight.Alaska-auto in the pinned WGE checkout');
-  return createServer((req, res) => {
-    const file = new URL(req.url, 'http://localhost').pathname;
-    const type = types[path.extname(file)];
-    if (req.method !== 'GET' || !type || !blobs.has(file)) {
-      res.writeHead(404).end();
-      return;
-    }
-    try {
-      const bytes = execFileSync('git', ['-C', checkout, 'cat-file', 'blob', blobs.get(file)]);
-      res.writeHead(200, {
-        'Content-Type': type,
-        'Content-Security-Policy': "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; form-action 'self'; frame-ancestors 'self'",
-        'Referrer-Policy': 'no-referrer'
-      }).end(bytes);
-    } catch {
-      res.writeHead(500).end('Could not read pinned benchmark asset');
-    }
-  });
-}
 
 // These smoke fixtures disambiguate city names in the airport suggestion list.
 // The policy exercising the form reads the public trip card and visible UI.
@@ -107,7 +67,7 @@ async function runCase(browser, origin, {seed, action, expectedReward}) {
 }
 
 async function main() {
-  const server = benchmarkServer();
+  const server = benchmarkServer(process.argv[preview ? 3 : 2]);
   if (preview) {
     server.listen(8801, '127.0.0.1');
     await once(server, 'listening');
