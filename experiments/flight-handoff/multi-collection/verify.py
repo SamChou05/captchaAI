@@ -10,6 +10,7 @@ import math
 from pathlib import Path
 from random import Random
 import re
+from reprlib import repr as short_repr
 
 
 HERE = Path(__file__).resolve().parent
@@ -33,7 +34,8 @@ def match(actual, expected, where):
         ok = isinstance(actual, (float, int)) and math.isclose(actual, expected, rel_tol=0, abs_tol=1e-10)
     else:
         ok = actual == expected
-    require(ok, f"{where}: {actual!r} != {expected!r}")
+    if not ok:
+        raise ValueError(f"{where}: {short_repr(actual)} != {short_repr(expected)}")
 
 
 def read(path):
