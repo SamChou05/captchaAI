@@ -30,3 +30,17 @@ The first run fetches the pinned B12 form, shared page layout, Bootstrap stylesh
 The model first chooses a control from the visible form, then either selects a native option or generates up to 40 tokens of text from the applicant's narrative. The field-choice prompt includes previous operations available to that session. Value transcription uses the narrative and selected field only. Every two operations the relay starts in a fresh browser context, replays accepted native edits and verifies the restored field values. The handoff log and reference answers are withheld from the incoming model. Models and native UI controls run on the local machine.
 
 The runner prints the directory holding its design, local examples, fitted adapters and scores. Repeating the command reuses finished cases and fits when the design fingerprint matches. Use `python3 export-study.py RUN_DIRECTORY OUTPUT_DIRECTORY` for a report and per-case numeric scores. The field-accuracy interval resamples applicants, averaging over the three specified fits for each applicant before resampling. It is conditional on those fits. The public export omits applicant narratives and entered values.
+## Follow-up on repeated edits
+
+The [pruning study](followup-design.md) uses the original 23 paired collection traces and six archived control adapters. The [frozen manifest](results/qwen-pruned/design.json) identifies the exact inputs and the 24 fresh synthetic evaluation cases. Each of the 26 evaluation and development reference rows was entered into Chromium and verified to submit with a 19/19 grade before model evaluation.
+
+From this directory, with the original run under `.local/studies/main-06b452c018a75fcd`, use these commands:
+
+```sh
+node followup.cjs --lock
+node followup.cjs --dev
+node followup.cjs
+python3 analyze-followup.py .local/followups/main-54f34227fb682f1b results/qwen-pruned
+```
+
+The main run resumes from completed adapters and applicant trajectories. The exact historical comparison requires the original local archive. Its trace and fit records include machine timings, which can differ when recollecting data on another machine. The original collection and training source is preserved at commit `55d769d`. The new applicant fixtures, verified reference answers, selection rule and analysis are versioned here.
