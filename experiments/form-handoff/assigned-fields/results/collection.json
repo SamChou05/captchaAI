@@ -1,0 +1,3829 @@
+{
+  "teacher": {
+    "model": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+    "revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+    "device": "Apple M2 Max",
+    "max_value_tokens": 40
+  },
+  "labelHash": "684f4105f198d59465194113104308fc2b7eb2b7c7ae85c6232bef9cf5b75720",
+  "dispatchHash": "f7eb2580e96a06b03c6fb945050c41da0300a9ff4b54865d252a65b48ec6591e",
+  "outputsHash": "284b7e4a55c345779270e2f2fcfd515566dd9790ff5774c4d9db7e2d76d2214d",
+  "work": {
+    "assignments": 230,
+    "valuePrompts": 437,
+    "uniqueAssembledDecisions": 460,
+    "schedulerFieldSelections": 437,
+    "schedulerSubmits": 23,
+    "modelValueTargets": 437,
+    "schedulerFieldSelectionSlots": 553,
+    "schedulerSubmitSlots": 30,
+    "modelValueSlots": 553,
+    "fullValuePromptTokens": 138924,
+    "narrativeTokensSummedAcrossValuePrompts": 103987,
+    "narrativeTokensSummedOncePerAssignment": 54730,
+    "visibleWordsAcrossAllAssignments": 34384,
+    "minimumVisibleJobWords": 116,
+    "medianVisibleJobWords": 151,
+    "p90VisibleJobWords": 169,
+    "maximumVisibleJobWords": 191,
+    "wordCountRule": "Whitespace-separated words in the full narrative, assigned labels and visible options once per job.",
+    "blankOutputs": 16,
+    "localRejected": 1,
+    "localChanged": 410,
+    "valueGenerationSeconds": 259.3595944978297
+  },
+  "allocation": [
+    {
+      "caseId": 8,
+      "unique": 20,
+      "original": 19,
+      "slots": 20,
+      "minCopies": 1,
+      "maxCopies": 1,
+      "submitSlots": 1
+    },
+    {
+      "caseId": 45,
+      "unique": 20,
+      "original": 30,
+      "slots": 30,
+      "minCopies": 1,
+      "maxCopies": 2,
+      "submitSlots": 1
+    },
+    {
+      "caseId": 6,
+      "unique": 20,
+      "original": 20,
+      "slots": 20,
+      "minCopies": 1,
+      "maxCopies": 1,
+      "submitSlots": 1
+    },
+    {
+      "caseId": 27,
+      "unique": 20,
+      "original": 19,
+      "slots": 20,
+      "minCopies": 1,
+      "maxCopies": 1,
+      "submitSlots": 1
+    },
+    {
+      "caseId": 13,
+      "unique": 20,
+      "original": 30,
+      "slots": 29,
+      "minCopies": 1,
+      "maxCopies": 2,
+      "submitSlots": 2
+    },
+    {
+      "caseId": 43,
+      "unique": 20,
+      "original": 30,
+      "slots": 30,
+      "minCopies": 1,
+      "maxCopies": 2,
+      "submitSlots": 2
+    },
+    {
+      "caseId": 12,
+      "unique": 20,
+      "original": 30,
+      "slots": 29,
+      "minCopies": 1,
+      "maxCopies": 2,
+      "submitSlots": 1
+    },
+    {
+      "caseId": 31,
+      "unique": 20,
+      "original": 30,
+      "slots": 30,
+      "minCopies": 1,
+      "maxCopies": 2,
+      "submitSlots": 2
+    },
+    {
+      "caseId": 24,
+      "unique": 20,
+      "original": 30,
+      "slots": 29,
+      "minCopies": 1,
+      "maxCopies": 2,
+      "submitSlots": 2
+    },
+    {
+      "caseId": 26,
+      "unique": 20,
+      "original": 23,
+      "slots": 23,
+      "minCopies": 1,
+      "maxCopies": 2,
+      "submitSlots": 1
+    },
+    {
+      "caseId": 29,
+      "unique": 20,
+      "original": 30,
+      "slots": 30,
+      "minCopies": 1,
+      "maxCopies": 2,
+      "submitSlots": 1
+    },
+    {
+      "caseId": 20,
+      "unique": 20,
+      "original": 23,
+      "slots": 23,
+      "minCopies": 1,
+      "maxCopies": 2,
+      "submitSlots": 2
+    },
+    {
+      "caseId": 30,
+      "unique": 20,
+      "original": 30,
+      "slots": 30,
+      "minCopies": 1,
+      "maxCopies": 2,
+      "submitSlots": 1
+    },
+    {
+      "caseId": 11,
+      "unique": 20,
+      "original": 30,
+      "slots": 29,
+      "minCopies": 1,
+      "maxCopies": 2,
+      "submitSlots": 1
+    },
+    {
+      "caseId": 19,
+      "unique": 20,
+      "original": 20,
+      "slots": 20,
+      "minCopies": 1,
+      "maxCopies": 1,
+      "submitSlots": 1
+    },
+    {
+      "caseId": 37,
+      "unique": 20,
+      "original": 21,
+      "slots": 21,
+      "minCopies": 1,
+      "maxCopies": 2,
+      "submitSlots": 1
+    },
+    {
+      "caseId": 33,
+      "unique": 20,
+      "original": 30,
+      "slots": 30,
+      "minCopies": 1,
+      "maxCopies": 2,
+      "submitSlots": 2
+    },
+    {
+      "caseId": 17,
+      "unique": 20,
+      "original": 19,
+      "slots": 20,
+      "minCopies": 1,
+      "maxCopies": 1,
+      "submitSlots": 1
+    },
+    {
+      "caseId": 49,
+      "unique": 20,
+      "original": 30,
+      "slots": 30,
+      "minCopies": 1,
+      "maxCopies": 2,
+      "submitSlots": 2
+    },
+    {
+      "caseId": 36,
+      "unique": 20,
+      "original": 19,
+      "slots": 20,
+      "minCopies": 1,
+      "maxCopies": 1,
+      "submitSlots": 1
+    },
+    {
+      "caseId": 25,
+      "unique": 20,
+      "original": 30,
+      "slots": 29,
+      "minCopies": 1,
+      "maxCopies": 2,
+      "submitSlots": 1
+    },
+    {
+      "caseId": 50,
+      "unique": 20,
+      "original": 19,
+      "slots": 20,
+      "minCopies": 1,
+      "maxCopies": 1,
+      "submitSlots": 1
+    },
+    {
+      "caseId": 41,
+      "unique": 20,
+      "original": 21,
+      "slots": 21,
+      "minCopies": 1,
+      "maxCopies": 2,
+      "submitSlots": 1
+    }
+  ],
+  "designHash": "3efb562e6fb5fdf7",
+  "collection": {
+    "whole": {
+      "applicants": 23,
+      "fullSuccess": 1,
+      "nativeSubmits": 8,
+      "exactFields": 233,
+      "fields": 437
+    },
+    "relay": {
+      "applicants": 23,
+      "fullSuccess": 1,
+      "nativeSubmits": 9,
+      "exactFields": 260,
+      "fields": 437
+    },
+    "privilegedExpert": {
+      "applicants": 23,
+      "fullSuccess": 23,
+      "nativeSubmits": 23,
+      "exactFields": 437,
+      "fields": 437
+    },
+    "assigned": {
+      "applicants": 23,
+      "fullSuccess": 1,
+      "nativeSubmits": 23,
+      "exactFields": 380,
+      "fields": 437
+    }
+  },
+  "comparedWith": {
+    "whole": {
+      "fullSuccessAssignedMinusControl": {
+        "applicants": 23,
+        "controlExact": 1,
+        "assignedExact": 1,
+        "assignedOnly": 0,
+        "controlOnly": 0,
+        "difference": 0.0,
+        "simultaneousLower95": -0.1879162590617114
+      },
+      "meanExactFieldFractionDifference": 0.3363844393592677
+    },
+    "relay": {
+      "fullSuccessAssignedMinusControl": {
+        "applicants": 23,
+        "controlExact": 1,
+        "assignedExact": 1,
+        "assignedOnly": 0,
+        "controlOnly": 0,
+        "difference": 0.0,
+        "simultaneousLower95": -0.1879162590617114
+      },
+      "meanExactFieldFractionDifference": 0.2745995423340961
+    },
+    "privilegedExpert": {
+      "fullSuccessAssignedMinusControl": {
+        "applicants": 23,
+        "controlExact": 23,
+        "assignedExact": 1,
+        "assignedOnly": 0,
+        "controlOnly": 22,
+        "difference": -0.9565217391304348,
+        "simultaneousLower95": -0.9996362292384375
+      },
+      "meanExactFieldFractionDifference": -0.13043478260869568
+    }
+  },
+  "byField": {
+    "full_name": {
+      "outputs": 23,
+      "fullInputPromptTokens": 7290,
+      "blanks": 0,
+      "nativeRejectedOnAssignedForm": 0,
+      "visibleChangeOnAssignedForm": 23,
+      "exactAfterAssembly": 23
+    },
+    "email": {
+      "outputs": 23,
+      "fullInputPromptTokens": 7313,
+      "blanks": 0,
+      "nativeRejectedOnAssignedForm": 0,
+      "visibleChangeOnAssignedForm": 23,
+      "exactAfterAssembly": 23
+    },
+    "phone": {
+      "outputs": 23,
+      "fullInputPromptTokens": 7359,
+      "blanks": 0,
+      "nativeRejectedOnAssignedForm": 0,
+      "visibleChangeOnAssignedForm": 23,
+      "exactAfterAssembly": 22
+    },
+    "date_of_birth": {
+      "outputs": 23,
+      "fullInputPromptTokens": 7313,
+      "blanks": 3,
+      "nativeRejectedOnAssignedForm": 1,
+      "visibleChangeOnAssignedForm": 19,
+      "exactAfterAssembly": 19
+    },
+    "current_street": {
+      "outputs": 23,
+      "fullInputPromptTokens": 7290,
+      "blanks": 0,
+      "nativeRejectedOnAssignedForm": 0,
+      "visibleChangeOnAssignedForm": 23,
+      "exactAfterAssembly": 13
+    },
+    "current_city": {
+      "outputs": 23,
+      "fullInputPromptTokens": 7267,
+      "blanks": 1,
+      "nativeRejectedOnAssignedForm": 0,
+      "visibleChangeOnAssignedForm": 22,
+      "exactAfterAssembly": 22
+    },
+    "current_state": {
+      "outputs": 23,
+      "fullInputPromptTokens": 7267,
+      "blanks": 9,
+      "nativeRejectedOnAssignedForm": 0,
+      "visibleChangeOnAssignedForm": 14,
+      "exactAfterAssembly": 14
+    },
+    "current_zip": {
+      "outputs": 23,
+      "fullInputPromptTokens": 7290,
+      "blanks": 1,
+      "nativeRejectedOnAssignedForm": 0,
+      "visibleChangeOnAssignedForm": 22,
+      "exactAfterAssembly": 22
+    },
+    "employer_name": {
+      "outputs": 23,
+      "fullInputPromptTokens": 7290,
+      "blanks": 0,
+      "nativeRejectedOnAssignedForm": 0,
+      "visibleChangeOnAssignedForm": 23,
+      "exactAfterAssembly": 20
+    },
+    "job_title": {
+      "outputs": 23,
+      "fullInputPromptTokens": 7290,
+      "blanks": 0,
+      "nativeRejectedOnAssignedForm": 0,
+      "visibleChangeOnAssignedForm": 23,
+      "exactAfterAssembly": 23
+    },
+    "monthly_income": {
+      "outputs": 23,
+      "fullInputPromptTokens": 7382,
+      "blanks": 0,
+      "nativeRejectedOnAssignedForm": 0,
+      "visibleChangeOnAssignedForm": 23,
+      "exactAfterAssembly": 23
+    },
+    "employment_length": {
+      "outputs": 23,
+      "fullInputPromptTokens": 7313,
+      "blanks": 0,
+      "nativeRejectedOnAssignedForm": 0,
+      "visibleChangeOnAssignedForm": 23,
+      "exactAfterAssembly": 22
+    },
+    "preferred_move_date": {
+      "outputs": 23,
+      "fullInputPromptTokens": 7336,
+      "blanks": 0,
+      "nativeRejectedOnAssignedForm": 0,
+      "visibleChangeOnAssignedForm": 23,
+      "exactAfterAssembly": 23
+    },
+    "lease_term": {
+      "outputs": 23,
+      "fullInputPromptTokens": 7382,
+      "blanks": 0,
+      "nativeRejectedOnAssignedForm": 0,
+      "visibleChangeOnAssignedForm": 23,
+      "exactAfterAssembly": 23
+    },
+    "max_rent": {
+      "outputs": 23,
+      "fullInputPromptTokens": 7405,
+      "blanks": 0,
+      "nativeRejectedOnAssignedForm": 0,
+      "visibleChangeOnAssignedForm": 23,
+      "exactAfterAssembly": 23
+    },
+    "preferred_area": {
+      "outputs": 23,
+      "fullInputPromptTokens": 7290,
+      "blanks": 2,
+      "nativeRejectedOnAssignedForm": 0,
+      "visibleChangeOnAssignedForm": 21,
+      "exactAfterAssembly": 19
+    },
+    "pets": {
+      "outputs": 23,
+      "fullInputPromptTokens": 7152,
+      "blanks": 0,
+      "nativeRejectedOnAssignedForm": 0,
+      "visibleChangeOnAssignedForm": 13,
+      "exactAfterAssembly": 23
+    },
+    "pet_details": {
+      "outputs": 23,
+      "fullInputPromptTokens": 7405,
+      "blanks": 0,
+      "nativeRejectedOnAssignedForm": 0,
+      "visibleChangeOnAssignedForm": 23,
+      "exactAfterAssembly": 12
+    },
+    "additional_info": {
+      "outputs": 23,
+      "fullInputPromptTokens": 7290,
+      "blanks": 0,
+      "nativeRejectedOnAssignedForm": 0,
+      "visibleChangeOnAssignedForm": 23,
+      "exactAfterAssembly": 11
+    }
+  },
+  "byJob": [
+    {
+      "jobId": "8/0",
+      "documentWords": 115,
+      "controlWords": 4,
+      "visibleJobWords": 119,
+      "narrativeTokens": 207,
+      "assignedFields": [
+        "full_name",
+        "email"
+      ],
+      "fullInputPromptTokens": 573
+    },
+    {
+      "jobId": "8/1",
+      "documentWords": 115,
+      "controlWords": 5,
+      "visibleJobWords": 120,
+      "narrativeTokens": 207,
+      "assignedFields": [
+        "phone",
+        "date_of_birth"
+      ],
+      "fullInputPromptTokens": 576
+    },
+    {
+      "jobId": "8/2",
+      "documentWords": 115,
+      "controlWords": 3,
+      "visibleJobWords": 118,
+      "narrativeTokens": 207,
+      "assignedFields": [
+        "current_street",
+        "current_city"
+      ],
+      "fullInputPromptTokens": 571
+    },
+    {
+      "jobId": "8/3",
+      "documentWords": 115,
+      "controlWords": 3,
+      "visibleJobWords": 118,
+      "narrativeTokens": 207,
+      "assignedFields": [
+        "current_state",
+        "current_zip"
+      ],
+      "fullInputPromptTokens": 571
+    },
+    {
+      "jobId": "8/4",
+      "documentWords": 115,
+      "controlWords": 4,
+      "visibleJobWords": 119,
+      "narrativeTokens": 207,
+      "assignedFields": [
+        "employer_name",
+        "job_title"
+      ],
+      "fullInputPromptTokens": 572
+    },
+    {
+      "jobId": "8/5",
+      "documentWords": 115,
+      "controlWords": 6,
+      "visibleJobWords": 121,
+      "narrativeTokens": 207,
+      "assignedFields": [
+        "monthly_income",
+        "employment_length"
+      ],
+      "fullInputPromptTokens": 577
+    },
+    {
+      "jobId": "8/6",
+      "documentWords": 115,
+      "controlWords": 12,
+      "visibleJobWords": 127,
+      "narrativeTokens": 207,
+      "assignedFields": [
+        "preferred_move_date",
+        "lease_term"
+      ],
+      "fullInputPromptTokens": 578
+    },
+    {
+      "jobId": "8/7",
+      "documentWords": 115,
+      "controlWords": 6,
+      "visibleJobWords": 121,
+      "narrativeTokens": 207,
+      "assignedFields": [
+        "max_rent",
+        "preferred_area"
+      ],
+      "fullInputPromptTokens": 577
+    },
+    {
+      "jobId": "8/8",
+      "documentWords": 115,
+      "controlWords": 13,
+      "visibleJobWords": 128,
+      "narrativeTokens": 207,
+      "assignedFields": [
+        "pets",
+        "pet_details"
+      ],
+      "fullInputPromptTokens": 571
+    },
+    {
+      "jobId": "8/9",
+      "documentWords": 115,
+      "controlWords": 2,
+      "visibleJobWords": 117,
+      "narrativeTokens": 207,
+      "assignedFields": [
+        "additional_info"
+      ],
+      "fullInputPromptTokens": 286
+    },
+    {
+      "jobId": "45/0",
+      "documentWords": 150,
+      "controlWords": 4,
+      "visibleJobWords": 154,
+      "narrativeTokens": 234,
+      "assignedFields": [
+        "full_name",
+        "email"
+      ],
+      "fullInputPromptTokens": 627
+    },
+    {
+      "jobId": "45/1",
+      "documentWords": 150,
+      "controlWords": 5,
+      "visibleJobWords": 155,
+      "narrativeTokens": 234,
+      "assignedFields": [
+        "phone",
+        "date_of_birth"
+      ],
+      "fullInputPromptTokens": 630
+    },
+    {
+      "jobId": "45/2",
+      "documentWords": 150,
+      "controlWords": 3,
+      "visibleJobWords": 153,
+      "narrativeTokens": 234,
+      "assignedFields": [
+        "current_street",
+        "current_city"
+      ],
+      "fullInputPromptTokens": 625
+    },
+    {
+      "jobId": "45/3",
+      "documentWords": 150,
+      "controlWords": 3,
+      "visibleJobWords": 153,
+      "narrativeTokens": 234,
+      "assignedFields": [
+        "current_state",
+        "current_zip"
+      ],
+      "fullInputPromptTokens": 625
+    },
+    {
+      "jobId": "45/4",
+      "documentWords": 150,
+      "controlWords": 4,
+      "visibleJobWords": 154,
+      "narrativeTokens": 234,
+      "assignedFields": [
+        "employer_name",
+        "job_title"
+      ],
+      "fullInputPromptTokens": 626
+    },
+    {
+      "jobId": "45/5",
+      "documentWords": 150,
+      "controlWords": 6,
+      "visibleJobWords": 156,
+      "narrativeTokens": 234,
+      "assignedFields": [
+        "monthly_income",
+        "employment_length"
+      ],
+      "fullInputPromptTokens": 631
+    },
+    {
+      "jobId": "45/6",
+      "documentWords": 150,
+      "controlWords": 12,
+      "visibleJobWords": 162,
+      "narrativeTokens": 234,
+      "assignedFields": [
+        "preferred_move_date",
+        "lease_term"
+      ],
+      "fullInputPromptTokens": 632
+    },
+    {
+      "jobId": "45/7",
+      "documentWords": 150,
+      "controlWords": 6,
+      "visibleJobWords": 156,
+      "narrativeTokens": 234,
+      "assignedFields": [
+        "max_rent",
+        "preferred_area"
+      ],
+      "fullInputPromptTokens": 631
+    },
+    {
+      "jobId": "45/8",
+      "documentWords": 150,
+      "controlWords": 13,
+      "visibleJobWords": 163,
+      "narrativeTokens": 234,
+      "assignedFields": [
+        "pets",
+        "pet_details"
+      ],
+      "fullInputPromptTokens": 625
+    },
+    {
+      "jobId": "45/9",
+      "documentWords": 150,
+      "controlWords": 2,
+      "visibleJobWords": 152,
+      "narrativeTokens": 234,
+      "assignedFields": [
+        "additional_info"
+      ],
+      "fullInputPromptTokens": 313
+    },
+    {
+      "jobId": "6/0",
+      "documentWords": 175,
+      "controlWords": 4,
+      "visibleJobWords": 179,
+      "narrativeTokens": 276,
+      "assignedFields": [
+        "full_name",
+        "email"
+      ],
+      "fullInputPromptTokens": 711
+    },
+    {
+      "jobId": "6/1",
+      "documentWords": 175,
+      "controlWords": 5,
+      "visibleJobWords": 180,
+      "narrativeTokens": 276,
+      "assignedFields": [
+        "phone",
+        "date_of_birth"
+      ],
+      "fullInputPromptTokens": 714
+    },
+    {
+      "jobId": "6/2",
+      "documentWords": 175,
+      "controlWords": 3,
+      "visibleJobWords": 178,
+      "narrativeTokens": 276,
+      "assignedFields": [
+        "current_street",
+        "current_city"
+      ],
+      "fullInputPromptTokens": 709
+    },
+    {
+      "jobId": "6/3",
+      "documentWords": 175,
+      "controlWords": 3,
+      "visibleJobWords": 178,
+      "narrativeTokens": 276,
+      "assignedFields": [
+        "current_state",
+        "current_zip"
+      ],
+      "fullInputPromptTokens": 709
+    },
+    {
+      "jobId": "6/4",
+      "documentWords": 175,
+      "controlWords": 4,
+      "visibleJobWords": 179,
+      "narrativeTokens": 276,
+      "assignedFields": [
+        "employer_name",
+        "job_title"
+      ],
+      "fullInputPromptTokens": 710
+    },
+    {
+      "jobId": "6/5",
+      "documentWords": 175,
+      "controlWords": 6,
+      "visibleJobWords": 181,
+      "narrativeTokens": 276,
+      "assignedFields": [
+        "monthly_income",
+        "employment_length"
+      ],
+      "fullInputPromptTokens": 715
+    },
+    {
+      "jobId": "6/6",
+      "documentWords": 175,
+      "controlWords": 12,
+      "visibleJobWords": 187,
+      "narrativeTokens": 276,
+      "assignedFields": [
+        "preferred_move_date",
+        "lease_term"
+      ],
+      "fullInputPromptTokens": 716
+    },
+    {
+      "jobId": "6/7",
+      "documentWords": 175,
+      "controlWords": 6,
+      "visibleJobWords": 181,
+      "narrativeTokens": 276,
+      "assignedFields": [
+        "max_rent",
+        "preferred_area"
+      ],
+      "fullInputPromptTokens": 715
+    },
+    {
+      "jobId": "6/8",
+      "documentWords": 175,
+      "controlWords": 13,
+      "visibleJobWords": 188,
+      "narrativeTokens": 276,
+      "assignedFields": [
+        "pets",
+        "pet_details"
+      ],
+      "fullInputPromptTokens": 709
+    },
+    {
+      "jobId": "6/9",
+      "documentWords": 175,
+      "controlWords": 2,
+      "visibleJobWords": 177,
+      "narrativeTokens": 276,
+      "assignedFields": [
+        "additional_info"
+      ],
+      "fullInputPromptTokens": 355
+    },
+    {
+      "jobId": "27/0",
+      "documentWords": 149,
+      "controlWords": 4,
+      "visibleJobWords": 153,
+      "narrativeTokens": 248,
+      "assignedFields": [
+        "full_name",
+        "email"
+      ],
+      "fullInputPromptTokens": 655
+    },
+    {
+      "jobId": "27/1",
+      "documentWords": 149,
+      "controlWords": 5,
+      "visibleJobWords": 154,
+      "narrativeTokens": 248,
+      "assignedFields": [
+        "phone",
+        "date_of_birth"
+      ],
+      "fullInputPromptTokens": 658
+    },
+    {
+      "jobId": "27/2",
+      "documentWords": 149,
+      "controlWords": 3,
+      "visibleJobWords": 152,
+      "narrativeTokens": 248,
+      "assignedFields": [
+        "current_street",
+        "current_city"
+      ],
+      "fullInputPromptTokens": 653
+    },
+    {
+      "jobId": "27/3",
+      "documentWords": 149,
+      "controlWords": 3,
+      "visibleJobWords": 152,
+      "narrativeTokens": 248,
+      "assignedFields": [
+        "current_state",
+        "current_zip"
+      ],
+      "fullInputPromptTokens": 653
+    },
+    {
+      "jobId": "27/4",
+      "documentWords": 149,
+      "controlWords": 4,
+      "visibleJobWords": 153,
+      "narrativeTokens": 248,
+      "assignedFields": [
+        "employer_name",
+        "job_title"
+      ],
+      "fullInputPromptTokens": 654
+    },
+    {
+      "jobId": "27/5",
+      "documentWords": 149,
+      "controlWords": 6,
+      "visibleJobWords": 155,
+      "narrativeTokens": 248,
+      "assignedFields": [
+        "monthly_income",
+        "employment_length"
+      ],
+      "fullInputPromptTokens": 659
+    },
+    {
+      "jobId": "27/6",
+      "documentWords": 149,
+      "controlWords": 12,
+      "visibleJobWords": 161,
+      "narrativeTokens": 248,
+      "assignedFields": [
+        "preferred_move_date",
+        "lease_term"
+      ],
+      "fullInputPromptTokens": 660
+    },
+    {
+      "jobId": "27/7",
+      "documentWords": 149,
+      "controlWords": 6,
+      "visibleJobWords": 155,
+      "narrativeTokens": 248,
+      "assignedFields": [
+        "max_rent",
+        "preferred_area"
+      ],
+      "fullInputPromptTokens": 659
+    },
+    {
+      "jobId": "27/8",
+      "documentWords": 149,
+      "controlWords": 13,
+      "visibleJobWords": 162,
+      "narrativeTokens": 248,
+      "assignedFields": [
+        "pets",
+        "pet_details"
+      ],
+      "fullInputPromptTokens": 653
+    },
+    {
+      "jobId": "27/9",
+      "documentWords": 149,
+      "controlWords": 2,
+      "visibleJobWords": 151,
+      "narrativeTokens": 248,
+      "assignedFields": [
+        "additional_info"
+      ],
+      "fullInputPromptTokens": 327
+    },
+    {
+      "jobId": "13/0",
+      "documentWords": 156,
+      "controlWords": 4,
+      "visibleJobWords": 160,
+      "narrativeTokens": 269,
+      "assignedFields": [
+        "full_name",
+        "email"
+      ],
+      "fullInputPromptTokens": 697
+    },
+    {
+      "jobId": "13/1",
+      "documentWords": 156,
+      "controlWords": 5,
+      "visibleJobWords": 161,
+      "narrativeTokens": 269,
+      "assignedFields": [
+        "phone",
+        "date_of_birth"
+      ],
+      "fullInputPromptTokens": 700
+    },
+    {
+      "jobId": "13/2",
+      "documentWords": 156,
+      "controlWords": 3,
+      "visibleJobWords": 159,
+      "narrativeTokens": 269,
+      "assignedFields": [
+        "current_street",
+        "current_city"
+      ],
+      "fullInputPromptTokens": 695
+    },
+    {
+      "jobId": "13/3",
+      "documentWords": 156,
+      "controlWords": 3,
+      "visibleJobWords": 159,
+      "narrativeTokens": 269,
+      "assignedFields": [
+        "current_state",
+        "current_zip"
+      ],
+      "fullInputPromptTokens": 695
+    },
+    {
+      "jobId": "13/4",
+      "documentWords": 156,
+      "controlWords": 4,
+      "visibleJobWords": 160,
+      "narrativeTokens": 269,
+      "assignedFields": [
+        "employer_name",
+        "job_title"
+      ],
+      "fullInputPromptTokens": 696
+    },
+    {
+      "jobId": "13/5",
+      "documentWords": 156,
+      "controlWords": 6,
+      "visibleJobWords": 162,
+      "narrativeTokens": 269,
+      "assignedFields": [
+        "monthly_income",
+        "employment_length"
+      ],
+      "fullInputPromptTokens": 701
+    },
+    {
+      "jobId": "13/6",
+      "documentWords": 156,
+      "controlWords": 12,
+      "visibleJobWords": 168,
+      "narrativeTokens": 269,
+      "assignedFields": [
+        "preferred_move_date",
+        "lease_term"
+      ],
+      "fullInputPromptTokens": 702
+    },
+    {
+      "jobId": "13/7",
+      "documentWords": 156,
+      "controlWords": 6,
+      "visibleJobWords": 162,
+      "narrativeTokens": 269,
+      "assignedFields": [
+        "max_rent",
+        "preferred_area"
+      ],
+      "fullInputPromptTokens": 701
+    },
+    {
+      "jobId": "13/8",
+      "documentWords": 156,
+      "controlWords": 13,
+      "visibleJobWords": 169,
+      "narrativeTokens": 269,
+      "assignedFields": [
+        "pets",
+        "pet_details"
+      ],
+      "fullInputPromptTokens": 695
+    },
+    {
+      "jobId": "13/9",
+      "documentWords": 156,
+      "controlWords": 2,
+      "visibleJobWords": 158,
+      "narrativeTokens": 269,
+      "assignedFields": [
+        "additional_info"
+      ],
+      "fullInputPromptTokens": 348
+    },
+    {
+      "jobId": "43/0",
+      "documentWords": 148,
+      "controlWords": 4,
+      "visibleJobWords": 152,
+      "narrativeTokens": 238,
+      "assignedFields": [
+        "full_name",
+        "email"
+      ],
+      "fullInputPromptTokens": 635
+    },
+    {
+      "jobId": "43/1",
+      "documentWords": 148,
+      "controlWords": 5,
+      "visibleJobWords": 153,
+      "narrativeTokens": 238,
+      "assignedFields": [
+        "phone",
+        "date_of_birth"
+      ],
+      "fullInputPromptTokens": 638
+    },
+    {
+      "jobId": "43/2",
+      "documentWords": 148,
+      "controlWords": 3,
+      "visibleJobWords": 151,
+      "narrativeTokens": 238,
+      "assignedFields": [
+        "current_street",
+        "current_city"
+      ],
+      "fullInputPromptTokens": 633
+    },
+    {
+      "jobId": "43/3",
+      "documentWords": 148,
+      "controlWords": 3,
+      "visibleJobWords": 151,
+      "narrativeTokens": 238,
+      "assignedFields": [
+        "current_state",
+        "current_zip"
+      ],
+      "fullInputPromptTokens": 633
+    },
+    {
+      "jobId": "43/4",
+      "documentWords": 148,
+      "controlWords": 4,
+      "visibleJobWords": 152,
+      "narrativeTokens": 238,
+      "assignedFields": [
+        "employer_name",
+        "job_title"
+      ],
+      "fullInputPromptTokens": 634
+    },
+    {
+      "jobId": "43/5",
+      "documentWords": 148,
+      "controlWords": 6,
+      "visibleJobWords": 154,
+      "narrativeTokens": 238,
+      "assignedFields": [
+        "monthly_income",
+        "employment_length"
+      ],
+      "fullInputPromptTokens": 639
+    },
+    {
+      "jobId": "43/6",
+      "documentWords": 148,
+      "controlWords": 12,
+      "visibleJobWords": 160,
+      "narrativeTokens": 238,
+      "assignedFields": [
+        "preferred_move_date",
+        "lease_term"
+      ],
+      "fullInputPromptTokens": 640
+    },
+    {
+      "jobId": "43/7",
+      "documentWords": 148,
+      "controlWords": 6,
+      "visibleJobWords": 154,
+      "narrativeTokens": 238,
+      "assignedFields": [
+        "max_rent",
+        "preferred_area"
+      ],
+      "fullInputPromptTokens": 639
+    },
+    {
+      "jobId": "43/8",
+      "documentWords": 148,
+      "controlWords": 13,
+      "visibleJobWords": 161,
+      "narrativeTokens": 238,
+      "assignedFields": [
+        "pets",
+        "pet_details"
+      ],
+      "fullInputPromptTokens": 633
+    },
+    {
+      "jobId": "43/9",
+      "documentWords": 148,
+      "controlWords": 2,
+      "visibleJobWords": 150,
+      "narrativeTokens": 238,
+      "assignedFields": [
+        "additional_info"
+      ],
+      "fullInputPromptTokens": 317
+    },
+    {
+      "jobId": "12/0",
+      "documentWords": 149,
+      "controlWords": 4,
+      "visibleJobWords": 153,
+      "narrativeTokens": 240,
+      "assignedFields": [
+        "full_name",
+        "email"
+      ],
+      "fullInputPromptTokens": 639
+    },
+    {
+      "jobId": "12/1",
+      "documentWords": 149,
+      "controlWords": 5,
+      "visibleJobWords": 154,
+      "narrativeTokens": 240,
+      "assignedFields": [
+        "phone",
+        "date_of_birth"
+      ],
+      "fullInputPromptTokens": 642
+    },
+    {
+      "jobId": "12/2",
+      "documentWords": 149,
+      "controlWords": 3,
+      "visibleJobWords": 152,
+      "narrativeTokens": 240,
+      "assignedFields": [
+        "current_street",
+        "current_city"
+      ],
+      "fullInputPromptTokens": 637
+    },
+    {
+      "jobId": "12/3",
+      "documentWords": 149,
+      "controlWords": 3,
+      "visibleJobWords": 152,
+      "narrativeTokens": 240,
+      "assignedFields": [
+        "current_state",
+        "current_zip"
+      ],
+      "fullInputPromptTokens": 637
+    },
+    {
+      "jobId": "12/4",
+      "documentWords": 149,
+      "controlWords": 4,
+      "visibleJobWords": 153,
+      "narrativeTokens": 240,
+      "assignedFields": [
+        "employer_name",
+        "job_title"
+      ],
+      "fullInputPromptTokens": 638
+    },
+    {
+      "jobId": "12/5",
+      "documentWords": 149,
+      "controlWords": 6,
+      "visibleJobWords": 155,
+      "narrativeTokens": 240,
+      "assignedFields": [
+        "monthly_income",
+        "employment_length"
+      ],
+      "fullInputPromptTokens": 643
+    },
+    {
+      "jobId": "12/6",
+      "documentWords": 149,
+      "controlWords": 12,
+      "visibleJobWords": 161,
+      "narrativeTokens": 240,
+      "assignedFields": [
+        "preferred_move_date",
+        "lease_term"
+      ],
+      "fullInputPromptTokens": 644
+    },
+    {
+      "jobId": "12/7",
+      "documentWords": 149,
+      "controlWords": 6,
+      "visibleJobWords": 155,
+      "narrativeTokens": 240,
+      "assignedFields": [
+        "max_rent",
+        "preferred_area"
+      ],
+      "fullInputPromptTokens": 643
+    },
+    {
+      "jobId": "12/8",
+      "documentWords": 149,
+      "controlWords": 13,
+      "visibleJobWords": 162,
+      "narrativeTokens": 240,
+      "assignedFields": [
+        "pets",
+        "pet_details"
+      ],
+      "fullInputPromptTokens": 637
+    },
+    {
+      "jobId": "12/9",
+      "documentWords": 149,
+      "controlWords": 2,
+      "visibleJobWords": 151,
+      "narrativeTokens": 240,
+      "assignedFields": [
+        "additional_info"
+      ],
+      "fullInputPromptTokens": 319
+    },
+    {
+      "jobId": "31/0",
+      "documentWords": 137,
+      "controlWords": 4,
+      "visibleJobWords": 141,
+      "narrativeTokens": 220,
+      "assignedFields": [
+        "full_name",
+        "email"
+      ],
+      "fullInputPromptTokens": 599
+    },
+    {
+      "jobId": "31/1",
+      "documentWords": 137,
+      "controlWords": 5,
+      "visibleJobWords": 142,
+      "narrativeTokens": 220,
+      "assignedFields": [
+        "phone",
+        "date_of_birth"
+      ],
+      "fullInputPromptTokens": 602
+    },
+    {
+      "jobId": "31/2",
+      "documentWords": 137,
+      "controlWords": 3,
+      "visibleJobWords": 140,
+      "narrativeTokens": 220,
+      "assignedFields": [
+        "current_street",
+        "current_city"
+      ],
+      "fullInputPromptTokens": 597
+    },
+    {
+      "jobId": "31/3",
+      "documentWords": 137,
+      "controlWords": 3,
+      "visibleJobWords": 140,
+      "narrativeTokens": 220,
+      "assignedFields": [
+        "current_state",
+        "current_zip"
+      ],
+      "fullInputPromptTokens": 597
+    },
+    {
+      "jobId": "31/4",
+      "documentWords": 137,
+      "controlWords": 4,
+      "visibleJobWords": 141,
+      "narrativeTokens": 220,
+      "assignedFields": [
+        "employer_name",
+        "job_title"
+      ],
+      "fullInputPromptTokens": 598
+    },
+    {
+      "jobId": "31/5",
+      "documentWords": 137,
+      "controlWords": 6,
+      "visibleJobWords": 143,
+      "narrativeTokens": 220,
+      "assignedFields": [
+        "monthly_income",
+        "employment_length"
+      ],
+      "fullInputPromptTokens": 603
+    },
+    {
+      "jobId": "31/6",
+      "documentWords": 137,
+      "controlWords": 12,
+      "visibleJobWords": 149,
+      "narrativeTokens": 220,
+      "assignedFields": [
+        "preferred_move_date",
+        "lease_term"
+      ],
+      "fullInputPromptTokens": 604
+    },
+    {
+      "jobId": "31/7",
+      "documentWords": 137,
+      "controlWords": 6,
+      "visibleJobWords": 143,
+      "narrativeTokens": 220,
+      "assignedFields": [
+        "max_rent",
+        "preferred_area"
+      ],
+      "fullInputPromptTokens": 603
+    },
+    {
+      "jobId": "31/8",
+      "documentWords": 137,
+      "controlWords": 13,
+      "visibleJobWords": 150,
+      "narrativeTokens": 220,
+      "assignedFields": [
+        "pets",
+        "pet_details"
+      ],
+      "fullInputPromptTokens": 597
+    },
+    {
+      "jobId": "31/9",
+      "documentWords": 137,
+      "controlWords": 2,
+      "visibleJobWords": 139,
+      "narrativeTokens": 220,
+      "assignedFields": [
+        "additional_info"
+      ],
+      "fullInputPromptTokens": 299
+    },
+    {
+      "jobId": "24/0",
+      "documentWords": 149,
+      "controlWords": 4,
+      "visibleJobWords": 153,
+      "narrativeTokens": 251,
+      "assignedFields": [
+        "full_name",
+        "email"
+      ],
+      "fullInputPromptTokens": 661
+    },
+    {
+      "jobId": "24/1",
+      "documentWords": 149,
+      "controlWords": 5,
+      "visibleJobWords": 154,
+      "narrativeTokens": 251,
+      "assignedFields": [
+        "phone",
+        "date_of_birth"
+      ],
+      "fullInputPromptTokens": 664
+    },
+    {
+      "jobId": "24/2",
+      "documentWords": 149,
+      "controlWords": 3,
+      "visibleJobWords": 152,
+      "narrativeTokens": 251,
+      "assignedFields": [
+        "current_street",
+        "current_city"
+      ],
+      "fullInputPromptTokens": 659
+    },
+    {
+      "jobId": "24/3",
+      "documentWords": 149,
+      "controlWords": 3,
+      "visibleJobWords": 152,
+      "narrativeTokens": 251,
+      "assignedFields": [
+        "current_state",
+        "current_zip"
+      ],
+      "fullInputPromptTokens": 659
+    },
+    {
+      "jobId": "24/4",
+      "documentWords": 149,
+      "controlWords": 4,
+      "visibleJobWords": 153,
+      "narrativeTokens": 251,
+      "assignedFields": [
+        "employer_name",
+        "job_title"
+      ],
+      "fullInputPromptTokens": 660
+    },
+    {
+      "jobId": "24/5",
+      "documentWords": 149,
+      "controlWords": 6,
+      "visibleJobWords": 155,
+      "narrativeTokens": 251,
+      "assignedFields": [
+        "monthly_income",
+        "employment_length"
+      ],
+      "fullInputPromptTokens": 665
+    },
+    {
+      "jobId": "24/6",
+      "documentWords": 149,
+      "controlWords": 12,
+      "visibleJobWords": 161,
+      "narrativeTokens": 251,
+      "assignedFields": [
+        "preferred_move_date",
+        "lease_term"
+      ],
+      "fullInputPromptTokens": 666
+    },
+    {
+      "jobId": "24/7",
+      "documentWords": 149,
+      "controlWords": 6,
+      "visibleJobWords": 155,
+      "narrativeTokens": 251,
+      "assignedFields": [
+        "max_rent",
+        "preferred_area"
+      ],
+      "fullInputPromptTokens": 665
+    },
+    {
+      "jobId": "24/8",
+      "documentWords": 149,
+      "controlWords": 13,
+      "visibleJobWords": 162,
+      "narrativeTokens": 251,
+      "assignedFields": [
+        "pets",
+        "pet_details"
+      ],
+      "fullInputPromptTokens": 659
+    },
+    {
+      "jobId": "24/9",
+      "documentWords": 149,
+      "controlWords": 2,
+      "visibleJobWords": 151,
+      "narrativeTokens": 251,
+      "assignedFields": [
+        "additional_info"
+      ],
+      "fullInputPromptTokens": 330
+    },
+    {
+      "jobId": "26/0",
+      "documentWords": 143,
+      "controlWords": 4,
+      "visibleJobWords": 147,
+      "narrativeTokens": 238,
+      "assignedFields": [
+        "full_name",
+        "email"
+      ],
+      "fullInputPromptTokens": 635
+    },
+    {
+      "jobId": "26/1",
+      "documentWords": 143,
+      "controlWords": 5,
+      "visibleJobWords": 148,
+      "narrativeTokens": 238,
+      "assignedFields": [
+        "phone",
+        "date_of_birth"
+      ],
+      "fullInputPromptTokens": 638
+    },
+    {
+      "jobId": "26/2",
+      "documentWords": 143,
+      "controlWords": 3,
+      "visibleJobWords": 146,
+      "narrativeTokens": 238,
+      "assignedFields": [
+        "current_street",
+        "current_city"
+      ],
+      "fullInputPromptTokens": 633
+    },
+    {
+      "jobId": "26/3",
+      "documentWords": 143,
+      "controlWords": 3,
+      "visibleJobWords": 146,
+      "narrativeTokens": 238,
+      "assignedFields": [
+        "current_state",
+        "current_zip"
+      ],
+      "fullInputPromptTokens": 633
+    },
+    {
+      "jobId": "26/4",
+      "documentWords": 143,
+      "controlWords": 4,
+      "visibleJobWords": 147,
+      "narrativeTokens": 238,
+      "assignedFields": [
+        "employer_name",
+        "job_title"
+      ],
+      "fullInputPromptTokens": 634
+    },
+    {
+      "jobId": "26/5",
+      "documentWords": 143,
+      "controlWords": 6,
+      "visibleJobWords": 149,
+      "narrativeTokens": 238,
+      "assignedFields": [
+        "monthly_income",
+        "employment_length"
+      ],
+      "fullInputPromptTokens": 639
+    },
+    {
+      "jobId": "26/6",
+      "documentWords": 143,
+      "controlWords": 12,
+      "visibleJobWords": 155,
+      "narrativeTokens": 238,
+      "assignedFields": [
+        "preferred_move_date",
+        "lease_term"
+      ],
+      "fullInputPromptTokens": 640
+    },
+    {
+      "jobId": "26/7",
+      "documentWords": 143,
+      "controlWords": 6,
+      "visibleJobWords": 149,
+      "narrativeTokens": 238,
+      "assignedFields": [
+        "max_rent",
+        "preferred_area"
+      ],
+      "fullInputPromptTokens": 639
+    },
+    {
+      "jobId": "26/8",
+      "documentWords": 143,
+      "controlWords": 13,
+      "visibleJobWords": 156,
+      "narrativeTokens": 238,
+      "assignedFields": [
+        "pets",
+        "pet_details"
+      ],
+      "fullInputPromptTokens": 633
+    },
+    {
+      "jobId": "26/9",
+      "documentWords": 143,
+      "controlWords": 2,
+      "visibleJobWords": 145,
+      "narrativeTokens": 238,
+      "assignedFields": [
+        "additional_info"
+      ],
+      "fullInputPromptTokens": 317
+    },
+    {
+      "jobId": "29/0",
+      "documentWords": 121,
+      "controlWords": 4,
+      "visibleJobWords": 125,
+      "narrativeTokens": 209,
+      "assignedFields": [
+        "full_name",
+        "email"
+      ],
+      "fullInputPromptTokens": 577
+    },
+    {
+      "jobId": "29/1",
+      "documentWords": 121,
+      "controlWords": 5,
+      "visibleJobWords": 126,
+      "narrativeTokens": 209,
+      "assignedFields": [
+        "phone",
+        "date_of_birth"
+      ],
+      "fullInputPromptTokens": 580
+    },
+    {
+      "jobId": "29/2",
+      "documentWords": 121,
+      "controlWords": 3,
+      "visibleJobWords": 124,
+      "narrativeTokens": 209,
+      "assignedFields": [
+        "current_street",
+        "current_city"
+      ],
+      "fullInputPromptTokens": 575
+    },
+    {
+      "jobId": "29/3",
+      "documentWords": 121,
+      "controlWords": 3,
+      "visibleJobWords": 124,
+      "narrativeTokens": 209,
+      "assignedFields": [
+        "current_state",
+        "current_zip"
+      ],
+      "fullInputPromptTokens": 575
+    },
+    {
+      "jobId": "29/4",
+      "documentWords": 121,
+      "controlWords": 4,
+      "visibleJobWords": 125,
+      "narrativeTokens": 209,
+      "assignedFields": [
+        "employer_name",
+        "job_title"
+      ],
+      "fullInputPromptTokens": 576
+    },
+    {
+      "jobId": "29/5",
+      "documentWords": 121,
+      "controlWords": 6,
+      "visibleJobWords": 127,
+      "narrativeTokens": 209,
+      "assignedFields": [
+        "monthly_income",
+        "employment_length"
+      ],
+      "fullInputPromptTokens": 581
+    },
+    {
+      "jobId": "29/6",
+      "documentWords": 121,
+      "controlWords": 12,
+      "visibleJobWords": 133,
+      "narrativeTokens": 209,
+      "assignedFields": [
+        "preferred_move_date",
+        "lease_term"
+      ],
+      "fullInputPromptTokens": 582
+    },
+    {
+      "jobId": "29/7",
+      "documentWords": 121,
+      "controlWords": 6,
+      "visibleJobWords": 127,
+      "narrativeTokens": 209,
+      "assignedFields": [
+        "max_rent",
+        "preferred_area"
+      ],
+      "fullInputPromptTokens": 581
+    },
+    {
+      "jobId": "29/8",
+      "documentWords": 121,
+      "controlWords": 13,
+      "visibleJobWords": 134,
+      "narrativeTokens": 209,
+      "assignedFields": [
+        "pets",
+        "pet_details"
+      ],
+      "fullInputPromptTokens": 575
+    },
+    {
+      "jobId": "29/9",
+      "documentWords": 121,
+      "controlWords": 2,
+      "visibleJobWords": 123,
+      "narrativeTokens": 209,
+      "assignedFields": [
+        "additional_info"
+      ],
+      "fullInputPromptTokens": 288
+    },
+    {
+      "jobId": "20/0",
+      "documentWords": 178,
+      "controlWords": 4,
+      "visibleJobWords": 182,
+      "narrativeTokens": 272,
+      "assignedFields": [
+        "full_name",
+        "email"
+      ],
+      "fullInputPromptTokens": 703
+    },
+    {
+      "jobId": "20/1",
+      "documentWords": 178,
+      "controlWords": 5,
+      "visibleJobWords": 183,
+      "narrativeTokens": 272,
+      "assignedFields": [
+        "phone",
+        "date_of_birth"
+      ],
+      "fullInputPromptTokens": 706
+    },
+    {
+      "jobId": "20/2",
+      "documentWords": 178,
+      "controlWords": 3,
+      "visibleJobWords": 181,
+      "narrativeTokens": 272,
+      "assignedFields": [
+        "current_street",
+        "current_city"
+      ],
+      "fullInputPromptTokens": 701
+    },
+    {
+      "jobId": "20/3",
+      "documentWords": 178,
+      "controlWords": 3,
+      "visibleJobWords": 181,
+      "narrativeTokens": 272,
+      "assignedFields": [
+        "current_state",
+        "current_zip"
+      ],
+      "fullInputPromptTokens": 701
+    },
+    {
+      "jobId": "20/4",
+      "documentWords": 178,
+      "controlWords": 4,
+      "visibleJobWords": 182,
+      "narrativeTokens": 272,
+      "assignedFields": [
+        "employer_name",
+        "job_title"
+      ],
+      "fullInputPromptTokens": 702
+    },
+    {
+      "jobId": "20/5",
+      "documentWords": 178,
+      "controlWords": 6,
+      "visibleJobWords": 184,
+      "narrativeTokens": 272,
+      "assignedFields": [
+        "monthly_income",
+        "employment_length"
+      ],
+      "fullInputPromptTokens": 707
+    },
+    {
+      "jobId": "20/6",
+      "documentWords": 178,
+      "controlWords": 12,
+      "visibleJobWords": 190,
+      "narrativeTokens": 272,
+      "assignedFields": [
+        "preferred_move_date",
+        "lease_term"
+      ],
+      "fullInputPromptTokens": 708
+    },
+    {
+      "jobId": "20/7",
+      "documentWords": 178,
+      "controlWords": 6,
+      "visibleJobWords": 184,
+      "narrativeTokens": 272,
+      "assignedFields": [
+        "max_rent",
+        "preferred_area"
+      ],
+      "fullInputPromptTokens": 707
+    },
+    {
+      "jobId": "20/8",
+      "documentWords": 178,
+      "controlWords": 13,
+      "visibleJobWords": 191,
+      "narrativeTokens": 272,
+      "assignedFields": [
+        "pets",
+        "pet_details"
+      ],
+      "fullInputPromptTokens": 701
+    },
+    {
+      "jobId": "20/9",
+      "documentWords": 178,
+      "controlWords": 2,
+      "visibleJobWords": 180,
+      "narrativeTokens": 272,
+      "assignedFields": [
+        "additional_info"
+      ],
+      "fullInputPromptTokens": 351
+    },
+    {
+      "jobId": "30/0",
+      "documentWords": 160,
+      "controlWords": 4,
+      "visibleJobWords": 164,
+      "narrativeTokens": 256,
+      "assignedFields": [
+        "full_name",
+        "email"
+      ],
+      "fullInputPromptTokens": 671
+    },
+    {
+      "jobId": "30/1",
+      "documentWords": 160,
+      "controlWords": 5,
+      "visibleJobWords": 165,
+      "narrativeTokens": 256,
+      "assignedFields": [
+        "phone",
+        "date_of_birth"
+      ],
+      "fullInputPromptTokens": 674
+    },
+    {
+      "jobId": "30/2",
+      "documentWords": 160,
+      "controlWords": 3,
+      "visibleJobWords": 163,
+      "narrativeTokens": 256,
+      "assignedFields": [
+        "current_street",
+        "current_city"
+      ],
+      "fullInputPromptTokens": 669
+    },
+    {
+      "jobId": "30/3",
+      "documentWords": 160,
+      "controlWords": 3,
+      "visibleJobWords": 163,
+      "narrativeTokens": 256,
+      "assignedFields": [
+        "current_state",
+        "current_zip"
+      ],
+      "fullInputPromptTokens": 669
+    },
+    {
+      "jobId": "30/4",
+      "documentWords": 160,
+      "controlWords": 4,
+      "visibleJobWords": 164,
+      "narrativeTokens": 256,
+      "assignedFields": [
+        "employer_name",
+        "job_title"
+      ],
+      "fullInputPromptTokens": 670
+    },
+    {
+      "jobId": "30/5",
+      "documentWords": 160,
+      "controlWords": 6,
+      "visibleJobWords": 166,
+      "narrativeTokens": 256,
+      "assignedFields": [
+        "monthly_income",
+        "employment_length"
+      ],
+      "fullInputPromptTokens": 675
+    },
+    {
+      "jobId": "30/6",
+      "documentWords": 160,
+      "controlWords": 12,
+      "visibleJobWords": 172,
+      "narrativeTokens": 256,
+      "assignedFields": [
+        "preferred_move_date",
+        "lease_term"
+      ],
+      "fullInputPromptTokens": 676
+    },
+    {
+      "jobId": "30/7",
+      "documentWords": 160,
+      "controlWords": 6,
+      "visibleJobWords": 166,
+      "narrativeTokens": 256,
+      "assignedFields": [
+        "max_rent",
+        "preferred_area"
+      ],
+      "fullInputPromptTokens": 675
+    },
+    {
+      "jobId": "30/8",
+      "documentWords": 160,
+      "controlWords": 13,
+      "visibleJobWords": 173,
+      "narrativeTokens": 256,
+      "assignedFields": [
+        "pets",
+        "pet_details"
+      ],
+      "fullInputPromptTokens": 669
+    },
+    {
+      "jobId": "30/9",
+      "documentWords": 160,
+      "controlWords": 2,
+      "visibleJobWords": 162,
+      "narrativeTokens": 256,
+      "assignedFields": [
+        "additional_info"
+      ],
+      "fullInputPromptTokens": 335
+    },
+    {
+      "jobId": "11/0",
+      "documentWords": 156,
+      "controlWords": 4,
+      "visibleJobWords": 160,
+      "narrativeTokens": 244,
+      "assignedFields": [
+        "full_name",
+        "email"
+      ],
+      "fullInputPromptTokens": 647
+    },
+    {
+      "jobId": "11/1",
+      "documentWords": 156,
+      "controlWords": 5,
+      "visibleJobWords": 161,
+      "narrativeTokens": 244,
+      "assignedFields": [
+        "phone",
+        "date_of_birth"
+      ],
+      "fullInputPromptTokens": 650
+    },
+    {
+      "jobId": "11/2",
+      "documentWords": 156,
+      "controlWords": 3,
+      "visibleJobWords": 159,
+      "narrativeTokens": 244,
+      "assignedFields": [
+        "current_street",
+        "current_city"
+      ],
+      "fullInputPromptTokens": 645
+    },
+    {
+      "jobId": "11/3",
+      "documentWords": 156,
+      "controlWords": 3,
+      "visibleJobWords": 159,
+      "narrativeTokens": 244,
+      "assignedFields": [
+        "current_state",
+        "current_zip"
+      ],
+      "fullInputPromptTokens": 645
+    },
+    {
+      "jobId": "11/4",
+      "documentWords": 156,
+      "controlWords": 4,
+      "visibleJobWords": 160,
+      "narrativeTokens": 244,
+      "assignedFields": [
+        "employer_name",
+        "job_title"
+      ],
+      "fullInputPromptTokens": 646
+    },
+    {
+      "jobId": "11/5",
+      "documentWords": 156,
+      "controlWords": 6,
+      "visibleJobWords": 162,
+      "narrativeTokens": 244,
+      "assignedFields": [
+        "monthly_income",
+        "employment_length"
+      ],
+      "fullInputPromptTokens": 651
+    },
+    {
+      "jobId": "11/6",
+      "documentWords": 156,
+      "controlWords": 12,
+      "visibleJobWords": 168,
+      "narrativeTokens": 244,
+      "assignedFields": [
+        "preferred_move_date",
+        "lease_term"
+      ],
+      "fullInputPromptTokens": 652
+    },
+    {
+      "jobId": "11/7",
+      "documentWords": 156,
+      "controlWords": 6,
+      "visibleJobWords": 162,
+      "narrativeTokens": 244,
+      "assignedFields": [
+        "max_rent",
+        "preferred_area"
+      ],
+      "fullInputPromptTokens": 651
+    },
+    {
+      "jobId": "11/8",
+      "documentWords": 156,
+      "controlWords": 13,
+      "visibleJobWords": 169,
+      "narrativeTokens": 244,
+      "assignedFields": [
+        "pets",
+        "pet_details"
+      ],
+      "fullInputPromptTokens": 645
+    },
+    {
+      "jobId": "11/9",
+      "documentWords": 156,
+      "controlWords": 2,
+      "visibleJobWords": 158,
+      "narrativeTokens": 244,
+      "assignedFields": [
+        "additional_info"
+      ],
+      "fullInputPromptTokens": 323
+    },
+    {
+      "jobId": "19/0",
+      "documentWords": 133,
+      "controlWords": 4,
+      "visibleJobWords": 137,
+      "narrativeTokens": 223,
+      "assignedFields": [
+        "full_name",
+        "email"
+      ],
+      "fullInputPromptTokens": 605
+    },
+    {
+      "jobId": "19/1",
+      "documentWords": 133,
+      "controlWords": 5,
+      "visibleJobWords": 138,
+      "narrativeTokens": 223,
+      "assignedFields": [
+        "phone",
+        "date_of_birth"
+      ],
+      "fullInputPromptTokens": 608
+    },
+    {
+      "jobId": "19/2",
+      "documentWords": 133,
+      "controlWords": 3,
+      "visibleJobWords": 136,
+      "narrativeTokens": 223,
+      "assignedFields": [
+        "current_street",
+        "current_city"
+      ],
+      "fullInputPromptTokens": 603
+    },
+    {
+      "jobId": "19/3",
+      "documentWords": 133,
+      "controlWords": 3,
+      "visibleJobWords": 136,
+      "narrativeTokens": 223,
+      "assignedFields": [
+        "current_state",
+        "current_zip"
+      ],
+      "fullInputPromptTokens": 603
+    },
+    {
+      "jobId": "19/4",
+      "documentWords": 133,
+      "controlWords": 4,
+      "visibleJobWords": 137,
+      "narrativeTokens": 223,
+      "assignedFields": [
+        "employer_name",
+        "job_title"
+      ],
+      "fullInputPromptTokens": 604
+    },
+    {
+      "jobId": "19/5",
+      "documentWords": 133,
+      "controlWords": 6,
+      "visibleJobWords": 139,
+      "narrativeTokens": 223,
+      "assignedFields": [
+        "monthly_income",
+        "employment_length"
+      ],
+      "fullInputPromptTokens": 609
+    },
+    {
+      "jobId": "19/6",
+      "documentWords": 133,
+      "controlWords": 12,
+      "visibleJobWords": 145,
+      "narrativeTokens": 223,
+      "assignedFields": [
+        "preferred_move_date",
+        "lease_term"
+      ],
+      "fullInputPromptTokens": 610
+    },
+    {
+      "jobId": "19/7",
+      "documentWords": 133,
+      "controlWords": 6,
+      "visibleJobWords": 139,
+      "narrativeTokens": 223,
+      "assignedFields": [
+        "max_rent",
+        "preferred_area"
+      ],
+      "fullInputPromptTokens": 609
+    },
+    {
+      "jobId": "19/8",
+      "documentWords": 133,
+      "controlWords": 13,
+      "visibleJobWords": 146,
+      "narrativeTokens": 223,
+      "assignedFields": [
+        "pets",
+        "pet_details"
+      ],
+      "fullInputPromptTokens": 603
+    },
+    {
+      "jobId": "19/9",
+      "documentWords": 133,
+      "controlWords": 2,
+      "visibleJobWords": 135,
+      "narrativeTokens": 223,
+      "assignedFields": [
+        "additional_info"
+      ],
+      "fullInputPromptTokens": 302
+    },
+    {
+      "jobId": "37/0",
+      "documentWords": 144,
+      "controlWords": 4,
+      "visibleJobWords": 148,
+      "narrativeTokens": 239,
+      "assignedFields": [
+        "full_name",
+        "email"
+      ],
+      "fullInputPromptTokens": 637
+    },
+    {
+      "jobId": "37/1",
+      "documentWords": 144,
+      "controlWords": 5,
+      "visibleJobWords": 149,
+      "narrativeTokens": 239,
+      "assignedFields": [
+        "phone",
+        "date_of_birth"
+      ],
+      "fullInputPromptTokens": 640
+    },
+    {
+      "jobId": "37/2",
+      "documentWords": 144,
+      "controlWords": 3,
+      "visibleJobWords": 147,
+      "narrativeTokens": 239,
+      "assignedFields": [
+        "current_street",
+        "current_city"
+      ],
+      "fullInputPromptTokens": 635
+    },
+    {
+      "jobId": "37/3",
+      "documentWords": 144,
+      "controlWords": 3,
+      "visibleJobWords": 147,
+      "narrativeTokens": 239,
+      "assignedFields": [
+        "current_state",
+        "current_zip"
+      ],
+      "fullInputPromptTokens": 635
+    },
+    {
+      "jobId": "37/4",
+      "documentWords": 144,
+      "controlWords": 4,
+      "visibleJobWords": 148,
+      "narrativeTokens": 239,
+      "assignedFields": [
+        "employer_name",
+        "job_title"
+      ],
+      "fullInputPromptTokens": 636
+    },
+    {
+      "jobId": "37/5",
+      "documentWords": 144,
+      "controlWords": 6,
+      "visibleJobWords": 150,
+      "narrativeTokens": 239,
+      "assignedFields": [
+        "monthly_income",
+        "employment_length"
+      ],
+      "fullInputPromptTokens": 641
+    },
+    {
+      "jobId": "37/6",
+      "documentWords": 144,
+      "controlWords": 12,
+      "visibleJobWords": 156,
+      "narrativeTokens": 239,
+      "assignedFields": [
+        "preferred_move_date",
+        "lease_term"
+      ],
+      "fullInputPromptTokens": 642
+    },
+    {
+      "jobId": "37/7",
+      "documentWords": 144,
+      "controlWords": 6,
+      "visibleJobWords": 150,
+      "narrativeTokens": 239,
+      "assignedFields": [
+        "max_rent",
+        "preferred_area"
+      ],
+      "fullInputPromptTokens": 641
+    },
+    {
+      "jobId": "37/8",
+      "documentWords": 144,
+      "controlWords": 13,
+      "visibleJobWords": 157,
+      "narrativeTokens": 239,
+      "assignedFields": [
+        "pets",
+        "pet_details"
+      ],
+      "fullInputPromptTokens": 635
+    },
+    {
+      "jobId": "37/9",
+      "documentWords": 144,
+      "controlWords": 2,
+      "visibleJobWords": 146,
+      "narrativeTokens": 239,
+      "assignedFields": [
+        "additional_info"
+      ],
+      "fullInputPromptTokens": 318
+    },
+    {
+      "jobId": "33/0",
+      "documentWords": 133,
+      "controlWords": 4,
+      "visibleJobWords": 137,
+      "narrativeTokens": 228,
+      "assignedFields": [
+        "full_name",
+        "email"
+      ],
+      "fullInputPromptTokens": 615
+    },
+    {
+      "jobId": "33/1",
+      "documentWords": 133,
+      "controlWords": 5,
+      "visibleJobWords": 138,
+      "narrativeTokens": 228,
+      "assignedFields": [
+        "phone",
+        "date_of_birth"
+      ],
+      "fullInputPromptTokens": 618
+    },
+    {
+      "jobId": "33/2",
+      "documentWords": 133,
+      "controlWords": 3,
+      "visibleJobWords": 136,
+      "narrativeTokens": 228,
+      "assignedFields": [
+        "current_street",
+        "current_city"
+      ],
+      "fullInputPromptTokens": 613
+    },
+    {
+      "jobId": "33/3",
+      "documentWords": 133,
+      "controlWords": 3,
+      "visibleJobWords": 136,
+      "narrativeTokens": 228,
+      "assignedFields": [
+        "current_state",
+        "current_zip"
+      ],
+      "fullInputPromptTokens": 613
+    },
+    {
+      "jobId": "33/4",
+      "documentWords": 133,
+      "controlWords": 4,
+      "visibleJobWords": 137,
+      "narrativeTokens": 228,
+      "assignedFields": [
+        "employer_name",
+        "job_title"
+      ],
+      "fullInputPromptTokens": 614
+    },
+    {
+      "jobId": "33/5",
+      "documentWords": 133,
+      "controlWords": 6,
+      "visibleJobWords": 139,
+      "narrativeTokens": 228,
+      "assignedFields": [
+        "monthly_income",
+        "employment_length"
+      ],
+      "fullInputPromptTokens": 619
+    },
+    {
+      "jobId": "33/6",
+      "documentWords": 133,
+      "controlWords": 12,
+      "visibleJobWords": 145,
+      "narrativeTokens": 228,
+      "assignedFields": [
+        "preferred_move_date",
+        "lease_term"
+      ],
+      "fullInputPromptTokens": 620
+    },
+    {
+      "jobId": "33/7",
+      "documentWords": 133,
+      "controlWords": 6,
+      "visibleJobWords": 139,
+      "narrativeTokens": 228,
+      "assignedFields": [
+        "max_rent",
+        "preferred_area"
+      ],
+      "fullInputPromptTokens": 619
+    },
+    {
+      "jobId": "33/8",
+      "documentWords": 133,
+      "controlWords": 13,
+      "visibleJobWords": 146,
+      "narrativeTokens": 228,
+      "assignedFields": [
+        "pets",
+        "pet_details"
+      ],
+      "fullInputPromptTokens": 613
+    },
+    {
+      "jobId": "33/9",
+      "documentWords": 133,
+      "controlWords": 2,
+      "visibleJobWords": 135,
+      "narrativeTokens": 228,
+      "assignedFields": [
+        "additional_info"
+      ],
+      "fullInputPromptTokens": 307
+    },
+    {
+      "jobId": "17/0",
+      "documentWords": 140,
+      "controlWords": 4,
+      "visibleJobWords": 144,
+      "narrativeTokens": 233,
+      "assignedFields": [
+        "full_name",
+        "email"
+      ],
+      "fullInputPromptTokens": 625
+    },
+    {
+      "jobId": "17/1",
+      "documentWords": 140,
+      "controlWords": 5,
+      "visibleJobWords": 145,
+      "narrativeTokens": 233,
+      "assignedFields": [
+        "phone",
+        "date_of_birth"
+      ],
+      "fullInputPromptTokens": 628
+    },
+    {
+      "jobId": "17/2",
+      "documentWords": 140,
+      "controlWords": 3,
+      "visibleJobWords": 143,
+      "narrativeTokens": 233,
+      "assignedFields": [
+        "current_street",
+        "current_city"
+      ],
+      "fullInputPromptTokens": 623
+    },
+    {
+      "jobId": "17/3",
+      "documentWords": 140,
+      "controlWords": 3,
+      "visibleJobWords": 143,
+      "narrativeTokens": 233,
+      "assignedFields": [
+        "current_state",
+        "current_zip"
+      ],
+      "fullInputPromptTokens": 623
+    },
+    {
+      "jobId": "17/4",
+      "documentWords": 140,
+      "controlWords": 4,
+      "visibleJobWords": 144,
+      "narrativeTokens": 233,
+      "assignedFields": [
+        "employer_name",
+        "job_title"
+      ],
+      "fullInputPromptTokens": 624
+    },
+    {
+      "jobId": "17/5",
+      "documentWords": 140,
+      "controlWords": 6,
+      "visibleJobWords": 146,
+      "narrativeTokens": 233,
+      "assignedFields": [
+        "monthly_income",
+        "employment_length"
+      ],
+      "fullInputPromptTokens": 629
+    },
+    {
+      "jobId": "17/6",
+      "documentWords": 140,
+      "controlWords": 12,
+      "visibleJobWords": 152,
+      "narrativeTokens": 233,
+      "assignedFields": [
+        "preferred_move_date",
+        "lease_term"
+      ],
+      "fullInputPromptTokens": 630
+    },
+    {
+      "jobId": "17/7",
+      "documentWords": 140,
+      "controlWords": 6,
+      "visibleJobWords": 146,
+      "narrativeTokens": 233,
+      "assignedFields": [
+        "max_rent",
+        "preferred_area"
+      ],
+      "fullInputPromptTokens": 629
+    },
+    {
+      "jobId": "17/8",
+      "documentWords": 140,
+      "controlWords": 13,
+      "visibleJobWords": 153,
+      "narrativeTokens": 233,
+      "assignedFields": [
+        "pets",
+        "pet_details"
+      ],
+      "fullInputPromptTokens": 623
+    },
+    {
+      "jobId": "17/9",
+      "documentWords": 140,
+      "controlWords": 2,
+      "visibleJobWords": 142,
+      "narrativeTokens": 233,
+      "assignedFields": [
+        "additional_info"
+      ],
+      "fullInputPromptTokens": 312
+    },
+    {
+      "jobId": "49/0",
+      "documentWords": 140,
+      "controlWords": 4,
+      "visibleJobWords": 144,
+      "narrativeTokens": 226,
+      "assignedFields": [
+        "full_name",
+        "email"
+      ],
+      "fullInputPromptTokens": 611
+    },
+    {
+      "jobId": "49/1",
+      "documentWords": 140,
+      "controlWords": 5,
+      "visibleJobWords": 145,
+      "narrativeTokens": 226,
+      "assignedFields": [
+        "phone",
+        "date_of_birth"
+      ],
+      "fullInputPromptTokens": 614
+    },
+    {
+      "jobId": "49/2",
+      "documentWords": 140,
+      "controlWords": 3,
+      "visibleJobWords": 143,
+      "narrativeTokens": 226,
+      "assignedFields": [
+        "current_street",
+        "current_city"
+      ],
+      "fullInputPromptTokens": 609
+    },
+    {
+      "jobId": "49/3",
+      "documentWords": 140,
+      "controlWords": 3,
+      "visibleJobWords": 143,
+      "narrativeTokens": 226,
+      "assignedFields": [
+        "current_state",
+        "current_zip"
+      ],
+      "fullInputPromptTokens": 609
+    },
+    {
+      "jobId": "49/4",
+      "documentWords": 140,
+      "controlWords": 4,
+      "visibleJobWords": 144,
+      "narrativeTokens": 226,
+      "assignedFields": [
+        "employer_name",
+        "job_title"
+      ],
+      "fullInputPromptTokens": 610
+    },
+    {
+      "jobId": "49/5",
+      "documentWords": 140,
+      "controlWords": 6,
+      "visibleJobWords": 146,
+      "narrativeTokens": 226,
+      "assignedFields": [
+        "monthly_income",
+        "employment_length"
+      ],
+      "fullInputPromptTokens": 615
+    },
+    {
+      "jobId": "49/6",
+      "documentWords": 140,
+      "controlWords": 12,
+      "visibleJobWords": 152,
+      "narrativeTokens": 226,
+      "assignedFields": [
+        "preferred_move_date",
+        "lease_term"
+      ],
+      "fullInputPromptTokens": 616
+    },
+    {
+      "jobId": "49/7",
+      "documentWords": 140,
+      "controlWords": 6,
+      "visibleJobWords": 146,
+      "narrativeTokens": 226,
+      "assignedFields": [
+        "max_rent",
+        "preferred_area"
+      ],
+      "fullInputPromptTokens": 615
+    },
+    {
+      "jobId": "49/8",
+      "documentWords": 140,
+      "controlWords": 13,
+      "visibleJobWords": 153,
+      "narrativeTokens": 226,
+      "assignedFields": [
+        "pets",
+        "pet_details"
+      ],
+      "fullInputPromptTokens": 609
+    },
+    {
+      "jobId": "49/9",
+      "documentWords": 140,
+      "controlWords": 2,
+      "visibleJobWords": 142,
+      "narrativeTokens": 226,
+      "assignedFields": [
+        "additional_info"
+      ],
+      "fullInputPromptTokens": 305
+    },
+    {
+      "jobId": "36/0",
+      "documentWords": 114,
+      "controlWords": 4,
+      "visibleJobWords": 118,
+      "narrativeTokens": 218,
+      "assignedFields": [
+        "full_name",
+        "email"
+      ],
+      "fullInputPromptTokens": 595
+    },
+    {
+      "jobId": "36/1",
+      "documentWords": 114,
+      "controlWords": 5,
+      "visibleJobWords": 119,
+      "narrativeTokens": 218,
+      "assignedFields": [
+        "phone",
+        "date_of_birth"
+      ],
+      "fullInputPromptTokens": 598
+    },
+    {
+      "jobId": "36/2",
+      "documentWords": 114,
+      "controlWords": 3,
+      "visibleJobWords": 117,
+      "narrativeTokens": 218,
+      "assignedFields": [
+        "current_street",
+        "current_city"
+      ],
+      "fullInputPromptTokens": 593
+    },
+    {
+      "jobId": "36/3",
+      "documentWords": 114,
+      "controlWords": 3,
+      "visibleJobWords": 117,
+      "narrativeTokens": 218,
+      "assignedFields": [
+        "current_state",
+        "current_zip"
+      ],
+      "fullInputPromptTokens": 593
+    },
+    {
+      "jobId": "36/4",
+      "documentWords": 114,
+      "controlWords": 4,
+      "visibleJobWords": 118,
+      "narrativeTokens": 218,
+      "assignedFields": [
+        "employer_name",
+        "job_title"
+      ],
+      "fullInputPromptTokens": 594
+    },
+    {
+      "jobId": "36/5",
+      "documentWords": 114,
+      "controlWords": 6,
+      "visibleJobWords": 120,
+      "narrativeTokens": 218,
+      "assignedFields": [
+        "monthly_income",
+        "employment_length"
+      ],
+      "fullInputPromptTokens": 599
+    },
+    {
+      "jobId": "36/6",
+      "documentWords": 114,
+      "controlWords": 12,
+      "visibleJobWords": 126,
+      "narrativeTokens": 218,
+      "assignedFields": [
+        "preferred_move_date",
+        "lease_term"
+      ],
+      "fullInputPromptTokens": 600
+    },
+    {
+      "jobId": "36/7",
+      "documentWords": 114,
+      "controlWords": 6,
+      "visibleJobWords": 120,
+      "narrativeTokens": 218,
+      "assignedFields": [
+        "max_rent",
+        "preferred_area"
+      ],
+      "fullInputPromptTokens": 599
+    },
+    {
+      "jobId": "36/8",
+      "documentWords": 114,
+      "controlWords": 13,
+      "visibleJobWords": 127,
+      "narrativeTokens": 218,
+      "assignedFields": [
+        "pets",
+        "pet_details"
+      ],
+      "fullInputPromptTokens": 593
+    },
+    {
+      "jobId": "36/9",
+      "documentWords": 114,
+      "controlWords": 2,
+      "visibleJobWords": 116,
+      "narrativeTokens": 218,
+      "assignedFields": [
+        "additional_info"
+      ],
+      "fullInputPromptTokens": 297
+    },
+    {
+      "jobId": "25/0",
+      "documentWords": 118,
+      "controlWords": 4,
+      "visibleJobWords": 122,
+      "narrativeTokens": 213,
+      "assignedFields": [
+        "full_name",
+        "email"
+      ],
+      "fullInputPromptTokens": 585
+    },
+    {
+      "jobId": "25/1",
+      "documentWords": 118,
+      "controlWords": 5,
+      "visibleJobWords": 123,
+      "narrativeTokens": 213,
+      "assignedFields": [
+        "phone",
+        "date_of_birth"
+      ],
+      "fullInputPromptTokens": 588
+    },
+    {
+      "jobId": "25/2",
+      "documentWords": 118,
+      "controlWords": 3,
+      "visibleJobWords": 121,
+      "narrativeTokens": 213,
+      "assignedFields": [
+        "current_street",
+        "current_city"
+      ],
+      "fullInputPromptTokens": 583
+    },
+    {
+      "jobId": "25/3",
+      "documentWords": 118,
+      "controlWords": 3,
+      "visibleJobWords": 121,
+      "narrativeTokens": 213,
+      "assignedFields": [
+        "current_state",
+        "current_zip"
+      ],
+      "fullInputPromptTokens": 583
+    },
+    {
+      "jobId": "25/4",
+      "documentWords": 118,
+      "controlWords": 4,
+      "visibleJobWords": 122,
+      "narrativeTokens": 213,
+      "assignedFields": [
+        "employer_name",
+        "job_title"
+      ],
+      "fullInputPromptTokens": 584
+    },
+    {
+      "jobId": "25/5",
+      "documentWords": 118,
+      "controlWords": 6,
+      "visibleJobWords": 124,
+      "narrativeTokens": 213,
+      "assignedFields": [
+        "monthly_income",
+        "employment_length"
+      ],
+      "fullInputPromptTokens": 589
+    },
+    {
+      "jobId": "25/6",
+      "documentWords": 118,
+      "controlWords": 12,
+      "visibleJobWords": 130,
+      "narrativeTokens": 213,
+      "assignedFields": [
+        "preferred_move_date",
+        "lease_term"
+      ],
+      "fullInputPromptTokens": 590
+    },
+    {
+      "jobId": "25/7",
+      "documentWords": 118,
+      "controlWords": 6,
+      "visibleJobWords": 124,
+      "narrativeTokens": 213,
+      "assignedFields": [
+        "max_rent",
+        "preferred_area"
+      ],
+      "fullInputPromptTokens": 589
+    },
+    {
+      "jobId": "25/8",
+      "documentWords": 118,
+      "controlWords": 13,
+      "visibleJobWords": 131,
+      "narrativeTokens": 213,
+      "assignedFields": [
+        "pets",
+        "pet_details"
+      ],
+      "fullInputPromptTokens": 583
+    },
+    {
+      "jobId": "25/9",
+      "documentWords": 118,
+      "controlWords": 2,
+      "visibleJobWords": 120,
+      "narrativeTokens": 213,
+      "assignedFields": [
+        "additional_info"
+      ],
+      "fullInputPromptTokens": 292
+    },
+    {
+      "jobId": "50/0",
+      "documentWords": 154,
+      "controlWords": 4,
+      "visibleJobWords": 158,
+      "narrativeTokens": 253,
+      "assignedFields": [
+        "full_name",
+        "email"
+      ],
+      "fullInputPromptTokens": 665
+    },
+    {
+      "jobId": "50/1",
+      "documentWords": 154,
+      "controlWords": 5,
+      "visibleJobWords": 159,
+      "narrativeTokens": 253,
+      "assignedFields": [
+        "phone",
+        "date_of_birth"
+      ],
+      "fullInputPromptTokens": 668
+    },
+    {
+      "jobId": "50/2",
+      "documentWords": 154,
+      "controlWords": 3,
+      "visibleJobWords": 157,
+      "narrativeTokens": 253,
+      "assignedFields": [
+        "current_street",
+        "current_city"
+      ],
+      "fullInputPromptTokens": 663
+    },
+    {
+      "jobId": "50/3",
+      "documentWords": 154,
+      "controlWords": 3,
+      "visibleJobWords": 157,
+      "narrativeTokens": 253,
+      "assignedFields": [
+        "current_state",
+        "current_zip"
+      ],
+      "fullInputPromptTokens": 663
+    },
+    {
+      "jobId": "50/4",
+      "documentWords": 154,
+      "controlWords": 4,
+      "visibleJobWords": 158,
+      "narrativeTokens": 253,
+      "assignedFields": [
+        "employer_name",
+        "job_title"
+      ],
+      "fullInputPromptTokens": 664
+    },
+    {
+      "jobId": "50/5",
+      "documentWords": 154,
+      "controlWords": 6,
+      "visibleJobWords": 160,
+      "narrativeTokens": 253,
+      "assignedFields": [
+        "monthly_income",
+        "employment_length"
+      ],
+      "fullInputPromptTokens": 669
+    },
+    {
+      "jobId": "50/6",
+      "documentWords": 154,
+      "controlWords": 12,
+      "visibleJobWords": 166,
+      "narrativeTokens": 253,
+      "assignedFields": [
+        "preferred_move_date",
+        "lease_term"
+      ],
+      "fullInputPromptTokens": 670
+    },
+    {
+      "jobId": "50/7",
+      "documentWords": 154,
+      "controlWords": 6,
+      "visibleJobWords": 160,
+      "narrativeTokens": 253,
+      "assignedFields": [
+        "max_rent",
+        "preferred_area"
+      ],
+      "fullInputPromptTokens": 669
+    },
+    {
+      "jobId": "50/8",
+      "documentWords": 154,
+      "controlWords": 13,
+      "visibleJobWords": 167,
+      "narrativeTokens": 253,
+      "assignedFields": [
+        "pets",
+        "pet_details"
+      ],
+      "fullInputPromptTokens": 663
+    },
+    {
+      "jobId": "50/9",
+      "documentWords": 154,
+      "controlWords": 2,
+      "visibleJobWords": 156,
+      "narrativeTokens": 253,
+      "assignedFields": [
+        "additional_info"
+      ],
+      "fullInputPromptTokens": 332
+    },
+    {
+      "jobId": "41/0",
+      "documentWords": 143,
+      "controlWords": 4,
+      "visibleJobWords": 147,
+      "narrativeTokens": 238,
+      "assignedFields": [
+        "full_name",
+        "email"
+      ],
+      "fullInputPromptTokens": 635
+    },
+    {
+      "jobId": "41/1",
+      "documentWords": 143,
+      "controlWords": 5,
+      "visibleJobWords": 148,
+      "narrativeTokens": 238,
+      "assignedFields": [
+        "phone",
+        "date_of_birth"
+      ],
+      "fullInputPromptTokens": 638
+    },
+    {
+      "jobId": "41/2",
+      "documentWords": 143,
+      "controlWords": 3,
+      "visibleJobWords": 146,
+      "narrativeTokens": 238,
+      "assignedFields": [
+        "current_street",
+        "current_city"
+      ],
+      "fullInputPromptTokens": 633
+    },
+    {
+      "jobId": "41/3",
+      "documentWords": 143,
+      "controlWords": 3,
+      "visibleJobWords": 146,
+      "narrativeTokens": 238,
+      "assignedFields": [
+        "current_state",
+        "current_zip"
+      ],
+      "fullInputPromptTokens": 633
+    },
+    {
+      "jobId": "41/4",
+      "documentWords": 143,
+      "controlWords": 4,
+      "visibleJobWords": 147,
+      "narrativeTokens": 238,
+      "assignedFields": [
+        "employer_name",
+        "job_title"
+      ],
+      "fullInputPromptTokens": 634
+    },
+    {
+      "jobId": "41/5",
+      "documentWords": 143,
+      "controlWords": 6,
+      "visibleJobWords": 149,
+      "narrativeTokens": 238,
+      "assignedFields": [
+        "monthly_income",
+        "employment_length"
+      ],
+      "fullInputPromptTokens": 639
+    },
+    {
+      "jobId": "41/6",
+      "documentWords": 143,
+      "controlWords": 12,
+      "visibleJobWords": 155,
+      "narrativeTokens": 238,
+      "assignedFields": [
+        "preferred_move_date",
+        "lease_term"
+      ],
+      "fullInputPromptTokens": 640
+    },
+    {
+      "jobId": "41/7",
+      "documentWords": 143,
+      "controlWords": 6,
+      "visibleJobWords": 149,
+      "narrativeTokens": 238,
+      "assignedFields": [
+        "max_rent",
+        "preferred_area"
+      ],
+      "fullInputPromptTokens": 639
+    },
+    {
+      "jobId": "41/8",
+      "documentWords": 143,
+      "controlWords": 13,
+      "visibleJobWords": 156,
+      "narrativeTokens": 238,
+      "assignedFields": [
+        "pets",
+        "pet_details"
+      ],
+      "fullInputPromptTokens": 633
+    },
+    {
+      "jobId": "41/9",
+      "documentWords": 143,
+      "controlWords": 2,
+      "visibleJobWords": 145,
+      "narrativeTokens": 238,
+      "assignedFields": [
+        "additional_info"
+      ],
+      "fullInputPromptTokens": 317
+    }
+  ],
+  "perApplicant": [
+    {
+      "caseId": 8,
+      "whole": {
+        "fullSuccess": false,
+        "nativeSubmit": true,
+        "fieldFraction": 0.9473684210526315,
+        "exactFields": 18
+      },
+      "relay": {
+        "fullSuccess": false,
+        "nativeSubmit": true,
+        "fieldFraction": 0.9473684210526315,
+        "exactFields": 18
+      },
+      "privilegedExpert": {
+        "fullSuccess": true,
+        "nativeSubmit": true,
+        "fieldFraction": 1.0,
+        "exactFields": 19
+      },
+      "assigned": {
+        "fullSuccess": false,
+        "nativeSubmit": true,
+        "fieldFraction": 0.9473684210526315,
+        "exactFields": 18
+      }
+    },
+    {
+      "caseId": 45,
+      "whole": {
+        "fullSuccess": false,
+        "nativeSubmit": false,
+        "fieldFraction": 0.2631578947368421,
+        "exactFields": 5
+      },
+      "relay": {
+        "fullSuccess": false,
+        "nativeSubmit": false,
+        "fieldFraction": 0.42105263157894735,
+        "exactFields": 8
+      },
+      "privilegedExpert": {
+        "fullSuccess": true,
+        "nativeSubmit": true,
+        "fieldFraction": 1.0,
+        "exactFields": 19
+      },
+      "assigned": {
+        "fullSuccess": false,
+        "nativeSubmit": true,
+        "fieldFraction": 0.7368421052631579,
+        "exactFields": 14
+      }
+    },
+    {
+      "caseId": 6,
+      "whole": {
+        "fullSuccess": false,
+        "nativeSubmit": true,
+        "fieldFraction": 0.9473684210526315,
+        "exactFields": 18
+      },
+      "relay": {
+        "fullSuccess": false,
+        "nativeSubmit": false,
+        "fieldFraction": 0.8947368421052632,
+        "exactFields": 17
+      },
+      "privilegedExpert": {
+        "fullSuccess": true,
+        "nativeSubmit": true,
+        "fieldFraction": 1.0,
+        "exactFields": 19
+      },
+      "assigned": {
+        "fullSuccess": false,
+        "nativeSubmit": true,
+        "fieldFraction": 0.9473684210526315,
+        "exactFields": 18
+      }
+    },
+    {
+      "caseId": 27,
+      "whole": {
+        "fullSuccess": false,
+        "nativeSubmit": true,
+        "fieldFraction": 0.8947368421052632,
+        "exactFields": 17
+      },
+      "relay": {
+        "fullSuccess": false,
+        "nativeSubmit": true,
+        "fieldFraction": 0.8947368421052632,
+        "exactFields": 17
+      },
+      "privilegedExpert": {
+        "fullSuccess": true,
+        "nativeSubmit": true,
+        "fieldFraction": 1.0,
+        "exactFields": 19
+      },
+      "assigned": {
+        "fullSuccess": false,
+        "nativeSubmit": true,
+        "fieldFraction": 0.8947368421052632,
+        "exactFields": 17
+      }
+    },
+    {
+      "caseId": 13,
+      "whole": {
+        "fullSuccess": false,
+        "nativeSubmit": false,
+        "fieldFraction": 0.42105263157894735,
+        "exactFields": 8
+      },
+      "relay": {
+        "fullSuccess": false,
+        "nativeSubmit": false,
+        "fieldFraction": 0.42105263157894735,
+        "exactFields": 8
+      },
+      "privilegedExpert": {
+        "fullSuccess": true,
+        "nativeSubmit": true,
+        "fieldFraction": 1.0,
+        "exactFields": 19
+      },
+      "assigned": {
+        "fullSuccess": false,
+        "nativeSubmit": true,
+        "fieldFraction": 0.8947368421052632,
+        "exactFields": 17
+      }
+    },
+    {
+      "caseId": 43,
+      "whole": {
+        "fullSuccess": false,
+        "nativeSubmit": false,
+        "fieldFraction": 0.5789473684210527,
+        "exactFields": 11
+      },
+      "relay": {
+        "fullSuccess": false,
+        "nativeSubmit": false,
+        "fieldFraction": 0.05263157894736842,
+        "exactFields": 1
+      },
+      "privilegedExpert": {
+        "fullSuccess": true,
+        "nativeSubmit": true,
+        "fieldFraction": 1.0,
+        "exactFields": 19
+      },
+      "assigned": {
+        "fullSuccess": false,
+        "nativeSubmit": true,
+        "fieldFraction": 0.7894736842105263,
+        "exactFields": 15
+      }
+    },
+    {
+      "caseId": 12,
+      "whole": {
+        "fullSuccess": false,
+        "nativeSubmit": false,
+        "fieldFraction": 0.42105263157894735,
+        "exactFields": 8
+      },
+      "relay": {
+        "fullSuccess": false,
+        "nativeSubmit": false,
+        "fieldFraction": 0.47368421052631576,
+        "exactFields": 9
+      },
+      "privilegedExpert": {
+        "fullSuccess": true,
+        "nativeSubmit": true,
+        "fieldFraction": 1.0,
+        "exactFields": 19
+      },
+      "assigned": {
+        "fullSuccess": false,
+        "nativeSubmit": true,
+        "fieldFraction": 0.8421052631578947,
+        "exactFields": 16
+      }
+    },
+    {
+      "caseId": 31,
+      "whole": {
+        "fullSuccess": false,
+        "nativeSubmit": false,
+        "fieldFraction": 0.0,
+        "exactFields": 0
+      },
+      "relay": {
+        "fullSuccess": false,
+        "nativeSubmit": false,
+        "fieldFraction": 0.0,
+        "exactFields": 0
+      },
+      "privilegedExpert": {
+        "fullSuccess": true,
+        "nativeSubmit": true,
+        "fieldFraction": 1.0,
+        "exactFields": 19
+      },
+      "assigned": {
+        "fullSuccess": false,
+        "nativeSubmit": true,
+        "fieldFraction": 0.7894736842105263,
+        "exactFields": 15
+      }
+    },
+    {
+      "caseId": 24,
+      "whole": {
+        "fullSuccess": false,
+        "nativeSubmit": false,
+        "fieldFraction": 0.21052631578947367,
+        "exactFields": 4
+      },
+      "relay": {
+        "fullSuccess": false,
+        "nativeSubmit": false,
+        "fieldFraction": 0.21052631578947367,
+        "exactFields": 4
+      },
+      "privilegedExpert": {
+        "fullSuccess": true,
+        "nativeSubmit": true,
+        "fieldFraction": 1.0,
+        "exactFields": 19
+      },
+      "assigned": {
+        "fullSuccess": false,
+        "nativeSubmit": true,
+        "fieldFraction": 0.6842105263157895,
+        "exactFields": 13
+      }
+    },
+    {
+      "caseId": 26,
+      "whole": {
+        "fullSuccess": false,
+        "nativeSubmit": false,
+        "fieldFraction": 0.2631578947368421,
+        "exactFields": 5
+      },
+      "relay": {
+        "fullSuccess": false,
+        "nativeSubmit": true,
+        "fieldFraction": 0.9473684210526315,
+        "exactFields": 18
+      },
+      "privilegedExpert": {
+        "fullSuccess": true,
+        "nativeSubmit": true,
+        "fieldFraction": 1.0,
+        "exactFields": 19
+      },
+      "assigned": {
+        "fullSuccess": false,
+        "nativeSubmit": true,
+        "fieldFraction": 0.9473684210526315,
+        "exactFields": 18
+      }
+    },
+    {
+      "caseId": 29,
+      "whole": {
+        "fullSuccess": false,
+        "nativeSubmit": false,
+        "fieldFraction": 0.5263157894736842,
+        "exactFields": 10
+      },
+      "relay": {
+        "fullSuccess": false,
+        "nativeSubmit": false,
+        "fieldFraction": 0.5263157894736842,
+        "exactFields": 10
+      },
+      "privilegedExpert": {
+        "fullSuccess": true,
+        "nativeSubmit": true,
+        "fieldFraction": 1.0,
+        "exactFields": 19
+      },
+      "assigned": {
+        "fullSuccess": false,
+        "nativeSubmit": true,
+        "fieldFraction": 0.8947368421052632,
+        "exactFields": 17
+      }
+    },
+    {
+      "caseId": 20,
+      "whole": {
+        "fullSuccess": false,
+        "nativeSubmit": true,
+        "fieldFraction": 0.8947368421052632,
+        "exactFields": 17
+      },
+      "relay": {
+        "fullSuccess": false,
+        "nativeSubmit": true,
+        "fieldFraction": 0.8947368421052632,
+        "exactFields": 17
+      },
+      "privilegedExpert": {
+        "fullSuccess": true,
+        "nativeSubmit": true,
+        "fieldFraction": 1.0,
+        "exactFields": 19
+      },
+      "assigned": {
+        "fullSuccess": false,
+        "nativeSubmit": true,
+        "fieldFraction": 0.8947368421052632,
+        "exactFields": 17
+      }
+    },
+    {
+      "caseId": 30,
+      "whole": {
+        "fullSuccess": false,
+        "nativeSubmit": false,
+        "fieldFraction": 0.42105263157894735,
+        "exactFields": 8
+      },
+      "relay": {
+        "fullSuccess": false,
+        "nativeSubmit": false,
+        "fieldFraction": 0.42105263157894735,
+        "exactFields": 8
+      },
+      "privilegedExpert": {
+        "fullSuccess": true,
+        "nativeSubmit": true,
+        "fieldFraction": 1.0,
+        "exactFields": 19
+      },
+      "assigned": {
+        "fullSuccess": false,
+        "nativeSubmit": true,
+        "fieldFraction": 0.9473684210526315,
+        "exactFields": 18
+      }
+    },
+    {
+      "caseId": 11,
+      "whole": {
+        "fullSuccess": false,
+        "nativeSubmit": false,
+        "fieldFraction": 0.10526315789473684,
+        "exactFields": 2
+      },
+      "relay": {
+        "fullSuccess": false,
+        "nativeSubmit": false,
+        "fieldFraction": 0.10526315789473684,
+        "exactFields": 2
+      },
+      "privilegedExpert": {
+        "fullSuccess": true,
+        "nativeSubmit": true,
+        "fieldFraction": 1.0,
+        "exactFields": 19
+      },
+      "assigned": {
+        "fullSuccess": false,
+        "nativeSubmit": true,
+        "fieldFraction": 0.6842105263157895,
+        "exactFields": 13
+      }
+    },
+    {
+      "caseId": 19,
+      "whole": {
+        "fullSuccess": false,
+        "nativeSubmit": true,
+        "fieldFraction": 0.8947368421052632,
+        "exactFields": 17
+      },
+      "relay": {
+        "fullSuccess": false,
+        "nativeSubmit": true,
+        "fieldFraction": 0.8947368421052632,
+        "exactFields": 17
+      },
+      "privilegedExpert": {
+        "fullSuccess": true,
+        "nativeSubmit": true,
+        "fieldFraction": 1.0,
+        "exactFields": 19
+      },
+      "assigned": {
+        "fullSuccess": false,
+        "nativeSubmit": true,
+        "fieldFraction": 0.8947368421052632,
+        "exactFields": 17
+      }
+    },
+    {
+      "caseId": 37,
+      "whole": {
+        "fullSuccess": false,
+        "nativeSubmit": false,
+        "fieldFraction": 0.47368421052631576,
+        "exactFields": 9
+      },
+      "relay": {
+        "fullSuccess": false,
+        "nativeSubmit": true,
+        "fieldFraction": 0.9473684210526315,
+        "exactFields": 18
+      },
+      "privilegedExpert": {
+        "fullSuccess": true,
+        "nativeSubmit": true,
+        "fieldFraction": 1.0,
+        "exactFields": 19
+      },
+      "assigned": {
+        "fullSuccess": false,
+        "nativeSubmit": true,
+        "fieldFraction": 0.9473684210526315,
+        "exactFields": 18
+      }
+    },
+    {
+      "caseId": 33,
+      "whole": {
+        "fullSuccess": false,
+        "nativeSubmit": false,
+        "fieldFraction": 0.3684210526315789,
+        "exactFields": 7
+      },
+      "relay": {
+        "fullSuccess": false,
+        "nativeSubmit": false,
+        "fieldFraction": 0.3684210526315789,
+        "exactFields": 7
+      },
+      "privilegedExpert": {
+        "fullSuccess": true,
+        "nativeSubmit": true,
+        "fieldFraction": 1.0,
+        "exactFields": 19
+      },
+      "assigned": {
+        "fullSuccess": false,
+        "nativeSubmit": true,
+        "fieldFraction": 0.8421052631578947,
+        "exactFields": 16
+      }
+    },
+    {
+      "caseId": 17,
+      "whole": {
+        "fullSuccess": true,
+        "nativeSubmit": true,
+        "fieldFraction": 1.0,
+        "exactFields": 19
+      },
+      "relay": {
+        "fullSuccess": true,
+        "nativeSubmit": true,
+        "fieldFraction": 1.0,
+        "exactFields": 19
+      },
+      "privilegedExpert": {
+        "fullSuccess": true,
+        "nativeSubmit": true,
+        "fieldFraction": 1.0,
+        "exactFields": 19
+      },
+      "assigned": {
+        "fullSuccess": true,
+        "nativeSubmit": true,
+        "fieldFraction": 1.0,
+        "exactFields": 19
+      }
+    },
+    {
+      "caseId": 49,
+      "whole": {
+        "fullSuccess": false,
+        "nativeSubmit": false,
+        "fieldFraction": 0.15789473684210525,
+        "exactFields": 3
+      },
+      "relay": {
+        "fullSuccess": false,
+        "nativeSubmit": false,
+        "fieldFraction": 0.21052631578947367,
+        "exactFields": 4
+      },
+      "privilegedExpert": {
+        "fullSuccess": true,
+        "nativeSubmit": true,
+        "fieldFraction": 1.0,
+        "exactFields": 19
+      },
+      "assigned": {
+        "fullSuccess": false,
+        "nativeSubmit": true,
+        "fieldFraction": 0.8421052631578947,
+        "exactFields": 16
+      }
+    },
+    {
+      "caseId": 36,
+      "whole": {
+        "fullSuccess": false,
+        "nativeSubmit": true,
+        "fieldFraction": 0.8947368421052632,
+        "exactFields": 17
+      },
+      "relay": {
+        "fullSuccess": false,
+        "nativeSubmit": true,
+        "fieldFraction": 0.8947368421052632,
+        "exactFields": 17
+      },
+      "privilegedExpert": {
+        "fullSuccess": true,
+        "nativeSubmit": true,
+        "fieldFraction": 1.0,
+        "exactFields": 19
+      },
+      "assigned": {
+        "fullSuccess": false,
+        "nativeSubmit": true,
+        "fieldFraction": 0.8947368421052632,
+        "exactFields": 17
+      }
+    },
+    {
+      "caseId": 25,
+      "whole": {
+        "fullSuccess": false,
+        "nativeSubmit": false,
+        "fieldFraction": 0.3684210526315789,
+        "exactFields": 7
+      },
+      "relay": {
+        "fullSuccess": false,
+        "nativeSubmit": false,
+        "fieldFraction": 0.3684210526315789,
+        "exactFields": 7
+      },
+      "privilegedExpert": {
+        "fullSuccess": true,
+        "nativeSubmit": true,
+        "fieldFraction": 1.0,
+        "exactFields": 19
+      },
+      "assigned": {
+        "fullSuccess": false,
+        "nativeSubmit": true,
+        "fieldFraction": 0.8947368421052632,
+        "exactFields": 17
+      }
+    },
+    {
+      "caseId": 50,
+      "whole": {
+        "fullSuccess": false,
+        "nativeSubmit": true,
+        "fieldFraction": 0.8947368421052632,
+        "exactFields": 17
+      },
+      "relay": {
+        "fullSuccess": false,
+        "nativeSubmit": false,
+        "fieldFraction": 0.8947368421052632,
+        "exactFields": 17
+      },
+      "privilegedExpert": {
+        "fullSuccess": true,
+        "nativeSubmit": true,
+        "fieldFraction": 1.0,
+        "exactFields": 19
+      },
+      "assigned": {
+        "fullSuccess": false,
+        "nativeSubmit": true,
+        "fieldFraction": 0.8947368421052632,
+        "exactFields": 17
+      }
+    },
+    {
+      "caseId": 41,
+      "whole": {
+        "fullSuccess": false,
+        "nativeSubmit": false,
+        "fieldFraction": 0.3157894736842105,
+        "exactFields": 6
+      },
+      "relay": {
+        "fullSuccess": false,
+        "nativeSubmit": true,
+        "fieldFraction": 0.8947368421052632,
+        "exactFields": 17
+      },
+      "privilegedExpert": {
+        "fullSuccess": true,
+        "nativeSubmit": true,
+        "fieldFraction": 1.0,
+        "exactFields": 19
+      },
+      "assigned": {
+        "fullSuccess": false,
+        "nativeSubmit": true,
+        "fieldFraction": 0.8947368421052632,
+        "exactFields": 17
+      }
+    }
+  ]
+}
