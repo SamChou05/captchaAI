@@ -1,0 +1,4946 @@
+{
+  "designHash": "84a149c4c9fcf5fb",
+  "trainingApplicants": 23,
+  "trainingAnchorWords": {
+    "Full Name": 29,
+    "Email Address": 23,
+    "Phone Number": 23,
+    "Date of Birth": 20,
+    "Street Address": 23,
+    "City": 24,
+    "State": 23,
+    "ZIP Code": 22,
+    "Current Employer": 23,
+    "Job Title": 23,
+    "Monthly Income (USD)": 23,
+    "Length of Employment": 17,
+    "Preferred Move-in Date": 22,
+    "Preferred Lease Term": 23,
+    "Maximum Monthly Rent (USD)": 22,
+    "Preferred Area": 23,
+    "Do you have any pets?": 26,
+    "If yes, please describe your pets": 30,
+    "Additional Comments": 18
+  },
+  "publicHeldOut": {
+    "applicants": 23,
+    "sourceCoverageByField": {
+      "Full Name": {
+        "references": 23,
+        "eligible": 23,
+        "anyFlaggedLookalike": 0,
+        "multipleEligibleOccurrences": 2
+      },
+      "Email Address": {
+        "references": 23,
+        "eligible": 23,
+        "anyFlaggedLookalike": 0,
+        "multipleEligibleOccurrences": 0
+      },
+      "Phone Number": {
+        "references": 23,
+        "eligible": 23,
+        "anyFlaggedLookalike": 0,
+        "multipleEligibleOccurrences": 0
+      },
+      "Date of Birth": {
+        "references": 23,
+        "eligible": 22,
+        "anyFlaggedLookalike": 0,
+        "multipleEligibleOccurrences": 0,
+        "no-supported-source-span": 1
+      },
+      "Street Address": {
+        "references": 23,
+        "eligible": 23,
+        "anyFlaggedLookalike": 0,
+        "multipleEligibleOccurrences": 0
+      },
+      "City": {
+        "references": 23,
+        "eligible": 23,
+        "anyFlaggedLookalike": 0,
+        "multipleEligibleOccurrences": 0
+      },
+      "State": {
+        "references": 23,
+        "eligible": 23,
+        "anyFlaggedLookalike": 0,
+        "multipleEligibleOccurrences": 0
+      },
+      "ZIP Code": {
+        "references": 23,
+        "eligible": 23,
+        "anyFlaggedLookalike": 0,
+        "multipleEligibleOccurrences": 0
+      },
+      "Current Employer": {
+        "references": 23,
+        "eligible": 23,
+        "anyFlaggedLookalike": 0,
+        "multipleEligibleOccurrences": 0
+      },
+      "Job Title": {
+        "references": 23,
+        "eligible": 23,
+        "anyFlaggedLookalike": 0,
+        "multipleEligibleOccurrences": 0
+      },
+      "Monthly Income (USD)": {
+        "references": 23,
+        "eligible": 23,
+        "anyFlaggedLookalike": 0,
+        "multipleEligibleOccurrences": 0
+      },
+      "Length of Employment": {
+        "references": 23,
+        "lookalike-without-qualified-evidence": 10,
+        "anyFlaggedLookalike": 13,
+        "multipleEligibleOccurrences": 0,
+        "eligible": 13
+      },
+      "Preferred Move-in Date": {
+        "references": 23,
+        "eligible": 23,
+        "anyFlaggedLookalike": 0,
+        "multipleEligibleOccurrences": 0
+      },
+      "Preferred Lease Term": {
+        "references": 23,
+        "eligible": 23,
+        "anyFlaggedLookalike": 6,
+        "multipleEligibleOccurrences": 0
+      },
+      "Maximum Monthly Rent (USD)": {
+        "references": 23,
+        "eligible": 20,
+        "anyFlaggedLookalike": 3,
+        "multipleEligibleOccurrences": 0,
+        "lookalike-without-qualified-evidence": 3
+      },
+      "Preferred Area": {
+        "references": 23,
+        "eligible": 23,
+        "anyFlaggedLookalike": 0,
+        "multipleEligibleOccurrences": 0
+      },
+      "Do you have any pets?": {
+        "references": 23,
+        "no-supported-source-span": 4,
+        "anyFlaggedLookalike": 3,
+        "multipleEligibleOccurrences": 10,
+        "eligible": 18,
+        "lookalike-without-qualified-evidence": 1
+      },
+      "If yes, please describe your pets": {
+        "references": 23,
+        "eligible": 23,
+        "anyFlaggedLookalike": 2,
+        "multipleEligibleOccurrences": 10
+      },
+      "Additional Comments": {
+        "references": 23,
+        "eligible": 18,
+        "anyFlaggedLookalike": 0,
+        "multipleEligibleOccurrences": 0,
+        "no-supported-source-span": 5
+      }
+    },
+    "results": {
+      "10": {
+        "methods": {
+          "lead": {
+            "twoFieldJobs": 207,
+            "bothPresent": 6,
+            "bothFraction": 0.028985507246376812,
+            "bothAvailableInFull": 188,
+            "bothFractionWhenAvailableInFull": 0.031914893617021274,
+            "singleFieldJobs": 23,
+            "singletonPresent": 0,
+            "allRequestedFieldValues": 437,
+            "presentFieldValues": 44,
+            "sourceWordsPerJob": {
+              "n": 230,
+              "min": 10,
+              "mean": 10.0,
+              "median": 10.0,
+              "p90NearestRank": 10,
+              "max": 10
+            },
+            "labelAndOptionWordsPerJob": {
+              "n": 230,
+              "min": 2,
+              "mean": 5.8,
+              "median": 4.5,
+              "p90NearestRank": 12,
+              "max": 13
+            },
+            "visibleWordsPerJob": {
+              "n": 230,
+              "min": 12,
+              "mean": 15.8,
+              "median": 14.5,
+              "p90NearestRank": 22,
+              "max": 23
+            },
+            "fieldHits": {
+              "Full Name": 23,
+              "Email Address": 2,
+              "Phone Number": 0,
+              "Date of Birth": 7,
+              "Street Address": 7,
+              "City": 4,
+              "State": 1,
+              "ZIP Code": 0,
+              "Current Employer": 0,
+              "Job Title": 0,
+              "Monthly Income (USD)": 0,
+              "Length of Employment": 0,
+              "Preferred Move-in Date": 0,
+              "Preferred Lease Term": 0,
+              "Maximum Monthly Rent (USD)": 0,
+              "Preferred Area": 0,
+              "Do you have any pets?": 0,
+              "If yes, please describe your pets": 0,
+              "Additional Comments": 0
+            },
+            "pairResults": [
+              {
+                "labels": [
+                  "Full Name",
+                  "Email Address"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 2
+              },
+              {
+                "labels": [
+                  "Phone Number",
+                  "Date of Birth"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Street Address",
+                  "City"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 4
+              },
+              {
+                "labels": [
+                  "State",
+                  "ZIP Code"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Current Employer",
+                  "Job Title"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Monthly Income (USD)",
+                  "Length of Employment"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Preferred Move-in Date",
+                  "Preferred Lease Term"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Maximum Monthly Rent (USD)",
+                  "Preferred Area"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Do you have any pets?",
+                  "If yes, please describe your pets"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Additional Comments"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 0
+              }
+            ]
+          },
+          "selector": {
+            "twoFieldJobs": 207,
+            "bothPresent": 107,
+            "bothFraction": 0.5169082125603864,
+            "bothAvailableInFull": 188,
+            "bothFractionWhenAvailableInFull": 0.5691489361702128,
+            "singleFieldJobs": 23,
+            "singletonPresent": 11,
+            "allRequestedFieldValues": 437,
+            "presentFieldValues": 299,
+            "sourceWordsPerJob": {
+              "n": 230,
+              "min": 5,
+              "mean": 8.486956521739131,
+              "median": 10.0,
+              "p90NearestRank": 10,
+              "max": 10
+            },
+            "labelAndOptionWordsPerJob": {
+              "n": 230,
+              "min": 2,
+              "mean": 5.8,
+              "median": 4.5,
+              "p90NearestRank": 12,
+              "max": 13
+            },
+            "visibleWordsPerJob": {
+              "n": 230,
+              "min": 8,
+              "mean": 14.28695652173913,
+              "median": 14.0,
+              "p90NearestRank": 22,
+              "max": 23
+            },
+            "fieldHits": {
+              "Full Name": 21,
+              "Email Address": 23,
+              "Phone Number": 23,
+              "Date of Birth": 14,
+              "Street Address": 10,
+              "City": 23,
+              "State": 23,
+              "ZIP Code": 20,
+              "Current Employer": 19,
+              "Job Title": 22,
+              "Monthly Income (USD)": 18,
+              "Length of Employment": 2,
+              "Preferred Move-in Date": 9,
+              "Preferred Lease Term": 3,
+              "Maximum Monthly Rent (USD)": 14,
+              "Preferred Area": 18,
+              "Do you have any pets?": 11,
+              "If yes, please describe your pets": 15,
+              "Additional Comments": 11
+            },
+            "pairResults": [
+              {
+                "labels": [
+                  "Full Name",
+                  "Email Address"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 21
+              },
+              {
+                "labels": [
+                  "Phone Number",
+                  "Date of Birth"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 14
+              },
+              {
+                "labels": [
+                  "Street Address",
+                  "City"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 10
+              },
+              {
+                "labels": [
+                  "State",
+                  "ZIP Code"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 20
+              },
+              {
+                "labels": [
+                  "Current Employer",
+                  "Job Title"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 18
+              },
+              {
+                "labels": [
+                  "Monthly Income (USD)",
+                  "Length of Employment"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 1
+              },
+              {
+                "labels": [
+                  "Preferred Move-in Date",
+                  "Preferred Lease Term"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 1
+              },
+              {
+                "labels": [
+                  "Maximum Monthly Rent (USD)",
+                  "Preferred Area"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 11
+              },
+              {
+                "labels": [
+                  "Do you have any pets?",
+                  "If yes, please describe your pets"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 11
+              },
+              {
+                "labels": [
+                  "Additional Comments"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 11
+              }
+            ]
+          },
+          "oracle": {
+            "twoFieldJobs": 207,
+            "bothPresent": 181,
+            "bothFraction": 0.8743961352657005,
+            "bothAvailableInFull": 188,
+            "bothFractionWhenAvailableInFull": 0.9627659574468085,
+            "singleFieldJobs": 23,
+            "singletonPresent": 18,
+            "allRequestedFieldValues": 437,
+            "presentFieldValues": 406,
+            "sourceWordsPerJob": {
+              "n": 230,
+              "min": 0,
+              "mean": 4.473913043478261,
+              "median": 4.0,
+              "p90NearestRank": 7,
+              "max": 10
+            },
+            "labelAndOptionWordsPerJob": {
+              "n": 230,
+              "min": 2,
+              "mean": 5.8,
+              "median": 4.5,
+              "p90NearestRank": 12,
+              "max": 13
+            },
+            "visibleWordsPerJob": {
+              "n": 230,
+              "min": 2,
+              "mean": 10.273913043478261,
+              "median": 9.0,
+              "p90NearestRank": 18,
+              "max": 22
+            },
+            "fieldHits": {
+              "Full Name": 23,
+              "Email Address": 23,
+              "Phone Number": 23,
+              "Date of Birth": 22,
+              "Street Address": 23,
+              "City": 23,
+              "State": 23,
+              "ZIP Code": 23,
+              "Current Employer": 23,
+              "Job Title": 23,
+              "Monthly Income (USD)": 23,
+              "Length of Employment": 10,
+              "Preferred Move-in Date": 19,
+              "Preferred Lease Term": 23,
+              "Maximum Monthly Rent (USD)": 20,
+              "Preferred Area": 23,
+              "Do you have any pets?": 18,
+              "If yes, please describe your pets": 23,
+              "Additional Comments": 18
+            },
+            "pairResults": [
+              {
+                "labels": [
+                  "Full Name",
+                  "Email Address"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "Phone Number",
+                  "Date of Birth"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 22
+              },
+              {
+                "labels": [
+                  "Street Address",
+                  "City"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "State",
+                  "ZIP Code"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "Current Employer",
+                  "Job Title"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "Monthly Income (USD)",
+                  "Length of Employment"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 10
+              },
+              {
+                "labels": [
+                  "Preferred Move-in Date",
+                  "Preferred Lease Term"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 19
+              },
+              {
+                "labels": [
+                  "Maximum Monthly Rent (USD)",
+                  "Preferred Area"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 20
+              },
+              {
+                "labels": [
+                  "Do you have any pets?",
+                  "If yes, please describe your pets"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 18
+              },
+              {
+                "labels": [
+                  "Additional Comments"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 18
+              }
+            ]
+          },
+          "full": {
+            "twoFieldJobs": 207,
+            "bothPresent": 188,
+            "bothFraction": 0.9082125603864735,
+            "bothAvailableInFull": 188,
+            "bothFractionWhenAvailableInFull": 1.0,
+            "singleFieldJobs": 23,
+            "singletonPresent": 18,
+            "allRequestedFieldValues": 437,
+            "presentFieldValues": 413,
+            "sourceWordsPerJob": {
+              "n": 230,
+              "min": 106,
+              "mean": 138.6086956521739,
+              "median": 131.0,
+              "p90NearestRank": 164,
+              "max": 183
+            },
+            "labelAndOptionWordsPerJob": {
+              "n": 230,
+              "min": 2,
+              "mean": 5.8,
+              "median": 4.5,
+              "p90NearestRank": 12,
+              "max": 13
+            },
+            "visibleWordsPerJob": {
+              "n": 230,
+              "min": 108,
+              "mean": 144.40869565217392,
+              "median": 137.0,
+              "p90NearestRank": 170,
+              "max": 196
+            },
+            "fieldHits": {
+              "Full Name": 23,
+              "Email Address": 23,
+              "Phone Number": 23,
+              "Date of Birth": 22,
+              "Street Address": 23,
+              "City": 23,
+              "State": 23,
+              "ZIP Code": 23,
+              "Current Employer": 23,
+              "Job Title": 23,
+              "Monthly Income (USD)": 23,
+              "Length of Employment": 13,
+              "Preferred Move-in Date": 23,
+              "Preferred Lease Term": 23,
+              "Maximum Monthly Rent (USD)": 20,
+              "Preferred Area": 23,
+              "Do you have any pets?": 18,
+              "If yes, please describe your pets": 23,
+              "Additional Comments": 18
+            },
+            "pairResults": [
+              {
+                "labels": [
+                  "Full Name",
+                  "Email Address"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "Phone Number",
+                  "Date of Birth"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 22
+              },
+              {
+                "labels": [
+                  "Street Address",
+                  "City"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "State",
+                  "ZIP Code"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "Current Employer",
+                  "Job Title"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "Monthly Income (USD)",
+                  "Length of Employment"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 13
+              },
+              {
+                "labels": [
+                  "Preferred Move-in Date",
+                  "Preferred Lease Term"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "Maximum Monthly Rent (USD)",
+                  "Preferred Area"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 20
+              },
+              {
+                "labels": [
+                  "Do you have any pets?",
+                  "If yes, please describe your pets"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 18
+              },
+              {
+                "labels": [
+                  "Additional Comments"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 18
+              }
+            ]
+          }
+        }
+      },
+      "20": {
+        "methods": {
+          "lead": {
+            "twoFieldJobs": 207,
+            "bothPresent": 26,
+            "bothFraction": 0.12560386473429952,
+            "bothAvailableInFull": 188,
+            "bothFractionWhenAvailableInFull": 0.13829787234042554,
+            "singleFieldJobs": 23,
+            "singletonPresent": 0,
+            "allRequestedFieldValues": 437,
+            "presentFieldValues": 82,
+            "sourceWordsPerJob": {
+              "n": 230,
+              "min": 20,
+              "mean": 20.0,
+              "median": 20.0,
+              "p90NearestRank": 20,
+              "max": 20
+            },
+            "labelAndOptionWordsPerJob": {
+              "n": 230,
+              "min": 2,
+              "mean": 5.8,
+              "median": 4.5,
+              "p90NearestRank": 12,
+              "max": 13
+            },
+            "visibleWordsPerJob": {
+              "n": 230,
+              "min": 22,
+              "mean": 25.8,
+              "median": 24.5,
+              "p90NearestRank": 32,
+              "max": 33
+            },
+            "fieldHits": {
+              "Full Name": 23,
+              "Email Address": 4,
+              "Phone Number": 2,
+              "Date of Birth": 10,
+              "Street Address": 10,
+              "City": 10,
+              "State": 10,
+              "ZIP Code": 10,
+              "Current Employer": 0,
+              "Job Title": 0,
+              "Monthly Income (USD)": 0,
+              "Length of Employment": 0,
+              "Preferred Move-in Date": 0,
+              "Preferred Lease Term": 0,
+              "Maximum Monthly Rent (USD)": 0,
+              "Preferred Area": 3,
+              "Do you have any pets?": 0,
+              "If yes, please describe your pets": 0,
+              "Additional Comments": 0
+            },
+            "pairResults": [
+              {
+                "labels": [
+                  "Full Name",
+                  "Email Address"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 4
+              },
+              {
+                "labels": [
+                  "Phone Number",
+                  "Date of Birth"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 2
+              },
+              {
+                "labels": [
+                  "Street Address",
+                  "City"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 10
+              },
+              {
+                "labels": [
+                  "State",
+                  "ZIP Code"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 10
+              },
+              {
+                "labels": [
+                  "Current Employer",
+                  "Job Title"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Monthly Income (USD)",
+                  "Length of Employment"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Preferred Move-in Date",
+                  "Preferred Lease Term"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Maximum Monthly Rent (USD)",
+                  "Preferred Area"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Do you have any pets?",
+                  "If yes, please describe your pets"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Additional Comments"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 0
+              }
+            ]
+          },
+          "selector": {
+            "twoFieldJobs": 207,
+            "bothPresent": 149,
+            "bothFraction": 0.7198067632850241,
+            "bothAvailableInFull": 188,
+            "bothFractionWhenAvailableInFull": 0.7925531914893617,
+            "singleFieldJobs": 23,
+            "singletonPresent": 13,
+            "allRequestedFieldValues": 437,
+            "presentFieldValues": 357,
+            "sourceWordsPerJob": {
+              "n": 230,
+              "min": 10,
+              "mean": 15.73913043478261,
+              "median": 16.5,
+              "p90NearestRank": 20,
+              "max": 20
+            },
+            "labelAndOptionWordsPerJob": {
+              "n": 230,
+              "min": 2,
+              "mean": 5.8,
+              "median": 4.5,
+              "p90NearestRank": 12,
+              "max": 13
+            },
+            "visibleWordsPerJob": {
+              "n": 230,
+              "min": 13,
+              "mean": 21.53913043478261,
+              "median": 22.5,
+              "p90NearestRank": 26,
+              "max": 33
+            },
+            "fieldHits": {
+              "Full Name": 22,
+              "Email Address": 23,
+              "Phone Number": 23,
+              "Date of Birth": 18,
+              "Street Address": 21,
+              "City": 23,
+              "State": 23,
+              "ZIP Code": 23,
+              "Current Employer": 22,
+              "Job Title": 21,
+              "Monthly Income (USD)": 16,
+              "Length of Employment": 10,
+              "Preferred Move-in Date": 14,
+              "Preferred Lease Term": 13,
+              "Maximum Monthly Rent (USD)": 17,
+              "Preferred Area": 21,
+              "Do you have any pets?": 14,
+              "If yes, please describe your pets": 20,
+              "Additional Comments": 13
+            },
+            "pairResults": [
+              {
+                "labels": [
+                  "Full Name",
+                  "Email Address"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 22
+              },
+              {
+                "labels": [
+                  "Phone Number",
+                  "Date of Birth"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 18
+              },
+              {
+                "labels": [
+                  "Street Address",
+                  "City"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 21
+              },
+              {
+                "labels": [
+                  "State",
+                  "ZIP Code"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "Current Employer",
+                  "Job Title"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 20
+              },
+              {
+                "labels": [
+                  "Monthly Income (USD)",
+                  "Length of Employment"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 8
+              },
+              {
+                "labels": [
+                  "Preferred Move-in Date",
+                  "Preferred Lease Term"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 6
+              },
+              {
+                "labels": [
+                  "Maximum Monthly Rent (USD)",
+                  "Preferred Area"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 17
+              },
+              {
+                "labels": [
+                  "Do you have any pets?",
+                  "If yes, please describe your pets"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 14
+              },
+              {
+                "labels": [
+                  "Additional Comments"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 13
+              }
+            ]
+          },
+          "oracle": {
+            "twoFieldJobs": 207,
+            "bothPresent": 188,
+            "bothFraction": 0.9082125603864735,
+            "bothAvailableInFull": 188,
+            "bothFractionWhenAvailableInFull": 1.0,
+            "singleFieldJobs": 23,
+            "singletonPresent": 18,
+            "allRequestedFieldValues": 437,
+            "presentFieldValues": 413,
+            "sourceWordsPerJob": {
+              "n": 230,
+              "min": 0,
+              "mean": 4.71304347826087,
+              "median": 4.0,
+              "p90NearestRank": 8,
+              "max": 13
+            },
+            "labelAndOptionWordsPerJob": {
+              "n": 230,
+              "min": 2,
+              "mean": 5.8,
+              "median": 4.5,
+              "p90NearestRank": 12,
+              "max": 13
+            },
+            "visibleWordsPerJob": {
+              "n": 230,
+              "min": 2,
+              "mean": 10.513043478260869,
+              "median": 9.0,
+              "p90NearestRank": 18,
+              "max": 25
+            },
+            "fieldHits": {
+              "Full Name": 23,
+              "Email Address": 23,
+              "Phone Number": 23,
+              "Date of Birth": 22,
+              "Street Address": 23,
+              "City": 23,
+              "State": 23,
+              "ZIP Code": 23,
+              "Current Employer": 23,
+              "Job Title": 23,
+              "Monthly Income (USD)": 23,
+              "Length of Employment": 13,
+              "Preferred Move-in Date": 23,
+              "Preferred Lease Term": 23,
+              "Maximum Monthly Rent (USD)": 20,
+              "Preferred Area": 23,
+              "Do you have any pets?": 18,
+              "If yes, please describe your pets": 23,
+              "Additional Comments": 18
+            },
+            "pairResults": [
+              {
+                "labels": [
+                  "Full Name",
+                  "Email Address"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "Phone Number",
+                  "Date of Birth"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 22
+              },
+              {
+                "labels": [
+                  "Street Address",
+                  "City"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "State",
+                  "ZIP Code"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "Current Employer",
+                  "Job Title"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "Monthly Income (USD)",
+                  "Length of Employment"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 13
+              },
+              {
+                "labels": [
+                  "Preferred Move-in Date",
+                  "Preferred Lease Term"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "Maximum Monthly Rent (USD)",
+                  "Preferred Area"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 20
+              },
+              {
+                "labels": [
+                  "Do you have any pets?",
+                  "If yes, please describe your pets"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 18
+              },
+              {
+                "labels": [
+                  "Additional Comments"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 18
+              }
+            ]
+          },
+          "full": {
+            "twoFieldJobs": 207,
+            "bothPresent": 188,
+            "bothFraction": 0.9082125603864735,
+            "bothAvailableInFull": 188,
+            "bothFractionWhenAvailableInFull": 1.0,
+            "singleFieldJobs": 23,
+            "singletonPresent": 18,
+            "allRequestedFieldValues": 437,
+            "presentFieldValues": 413,
+            "sourceWordsPerJob": {
+              "n": 230,
+              "min": 106,
+              "mean": 138.6086956521739,
+              "median": 131.0,
+              "p90NearestRank": 164,
+              "max": 183
+            },
+            "labelAndOptionWordsPerJob": {
+              "n": 230,
+              "min": 2,
+              "mean": 5.8,
+              "median": 4.5,
+              "p90NearestRank": 12,
+              "max": 13
+            },
+            "visibleWordsPerJob": {
+              "n": 230,
+              "min": 108,
+              "mean": 144.40869565217392,
+              "median": 137.0,
+              "p90NearestRank": 170,
+              "max": 196
+            },
+            "fieldHits": {
+              "Full Name": 23,
+              "Email Address": 23,
+              "Phone Number": 23,
+              "Date of Birth": 22,
+              "Street Address": 23,
+              "City": 23,
+              "State": 23,
+              "ZIP Code": 23,
+              "Current Employer": 23,
+              "Job Title": 23,
+              "Monthly Income (USD)": 23,
+              "Length of Employment": 13,
+              "Preferred Move-in Date": 23,
+              "Preferred Lease Term": 23,
+              "Maximum Monthly Rent (USD)": 20,
+              "Preferred Area": 23,
+              "Do you have any pets?": 18,
+              "If yes, please describe your pets": 23,
+              "Additional Comments": 18
+            },
+            "pairResults": [
+              {
+                "labels": [
+                  "Full Name",
+                  "Email Address"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "Phone Number",
+                  "Date of Birth"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 22
+              },
+              {
+                "labels": [
+                  "Street Address",
+                  "City"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "State",
+                  "ZIP Code"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "Current Employer",
+                  "Job Title"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "Monthly Income (USD)",
+                  "Length of Employment"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 13
+              },
+              {
+                "labels": [
+                  "Preferred Move-in Date",
+                  "Preferred Lease Term"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "Maximum Monthly Rent (USD)",
+                  "Preferred Area"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 20
+              },
+              {
+                "labels": [
+                  "Do you have any pets?",
+                  "If yes, please describe your pets"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 18
+              },
+              {
+                "labels": [
+                  "Additional Comments"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 18
+              }
+            ]
+          }
+        }
+      },
+      "30": {
+        "methods": {
+          "lead": {
+            "twoFieldJobs": 207,
+            "bothPresent": 50,
+            "bothFraction": 0.24154589371980675,
+            "bothAvailableInFull": 188,
+            "bothFractionWhenAvailableInFull": 0.26595744680851063,
+            "singleFieldJobs": 23,
+            "singletonPresent": 0,
+            "allRequestedFieldValues": 437,
+            "presentFieldValues": 130,
+            "sourceWordsPerJob": {
+              "n": 230,
+              "min": 30,
+              "mean": 30.0,
+              "median": 30.0,
+              "p90NearestRank": 30,
+              "max": 30
+            },
+            "labelAndOptionWordsPerJob": {
+              "n": 230,
+              "min": 2,
+              "mean": 5.8,
+              "median": 4.5,
+              "p90NearestRank": 12,
+              "max": 13
+            },
+            "visibleWordsPerJob": {
+              "n": 230,
+              "min": 32,
+              "mean": 35.8,
+              "median": 34.5,
+              "p90NearestRank": 42,
+              "max": 43
+            },
+            "fieldHits": {
+              "Full Name": 23,
+              "Email Address": 11,
+              "Phone Number": 7,
+              "Date of Birth": 16,
+              "Street Address": 18,
+              "City": 18,
+              "State": 17,
+              "ZIP Code": 16,
+              "Current Employer": 1,
+              "Job Title": 0,
+              "Monthly Income (USD)": 0,
+              "Length of Employment": 0,
+              "Preferred Move-in Date": 0,
+              "Preferred Lease Term": 0,
+              "Maximum Monthly Rent (USD)": 0,
+              "Preferred Area": 3,
+              "Do you have any pets?": 0,
+              "If yes, please describe your pets": 0,
+              "Additional Comments": 0
+            },
+            "pairResults": [
+              {
+                "labels": [
+                  "Full Name",
+                  "Email Address"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 11
+              },
+              {
+                "labels": [
+                  "Phone Number",
+                  "Date of Birth"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 5
+              },
+              {
+                "labels": [
+                  "Street Address",
+                  "City"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 18
+              },
+              {
+                "labels": [
+                  "State",
+                  "ZIP Code"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 16
+              },
+              {
+                "labels": [
+                  "Current Employer",
+                  "Job Title"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Monthly Income (USD)",
+                  "Length of Employment"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Preferred Move-in Date",
+                  "Preferred Lease Term"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Maximum Monthly Rent (USD)",
+                  "Preferred Area"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Do you have any pets?",
+                  "If yes, please describe your pets"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Additional Comments"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 0
+              }
+            ]
+          },
+          "selector": {
+            "twoFieldJobs": 207,
+            "bothPresent": 159,
+            "bothFraction": 0.7681159420289855,
+            "bothAvailableInFull": 188,
+            "bothFractionWhenAvailableInFull": 0.8457446808510638,
+            "singleFieldJobs": 23,
+            "singletonPresent": 16,
+            "allRequestedFieldValues": 437,
+            "presentFieldValues": 377,
+            "sourceWordsPerJob": {
+              "n": 230,
+              "min": 15,
+              "mean": 22.121739130434783,
+              "median": 21.0,
+              "p90NearestRank": 30,
+              "max": 30
+            },
+            "labelAndOptionWordsPerJob": {
+              "n": 230,
+              "min": 2,
+              "mean": 5.8,
+              "median": 4.5,
+              "p90NearestRank": 12,
+              "max": 13
+            },
+            "visibleWordsPerJob": {
+              "n": 230,
+              "min": 18,
+              "mean": 27.921739130434784,
+              "median": 29.0,
+              "p90NearestRank": 35,
+              "max": 42
+            },
+            "fieldHits": {
+              "Full Name": 23,
+              "Email Address": 23,
+              "Phone Number": 23,
+              "Date of Birth": 20,
+              "Street Address": 23,
+              "City": 23,
+              "State": 23,
+              "ZIP Code": 21,
+              "Current Employer": 22,
+              "Job Title": 22,
+              "Monthly Income (USD)": 19,
+              "Length of Employment": 11,
+              "Preferred Move-in Date": 20,
+              "Preferred Lease Term": 14,
+              "Maximum Monthly Rent (USD)": 19,
+              "Preferred Area": 21,
+              "Do you have any pets?": 14,
+              "If yes, please describe your pets": 20,
+              "Additional Comments": 16
+            },
+            "pairResults": [
+              {
+                "labels": [
+                  "Full Name",
+                  "Email Address"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "Phone Number",
+                  "Date of Birth"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 20
+              },
+              {
+                "labels": [
+                  "Street Address",
+                  "City"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "State",
+                  "ZIP Code"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 21
+              },
+              {
+                "labels": [
+                  "Current Employer",
+                  "Job Title"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 21
+              },
+              {
+                "labels": [
+                  "Monthly Income (USD)",
+                  "Length of Employment"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 9
+              },
+              {
+                "labels": [
+                  "Preferred Move-in Date",
+                  "Preferred Lease Term"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 11
+              },
+              {
+                "labels": [
+                  "Maximum Monthly Rent (USD)",
+                  "Preferred Area"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 17
+              },
+              {
+                "labels": [
+                  "Do you have any pets?",
+                  "If yes, please describe your pets"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 14
+              },
+              {
+                "labels": [
+                  "Additional Comments"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 16
+              }
+            ]
+          },
+          "oracle": {
+            "twoFieldJobs": 207,
+            "bothPresent": 188,
+            "bothFraction": 0.9082125603864735,
+            "bothAvailableInFull": 188,
+            "bothFractionWhenAvailableInFull": 1.0,
+            "singleFieldJobs": 23,
+            "singletonPresent": 18,
+            "allRequestedFieldValues": 437,
+            "presentFieldValues": 413,
+            "sourceWordsPerJob": {
+              "n": 230,
+              "min": 0,
+              "mean": 4.71304347826087,
+              "median": 4.0,
+              "p90NearestRank": 8,
+              "max": 13
+            },
+            "labelAndOptionWordsPerJob": {
+              "n": 230,
+              "min": 2,
+              "mean": 5.8,
+              "median": 4.5,
+              "p90NearestRank": 12,
+              "max": 13
+            },
+            "visibleWordsPerJob": {
+              "n": 230,
+              "min": 2,
+              "mean": 10.513043478260869,
+              "median": 9.0,
+              "p90NearestRank": 18,
+              "max": 25
+            },
+            "fieldHits": {
+              "Full Name": 23,
+              "Email Address": 23,
+              "Phone Number": 23,
+              "Date of Birth": 22,
+              "Street Address": 23,
+              "City": 23,
+              "State": 23,
+              "ZIP Code": 23,
+              "Current Employer": 23,
+              "Job Title": 23,
+              "Monthly Income (USD)": 23,
+              "Length of Employment": 13,
+              "Preferred Move-in Date": 23,
+              "Preferred Lease Term": 23,
+              "Maximum Monthly Rent (USD)": 20,
+              "Preferred Area": 23,
+              "Do you have any pets?": 18,
+              "If yes, please describe your pets": 23,
+              "Additional Comments": 18
+            },
+            "pairResults": [
+              {
+                "labels": [
+                  "Full Name",
+                  "Email Address"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "Phone Number",
+                  "Date of Birth"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 22
+              },
+              {
+                "labels": [
+                  "Street Address",
+                  "City"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "State",
+                  "ZIP Code"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "Current Employer",
+                  "Job Title"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "Monthly Income (USD)",
+                  "Length of Employment"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 13
+              },
+              {
+                "labels": [
+                  "Preferred Move-in Date",
+                  "Preferred Lease Term"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "Maximum Monthly Rent (USD)",
+                  "Preferred Area"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 20
+              },
+              {
+                "labels": [
+                  "Do you have any pets?",
+                  "If yes, please describe your pets"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 18
+              },
+              {
+                "labels": [
+                  "Additional Comments"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 18
+              }
+            ]
+          },
+          "full": {
+            "twoFieldJobs": 207,
+            "bothPresent": 188,
+            "bothFraction": 0.9082125603864735,
+            "bothAvailableInFull": 188,
+            "bothFractionWhenAvailableInFull": 1.0,
+            "singleFieldJobs": 23,
+            "singletonPresent": 18,
+            "allRequestedFieldValues": 437,
+            "presentFieldValues": 413,
+            "sourceWordsPerJob": {
+              "n": 230,
+              "min": 106,
+              "mean": 138.6086956521739,
+              "median": 131.0,
+              "p90NearestRank": 164,
+              "max": 183
+            },
+            "labelAndOptionWordsPerJob": {
+              "n": 230,
+              "min": 2,
+              "mean": 5.8,
+              "median": 4.5,
+              "p90NearestRank": 12,
+              "max": 13
+            },
+            "visibleWordsPerJob": {
+              "n": 230,
+              "min": 108,
+              "mean": 144.40869565217392,
+              "median": 137.0,
+              "p90NearestRank": 170,
+              "max": 196
+            },
+            "fieldHits": {
+              "Full Name": 23,
+              "Email Address": 23,
+              "Phone Number": 23,
+              "Date of Birth": 22,
+              "Street Address": 23,
+              "City": 23,
+              "State": 23,
+              "ZIP Code": 23,
+              "Current Employer": 23,
+              "Job Title": 23,
+              "Monthly Income (USD)": 23,
+              "Length of Employment": 13,
+              "Preferred Move-in Date": 23,
+              "Preferred Lease Term": 23,
+              "Maximum Monthly Rent (USD)": 20,
+              "Preferred Area": 23,
+              "Do you have any pets?": 18,
+              "If yes, please describe your pets": 23,
+              "Additional Comments": 18
+            },
+            "pairResults": [
+              {
+                "labels": [
+                  "Full Name",
+                  "Email Address"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "Phone Number",
+                  "Date of Birth"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 22
+              },
+              {
+                "labels": [
+                  "Street Address",
+                  "City"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "State",
+                  "ZIP Code"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "Current Employer",
+                  "Job Title"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "Monthly Income (USD)",
+                  "Length of Employment"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 13
+              },
+              {
+                "labels": [
+                  "Preferred Move-in Date",
+                  "Preferred Lease Term"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "Maximum Monthly Rent (USD)",
+                  "Preferred Area"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 20
+              },
+              {
+                "labels": [
+                  "Do you have any pets?",
+                  "If yes, please describe your pets"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 18
+              },
+              {
+                "labels": [
+                  "Additional Comments"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 18
+              }
+            ]
+          }
+        },
+        "pairedApplicants": {
+          "selectorMinusLead": {
+            "difference": 0.5265700483091788,
+            "pairedApplicantPercentile95": [
+              0.4734299516908212,
+              0.5748792270531401
+            ]
+          },
+          "oracleMinusSelector": {
+            "difference": 0.14009661835748793,
+            "pairedApplicantPercentile95": [
+              0.10144927536231885,
+              0.18357487922705315
+            ]
+          }
+        }
+      },
+      "50": {
+        "methods": {
+          "lead": {
+            "twoFieldJobs": 207,
+            "bothPresent": 93,
+            "bothFraction": 0.4492753623188406,
+            "bothAvailableInFull": 188,
+            "bothFractionWhenAvailableInFull": 0.4946808510638298,
+            "singleFieldJobs": 23,
+            "singletonPresent": 0,
+            "allRequestedFieldValues": 437,
+            "presentFieldValues": 212,
+            "sourceWordsPerJob": {
+              "n": 230,
+              "min": 50,
+              "mean": 50.0,
+              "median": 50.0,
+              "p90NearestRank": 50,
+              "max": 50
+            },
+            "labelAndOptionWordsPerJob": {
+              "n": 230,
+              "min": 2,
+              "mean": 5.8,
+              "median": 4.5,
+              "p90NearestRank": 12,
+              "max": 13
+            },
+            "visibleWordsPerJob": {
+              "n": 230,
+              "min": 52,
+              "mean": 55.8,
+              "median": 54.5,
+              "p90NearestRank": 62,
+              "max": 63
+            },
+            "fieldHits": {
+              "Full Name": 23,
+              "Email Address": 17,
+              "Phone Number": 17,
+              "Date of Birth": 22,
+              "Street Address": 23,
+              "City": 23,
+              "State": 22,
+              "ZIP Code": 22,
+              "Current Employer": 16,
+              "Job Title": 15,
+              "Monthly Income (USD)": 2,
+              "Length of Employment": 4,
+              "Preferred Move-in Date": 1,
+              "Preferred Lease Term": 0,
+              "Maximum Monthly Rent (USD)": 0,
+              "Preferred Area": 5,
+              "Do you have any pets?": 0,
+              "If yes, please describe your pets": 0,
+              "Additional Comments": 0
+            },
+            "pairResults": [
+              {
+                "labels": [
+                  "Full Name",
+                  "Email Address"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 17
+              },
+              {
+                "labels": [
+                  "Phone Number",
+                  "Date of Birth"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 16
+              },
+              {
+                "labels": [
+                  "Street Address",
+                  "City"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "State",
+                  "ZIP Code"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 22
+              },
+              {
+                "labels": [
+                  "Current Employer",
+                  "Job Title"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 14
+              },
+              {
+                "labels": [
+                  "Monthly Income (USD)",
+                  "Length of Employment"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 1
+              },
+              {
+                "labels": [
+                  "Preferred Move-in Date",
+                  "Preferred Lease Term"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Maximum Monthly Rent (USD)",
+                  "Preferred Area"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Do you have any pets?",
+                  "If yes, please describe your pets"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Additional Comments"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 0
+              }
+            ]
+          },
+          "selector": {
+            "twoFieldJobs": 207,
+            "bothPresent": 174,
+            "bothFraction": 0.8405797101449275,
+            "bothAvailableInFull": 188,
+            "bothFractionWhenAvailableInFull": 0.925531914893617,
+            "singleFieldJobs": 23,
+            "singletonPresent": 18,
+            "allRequestedFieldValues": 437,
+            "presentFieldValues": 397,
+            "sourceWordsPerJob": {
+              "n": 230,
+              "min": 25,
+              "mean": 34.06086956521739,
+              "median": 29.0,
+              "p90NearestRank": 50,
+              "max": 50
+            },
+            "labelAndOptionWordsPerJob": {
+              "n": 230,
+              "min": 2,
+              "mean": 5.8,
+              "median": 4.5,
+              "p90NearestRank": 12,
+              "max": 13
+            },
+            "visibleWordsPerJob": {
+              "n": 230,
+              "min": 28,
+              "mean": 39.86086956521739,
+              "median": 39.0,
+              "p90NearestRank": 52,
+              "max": 59
+            },
+            "fieldHits": {
+              "Full Name": 23,
+              "Email Address": 23,
+              "Phone Number": 23,
+              "Date of Birth": 20,
+              "Street Address": 22,
+              "City": 23,
+              "State": 23,
+              "ZIP Code": 23,
+              "Current Employer": 23,
+              "Job Title": 23,
+              "Monthly Income (USD)": 19,
+              "Length of Employment": 11,
+              "Preferred Move-in Date": 22,
+              "Preferred Lease Term": 21,
+              "Maximum Monthly Rent (USD)": 20,
+              "Preferred Area": 20,
+              "Do you have any pets?": 18,
+              "If yes, please describe your pets": 22,
+              "Additional Comments": 18
+            },
+            "pairResults": [
+              {
+                "labels": [
+                  "Full Name",
+                  "Email Address"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "Phone Number",
+                  "Date of Birth"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 20
+              },
+              {
+                "labels": [
+                  "Street Address",
+                  "City"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 22
+              },
+              {
+                "labels": [
+                  "State",
+                  "ZIP Code"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "Current Employer",
+                  "Job Title"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "Monthly Income (USD)",
+                  "Length of Employment"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 9
+              },
+              {
+                "labels": [
+                  "Preferred Move-in Date",
+                  "Preferred Lease Term"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 20
+              },
+              {
+                "labels": [
+                  "Maximum Monthly Rent (USD)",
+                  "Preferred Area"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 17
+              },
+              {
+                "labels": [
+                  "Do you have any pets?",
+                  "If yes, please describe your pets"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 17
+              },
+              {
+                "labels": [
+                  "Additional Comments"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 18
+              }
+            ]
+          },
+          "oracle": {
+            "twoFieldJobs": 207,
+            "bothPresent": 188,
+            "bothFraction": 0.9082125603864735,
+            "bothAvailableInFull": 188,
+            "bothFractionWhenAvailableInFull": 1.0,
+            "singleFieldJobs": 23,
+            "singletonPresent": 18,
+            "allRequestedFieldValues": 437,
+            "presentFieldValues": 413,
+            "sourceWordsPerJob": {
+              "n": 230,
+              "min": 0,
+              "mean": 4.71304347826087,
+              "median": 4.0,
+              "p90NearestRank": 8,
+              "max": 13
+            },
+            "labelAndOptionWordsPerJob": {
+              "n": 230,
+              "min": 2,
+              "mean": 5.8,
+              "median": 4.5,
+              "p90NearestRank": 12,
+              "max": 13
+            },
+            "visibleWordsPerJob": {
+              "n": 230,
+              "min": 2,
+              "mean": 10.513043478260869,
+              "median": 9.0,
+              "p90NearestRank": 18,
+              "max": 25
+            },
+            "fieldHits": {
+              "Full Name": 23,
+              "Email Address": 23,
+              "Phone Number": 23,
+              "Date of Birth": 22,
+              "Street Address": 23,
+              "City": 23,
+              "State": 23,
+              "ZIP Code": 23,
+              "Current Employer": 23,
+              "Job Title": 23,
+              "Monthly Income (USD)": 23,
+              "Length of Employment": 13,
+              "Preferred Move-in Date": 23,
+              "Preferred Lease Term": 23,
+              "Maximum Monthly Rent (USD)": 20,
+              "Preferred Area": 23,
+              "Do you have any pets?": 18,
+              "If yes, please describe your pets": 23,
+              "Additional Comments": 18
+            },
+            "pairResults": [
+              {
+                "labels": [
+                  "Full Name",
+                  "Email Address"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "Phone Number",
+                  "Date of Birth"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 22
+              },
+              {
+                "labels": [
+                  "Street Address",
+                  "City"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "State",
+                  "ZIP Code"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "Current Employer",
+                  "Job Title"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "Monthly Income (USD)",
+                  "Length of Employment"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 13
+              },
+              {
+                "labels": [
+                  "Preferred Move-in Date",
+                  "Preferred Lease Term"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "Maximum Monthly Rent (USD)",
+                  "Preferred Area"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 20
+              },
+              {
+                "labels": [
+                  "Do you have any pets?",
+                  "If yes, please describe your pets"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 18
+              },
+              {
+                "labels": [
+                  "Additional Comments"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 18
+              }
+            ]
+          },
+          "full": {
+            "twoFieldJobs": 207,
+            "bothPresent": 188,
+            "bothFraction": 0.9082125603864735,
+            "bothAvailableInFull": 188,
+            "bothFractionWhenAvailableInFull": 1.0,
+            "singleFieldJobs": 23,
+            "singletonPresent": 18,
+            "allRequestedFieldValues": 437,
+            "presentFieldValues": 413,
+            "sourceWordsPerJob": {
+              "n": 230,
+              "min": 106,
+              "mean": 138.6086956521739,
+              "median": 131.0,
+              "p90NearestRank": 164,
+              "max": 183
+            },
+            "labelAndOptionWordsPerJob": {
+              "n": 230,
+              "min": 2,
+              "mean": 5.8,
+              "median": 4.5,
+              "p90NearestRank": 12,
+              "max": 13
+            },
+            "visibleWordsPerJob": {
+              "n": 230,
+              "min": 108,
+              "mean": 144.40869565217392,
+              "median": 137.0,
+              "p90NearestRank": 170,
+              "max": 196
+            },
+            "fieldHits": {
+              "Full Name": 23,
+              "Email Address": 23,
+              "Phone Number": 23,
+              "Date of Birth": 22,
+              "Street Address": 23,
+              "City": 23,
+              "State": 23,
+              "ZIP Code": 23,
+              "Current Employer": 23,
+              "Job Title": 23,
+              "Monthly Income (USD)": 23,
+              "Length of Employment": 13,
+              "Preferred Move-in Date": 23,
+              "Preferred Lease Term": 23,
+              "Maximum Monthly Rent (USD)": 20,
+              "Preferred Area": 23,
+              "Do you have any pets?": 18,
+              "If yes, please describe your pets": 23,
+              "Additional Comments": 18
+            },
+            "pairResults": [
+              {
+                "labels": [
+                  "Full Name",
+                  "Email Address"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "Phone Number",
+                  "Date of Birth"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 22
+              },
+              {
+                "labels": [
+                  "Street Address",
+                  "City"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "State",
+                  "ZIP Code"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "Current Employer",
+                  "Job Title"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "Monthly Income (USD)",
+                  "Length of Employment"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 13
+              },
+              {
+                "labels": [
+                  "Preferred Move-in Date",
+                  "Preferred Lease Term"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "Maximum Monthly Rent (USD)",
+                  "Preferred Area"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 20
+              },
+              {
+                "labels": [
+                  "Do you have any pets?",
+                  "If yes, please describe your pets"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 18
+              },
+              {
+                "labels": [
+                  "Additional Comments"
+                ],
+                "jobs": 23,
+                "allRequestedPresent": 18
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "syntheticHeldOut": {
+    "applicants": 24,
+    "sourceCoverageByField": {
+      "Full Name": {
+        "references": 24,
+        "eligible": 24,
+        "anyFlaggedLookalike": 0,
+        "multipleEligibleOccurrences": 24
+      },
+      "Email Address": {
+        "references": 24,
+        "eligible": 24,
+        "anyFlaggedLookalike": 0,
+        "multipleEligibleOccurrences": 0
+      },
+      "Phone Number": {
+        "references": 24,
+        "eligible": 24,
+        "anyFlaggedLookalike": 0,
+        "multipleEligibleOccurrences": 0
+      },
+      "Date of Birth": {
+        "references": 24,
+        "eligible": 24,
+        "anyFlaggedLookalike": 0,
+        "multipleEligibleOccurrences": 0
+      },
+      "Street Address": {
+        "references": 24,
+        "eligible": 24,
+        "anyFlaggedLookalike": 0,
+        "multipleEligibleOccurrences": 0
+      },
+      "City": {
+        "references": 24,
+        "eligible": 24,
+        "anyFlaggedLookalike": 0,
+        "multipleEligibleOccurrences": 0
+      },
+      "State": {
+        "references": 24,
+        "eligible": 24,
+        "anyFlaggedLookalike": 0,
+        "multipleEligibleOccurrences": 0
+      },
+      "ZIP Code": {
+        "references": 24,
+        "eligible": 24,
+        "anyFlaggedLookalike": 0,
+        "multipleEligibleOccurrences": 0
+      },
+      "Current Employer": {
+        "references": 24,
+        "eligible": 24,
+        "anyFlaggedLookalike": 0,
+        "multipleEligibleOccurrences": 0
+      },
+      "Job Title": {
+        "references": 24,
+        "eligible": 24,
+        "anyFlaggedLookalike": 0,
+        "multipleEligibleOccurrences": 0
+      },
+      "Monthly Income (USD)": {
+        "references": 24,
+        "eligible": 18,
+        "anyFlaggedLookalike": 6,
+        "multipleEligibleOccurrences": 0,
+        "lookalike-without-qualified-evidence": 6
+      },
+      "Length of Employment": {
+        "references": 24,
+        "lookalike-without-qualified-evidence": 18,
+        "anyFlaggedLookalike": 18,
+        "multipleEligibleOccurrences": 0,
+        "eligible": 6
+      },
+      "Preferred Move-in Date": {
+        "references": 24,
+        "eligible": 18,
+        "anyFlaggedLookalike": 6,
+        "multipleEligibleOccurrences": 0,
+        "lookalike-without-qualified-evidence": 6
+      },
+      "Preferred Lease Term": {
+        "references": 24,
+        "lookalike-without-qualified-evidence": 12,
+        "anyFlaggedLookalike": 13,
+        "multipleEligibleOccurrences": 0,
+        "eligible": 12
+      },
+      "Maximum Monthly Rent (USD)": {
+        "references": 24,
+        "lookalike-without-qualified-evidence": 12,
+        "anyFlaggedLookalike": 12,
+        "multipleEligibleOccurrences": 0,
+        "eligible": 12
+      },
+      "Preferred Area": {
+        "references": 24,
+        "eligible": 24,
+        "anyFlaggedLookalike": 0,
+        "multipleEligibleOccurrences": 0
+      },
+      "Do you have any pets?": {
+        "references": 24,
+        "eligible": 18,
+        "anyFlaggedLookalike": 6,
+        "multipleEligibleOccurrences": 3,
+        "no-supported-source-span": 3,
+        "lookalike-without-qualified-evidence": 3
+      },
+      "If yes, please describe your pets": {
+        "references": 24,
+        "eligible": 24,
+        "anyFlaggedLookalike": 3,
+        "multipleEligibleOccurrences": 3
+      },
+      "Additional Comments": {
+        "references": 24,
+        "eligible": 24,
+        "anyFlaggedLookalike": 0,
+        "multipleEligibleOccurrences": 0
+      }
+    },
+    "results": {
+      "10": {
+        "methods": {
+          "lead": {
+            "twoFieldJobs": 216,
+            "bothPresent": 0,
+            "bothFraction": 0.0,
+            "bothAvailableInFull": 168,
+            "bothFractionWhenAvailableInFull": 0.0,
+            "singleFieldJobs": 24,
+            "singletonPresent": 0,
+            "allRequestedFieldValues": 456,
+            "presentFieldValues": 12,
+            "sourceWordsPerJob": {
+              "n": 240,
+              "min": 10,
+              "mean": 10.0,
+              "median": 10.0,
+              "p90NearestRank": 10,
+              "max": 10
+            },
+            "labelAndOptionWordsPerJob": {
+              "n": 240,
+              "min": 2,
+              "mean": 5.8,
+              "median": 4.5,
+              "p90NearestRank": 12,
+              "max": 13
+            },
+            "visibleWordsPerJob": {
+              "n": 240,
+              "min": 12,
+              "mean": 15.8,
+              "median": 14.5,
+              "p90NearestRank": 22,
+              "max": 23
+            },
+            "fieldHits": {
+              "Full Name": 6,
+              "Email Address": 0,
+              "Phone Number": 0,
+              "Date of Birth": 0,
+              "Street Address": 0,
+              "City": 0,
+              "State": 0,
+              "ZIP Code": 0,
+              "Current Employer": 0,
+              "Job Title": 0,
+              "Monthly Income (USD)": 0,
+              "Length of Employment": 0,
+              "Preferred Move-in Date": 0,
+              "Preferred Lease Term": 0,
+              "Maximum Monthly Rent (USD)": 0,
+              "Preferred Area": 6,
+              "Do you have any pets?": 0,
+              "If yes, please describe your pets": 0,
+              "Additional Comments": 0
+            },
+            "pairResults": [
+              {
+                "labels": [
+                  "Full Name",
+                  "Email Address"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Phone Number",
+                  "Date of Birth"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Street Address",
+                  "City"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "State",
+                  "ZIP Code"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Current Employer",
+                  "Job Title"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Monthly Income (USD)",
+                  "Length of Employment"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Preferred Move-in Date",
+                  "Preferred Lease Term"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Maximum Monthly Rent (USD)",
+                  "Preferred Area"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Do you have any pets?",
+                  "If yes, please describe your pets"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Additional Comments"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 0
+              }
+            ]
+          },
+          "selector": {
+            "twoFieldJobs": 216,
+            "bothPresent": 78,
+            "bothFraction": 0.3611111111111111,
+            "bothAvailableInFull": 168,
+            "bothFractionWhenAvailableInFull": 0.4642857142857143,
+            "singleFieldJobs": 24,
+            "singletonPresent": 10,
+            "allRequestedFieldValues": 456,
+            "presentFieldValues": 230,
+            "sourceWordsPerJob": {
+              "n": 240,
+              "min": 5,
+              "mean": 8.629166666666666,
+              "median": 10.0,
+              "p90NearestRank": 10,
+              "max": 10
+            },
+            "labelAndOptionWordsPerJob": {
+              "n": 240,
+              "min": 2,
+              "mean": 5.8,
+              "median": 4.5,
+              "p90NearestRank": 12,
+              "max": 13
+            },
+            "visibleWordsPerJob": {
+              "n": 240,
+              "min": 8,
+              "mean": 14.429166666666667,
+              "median": 14.0,
+              "p90NearestRank": 22,
+              "max": 23
+            },
+            "fieldHits": {
+              "Full Name": 12,
+              "Email Address": 12,
+              "Phone Number": 8,
+              "Date of Birth": 8,
+              "Street Address": 13,
+              "City": 24,
+              "State": 24,
+              "ZIP Code": 24,
+              "Current Employer": 12,
+              "Job Title": 13,
+              "Monthly Income (USD)": 7,
+              "Length of Employment": 6,
+              "Preferred Move-in Date": 12,
+              "Preferred Lease Term": 8,
+              "Maximum Monthly Rent (USD)": 0,
+              "Preferred Area": 6,
+              "Do you have any pets?": 15,
+              "If yes, please describe your pets": 16,
+              "Additional Comments": 10
+            },
+            "pairResults": [
+              {
+                "labels": [
+                  "Full Name",
+                  "Email Address"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 12
+              },
+              {
+                "labels": [
+                  "Phone Number",
+                  "Date of Birth"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Street Address",
+                  "City"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 13
+              },
+              {
+                "labels": [
+                  "State",
+                  "ZIP Code"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "Current Employer",
+                  "Job Title"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 8
+              },
+              {
+                "labels": [
+                  "Monthly Income (USD)",
+                  "Length of Employment"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Preferred Move-in Date",
+                  "Preferred Lease Term"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 6
+              },
+              {
+                "labels": [
+                  "Maximum Monthly Rent (USD)",
+                  "Preferred Area"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Do you have any pets?",
+                  "If yes, please describe your pets"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 15
+              },
+              {
+                "labels": [
+                  "Additional Comments"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 10
+              }
+            ]
+          },
+          "oracle": {
+            "twoFieldJobs": 216,
+            "bothPresent": 168,
+            "bothFraction": 0.7777777777777778,
+            "bothAvailableInFull": 168,
+            "bothFractionWhenAvailableInFull": 1.0,
+            "singleFieldJobs": 24,
+            "singletonPresent": 24,
+            "allRequestedFieldValues": 456,
+            "presentFieldValues": 396,
+            "sourceWordsPerJob": {
+              "n": 240,
+              "min": 0,
+              "mean": 3.7625,
+              "median": 4.0,
+              "p90NearestRank": 7,
+              "max": 8
+            },
+            "labelAndOptionWordsPerJob": {
+              "n": 240,
+              "min": 2,
+              "mean": 5.8,
+              "median": 4.5,
+              "p90NearestRank": 12,
+              "max": 13
+            },
+            "visibleWordsPerJob": {
+              "n": 240,
+              "min": 5,
+              "mean": 9.5625,
+              "median": 9.0,
+              "p90NearestRank": 15,
+              "max": 19
+            },
+            "fieldHits": {
+              "Full Name": 24,
+              "Email Address": 24,
+              "Phone Number": 24,
+              "Date of Birth": 24,
+              "Street Address": 24,
+              "City": 24,
+              "State": 24,
+              "ZIP Code": 24,
+              "Current Employer": 24,
+              "Job Title": 24,
+              "Monthly Income (USD)": 18,
+              "Length of Employment": 6,
+              "Preferred Move-in Date": 18,
+              "Preferred Lease Term": 12,
+              "Maximum Monthly Rent (USD)": 12,
+              "Preferred Area": 24,
+              "Do you have any pets?": 18,
+              "If yes, please describe your pets": 24,
+              "Additional Comments": 24
+            },
+            "pairResults": [
+              {
+                "labels": [
+                  "Full Name",
+                  "Email Address"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "Phone Number",
+                  "Date of Birth"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "Street Address",
+                  "City"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "State",
+                  "ZIP Code"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "Current Employer",
+                  "Job Title"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "Monthly Income (USD)",
+                  "Length of Employment"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 6
+              },
+              {
+                "labels": [
+                  "Preferred Move-in Date",
+                  "Preferred Lease Term"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 12
+              },
+              {
+                "labels": [
+                  "Maximum Monthly Rent (USD)",
+                  "Preferred Area"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 12
+              },
+              {
+                "labels": [
+                  "Do you have any pets?",
+                  "If yes, please describe your pets"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 18
+              },
+              {
+                "labels": [
+                  "Additional Comments"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              }
+            ]
+          },
+          "full": {
+            "twoFieldJobs": 216,
+            "bothPresent": 168,
+            "bothFraction": 0.7777777777777778,
+            "bothAvailableInFull": 168,
+            "bothFractionWhenAvailableInFull": 1.0,
+            "singleFieldJobs": 24,
+            "singletonPresent": 24,
+            "allRequestedFieldValues": 456,
+            "presentFieldValues": 396,
+            "sourceWordsPerJob": {
+              "n": 240,
+              "min": 89,
+              "mean": 102.0,
+              "median": 100.0,
+              "p90NearestRank": 115,
+              "max": 116
+            },
+            "labelAndOptionWordsPerJob": {
+              "n": 240,
+              "min": 2,
+              "mean": 5.8,
+              "median": 4.5,
+              "p90NearestRank": 12,
+              "max": 13
+            },
+            "visibleWordsPerJob": {
+              "n": 240,
+              "min": 91,
+              "mean": 107.8,
+              "median": 105.0,
+              "p90NearestRank": 120,
+              "max": 129
+            },
+            "fieldHits": {
+              "Full Name": 24,
+              "Email Address": 24,
+              "Phone Number": 24,
+              "Date of Birth": 24,
+              "Street Address": 24,
+              "City": 24,
+              "State": 24,
+              "ZIP Code": 24,
+              "Current Employer": 24,
+              "Job Title": 24,
+              "Monthly Income (USD)": 18,
+              "Length of Employment": 6,
+              "Preferred Move-in Date": 18,
+              "Preferred Lease Term": 12,
+              "Maximum Monthly Rent (USD)": 12,
+              "Preferred Area": 24,
+              "Do you have any pets?": 18,
+              "If yes, please describe your pets": 24,
+              "Additional Comments": 24
+            },
+            "pairResults": [
+              {
+                "labels": [
+                  "Full Name",
+                  "Email Address"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "Phone Number",
+                  "Date of Birth"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "Street Address",
+                  "City"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "State",
+                  "ZIP Code"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "Current Employer",
+                  "Job Title"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "Monthly Income (USD)",
+                  "Length of Employment"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 6
+              },
+              {
+                "labels": [
+                  "Preferred Move-in Date",
+                  "Preferred Lease Term"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 12
+              },
+              {
+                "labels": [
+                  "Maximum Monthly Rent (USD)",
+                  "Preferred Area"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 12
+              },
+              {
+                "labels": [
+                  "Do you have any pets?",
+                  "If yes, please describe your pets"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 18
+              },
+              {
+                "labels": [
+                  "Additional Comments"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              }
+            ]
+          }
+        }
+      },
+      "20": {
+        "methods": {
+          "lead": {
+            "twoFieldJobs": 216,
+            "bothPresent": 24,
+            "bothFraction": 0.1111111111111111,
+            "bothAvailableInFull": 168,
+            "bothFractionWhenAvailableInFull": 0.14285714285714285,
+            "singleFieldJobs": 24,
+            "singletonPresent": 0,
+            "allRequestedFieldValues": 456,
+            "presentFieldValues": 73,
+            "sourceWordsPerJob": {
+              "n": 240,
+              "min": 20,
+              "mean": 20.0,
+              "median": 20.0,
+              "p90NearestRank": 20,
+              "max": 20
+            },
+            "labelAndOptionWordsPerJob": {
+              "n": 240,
+              "min": 2,
+              "mean": 5.8,
+              "median": 4.5,
+              "p90NearestRank": 12,
+              "max": 13
+            },
+            "visibleWordsPerJob": {
+              "n": 240,
+              "min": 22,
+              "mean": 25.8,
+              "median": 24.5,
+              "p90NearestRank": 32,
+              "max": 33
+            },
+            "fieldHits": {
+              "Full Name": 12,
+              "Email Address": 0,
+              "Phone Number": 6,
+              "Date of Birth": 1,
+              "Street Address": 6,
+              "City": 6,
+              "State": 6,
+              "ZIP Code": 6,
+              "Current Employer": 6,
+              "Job Title": 6,
+              "Monthly Income (USD)": 0,
+              "Length of Employment": 0,
+              "Preferred Move-in Date": 6,
+              "Preferred Lease Term": 6,
+              "Maximum Monthly Rent (USD)": 0,
+              "Preferred Area": 6,
+              "Do you have any pets?": 0,
+              "If yes, please describe your pets": 0,
+              "Additional Comments": 0
+            },
+            "pairResults": [
+              {
+                "labels": [
+                  "Full Name",
+                  "Email Address"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Phone Number",
+                  "Date of Birth"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Street Address",
+                  "City"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 6
+              },
+              {
+                "labels": [
+                  "State",
+                  "ZIP Code"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 6
+              },
+              {
+                "labels": [
+                  "Current Employer",
+                  "Job Title"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 6
+              },
+              {
+                "labels": [
+                  "Monthly Income (USD)",
+                  "Length of Employment"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Preferred Move-in Date",
+                  "Preferred Lease Term"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 6
+              },
+              {
+                "labels": [
+                  "Maximum Monthly Rent (USD)",
+                  "Preferred Area"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Do you have any pets?",
+                  "If yes, please describe your pets"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Additional Comments"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 0
+              }
+            ]
+          },
+          "selector": {
+            "twoFieldJobs": 216,
+            "bothPresent": 101,
+            "bothFraction": 0.4675925925925926,
+            "bothAvailableInFull": 168,
+            "bothFractionWhenAvailableInFull": 0.6011904761904762,
+            "singleFieldJobs": 24,
+            "singletonPresent": 11,
+            "allRequestedFieldValues": 456,
+            "presentFieldValues": 269,
+            "sourceWordsPerJob": {
+              "n": 240,
+              "min": 10,
+              "mean": 16.275,
+              "median": 20.0,
+              "p90NearestRank": 20,
+              "max": 20
+            },
+            "labelAndOptionWordsPerJob": {
+              "n": 240,
+              "min": 2,
+              "mean": 5.8,
+              "median": 4.5,
+              "p90NearestRank": 12,
+              "max": 13
+            },
+            "visibleWordsPerJob": {
+              "n": 240,
+              "min": 13,
+              "mean": 22.075,
+              "median": 24.0,
+              "p90NearestRank": 27,
+              "max": 33
+            },
+            "fieldHits": {
+              "Full Name": 21,
+              "Email Address": 21,
+              "Phone Number": 19,
+              "Date of Birth": 10,
+              "Street Address": 17,
+              "City": 24,
+              "State": 24,
+              "ZIP Code": 24,
+              "Current Employer": 12,
+              "Job Title": 16,
+              "Monthly Income (USD)": 10,
+              "Length of Employment": 3,
+              "Preferred Move-in Date": 12,
+              "Preferred Lease Term": 12,
+              "Maximum Monthly Rent (USD)": 0,
+              "Preferred Area": 6,
+              "Do you have any pets?": 12,
+              "If yes, please describe your pets": 15,
+              "Additional Comments": 11
+            },
+            "pairResults": [
+              {
+                "labels": [
+                  "Full Name",
+                  "Email Address"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 21
+              },
+              {
+                "labels": [
+                  "Phone Number",
+                  "Date of Birth"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 10
+              },
+              {
+                "labels": [
+                  "Street Address",
+                  "City"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 17
+              },
+              {
+                "labels": [
+                  "State",
+                  "ZIP Code"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "Current Employer",
+                  "Job Title"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 11
+              },
+              {
+                "labels": [
+                  "Monthly Income (USD)",
+                  "Length of Employment"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Preferred Move-in Date",
+                  "Preferred Lease Term"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 6
+              },
+              {
+                "labels": [
+                  "Maximum Monthly Rent (USD)",
+                  "Preferred Area"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Do you have any pets?",
+                  "If yes, please describe your pets"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 12
+              },
+              {
+                "labels": [
+                  "Additional Comments"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 11
+              }
+            ]
+          },
+          "oracle": {
+            "twoFieldJobs": 216,
+            "bothPresent": 168,
+            "bothFraction": 0.7777777777777778,
+            "bothAvailableInFull": 168,
+            "bothFractionWhenAvailableInFull": 1.0,
+            "singleFieldJobs": 24,
+            "singletonPresent": 24,
+            "allRequestedFieldValues": 456,
+            "presentFieldValues": 396,
+            "sourceWordsPerJob": {
+              "n": 240,
+              "min": 0,
+              "mean": 3.7625,
+              "median": 4.0,
+              "p90NearestRank": 7,
+              "max": 8
+            },
+            "labelAndOptionWordsPerJob": {
+              "n": 240,
+              "min": 2,
+              "mean": 5.8,
+              "median": 4.5,
+              "p90NearestRank": 12,
+              "max": 13
+            },
+            "visibleWordsPerJob": {
+              "n": 240,
+              "min": 5,
+              "mean": 9.5625,
+              "median": 9.0,
+              "p90NearestRank": 15,
+              "max": 19
+            },
+            "fieldHits": {
+              "Full Name": 24,
+              "Email Address": 24,
+              "Phone Number": 24,
+              "Date of Birth": 24,
+              "Street Address": 24,
+              "City": 24,
+              "State": 24,
+              "ZIP Code": 24,
+              "Current Employer": 24,
+              "Job Title": 24,
+              "Monthly Income (USD)": 18,
+              "Length of Employment": 6,
+              "Preferred Move-in Date": 18,
+              "Preferred Lease Term": 12,
+              "Maximum Monthly Rent (USD)": 12,
+              "Preferred Area": 24,
+              "Do you have any pets?": 18,
+              "If yes, please describe your pets": 24,
+              "Additional Comments": 24
+            },
+            "pairResults": [
+              {
+                "labels": [
+                  "Full Name",
+                  "Email Address"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "Phone Number",
+                  "Date of Birth"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "Street Address",
+                  "City"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "State",
+                  "ZIP Code"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "Current Employer",
+                  "Job Title"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "Monthly Income (USD)",
+                  "Length of Employment"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 6
+              },
+              {
+                "labels": [
+                  "Preferred Move-in Date",
+                  "Preferred Lease Term"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 12
+              },
+              {
+                "labels": [
+                  "Maximum Monthly Rent (USD)",
+                  "Preferred Area"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 12
+              },
+              {
+                "labels": [
+                  "Do you have any pets?",
+                  "If yes, please describe your pets"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 18
+              },
+              {
+                "labels": [
+                  "Additional Comments"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              }
+            ]
+          },
+          "full": {
+            "twoFieldJobs": 216,
+            "bothPresent": 168,
+            "bothFraction": 0.7777777777777778,
+            "bothAvailableInFull": 168,
+            "bothFractionWhenAvailableInFull": 1.0,
+            "singleFieldJobs": 24,
+            "singletonPresent": 24,
+            "allRequestedFieldValues": 456,
+            "presentFieldValues": 396,
+            "sourceWordsPerJob": {
+              "n": 240,
+              "min": 89,
+              "mean": 102.0,
+              "median": 100.0,
+              "p90NearestRank": 115,
+              "max": 116
+            },
+            "labelAndOptionWordsPerJob": {
+              "n": 240,
+              "min": 2,
+              "mean": 5.8,
+              "median": 4.5,
+              "p90NearestRank": 12,
+              "max": 13
+            },
+            "visibleWordsPerJob": {
+              "n": 240,
+              "min": 91,
+              "mean": 107.8,
+              "median": 105.0,
+              "p90NearestRank": 120,
+              "max": 129
+            },
+            "fieldHits": {
+              "Full Name": 24,
+              "Email Address": 24,
+              "Phone Number": 24,
+              "Date of Birth": 24,
+              "Street Address": 24,
+              "City": 24,
+              "State": 24,
+              "ZIP Code": 24,
+              "Current Employer": 24,
+              "Job Title": 24,
+              "Monthly Income (USD)": 18,
+              "Length of Employment": 6,
+              "Preferred Move-in Date": 18,
+              "Preferred Lease Term": 12,
+              "Maximum Monthly Rent (USD)": 12,
+              "Preferred Area": 24,
+              "Do you have any pets?": 18,
+              "If yes, please describe your pets": 24,
+              "Additional Comments": 24
+            },
+            "pairResults": [
+              {
+                "labels": [
+                  "Full Name",
+                  "Email Address"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "Phone Number",
+                  "Date of Birth"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "Street Address",
+                  "City"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "State",
+                  "ZIP Code"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "Current Employer",
+                  "Job Title"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "Monthly Income (USD)",
+                  "Length of Employment"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 6
+              },
+              {
+                "labels": [
+                  "Preferred Move-in Date",
+                  "Preferred Lease Term"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 12
+              },
+              {
+                "labels": [
+                  "Maximum Monthly Rent (USD)",
+                  "Preferred Area"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 12
+              },
+              {
+                "labels": [
+                  "Do you have any pets?",
+                  "If yes, please describe your pets"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 18
+              },
+              {
+                "labels": [
+                  "Additional Comments"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              }
+            ]
+          }
+        }
+      },
+      "30": {
+        "methods": {
+          "lead": {
+            "twoFieldJobs": 216,
+            "bothPresent": 54,
+            "bothFraction": 0.25,
+            "bothAvailableInFull": 168,
+            "bothFractionWhenAvailableInFull": 0.32142857142857145,
+            "singleFieldJobs": 24,
+            "singletonPresent": 0,
+            "allRequestedFieldValues": 456,
+            "presentFieldValues": 115,
+            "sourceWordsPerJob": {
+              "n": 240,
+              "min": 30,
+              "mean": 30.0,
+              "median": 30.0,
+              "p90NearestRank": 30,
+              "max": 30
+            },
+            "labelAndOptionWordsPerJob": {
+              "n": 240,
+              "min": 2,
+              "mean": 5.8,
+              "median": 4.5,
+              "p90NearestRank": 12,
+              "max": 13
+            },
+            "visibleWordsPerJob": {
+              "n": 240,
+              "min": 32,
+              "mean": 35.8,
+              "median": 34.5,
+              "p90NearestRank": 42,
+              "max": 43
+            },
+            "fieldHits": {
+              "Full Name": 12,
+              "Email Address": 12,
+              "Phone Number": 12,
+              "Date of Birth": 12,
+              "Street Address": 6,
+              "City": 6,
+              "State": 6,
+              "ZIP Code": 6,
+              "Current Employer": 6,
+              "Job Title": 6,
+              "Monthly Income (USD)": 6,
+              "Length of Employment": 0,
+              "Preferred Move-in Date": 6,
+              "Preferred Lease Term": 6,
+              "Maximum Monthly Rent (USD)": 6,
+              "Preferred Area": 7,
+              "Do you have any pets?": 0,
+              "If yes, please describe your pets": 0,
+              "Additional Comments": 0
+            },
+            "pairResults": [
+              {
+                "labels": [
+                  "Full Name",
+                  "Email Address"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 12
+              },
+              {
+                "labels": [
+                  "Phone Number",
+                  "Date of Birth"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 12
+              },
+              {
+                "labels": [
+                  "Street Address",
+                  "City"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 6
+              },
+              {
+                "labels": [
+                  "State",
+                  "ZIP Code"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 6
+              },
+              {
+                "labels": [
+                  "Current Employer",
+                  "Job Title"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 6
+              },
+              {
+                "labels": [
+                  "Monthly Income (USD)",
+                  "Length of Employment"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Preferred Move-in Date",
+                  "Preferred Lease Term"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 6
+              },
+              {
+                "labels": [
+                  "Maximum Monthly Rent (USD)",
+                  "Preferred Area"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 6
+              },
+              {
+                "labels": [
+                  "Do you have any pets?",
+                  "If yes, please describe your pets"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Additional Comments"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 0
+              }
+            ]
+          },
+          "selector": {
+            "twoFieldJobs": 216,
+            "bothPresent": 115,
+            "bothFraction": 0.5324074074074074,
+            "bothAvailableInFull": 168,
+            "bothFractionWhenAvailableInFull": 0.6845238095238095,
+            "singleFieldJobs": 24,
+            "singletonPresent": 15,
+            "allRequestedFieldValues": 456,
+            "presentFieldValues": 297,
+            "sourceWordsPerJob": {
+              "n": 240,
+              "min": 15,
+              "mean": 23.779166666666665,
+              "median": 24.5,
+              "p90NearestRank": 30,
+              "max": 30
+            },
+            "labelAndOptionWordsPerJob": {
+              "n": 240,
+              "min": 2,
+              "mean": 5.8,
+              "median": 4.5,
+              "p90NearestRank": 12,
+              "max": 13
+            },
+            "visibleWordsPerJob": {
+              "n": 240,
+              "min": 18,
+              "mean": 29.579166666666666,
+              "median": 31.5,
+              "p90NearestRank": 36,
+              "max": 42
+            },
+            "fieldHits": {
+              "Full Name": 23,
+              "Email Address": 23,
+              "Phone Number": 22,
+              "Date of Birth": 12,
+              "Street Address": 24,
+              "City": 24,
+              "State": 24,
+              "ZIP Code": 24,
+              "Current Employer": 12,
+              "Job Title": 18,
+              "Monthly Income (USD)": 3,
+              "Length of Employment": 6,
+              "Preferred Move-in Date": 12,
+              "Preferred Lease Term": 10,
+              "Maximum Monthly Rent (USD)": 3,
+              "Preferred Area": 6,
+              "Do you have any pets?": 15,
+              "If yes, please describe your pets": 21,
+              "Additional Comments": 15
+            },
+            "pairResults": [
+              {
+                "labels": [
+                  "Full Name",
+                  "Email Address"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 23
+              },
+              {
+                "labels": [
+                  "Phone Number",
+                  "Date of Birth"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 11
+              },
+              {
+                "labels": [
+                  "Street Address",
+                  "City"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "State",
+                  "ZIP Code"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "Current Employer",
+                  "Job Title"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 12
+              },
+              {
+                "labels": [
+                  "Monthly Income (USD)",
+                  "Length of Employment"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Preferred Move-in Date",
+                  "Preferred Lease Term"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 6
+              },
+              {
+                "labels": [
+                  "Maximum Monthly Rent (USD)",
+                  "Preferred Area"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Do you have any pets?",
+                  "If yes, please describe your pets"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 15
+              },
+              {
+                "labels": [
+                  "Additional Comments"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 15
+              }
+            ]
+          },
+          "oracle": {
+            "twoFieldJobs": 216,
+            "bothPresent": 168,
+            "bothFraction": 0.7777777777777778,
+            "bothAvailableInFull": 168,
+            "bothFractionWhenAvailableInFull": 1.0,
+            "singleFieldJobs": 24,
+            "singletonPresent": 24,
+            "allRequestedFieldValues": 456,
+            "presentFieldValues": 396,
+            "sourceWordsPerJob": {
+              "n": 240,
+              "min": 0,
+              "mean": 3.7625,
+              "median": 4.0,
+              "p90NearestRank": 7,
+              "max": 8
+            },
+            "labelAndOptionWordsPerJob": {
+              "n": 240,
+              "min": 2,
+              "mean": 5.8,
+              "median": 4.5,
+              "p90NearestRank": 12,
+              "max": 13
+            },
+            "visibleWordsPerJob": {
+              "n": 240,
+              "min": 5,
+              "mean": 9.5625,
+              "median": 9.0,
+              "p90NearestRank": 15,
+              "max": 19
+            },
+            "fieldHits": {
+              "Full Name": 24,
+              "Email Address": 24,
+              "Phone Number": 24,
+              "Date of Birth": 24,
+              "Street Address": 24,
+              "City": 24,
+              "State": 24,
+              "ZIP Code": 24,
+              "Current Employer": 24,
+              "Job Title": 24,
+              "Monthly Income (USD)": 18,
+              "Length of Employment": 6,
+              "Preferred Move-in Date": 18,
+              "Preferred Lease Term": 12,
+              "Maximum Monthly Rent (USD)": 12,
+              "Preferred Area": 24,
+              "Do you have any pets?": 18,
+              "If yes, please describe your pets": 24,
+              "Additional Comments": 24
+            },
+            "pairResults": [
+              {
+                "labels": [
+                  "Full Name",
+                  "Email Address"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "Phone Number",
+                  "Date of Birth"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "Street Address",
+                  "City"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "State",
+                  "ZIP Code"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "Current Employer",
+                  "Job Title"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "Monthly Income (USD)",
+                  "Length of Employment"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 6
+              },
+              {
+                "labels": [
+                  "Preferred Move-in Date",
+                  "Preferred Lease Term"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 12
+              },
+              {
+                "labels": [
+                  "Maximum Monthly Rent (USD)",
+                  "Preferred Area"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 12
+              },
+              {
+                "labels": [
+                  "Do you have any pets?",
+                  "If yes, please describe your pets"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 18
+              },
+              {
+                "labels": [
+                  "Additional Comments"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              }
+            ]
+          },
+          "full": {
+            "twoFieldJobs": 216,
+            "bothPresent": 168,
+            "bothFraction": 0.7777777777777778,
+            "bothAvailableInFull": 168,
+            "bothFractionWhenAvailableInFull": 1.0,
+            "singleFieldJobs": 24,
+            "singletonPresent": 24,
+            "allRequestedFieldValues": 456,
+            "presentFieldValues": 396,
+            "sourceWordsPerJob": {
+              "n": 240,
+              "min": 89,
+              "mean": 102.0,
+              "median": 100.0,
+              "p90NearestRank": 115,
+              "max": 116
+            },
+            "labelAndOptionWordsPerJob": {
+              "n": 240,
+              "min": 2,
+              "mean": 5.8,
+              "median": 4.5,
+              "p90NearestRank": 12,
+              "max": 13
+            },
+            "visibleWordsPerJob": {
+              "n": 240,
+              "min": 91,
+              "mean": 107.8,
+              "median": 105.0,
+              "p90NearestRank": 120,
+              "max": 129
+            },
+            "fieldHits": {
+              "Full Name": 24,
+              "Email Address": 24,
+              "Phone Number": 24,
+              "Date of Birth": 24,
+              "Street Address": 24,
+              "City": 24,
+              "State": 24,
+              "ZIP Code": 24,
+              "Current Employer": 24,
+              "Job Title": 24,
+              "Monthly Income (USD)": 18,
+              "Length of Employment": 6,
+              "Preferred Move-in Date": 18,
+              "Preferred Lease Term": 12,
+              "Maximum Monthly Rent (USD)": 12,
+              "Preferred Area": 24,
+              "Do you have any pets?": 18,
+              "If yes, please describe your pets": 24,
+              "Additional Comments": 24
+            },
+            "pairResults": [
+              {
+                "labels": [
+                  "Full Name",
+                  "Email Address"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "Phone Number",
+                  "Date of Birth"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "Street Address",
+                  "City"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "State",
+                  "ZIP Code"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "Current Employer",
+                  "Job Title"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "Monthly Income (USD)",
+                  "Length of Employment"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 6
+              },
+              {
+                "labels": [
+                  "Preferred Move-in Date",
+                  "Preferred Lease Term"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 12
+              },
+              {
+                "labels": [
+                  "Maximum Monthly Rent (USD)",
+                  "Preferred Area"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 12
+              },
+              {
+                "labels": [
+                  "Do you have any pets?",
+                  "If yes, please describe your pets"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 18
+              },
+              {
+                "labels": [
+                  "Additional Comments"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              }
+            ]
+          }
+        },
+        "pairedApplicants": {
+          "selectorMinusLead": {
+            "difference": 0.2824074074074074,
+            "pairedApplicantPercentile95": [
+              0.24074074074074078,
+              0.32407407407407407
+            ]
+          },
+          "oracleMinusSelector": {
+            "difference": 0.24537037037037035,
+            "pairedApplicantPercentile95": [
+              0.1898148148148148,
+              0.30092592592592593
+            ]
+          }
+        }
+      },
+      "50": {
+        "methods": {
+          "lead": {
+            "twoFieldJobs": 216,
+            "bothPresent": 72,
+            "bothFraction": 0.3333333333333333,
+            "bothAvailableInFull": 168,
+            "bothFractionWhenAvailableInFull": 0.42857142857142855,
+            "singleFieldJobs": 24,
+            "singletonPresent": 0,
+            "allRequestedFieldValues": 456,
+            "presentFieldValues": 183,
+            "sourceWordsPerJob": {
+              "n": 240,
+              "min": 50,
+              "mean": 50.0,
+              "median": 50.0,
+              "p90NearestRank": 50,
+              "max": 50
+            },
+            "labelAndOptionWordsPerJob": {
+              "n": 240,
+              "min": 2,
+              "mean": 5.8,
+              "median": 4.5,
+              "p90NearestRank": 12,
+              "max": 13
+            },
+            "visibleWordsPerJob": {
+              "n": 240,
+              "min": 52,
+              "mean": 55.8,
+              "median": 54.5,
+              "p90NearestRank": 62,
+              "max": 63
+            },
+            "fieldHits": {
+              "Full Name": 18,
+              "Email Address": 12,
+              "Phone Number": 12,
+              "Date of Birth": 21,
+              "Street Address": 12,
+              "City": 12,
+              "State": 12,
+              "ZIP Code": 6,
+              "Current Employer": 12,
+              "Job Title": 12,
+              "Monthly Income (USD)": 6,
+              "Length of Employment": 0,
+              "Preferred Move-in Date": 12,
+              "Preferred Lease Term": 6,
+              "Maximum Monthly Rent (USD)": 12,
+              "Preferred Area": 18,
+              "Do you have any pets?": 0,
+              "If yes, please describe your pets": 0,
+              "Additional Comments": 0
+            },
+            "pairResults": [
+              {
+                "labels": [
+                  "Full Name",
+                  "Email Address"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 12
+              },
+              {
+                "labels": [
+                  "Phone Number",
+                  "Date of Birth"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 12
+              },
+              {
+                "labels": [
+                  "Street Address",
+                  "City"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 12
+              },
+              {
+                "labels": [
+                  "State",
+                  "ZIP Code"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 6
+              },
+              {
+                "labels": [
+                  "Current Employer",
+                  "Job Title"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 12
+              },
+              {
+                "labels": [
+                  "Monthly Income (USD)",
+                  "Length of Employment"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Preferred Move-in Date",
+                  "Preferred Lease Term"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 6
+              },
+              {
+                "labels": [
+                  "Maximum Monthly Rent (USD)",
+                  "Preferred Area"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 12
+              },
+              {
+                "labels": [
+                  "Do you have any pets?",
+                  "If yes, please describe your pets"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Additional Comments"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 0
+              }
+            ]
+          },
+          "selector": {
+            "twoFieldJobs": 216,
+            "bothPresent": 128,
+            "bothFraction": 0.5925925925925926,
+            "bothAvailableInFull": 168,
+            "bothFractionWhenAvailableInFull": 0.7619047619047619,
+            "singleFieldJobs": 24,
+            "singletonPresent": 19,
+            "allRequestedFieldValues": 456,
+            "presentFieldValues": 323,
+            "sourceWordsPerJob": {
+              "n": 240,
+              "min": 25,
+              "mean": 36.00416666666667,
+              "median": 33.5,
+              "p90NearestRank": 50,
+              "max": 50
+            },
+            "labelAndOptionWordsPerJob": {
+              "n": 240,
+              "min": 2,
+              "mean": 5.8,
+              "median": 4.5,
+              "p90NearestRank": 12,
+              "max": 13
+            },
+            "visibleWordsPerJob": {
+              "n": 240,
+              "min": 28,
+              "mean": 41.80416666666667,
+              "median": 41.0,
+              "p90NearestRank": 55,
+              "max": 62
+            },
+            "fieldHits": {
+              "Full Name": 22,
+              "Email Address": 22,
+              "Phone Number": 22,
+              "Date of Birth": 15,
+              "Street Address": 24,
+              "City": 24,
+              "State": 24,
+              "ZIP Code": 24,
+              "Current Employer": 22,
+              "Job Title": 19,
+              "Monthly Income (USD)": 16,
+              "Length of Employment": 0,
+              "Preferred Move-in Date": 15,
+              "Preferred Lease Term": 7,
+              "Maximum Monthly Rent (USD)": 0,
+              "Preferred Area": 6,
+              "Do you have any pets?": 18,
+              "If yes, please describe your pets": 24,
+              "Additional Comments": 19
+            },
+            "pairResults": [
+              {
+                "labels": [
+                  "Full Name",
+                  "Email Address"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 22
+              },
+              {
+                "labels": [
+                  "Phone Number",
+                  "Date of Birth"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 15
+              },
+              {
+                "labels": [
+                  "Street Address",
+                  "City"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "State",
+                  "ZIP Code"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "Current Employer",
+                  "Job Title"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 18
+              },
+              {
+                "labels": [
+                  "Monthly Income (USD)",
+                  "Length of Employment"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Preferred Move-in Date",
+                  "Preferred Lease Term"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 7
+              },
+              {
+                "labels": [
+                  "Maximum Monthly Rent (USD)",
+                  "Preferred Area"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 0
+              },
+              {
+                "labels": [
+                  "Do you have any pets?",
+                  "If yes, please describe your pets"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 18
+              },
+              {
+                "labels": [
+                  "Additional Comments"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 19
+              }
+            ]
+          },
+          "oracle": {
+            "twoFieldJobs": 216,
+            "bothPresent": 168,
+            "bothFraction": 0.7777777777777778,
+            "bothAvailableInFull": 168,
+            "bothFractionWhenAvailableInFull": 1.0,
+            "singleFieldJobs": 24,
+            "singletonPresent": 24,
+            "allRequestedFieldValues": 456,
+            "presentFieldValues": 396,
+            "sourceWordsPerJob": {
+              "n": 240,
+              "min": 0,
+              "mean": 3.7625,
+              "median": 4.0,
+              "p90NearestRank": 7,
+              "max": 8
+            },
+            "labelAndOptionWordsPerJob": {
+              "n": 240,
+              "min": 2,
+              "mean": 5.8,
+              "median": 4.5,
+              "p90NearestRank": 12,
+              "max": 13
+            },
+            "visibleWordsPerJob": {
+              "n": 240,
+              "min": 5,
+              "mean": 9.5625,
+              "median": 9.0,
+              "p90NearestRank": 15,
+              "max": 19
+            },
+            "fieldHits": {
+              "Full Name": 24,
+              "Email Address": 24,
+              "Phone Number": 24,
+              "Date of Birth": 24,
+              "Street Address": 24,
+              "City": 24,
+              "State": 24,
+              "ZIP Code": 24,
+              "Current Employer": 24,
+              "Job Title": 24,
+              "Monthly Income (USD)": 18,
+              "Length of Employment": 6,
+              "Preferred Move-in Date": 18,
+              "Preferred Lease Term": 12,
+              "Maximum Monthly Rent (USD)": 12,
+              "Preferred Area": 24,
+              "Do you have any pets?": 18,
+              "If yes, please describe your pets": 24,
+              "Additional Comments": 24
+            },
+            "pairResults": [
+              {
+                "labels": [
+                  "Full Name",
+                  "Email Address"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "Phone Number",
+                  "Date of Birth"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "Street Address",
+                  "City"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "State",
+                  "ZIP Code"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "Current Employer",
+                  "Job Title"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "Monthly Income (USD)",
+                  "Length of Employment"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 6
+              },
+              {
+                "labels": [
+                  "Preferred Move-in Date",
+                  "Preferred Lease Term"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 12
+              },
+              {
+                "labels": [
+                  "Maximum Monthly Rent (USD)",
+                  "Preferred Area"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 12
+              },
+              {
+                "labels": [
+                  "Do you have any pets?",
+                  "If yes, please describe your pets"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 18
+              },
+              {
+                "labels": [
+                  "Additional Comments"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              }
+            ]
+          },
+          "full": {
+            "twoFieldJobs": 216,
+            "bothPresent": 168,
+            "bothFraction": 0.7777777777777778,
+            "bothAvailableInFull": 168,
+            "bothFractionWhenAvailableInFull": 1.0,
+            "singleFieldJobs": 24,
+            "singletonPresent": 24,
+            "allRequestedFieldValues": 456,
+            "presentFieldValues": 396,
+            "sourceWordsPerJob": {
+              "n": 240,
+              "min": 89,
+              "mean": 102.0,
+              "median": 100.0,
+              "p90NearestRank": 115,
+              "max": 116
+            },
+            "labelAndOptionWordsPerJob": {
+              "n": 240,
+              "min": 2,
+              "mean": 5.8,
+              "median": 4.5,
+              "p90NearestRank": 12,
+              "max": 13
+            },
+            "visibleWordsPerJob": {
+              "n": 240,
+              "min": 91,
+              "mean": 107.8,
+              "median": 105.0,
+              "p90NearestRank": 120,
+              "max": 129
+            },
+            "fieldHits": {
+              "Full Name": 24,
+              "Email Address": 24,
+              "Phone Number": 24,
+              "Date of Birth": 24,
+              "Street Address": 24,
+              "City": 24,
+              "State": 24,
+              "ZIP Code": 24,
+              "Current Employer": 24,
+              "Job Title": 24,
+              "Monthly Income (USD)": 18,
+              "Length of Employment": 6,
+              "Preferred Move-in Date": 18,
+              "Preferred Lease Term": 12,
+              "Maximum Monthly Rent (USD)": 12,
+              "Preferred Area": 24,
+              "Do you have any pets?": 18,
+              "If yes, please describe your pets": 24,
+              "Additional Comments": 24
+            },
+            "pairResults": [
+              {
+                "labels": [
+                  "Full Name",
+                  "Email Address"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "Phone Number",
+                  "Date of Birth"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "Street Address",
+                  "City"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "State",
+                  "ZIP Code"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "Current Employer",
+                  "Job Title"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              },
+              {
+                "labels": [
+                  "Monthly Income (USD)",
+                  "Length of Employment"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 6
+              },
+              {
+                "labels": [
+                  "Preferred Move-in Date",
+                  "Preferred Lease Term"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 12
+              },
+              {
+                "labels": [
+                  "Maximum Monthly Rent (USD)",
+                  "Preferred Area"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 12
+              },
+              {
+                "labels": [
+                  "Do you have any pets?",
+                  "If yes, please describe your pets"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 18
+              },
+              {
+                "labels": [
+                  "Additional Comments"
+                ],
+                "jobs": 24,
+                "allRequestedPresent": 24
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "syntheticLayoutAt30": {
+    "applicant-email": {
+      "lead": {
+        "twoFieldJobs": 54,
+        "bothPresent": 24,
+        "bothFraction": 0.4444444444444444,
+        "sourceWordsPerJob": {
+          "n": 60,
+          "min": 30,
+          "mean": 30.0,
+          "median": 30.0,
+          "p90NearestRank": 30,
+          "max": 30
+        }
+      },
+      "selector": {
+        "twoFieldJobs": 54,
+        "bothPresent": 32,
+        "bothFraction": 0.5925925925925926,
+        "sourceWordsPerJob": {
+          "n": 60,
+          "min": 15,
+          "mean": 24.183333333333334,
+          "median": 23.0,
+          "p90NearestRank": 30,
+          "max": 30
+        }
+      },
+      "oracle": {
+        "twoFieldJobs": 54,
+        "bothPresent": 36,
+        "bothFraction": 0.6666666666666666,
+        "sourceWordsPerJob": {
+          "n": 60,
+          "min": 1,
+          "mean": 3.3333333333333335,
+          "median": 3.0,
+          "p90NearestRank": 6,
+          "max": 7
+        }
+      },
+      "full": {
+        "twoFieldJobs": 54,
+        "bothPresent": 36,
+        "bothFraction": 0.6666666666666666,
+        "sourceWordsPerJob": {
+          "n": 60,
+          "min": 89,
+          "mean": 93.83333333333333,
+          "median": 95.0,
+          "p90NearestRank": 95,
+          "max": 95
+        }
+      }
+    },
+    "cover-letter": {
+      "lead": {
+        "twoFieldJobs": 54,
+        "bothPresent": 6,
+        "bothFraction": 0.1111111111111111,
+        "sourceWordsPerJob": {
+          "n": 60,
+          "min": 30,
+          "mean": 30.0,
+          "median": 30.0,
+          "p90NearestRank": 30,
+          "max": 30
+        }
+      },
+      "selector": {
+        "twoFieldJobs": 54,
+        "bothPresent": 26,
+        "bothFraction": 0.48148148148148145,
+        "sourceWordsPerJob": {
+          "n": 60,
+          "min": 15,
+          "mean": 23.716666666666665,
+          "median": 23.0,
+          "p90NearestRank": 30,
+          "max": 30
+        }
+      },
+      "oracle": {
+        "twoFieldJobs": 54,
+        "bothPresent": 39,
+        "bothFraction": 0.7222222222222222,
+        "sourceWordsPerJob": {
+          "n": 60,
+          "min": 0,
+          "mean": 3.533333333333333,
+          "median": 3.0,
+          "p90NearestRank": 7,
+          "max": 8
+        }
+      },
+      "full": {
+        "twoFieldJobs": 54,
+        "bothPresent": 39,
+        "bothFraction": 0.7222222222222222,
+        "sourceWordsPerJob": {
+          "n": 60,
+          "min": 97,
+          "mean": 99.83333333333333,
+          "median": 100.0,
+          "p90NearestRank": 103,
+          "max": 103
+        }
+      }
+    },
+    "intake-note": {
+      "lead": {
+        "twoFieldJobs": 54,
+        "bothPresent": 12,
+        "bothFraction": 0.2222222222222222,
+        "sourceWordsPerJob": {
+          "n": 60,
+          "min": 30,
+          "mean": 30.0,
+          "median": 30.0,
+          "p90NearestRank": 30,
+          "max": 30
+        }
+      },
+      "selector": {
+        "twoFieldJobs": 54,
+        "bothPresent": 30,
+        "bothFraction": 0.5555555555555556,
+        "sourceWordsPerJob": {
+          "n": 60,
+          "min": 15,
+          "mean": 24.816666666666666,
+          "median": 30.0,
+          "p90NearestRank": 30,
+          "max": 30
+        }
+      },
+      "oracle": {
+        "twoFieldJobs": 54,
+        "bothPresent": 54,
+        "bothFraction": 1.0,
+        "sourceWordsPerJob": {
+          "n": 60,
+          "min": 1,
+          "mean": 4.5,
+          "median": 5.0,
+          "p90NearestRank": 7,
+          "max": 8
+        }
+      },
+      "full": {
+        "twoFieldJobs": 54,
+        "bothPresent": 54,
+        "bothFraction": 1.0,
+        "sourceWordsPerJob": {
+          "n": 60,
+          "min": 98,
+          "mean": 100.0,
+          "median": 100.0,
+          "p90NearestRank": 102,
+          "max": 102
+        }
+      }
+    },
+    "interview": {
+      "lead": {
+        "twoFieldJobs": 54,
+        "bothPresent": 12,
+        "bothFraction": 0.2222222222222222,
+        "sourceWordsPerJob": {
+          "n": 60,
+          "min": 30,
+          "mean": 30.0,
+          "median": 30.0,
+          "p90NearestRank": 30,
+          "max": 30
+        }
+      },
+      "selector": {
+        "twoFieldJobs": 54,
+        "bothPresent": 27,
+        "bothFraction": 0.5,
+        "sourceWordsPerJob": {
+          "n": 60,
+          "min": 15,
+          "mean": 22.4,
+          "median": 24.0,
+          "p90NearestRank": 30,
+          "max": 30
+        }
+      },
+      "oracle": {
+        "twoFieldJobs": 54,
+        "bothPresent": 39,
+        "bothFraction": 0.7222222222222222,
+        "sourceWordsPerJob": {
+          "n": 60,
+          "min": 0,
+          "mean": 3.683333333333333,
+          "median": 3.5,
+          "p90NearestRank": 7,
+          "max": 7
+        }
+      },
+      "full": {
+        "twoFieldJobs": 54,
+        "bothPresent": 39,
+        "bothFraction": 0.7222222222222222,
+        "sourceWordsPerJob": {
+          "n": 60,
+          "min": 112,
+          "mean": 114.33333333333333,
+          "median": 114.5,
+          "p90NearestRank": 116,
+          "max": 116
+        }
+      }
+    }
+  }
+}
