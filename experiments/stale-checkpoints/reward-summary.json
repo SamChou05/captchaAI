@@ -1,0 +1,76 @@
+{
+  "designHash": "e40bba3427ee1e79",
+  "serialIntentReplay": {
+    "trips": 48,
+    "grades": 48,
+    "rewardAboveZero": 48,
+    "perfectRewardOne": 46,
+    "meanObservedOfficialReward": 0.9935515873015873
+  },
+  "schedules": {
+    "exact": {
+      "standaloneTerminalFragment": {
+        "trips": 48,
+        "grades": 48,
+        "rewardAboveZero": 48,
+        "perfectRewardOne": 46,
+        "meanObservedOfficialReward": 0.9935515873015873
+      },
+      "assembledNativeSubmission": {
+        "trips": 48,
+        "grades": 48,
+        "rewardAboveZero": 48,
+        "perfectRewardOne": 46,
+        "meanObservedOfficialReward": 0.9935515873015873
+      }
+    },
+    "oneBehind": {
+      "standaloneTerminalFragment": {
+        "trips": 48,
+        "grades": 48,
+        "rewardAboveZero": 27,
+        "perfectRewardOne": 0,
+        "meanObservedOfficialReward": -0.014880952380952385
+      },
+      "assembledNativeSubmission": {
+        "trips": 48,
+        "grades": 48,
+        "rewardAboveZero": 48,
+        "perfectRewardOne": 38,
+        "meanObservedOfficialReward": 0.9692460317460317
+      }
+    },
+    "twoBehind": {
+      "standaloneTerminalFragment": {
+        "trips": 48,
+        "grades": 48,
+        "rewardAboveZero": 2,
+        "perfectRewardOne": 0,
+        "meanObservedOfficialReward": -0.9285714285714286
+      },
+      "assembledNativeSubmission": {
+        "trips": 48,
+        "grades": 48,
+        "rewardAboveZero": 48,
+        "perfectRewardOne": 38,
+        "meanObservedOfficialReward": 0.9692460317460317
+      }
+    },
+    "initial": {
+      "standaloneTerminalFragment": {
+        "trips": 48,
+        "grades": 48,
+        "rewardAboveZero": 0,
+        "perfectRewardOne": 0,
+        "meanObservedOfficialReward": -1
+      },
+      "assembledNativeSubmission": {
+        "trips": 48,
+        "grades": 48,
+        "rewardAboveZero": 48,
+        "perfectRewardOne": 38,
+        "meanObservedOfficialReward": 0.9692460317460317
+      }
+    }
+  }
+}

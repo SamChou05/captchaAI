@@ -1,0 +1,2343 @@
+{
+  "designHash": "9ed18958d50bf8a4",
+  "cases": 23,
+  "originalEnd": {
+    "explicit-submit": 9,
+    "field-budget": 14
+  },
+  "originalExactFields": 260,
+  "originalFullSuccess": 1,
+  "rollup": {
+    "serial": {
+      "stateExact": 23,
+      "submitted": 9,
+      "nativeValidSnapshot": 23,
+      "nativeValidSubmit": 9,
+      "exactFields": 260,
+      "fields": 437,
+      "fullSuccess": 1,
+      "gradeMatch": 23,
+      "terminalMatch": 23,
+      "fieldMaskMatch": 23,
+      "prefixExact": 23,
+      "operationCounts": {
+        "writes": 0,
+        "targetAlreadyPresent": 0,
+        "conflictingOverwrites": 0,
+        "failedWrites": 0,
+        "divergedPatches": 0,
+        "timeouts": 0,
+        "missing": 0
+      }
+    },
+    "exact": {
+      "stateExact": 23,
+      "submitted": 9,
+      "nativeValidSnapshot": 23,
+      "nativeValidSubmit": 9,
+      "exactFields": 260,
+      "fields": 437,
+      "fullSuccess": 1,
+      "gradeMatch": 23,
+      "terminalMatch": 23,
+      "fieldMaskMatch": 23,
+      "operationCounts": {
+        "writes": 273,
+        "targetAlreadyPresent": 0,
+        "conflictingOverwrites": 0,
+        "failedWrites": 0,
+        "divergedPatches": 0,
+        "timeouts": 0,
+        "missing": 0
+      },
+      "branch": {
+        "branchCounts": {
+          "segments": 307,
+          "entryExact": 307,
+          "allEffectsExact": 307,
+          "staleEntrySameEffect": 0
+        },
+        "actions": {
+          "planned": 605,
+          "ok": 605,
+          "sameChange": 273,
+          "effectEqual": 605,
+          "accepted": 570,
+          "acceptanceMatch": 596,
+          "submit": 9,
+          "submitStateExact": 9,
+          "submitNativeAcceptMatch": 9,
+          "submitGradeExact": 9,
+          "localNativeValid": 9,
+          "sameNoOp": 323,
+          "rejected": 26,
+          "localFullSuccess": 1
+        },
+        "restore": {
+          "ok": 307
+        },
+        "controls": {
+          "full_name": {
+            "planned": 20,
+            "ok": 20,
+            "sameChange": 20,
+            "effectEqual": 20,
+            "accepted": 20,
+            "acceptanceMatch": 20
+          },
+          "email": {
+            "planned": 21,
+            "ok": 21,
+            "sameChange": 21,
+            "effectEqual": 21,
+            "accepted": 21,
+            "acceptanceMatch": 21
+          },
+          "phone": {
+            "planned": 21,
+            "ok": 21,
+            "sameChange": 21,
+            "effectEqual": 21,
+            "accepted": 21,
+            "acceptanceMatch": 21
+          },
+          "date_of_birth": {
+            "planned": 68,
+            "ok": 68,
+            "sameChange": 17,
+            "effectEqual": 68,
+            "accepted": 42,
+            "acceptanceMatch": 68,
+            "sameNoOp": 51,
+            "rejected": 26
+          },
+          "current_street": {
+            "planned": 21,
+            "ok": 21,
+            "sameChange": 21,
+            "effectEqual": 21,
+            "accepted": 21,
+            "acceptanceMatch": 21
+          },
+          "current_city": {
+            "planned": 38,
+            "ok": 38,
+            "sameChange": 17,
+            "effectEqual": 38,
+            "accepted": 38,
+            "acceptanceMatch": 38,
+            "sameNoOp": 21
+          },
+          "current_state": {
+            "planned": 121,
+            "ok": 121,
+            "sameChange": 11,
+            "effectEqual": 121,
+            "accepted": 121,
+            "acceptanceMatch": 121,
+            "sameNoOp": 110
+          },
+          "current_zip": {
+            "planned": 40,
+            "ok": 40,
+            "sameChange": 16,
+            "effectEqual": 40,
+            "accepted": 40,
+            "acceptanceMatch": 40,
+            "sameNoOp": 24
+          },
+          "job_title": {
+            "planned": 12,
+            "ok": 12,
+            "sameChange": 12,
+            "effectEqual": 12,
+            "accepted": 12,
+            "acceptanceMatch": 12
+          },
+          "employer_name": {
+            "planned": 12,
+            "ok": 12,
+            "sameChange": 12,
+            "effectEqual": 12,
+            "accepted": 12,
+            "acceptanceMatch": 12
+          },
+          "monthly_income": {
+            "planned": 11,
+            "ok": 11,
+            "sameChange": 11,
+            "effectEqual": 11,
+            "accepted": 11,
+            "acceptanceMatch": 11
+          },
+          "lease_term": {
+            "planned": 11,
+            "ok": 11,
+            "sameChange": 11,
+            "effectEqual": 11,
+            "accepted": 11,
+            "acceptanceMatch": 11
+          },
+          "preferred_move_date": {
+            "planned": 12,
+            "ok": 12,
+            "sameChange": 12,
+            "effectEqual": 12,
+            "accepted": 12,
+            "acceptanceMatch": 12
+          },
+          "preferred_area": {
+            "planned": 51,
+            "ok": 51,
+            "sameChange": 13,
+            "effectEqual": 51,
+            "accepted": 51,
+            "acceptanceMatch": 51,
+            "sameNoOp": 38
+          },
+          "employment_length": {
+            "planned": 11,
+            "ok": 11,
+            "sameChange": 11,
+            "effectEqual": 11,
+            "accepted": 11,
+            "acceptanceMatch": 11
+          },
+          "max_rent": {
+            "planned": 13,
+            "ok": 13,
+            "sameChange": 13,
+            "effectEqual": 13,
+            "accepted": 13,
+            "acceptanceMatch": 13
+          },
+          "pet_details": {
+            "planned": 95,
+            "ok": 95,
+            "sameChange": 17,
+            "effectEqual": 95,
+            "accepted": 95,
+            "acceptanceMatch": 95,
+            "sameNoOp": 78
+          },
+          "additional_info": {
+            "planned": 12,
+            "ok": 12,
+            "sameChange": 11,
+            "effectEqual": 12,
+            "accepted": 12,
+            "acceptanceMatch": 12,
+            "sameNoOp": 1
+          },
+          "$submit": {
+            "planned": 9,
+            "ok": 9,
+            "submit": 9,
+            "effectEqual": 9,
+            "submitStateExact": 9,
+            "submitNativeAcceptMatch": 9,
+            "submitGradeExact": 9,
+            "localNativeValid": 9,
+            "localFullSuccess": 1
+          },
+          "pets": {
+            "planned": 6,
+            "ok": 6,
+            "sameChange": 6,
+            "effectEqual": 6,
+            "accepted": 6,
+            "acceptanceMatch": 6
+          }
+        },
+        "kinds": {
+          "text": {
+            "planned": 326,
+            "ok": 326,
+            "sameChange": 133,
+            "effectEqual": 326,
+            "accepted": 326,
+            "acceptanceMatch": 326,
+            "sameNoOp": 193
+          },
+          "email": {
+            "planned": 21,
+            "ok": 21,
+            "sameChange": 21,
+            "effectEqual": 21,
+            "accepted": 21,
+            "acceptanceMatch": 21
+          },
+          "tel": {
+            "planned": 21,
+            "ok": 21,
+            "sameChange": 21,
+            "effectEqual": 21,
+            "accepted": 21,
+            "acceptanceMatch": 21
+          },
+          "date": {
+            "planned": 80,
+            "ok": 80,
+            "sameChange": 29,
+            "effectEqual": 80,
+            "accepted": 54,
+            "acceptanceMatch": 80,
+            "sameNoOp": 51,
+            "rejected": 26
+          },
+          "number": {
+            "planned": 24,
+            "ok": 24,
+            "sameChange": 24,
+            "effectEqual": 24,
+            "accepted": 24,
+            "acceptanceMatch": 24
+          },
+          "select": {
+            "planned": 17,
+            "ok": 17,
+            "sameChange": 17,
+            "effectEqual": 17,
+            "accepted": 17,
+            "acceptanceMatch": 17
+          },
+          "textarea": {
+            "planned": 107,
+            "ok": 107,
+            "sameChange": 28,
+            "effectEqual": 107,
+            "accepted": 107,
+            "acceptanceMatch": 107,
+            "sameNoOp": 79
+          },
+          "submit": {
+            "planned": 9,
+            "ok": 9,
+            "submit": 9,
+            "effectEqual": 9,
+            "submitStateExact": 9,
+            "submitNativeAcceptMatch": 9,
+            "submitGradeExact": 9,
+            "localNativeValid": 9,
+            "localFullSuccess": 1
+          }
+        }
+      }
+    },
+    "initial": {
+      "stateExact": 23,
+      "submitted": 9,
+      "nativeValidSnapshot": 23,
+      "nativeValidSubmit": 9,
+      "exactFields": 260,
+      "fields": 437,
+      "fullSuccess": 1,
+      "gradeMatch": 23,
+      "terminalMatch": 23,
+      "fieldMaskMatch": 23,
+      "operationCounts": {
+        "writes": 319,
+        "targetAlreadyPresent": 46,
+        "conflictingOverwrites": 0,
+        "failedWrites": 0,
+        "divergedPatches": 0,
+        "timeouts": 0,
+        "missing": 0
+      },
+      "branch": {
+        "branchCounts": {
+          "segments": 307,
+          "entryExact": 23,
+          "allEffectsExact": 252,
+          "staleEntrySameEffect": 229
+        },
+        "actions": {
+          "planned": 605,
+          "ok": 605,
+          "sameChange": 273,
+          "effectEqual": 550,
+          "accepted": 570,
+          "acceptanceMatch": 596,
+          "submit": 9,
+          "submitNativeAcceptMatch": 9,
+          "localNativeValid": 9,
+          "sameNoOp": 277,
+          "unexpectedChange": 46,
+          "rejected": 26
+        },
+        "restore": {
+          "ok": 307
+        },
+        "controls": {
+          "full_name": {
+            "planned": 20,
+            "ok": 20,
+            "sameChange": 20,
+            "effectEqual": 20,
+            "accepted": 20,
+            "acceptanceMatch": 20
+          },
+          "email": {
+            "planned": 21,
+            "ok": 21,
+            "sameChange": 21,
+            "effectEqual": 21,
+            "accepted": 21,
+            "acceptanceMatch": 21
+          },
+          "phone": {
+            "planned": 21,
+            "ok": 21,
+            "sameChange": 21,
+            "effectEqual": 21,
+            "accepted": 21,
+            "acceptanceMatch": 21
+          },
+          "date_of_birth": {
+            "planned": 68,
+            "ok": 68,
+            "sameChange": 17,
+            "effectEqual": 68,
+            "accepted": 42,
+            "acceptanceMatch": 68,
+            "sameNoOp": 51,
+            "rejected": 26
+          },
+          "current_street": {
+            "planned": 21,
+            "ok": 21,
+            "sameChange": 21,
+            "effectEqual": 21,
+            "accepted": 21,
+            "acceptanceMatch": 21
+          },
+          "current_city": {
+            "planned": 38,
+            "ok": 38,
+            "sameChange": 17,
+            "effectEqual": 38,
+            "accepted": 38,
+            "acceptanceMatch": 38,
+            "sameNoOp": 21
+          },
+          "current_state": {
+            "planned": 121,
+            "ok": 121,
+            "sameChange": 11,
+            "effectEqual": 121,
+            "accepted": 121,
+            "acceptanceMatch": 121,
+            "sameNoOp": 110
+          },
+          "current_zip": {
+            "planned": 40,
+            "ok": 40,
+            "sameChange": 16,
+            "effectEqual": 40,
+            "accepted": 40,
+            "acceptanceMatch": 40,
+            "sameNoOp": 24
+          },
+          "job_title": {
+            "planned": 12,
+            "ok": 12,
+            "sameChange": 12,
+            "effectEqual": 12,
+            "accepted": 12,
+            "acceptanceMatch": 12
+          },
+          "employer_name": {
+            "planned": 12,
+            "ok": 12,
+            "sameChange": 12,
+            "effectEqual": 12,
+            "accepted": 12,
+            "acceptanceMatch": 12
+          },
+          "monthly_income": {
+            "planned": 11,
+            "ok": 11,
+            "sameChange": 11,
+            "effectEqual": 11,
+            "accepted": 11,
+            "acceptanceMatch": 11
+          },
+          "lease_term": {
+            "planned": 11,
+            "ok": 11,
+            "sameChange": 11,
+            "effectEqual": 11,
+            "accepted": 11,
+            "acceptanceMatch": 11
+          },
+          "preferred_move_date": {
+            "planned": 12,
+            "ok": 12,
+            "sameChange": 12,
+            "effectEqual": 12,
+            "accepted": 12,
+            "acceptanceMatch": 12
+          },
+          "preferred_area": {
+            "planned": 51,
+            "ok": 51,
+            "sameChange": 13,
+            "effectEqual": 43,
+            "accepted": 51,
+            "acceptanceMatch": 51,
+            "sameNoOp": 30,
+            "unexpectedChange": 8
+          },
+          "employment_length": {
+            "planned": 11,
+            "ok": 11,
+            "sameChange": 11,
+            "effectEqual": 11,
+            "accepted": 11,
+            "acceptanceMatch": 11
+          },
+          "max_rent": {
+            "planned": 13,
+            "ok": 13,
+            "sameChange": 13,
+            "effectEqual": 13,
+            "accepted": 13,
+            "acceptanceMatch": 13
+          },
+          "pet_details": {
+            "planned": 95,
+            "ok": 95,
+            "sameChange": 17,
+            "effectEqual": 57,
+            "accepted": 95,
+            "acceptanceMatch": 95,
+            "unexpectedChange": 38,
+            "sameNoOp": 40
+          },
+          "additional_info": {
+            "planned": 12,
+            "ok": 12,
+            "sameChange": 11,
+            "effectEqual": 12,
+            "accepted": 12,
+            "acceptanceMatch": 12,
+            "sameNoOp": 1
+          },
+          "$submit": {
+            "planned": 9,
+            "ok": 9,
+            "submit": 9,
+            "submitNativeAcceptMatch": 9,
+            "localNativeValid": 9
+          },
+          "pets": {
+            "planned": 6,
+            "ok": 6,
+            "sameChange": 6,
+            "effectEqual": 6,
+            "accepted": 6,
+            "acceptanceMatch": 6
+          }
+        },
+        "kinds": {
+          "text": {
+            "planned": 326,
+            "ok": 326,
+            "sameChange": 133,
+            "effectEqual": 318,
+            "accepted": 326,
+            "acceptanceMatch": 326,
+            "sameNoOp": 185,
+            "unexpectedChange": 8
+          },
+          "email": {
+            "planned": 21,
+            "ok": 21,
+            "sameChange": 21,
+            "effectEqual": 21,
+            "accepted": 21,
+            "acceptanceMatch": 21
+          },
+          "tel": {
+            "planned": 21,
+            "ok": 21,
+            "sameChange": 21,
+            "effectEqual": 21,
+            "accepted": 21,
+            "acceptanceMatch": 21
+          },
+          "date": {
+            "planned": 80,
+            "ok": 80,
+            "sameChange": 29,
+            "effectEqual": 80,
+            "accepted": 54,
+            "acceptanceMatch": 80,
+            "sameNoOp": 51,
+            "rejected": 26
+          },
+          "number": {
+            "planned": 24,
+            "ok": 24,
+            "sameChange": 24,
+            "effectEqual": 24,
+            "accepted": 24,
+            "acceptanceMatch": 24
+          },
+          "select": {
+            "planned": 17,
+            "ok": 17,
+            "sameChange": 17,
+            "effectEqual": 17,
+            "accepted": 17,
+            "acceptanceMatch": 17
+          },
+          "textarea": {
+            "planned": 107,
+            "ok": 107,
+            "sameChange": 28,
+            "effectEqual": 69,
+            "accepted": 107,
+            "acceptanceMatch": 107,
+            "unexpectedChange": 38,
+            "sameNoOp": 41
+          },
+          "submit": {
+            "planned": 9,
+            "ok": 9,
+            "submit": 9,
+            "submitNativeAcceptMatch": 9,
+            "localNativeValid": 9
+          }
+        }
+      }
+    }
+  },
+  "perCase": [
+    {
+      "caseId": 8,
+      "originalEnd": "explicit-submit",
+      "originalExactFields": 18,
+      "originalFullSuccess": false,
+      "serial": {
+        "stateExact": true,
+        "submitted": true,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": true,
+        "exactFields": 18,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": true,
+        "operationCounts": {
+          "writes": 0,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "exact": {
+        "stateExact": true,
+        "submitted": true,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": true,
+        "exactFields": 18,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 18,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "initial": {
+        "stateExact": true,
+        "submitted": true,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": true,
+        "exactFields": 18,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 18,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "segments": 10,
+      "entryFromBlank": 1,
+      "sameEffectFromBlank": 9
+    },
+    {
+      "caseId": 45,
+      "originalEnd": "field-budget",
+      "originalExactFields": 8,
+      "originalFullSuccess": false,
+      "serial": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 8,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": true,
+        "operationCounts": {
+          "writes": 0,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "exact": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 8,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 10,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "initial": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 8,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 10,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "segments": 15,
+      "entryFromBlank": 1,
+      "sameEffectFromBlank": 15
+    },
+    {
+      "caseId": 6,
+      "originalEnd": "field-budget",
+      "originalExactFields": 17,
+      "originalFullSuccess": false,
+      "serial": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 17,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": true,
+        "operationCounts": {
+          "writes": 0,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "exact": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 17,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 18,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "initial": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 17,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 24,
+          "targetAlreadyPresent": 6,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "segments": 15,
+      "entryFromBlank": 1,
+      "sameEffectFromBlank": 9
+    },
+    {
+      "caseId": 27,
+      "originalEnd": "explicit-submit",
+      "originalExactFields": 17,
+      "originalFullSuccess": false,
+      "serial": {
+        "stateExact": true,
+        "submitted": true,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": true,
+        "exactFields": 17,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": true,
+        "operationCounts": {
+          "writes": 0,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "exact": {
+        "stateExact": true,
+        "submitted": true,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": true,
+        "exactFields": 17,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 18,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "initial": {
+        "stateExact": true,
+        "submitted": true,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": true,
+        "exactFields": 17,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 18,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "segments": 10,
+      "entryFromBlank": 1,
+      "sameEffectFromBlank": 9
+    },
+    {
+      "caseId": 13,
+      "originalEnd": "field-budget",
+      "originalExactFields": 8,
+      "originalFullSuccess": false,
+      "serial": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 8,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": true,
+        "operationCounts": {
+          "writes": 0,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "exact": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 8,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 7,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "initial": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 8,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 7,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "segments": 15,
+      "entryFromBlank": 1,
+      "sameEffectFromBlank": 15
+    },
+    {
+      "caseId": 43,
+      "originalEnd": "field-budget",
+      "originalExactFields": 1,
+      "originalFullSuccess": false,
+      "serial": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 1,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": true,
+        "operationCounts": {
+          "writes": 0,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "exact": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 1,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 1,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "initial": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 1,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 15,
+          "targetAlreadyPresent": 14,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "segments": 15,
+      "entryFromBlank": 1,
+      "sameEffectFromBlank": 1
+    },
+    {
+      "caseId": 12,
+      "originalEnd": "field-budget",
+      "originalExactFields": 9,
+      "originalFullSuccess": false,
+      "serial": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 9,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": true,
+        "operationCounts": {
+          "writes": 0,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "exact": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 9,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 9,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "initial": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 9,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 9,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "segments": 15,
+      "entryFromBlank": 1,
+      "sameEffectFromBlank": 15
+    },
+    {
+      "caseId": 31,
+      "originalEnd": "field-budget",
+      "originalExactFields": 0,
+      "originalFullSuccess": false,
+      "serial": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 0,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": true,
+        "operationCounts": {
+          "writes": 0,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "exact": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 0,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 1,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "initial": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 0,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 15,
+          "targetAlreadyPresent": 14,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "segments": 15,
+      "entryFromBlank": 1,
+      "sameEffectFromBlank": 1
+    },
+    {
+      "caseId": 24,
+      "originalEnd": "field-budget",
+      "originalExactFields": 4,
+      "originalFullSuccess": false,
+      "serial": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 4,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": true,
+        "operationCounts": {
+          "writes": 0,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "exact": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 4,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 4,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "initial": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 4,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 4,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "segments": 15,
+      "entryFromBlank": 1,
+      "sameEffectFromBlank": 15
+    },
+    {
+      "caseId": 26,
+      "originalEnd": "explicit-submit",
+      "originalExactFields": 18,
+      "originalFullSuccess": false,
+      "serial": {
+        "stateExact": true,
+        "submitted": true,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": true,
+        "exactFields": 18,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": true,
+        "operationCounts": {
+          "writes": 0,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "exact": {
+        "stateExact": true,
+        "submitted": true,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": true,
+        "exactFields": 18,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 19,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "initial": {
+        "stateExact": true,
+        "submitted": true,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": true,
+        "exactFields": 18,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 21,
+          "targetAlreadyPresent": 2,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "segments": 12,
+      "entryFromBlank": 1,
+      "sameEffectFromBlank": 9
+    },
+    {
+      "caseId": 29,
+      "originalEnd": "field-budget",
+      "originalExactFields": 10,
+      "originalFullSuccess": false,
+      "serial": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 10,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": true,
+        "operationCounts": {
+          "writes": 0,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "exact": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 10,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 10,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "initial": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 10,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 10,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "segments": 15,
+      "entryFromBlank": 1,
+      "sameEffectFromBlank": 15
+    },
+    {
+      "caseId": 20,
+      "originalEnd": "explicit-submit",
+      "originalExactFields": 17,
+      "originalFullSuccess": false,
+      "serial": {
+        "stateExact": true,
+        "submitted": true,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": true,
+        "exactFields": 17,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": true,
+        "operationCounts": {
+          "writes": 0,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "exact": {
+        "stateExact": true,
+        "submitted": true,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": true,
+        "exactFields": 17,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 19,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "initial": {
+        "stateExact": true,
+        "submitted": true,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": true,
+        "exactFields": 17,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 21,
+          "targetAlreadyPresent": 2,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "segments": 12,
+      "entryFromBlank": 1,
+      "sameEffectFromBlank": 9
+    },
+    {
+      "caseId": 30,
+      "originalEnd": "field-budget",
+      "originalExactFields": 8,
+      "originalFullSuccess": false,
+      "serial": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 8,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": true,
+        "operationCounts": {
+          "writes": 0,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "exact": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 8,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 7,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "initial": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 8,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 7,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "segments": 15,
+      "entryFromBlank": 1,
+      "sameEffectFromBlank": 15
+    },
+    {
+      "caseId": 11,
+      "originalEnd": "field-budget",
+      "originalExactFields": 2,
+      "originalFullSuccess": false,
+      "serial": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 2,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": true,
+        "operationCounts": {
+          "writes": 0,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "exact": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 2,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 5,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "initial": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 2,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 5,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "segments": 15,
+      "entryFromBlank": 1,
+      "sameEffectFromBlank": 15
+    },
+    {
+      "caseId": 19,
+      "originalEnd": "explicit-submit",
+      "originalExactFields": 17,
+      "originalFullSuccess": false,
+      "serial": {
+        "stateExact": true,
+        "submitted": true,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": true,
+        "exactFields": 17,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": true,
+        "operationCounts": {
+          "writes": 0,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "exact": {
+        "stateExact": true,
+        "submitted": true,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": true,
+        "exactFields": 17,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 19,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "initial": {
+        "stateExact": true,
+        "submitted": true,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": true,
+        "exactFields": 17,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 19,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "segments": 11,
+      "entryFromBlank": 1,
+      "sameEffectFromBlank": 10
+    },
+    {
+      "caseId": 37,
+      "originalEnd": "explicit-submit",
+      "originalExactFields": 18,
+      "originalFullSuccess": false,
+      "serial": {
+        "stateExact": true,
+        "submitted": true,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": true,
+        "exactFields": 18,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": true,
+        "operationCounts": {
+          "writes": 0,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "exact": {
+        "stateExact": true,
+        "submitted": true,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": true,
+        "exactFields": 18,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 19,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "initial": {
+        "stateExact": true,
+        "submitted": true,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": true,
+        "exactFields": 18,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 20,
+          "targetAlreadyPresent": 1,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "segments": 11,
+      "entryFromBlank": 1,
+      "sameEffectFromBlank": 9
+    },
+    {
+      "caseId": 33,
+      "originalEnd": "field-budget",
+      "originalExactFields": 7,
+      "originalFullSuccess": false,
+      "serial": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 7,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": true,
+        "operationCounts": {
+          "writes": 0,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "exact": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 7,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 6,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "initial": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 7,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 6,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "segments": 15,
+      "entryFromBlank": 1,
+      "sameEffectFromBlank": 15
+    },
+    {
+      "caseId": 17,
+      "originalEnd": "explicit-submit",
+      "originalExactFields": 19,
+      "originalFullSuccess": true,
+      "serial": {
+        "stateExact": true,
+        "submitted": true,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": true,
+        "exactFields": 19,
+        "fields": 19,
+        "fullSuccess": true,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": true,
+        "operationCounts": {
+          "writes": 0,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "exact": {
+        "stateExact": true,
+        "submitted": true,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": true,
+        "exactFields": 19,
+        "fields": 19,
+        "fullSuccess": true,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 18,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "initial": {
+        "stateExact": true,
+        "submitted": true,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": true,
+        "exactFields": 19,
+        "fields": 19,
+        "fullSuccess": true,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 18,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "segments": 10,
+      "entryFromBlank": 1,
+      "sameEffectFromBlank": 9
+    },
+    {
+      "caseId": 49,
+      "originalEnd": "field-budget",
+      "originalExactFields": 4,
+      "originalFullSuccess": false,
+      "serial": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 4,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": true,
+        "operationCounts": {
+          "writes": 0,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "exact": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 4,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 5,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "initial": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 4,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 5,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "segments": 15,
+      "entryFromBlank": 1,
+      "sameEffectFromBlank": 15
+    },
+    {
+      "caseId": 36,
+      "originalEnd": "explicit-submit",
+      "originalExactFields": 17,
+      "originalFullSuccess": false,
+      "serial": {
+        "stateExact": true,
+        "submitted": true,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": true,
+        "exactFields": 17,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": true,
+        "operationCounts": {
+          "writes": 0,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "exact": {
+        "stateExact": true,
+        "submitted": true,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": true,
+        "exactFields": 17,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 18,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "initial": {
+        "stateExact": true,
+        "submitted": true,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": true,
+        "exactFields": 17,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 18,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "segments": 10,
+      "entryFromBlank": 1,
+      "sameEffectFromBlank": 9
+    },
+    {
+      "caseId": 25,
+      "originalEnd": "field-budget",
+      "originalExactFields": 7,
+      "originalFullSuccess": false,
+      "serial": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 7,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": true,
+        "operationCounts": {
+          "writes": 0,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "exact": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 7,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 6,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "initial": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 7,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 6,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "segments": 15,
+      "entryFromBlank": 1,
+      "sameEffectFromBlank": 15
+    },
+    {
+      "caseId": 50,
+      "originalEnd": "field-budget",
+      "originalExactFields": 17,
+      "originalFullSuccess": false,
+      "serial": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 17,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": true,
+        "operationCounts": {
+          "writes": 0,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "exact": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 17,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 17,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "initial": {
+        "stateExact": true,
+        "submitted": false,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": false,
+        "exactFields": 17,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 24,
+          "targetAlreadyPresent": 7,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "segments": 15,
+      "entryFromBlank": 1,
+      "sameEffectFromBlank": 8
+    },
+    {
+      "caseId": 41,
+      "originalEnd": "explicit-submit",
+      "originalExactFields": 17,
+      "originalFullSuccess": false,
+      "serial": {
+        "stateExact": true,
+        "submitted": true,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": true,
+        "exactFields": 17,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": true,
+        "operationCounts": {
+          "writes": 0,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "exact": {
+        "stateExact": true,
+        "submitted": true,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": true,
+        "exactFields": 17,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 19,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "initial": {
+        "stateExact": true,
+        "submitted": true,
+        "nativeValidSnapshot": true,
+        "nativeValidSubmit": true,
+        "exactFields": 17,
+        "fields": 19,
+        "fullSuccess": false,
+        "gradeMatch": true,
+        "terminalMatch": true,
+        "fieldMaskMatch": true,
+        "prefixExact": null,
+        "operationCounts": {
+          "writes": 19,
+          "targetAlreadyPresent": 0,
+          "conflictingOverwrites": 0,
+          "failedWrites": 0,
+          "divergedPatches": 0,
+          "timeouts": 0,
+          "missing": 0
+        }
+      },
+      "segments": 11,
+      "entryFromBlank": 1,
+      "sameEffectFromBlank": 10
+    }
+  ]
+}
