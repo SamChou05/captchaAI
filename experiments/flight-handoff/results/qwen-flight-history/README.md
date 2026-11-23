@@ -2,6 +2,8 @@
 
 **A student trained on joined actions completed 17.6% of trips with full action history, compared with 2.3% for a student trained on the same actions in fragments. With a fragment-sized history at deployment, the fragment-trained student reached 16.7%.** The browser state remained available in every condition. Every student, including those with short histories, attempted the whole trip alone.
 
+![Exact flight completion for the two training formats under both deployment interfaces](history-comparison.png)
+
 Seventy-two new trip requests were disjoint from 212 prior requests. Each pair of students received the same 318 supervised actions and pre-action browser states from 48 matched relay demonstrations. For 223 training examples, the joined version supplied actions from an earlier contributor. Removing them left the current fragment's zero or one prior actions. The three new fits used the same seeds, example ordering, initial model and 240 optimizer updates as the archived joined fits. [Frozen design](../../history-design.md) · [Source, data, model and goal hashes](../../history-ablation.lock.json)
 
 | Training data | Action history at deployment | Seed 7 | Seed 17 | Seed 27 | Mean exact completion |
