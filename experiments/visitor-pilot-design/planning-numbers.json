@@ -1,0 +1,268 @@
+{
+  "historicalInputs": {
+    "flightScoreSha256": "a884971e012cfd18dd4c0479c2b2de818ff633b95cb55362f750cf7465c11f95",
+    "flightQuality": {
+      "7": {
+        "soloOnly": 9,
+        "stitchedOnly": 3,
+        "both": 7,
+        "neither": 53,
+        "independentCases": 72,
+        "discordance": 0.16666666666666666,
+        "relayMinusWhole": -0.08333333333333333
+      },
+      "17": {
+        "soloOnly": 19,
+        "stitchedOnly": 2,
+        "both": 10,
+        "neither": 41,
+        "independentCases": 72,
+        "discordance": 0.2916666666666667,
+        "relayMinusWhole": -0.2361111111111111
+      },
+      "27": {
+        "soloOnly": 7,
+        "stitchedOnly": 15,
+        "both": 2,
+        "neither": 48,
+        "independentCases": 72,
+        "discordance": 0.3055555555555556,
+        "relayMinusWhole": 0.1111111111111111
+      }
+    },
+    "humanTimingSha256": "d689e0e4629c1d0655dccd57f78d06233002a7856ad787ce6ddcfc6a3e707dde",
+    "humanTiming": {
+      "tasks": 38,
+      "attempts": 255,
+      "firstChunkMedianMs": 3280.0,
+      "laterChunkMedianMs": 1271.0,
+      "fiveSecondBudget": {
+        "0": {
+          "wholeWithinBudget": 84,
+          "chunksWithinBudget": 799,
+          "totalChunks": 880,
+          "allChunksWithinBudget": 187,
+          "episodes": 255
+        },
+        "1": {
+          "wholeWithinBudget": 84,
+          "chunksWithinBudget": 776,
+          "totalChunks": 880,
+          "allChunksWithinBudget": 173,
+          "episodes": 255
+        },
+        "2": {
+          "wholeWithinBudget": 84,
+          "chunksWithinBudget": 740,
+          "totalChunks": 880,
+          "allChunksWithinBudget": 156,
+          "episodes": 255
+        },
+        "4": {
+          "wholeWithinBudget": 84,
+          "chunksWithinBudget": 447,
+          "totalChunks": 880,
+          "allChunksWithinBudget": 45,
+          "episodes": 255
+        }
+      }
+    }
+  },
+  "assumptions": {
+    "oneSidedFamilyAlpha": 0.05,
+    "noninferiorityMargin": 0.1,
+    "jointPowerTarget": 0.8,
+    "discordanceRates": [
+      0.15,
+      0.2,
+      0.3,
+      0.4
+    ],
+    "trueRelayMinusWhole": [
+      0.0,
+      -0.03,
+      -0.05
+    ],
+    "caseGrid": "72, then 100 through 4000 in increments of 25",
+    "jointDesign": "Simultaneous exact one-sided lower bounds and union bound on missed fits"
+  },
+  "plannedCases": {
+    "oneFit": {
+      "d0.15_gap0.00": {
+        "distinctCases": 200,
+        "perFitPower": 0.8007918265481417,
+        "jointPowerLowerBound": 0.8007918265481417
+      },
+      "d0.20_gap0.00": {
+        "distinctCases": 275,
+        "perFitPower": 0.8312584082825665,
+        "jointPowerLowerBound": 0.8312584082825665
+      },
+      "d0.30_gap0.00": {
+        "distinctCases": 375,
+        "perFitPower": 0.8167482421597013,
+        "jointPowerLowerBound": 0.8167482421597013
+      },
+      "d0.15_gap-0.03": {
+        "distinctCases": 400,
+        "perFitPower": 0.8028620177580826,
+        "jointPowerLowerBound": 0.8028620177580826
+      },
+      "d0.40_gap0.00": {
+        "distinctCases": 475,
+        "perFitPower": 0.817161332119853,
+        "jointPowerLowerBound": 0.817161332119853
+      },
+      "d0.20_gap-0.03": {
+        "distinctCases": 525,
+        "perFitPower": 0.8120289677470278,
+        "jointPowerLowerBound": 0.8120289677470278
+      },
+      "d0.30_gap-0.03": {
+        "distinctCases": 750,
+        "perFitPower": 0.8155647257512785,
+        "jointPowerLowerBound": 0.8155647257512785
+      },
+      "d0.15_gap-0.05": {
+        "distinctCases": 775,
+        "perFitPower": 0.8166347387841456,
+        "jointPowerLowerBound": 0.8166347387841456
+      },
+      "d0.40_gap-0.03": {
+        "distinctCases": 925,
+        "perFitPower": 0.8026204376118399,
+        "jointPowerLowerBound": 0.8026204376118399
+      },
+      "d0.20_gap-0.05": {
+        "distinctCases": 1000,
+        "perFitPower": 0.8110039850331063,
+        "jointPowerLowerBound": 0.8110039850331063
+      },
+      "d0.30_gap-0.05": {
+        "distinctCases": 1425,
+        "perFitPower": 0.8075913955598458,
+        "jointPowerLowerBound": 0.8075913955598458
+      },
+      "d0.40_gap-0.05": {
+        "distinctCases": 1800,
+        "perFitPower": 0.8045355693238386,
+        "jointPowerLowerBound": 0.8045355693238386
+      }
+    },
+    "allThreeFixedFits": {
+      "d0.15_gap0.00": {
+        "distinctCases": 375,
+        "perFitPower": 0.9482800938072933,
+        "jointPowerLowerBound": 0.8448402814218798
+      },
+      "d0.20_gap0.00": {
+        "distinctCases": 475,
+        "perFitPower": 0.9413896336877353,
+        "jointPowerLowerBound": 0.824168901063206
+      },
+      "d0.30_gap0.00": {
+        "distinctCases": 675,
+        "perFitPower": 0.9415283740805938,
+        "jointPowerLowerBound": 0.8245851222417813
+      },
+      "d0.15_gap-0.03": {
+        "distinctCases": 725,
+        "perFitPower": 0.938436356776092,
+        "jointPowerLowerBound": 0.8153090703282762
+      },
+      "d0.40_gap0.00": {
+        "distinctCases": 850,
+        "perFitPower": 0.9384003475335699,
+        "jointPowerLowerBound": 0.8152010426007098
+      },
+      "d0.20_gap-0.03": {
+        "distinctCases": 950,
+        "perFitPower": 0.9417880889569207,
+        "jointPowerLowerBound": 0.825364266870762
+      },
+      "d0.30_gap-0.03": {
+        "distinctCases": 1325,
+        "perFitPower": 0.9333957209208211,
+        "jointPowerLowerBound": 0.8001871627624634
+      },
+      "d0.15_gap-0.05": {
+        "distinctCases": 1375,
+        "perFitPower": 0.9369726924979894,
+        "jointPowerLowerBound": 0.8109180774939683
+      },
+      "d0.40_gap-0.03": {
+        "distinctCases": 1700,
+        "perFitPower": 0.9351616658441644,
+        "jointPowerLowerBound": 0.8054849975324931
+      },
+      "d0.20_gap-0.05": {
+        "distinctCases": 1800,
+        "perFitPower": 0.9369949620877165,
+        "jointPowerLowerBound": 0.8109848862631495
+      },
+      "d0.30_gap-0.05": {
+        "distinctCases": 2575,
+        "perFitPower": 0.9342795222120395,
+        "jointPowerLowerBound": 0.8028385666361184
+      },
+      "d0.40_gap-0.05": {
+        "distinctCases": 3300,
+        "perFitPower": 0.9346974689553671,
+        "jointPowerLowerBound": 0.8040924068661013
+      }
+    }
+  },
+  "chanceToPassOneFitAt72": {
+    "d0.15_gap0.00": 0.23367790511205816,
+    "d0.15_gap-0.03": 0.09150543650021509,
+    "d0.15_gap-0.05": 0.04275395121247806,
+    "d0.20_gap0.00": 0.1699385117554314,
+    "d0.20_gap-0.03": 0.06758808304364719,
+    "d0.20_gap-0.05": 0.032160269588926725,
+    "d0.30_gap0.00": 0.11315878544196167,
+    "d0.30_gap-0.03": 0.047932672227602266,
+    "d0.30_gap-0.05": 0.024492299015977395,
+    "d0.40_gap0.00": 0.09502127446493436,
+    "d0.40_gap-0.03": 0.04369179983542965,
+    "d0.40_gap-0.05": 0.024079311435392544
+  },
+  "boundarySingleFitAtD30": {
+    "72": 0.003121556050826713,
+    "400": 0.004307451959251157,
+    "1000": 0.004712945022976279
+  },
+  "visitorPrecisionIllustrations": [
+    {
+      "successes": 20,
+      "exposures": 400,
+      "twoSidedWilson95": [
+        0.03259742983714726,
+        0.07596363506371961
+      ]
+    },
+    {
+      "successes": 80,
+      "exposures": 400,
+      "twoSidedWilson95": [
+        0.16373705973387687,
+        0.24197031686670106
+      ]
+    },
+    {
+      "successes": 200,
+      "exposures": 400,
+      "twoSidedWilson95": [
+        0.451234504169709,
+        0.548765495830291
+      ]
+    },
+    {
+      "successes": 40,
+      "exposures": 80,
+      "twoSidedWilson95": [
+        0.3929741508611972,
+        0.6070258491388028
+      ]
+    }
+  ]
+}
