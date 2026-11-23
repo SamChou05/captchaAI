@@ -1,0 +1,365 @@
+{
+  "designHash": "3efb562e6fb5fdf7",
+  "student": {
+    "ok": true,
+    "model": "mlx-community/Qwen2.5-0.5B-Instruct-4bit",
+    "revision": "a5339a4131f135d0fdc6a5c8b5bbed2753bbe0f3",
+    "device": "Apple M2 Max",
+    "max_value_tokens": 40
+  },
+  "fits": {
+    "assigned-7": {
+      "ok": true,
+      "adapter": "assigned-7",
+      "examples": 583,
+      "examples_seen": 1749,
+      "updates": 438,
+      "first_loss": 0.6726041436195374,
+      "last_loss": 0.17999349534511566,
+      "mean_loss": 0.3049980412996438,
+      "seed": 7,
+      "batch_size": 4,
+      "model_revision": "a5339a4131f135d0fdc6a5c8b5bbed2753bbe0f3",
+      "trainable_parameters": 90112,
+      "prompt_tokens_per_epoch": 527855,
+      "target_tokens_per_epoch": 4151,
+      "seconds": 397.36,
+      "weightsSha256": "3bbc57a7de3fc6d5110c9cb59f546fe38b440586f1ce83ccb064e5f308b6d26d"
+    },
+    "assigned-17": {
+      "ok": true,
+      "adapter": "assigned-17",
+      "examples": 583,
+      "examples_seen": 1749,
+      "updates": 438,
+      "first_loss": 2.034837245941162,
+      "last_loss": 0.07840532064437866,
+      "mean_loss": 0.3062626375619016,
+      "seed": 17,
+      "batch_size": 4,
+      "model_revision": "a5339a4131f135d0fdc6a5c8b5bbed2753bbe0f3",
+      "trainable_parameters": 90112,
+      "prompt_tokens_per_epoch": 527855,
+      "target_tokens_per_epoch": 4151,
+      "seconds": 396.17,
+      "weightsSha256": "f45581b25428e1cb01515915aa1a4d13b74f085b93a05b2754576c8417ceb48a"
+    },
+    "assigned-27": {
+      "ok": true,
+      "adapter": "assigned-27",
+      "examples": 583,
+      "examples_seen": 1749,
+      "updates": 438,
+      "first_loss": 2.1312990188598633,
+      "last_loss": 0.0176920834928751,
+      "mean_loss": 0.3128806135370545,
+      "seed": 27,
+      "batch_size": 4,
+      "model_revision": "a5339a4131f135d0fdc6a5c8b5bbed2753bbe0f3",
+      "trainable_parameters": 90112,
+      "prompt_tokens_per_epoch": 527855,
+      "target_tokens_per_epoch": 4151,
+      "seconds": 394.43,
+      "weightsSha256": "fa124ba33872e11d9a44dbcfe0507b1ea2a6b1fdb228328c330fba4599a21139"
+    }
+  },
+  "perAssignedPolicy": {
+    "assigned-7": {
+      "episodes": 24,
+      "modelSubmitted": 0,
+      "fullSuccess": 0,
+      "fieldProposals": 720,
+      "changedEdits": 175,
+      "rejected": 5,
+      "nativeValidSubmit": 0,
+      "unchangedPet": 0,
+      "consecutiveIdentical": 489,
+      "exactFields": 157,
+      "meanExactFieldsFraction": 0.34429824561403505
+    },
+    "assigned-17": {
+      "episodes": 24,
+      "modelSubmitted": 10,
+      "fullSuccess": 0,
+      "fieldProposals": 624,
+      "changedEdits": 265,
+      "rejected": 9,
+      "nativeValidSubmit": 9,
+      "unchangedPet": 0,
+      "consecutiveIdentical": 299,
+      "exactFields": 223,
+      "meanExactFieldsFraction": 0.4890350877192982
+    },
+    "assigned-27": {
+      "episodes": 24,
+      "modelSubmitted": 7,
+      "fullSuccess": 0,
+      "fieldProposals": 659,
+      "changedEdits": 224,
+      "rejected": 16,
+      "nativeValidSubmit": 3,
+      "unchangedPet": 0,
+      "consecutiveIdentical": 373,
+      "exactFields": 184,
+      "meanExactFieldsFraction": 0.40350877192982454
+    }
+  },
+  "allPolicyCompletionAndFields": {
+    "base": {
+      "episodes": 24,
+      "fullSuccess": 0,
+      "nativeSubmits": 0,
+      "exactFields": 40
+    },
+    "assigned-7": {
+      "episodes": 24,
+      "fullSuccess": 0,
+      "nativeSubmits": 0,
+      "exactFields": 157
+    },
+    "expert-7": {
+      "episodes": 24,
+      "fullSuccess": 0,
+      "nativeSubmits": 17,
+      "exactFields": 324
+    },
+    "whole-7": {
+      "episodes": 24,
+      "fullSuccess": 0,
+      "nativeSubmits": 0,
+      "exactFields": 29
+    },
+    "relay-7": {
+      "episodes": 24,
+      "fullSuccess": 0,
+      "nativeSubmits": 1,
+      "exactFields": 69
+    },
+    "assigned-17": {
+      "episodes": 24,
+      "fullSuccess": 0,
+      "nativeSubmits": 9,
+      "exactFields": 223
+    },
+    "expert-17": {
+      "episodes": 24,
+      "fullSuccess": 0,
+      "nativeSubmits": 17,
+      "exactFields": 330
+    },
+    "whole-17": {
+      "episodes": 24,
+      "fullSuccess": 0,
+      "nativeSubmits": 0,
+      "exactFields": 115
+    },
+    "relay-17": {
+      "episodes": 24,
+      "fullSuccess": 0,
+      "nativeSubmits": 0,
+      "exactFields": 35
+    },
+    "assigned-27": {
+      "episodes": 24,
+      "fullSuccess": 0,
+      "nativeSubmits": 3,
+      "exactFields": 184
+    },
+    "expert-27": {
+      "episodes": 24,
+      "fullSuccess": 0,
+      "nativeSubmits": 18,
+      "exactFields": 326
+    },
+    "whole-27": {
+      "episodes": 24,
+      "fullSuccess": 0,
+      "nativeSubmits": 3,
+      "exactFields": 104
+    },
+    "relay-27": {
+      "episodes": 24,
+      "fullSuccess": 0,
+      "nativeSubmits": 0,
+      "exactFields": 33
+    }
+  },
+  "assignedMinusControl": {
+    "base": {
+      "fullSuccessBySeed": {
+        "7": {
+          "applicants": 24,
+          "controlExact": 0,
+          "assignedExact": 0,
+          "assignedOnly": 0,
+          "controlOnly": 0,
+          "difference": 0.0,
+          "simultaneousLower95": -0.18084243175631753
+        },
+        "17": {
+          "applicants": 24,
+          "controlExact": 0,
+          "assignedExact": 0,
+          "assignedOnly": 0,
+          "controlOnly": 0,
+          "difference": 0.0,
+          "simultaneousLower95": -0.18084243175631753
+        },
+        "27": {
+          "applicants": 24,
+          "controlExact": 0,
+          "assignedExact": 0,
+          "assignedOnly": 0,
+          "controlOnly": 0,
+          "difference": 0.0,
+          "simultaneousLower95": -0.18084243175631753
+        }
+      },
+      "pairedExactFieldFraction": {
+        "difference": 0.3245614035087719,
+        "pairedWithinTemplatePercentile95": [
+          0.25219298245614036,
+          0.39766081871345027
+        ],
+        "differenceByTemplate": {
+          "applicant-email": 0.3157894736842105,
+          "intake-note": 0.2807017543859649,
+          "cover-letter": 0.3508771929824561,
+          "interview": 0.3508771929824561
+        }
+      }
+    },
+    "whole": {
+      "fullSuccessBySeed": {
+        "7": {
+          "applicants": 24,
+          "controlExact": 0,
+          "assignedExact": 0,
+          "assignedOnly": 0,
+          "controlOnly": 0,
+          "difference": 0.0,
+          "simultaneousLower95": -0.18084243175631753
+        },
+        "17": {
+          "applicants": 24,
+          "controlExact": 0,
+          "assignedExact": 0,
+          "assignedOnly": 0,
+          "controlOnly": 0,
+          "difference": 0.0,
+          "simultaneousLower95": -0.18084243175631753
+        },
+        "27": {
+          "applicants": 24,
+          "controlExact": 0,
+          "assignedExact": 0,
+          "assignedOnly": 0,
+          "controlOnly": 0,
+          "difference": 0.0,
+          "simultaneousLower95": -0.18084243175631753
+        }
+      },
+      "pairedExactFieldFraction": {
+        "difference": 0.23099415204678364,
+        "pairedWithinTemplatePercentile95": [
+          0.1652046783625731,
+          0.2989766081871345
+        ],
+        "differenceByTemplate": {
+          "applicant-email": 0.26608187134502925,
+          "intake-note": 0.10818713450292397,
+          "cover-letter": 0.26608187134502925,
+          "interview": 0.28362573099415206
+        }
+      }
+    },
+    "relay": {
+      "fullSuccessBySeed": {
+        "7": {
+          "applicants": 24,
+          "controlExact": 0,
+          "assignedExact": 0,
+          "assignedOnly": 0,
+          "controlOnly": 0,
+          "difference": 0.0,
+          "simultaneousLower95": -0.18084243175631753
+        },
+        "17": {
+          "applicants": 24,
+          "controlExact": 0,
+          "assignedExact": 0,
+          "assignedOnly": 0,
+          "controlOnly": 0,
+          "difference": 0.0,
+          "simultaneousLower95": -0.18084243175631753
+        },
+        "27": {
+          "applicants": 24,
+          "controlExact": 0,
+          "assignedExact": 0,
+          "assignedOnly": 0,
+          "controlOnly": 0,
+          "difference": 0.0,
+          "simultaneousLower95": -0.18084243175631753
+        }
+      },
+      "pairedExactFieldFraction": {
+        "difference": 0.3121345029239766,
+        "pairedWithinTemplatePercentile95": [
+          0.23391812865497075,
+          0.391812865497076
+        ],
+        "differenceByTemplate": {
+          "applicant-email": 0.3654970760233918,
+          "intake-note": 0.195906432748538,
+          "cover-letter": 0.2543859649122807,
+          "interview": 0.4327485380116959
+        }
+      }
+    },
+    "expert": {
+      "fullSuccessBySeed": {
+        "7": {
+          "applicants": 24,
+          "controlExact": 0,
+          "assignedExact": 0,
+          "assignedOnly": 0,
+          "controlOnly": 0,
+          "difference": 0.0,
+          "simultaneousLower95": -0.18084243175631753
+        },
+        "17": {
+          "applicants": 24,
+          "controlExact": 0,
+          "assignedExact": 0,
+          "assignedOnly": 0,
+          "controlOnly": 0,
+          "difference": 0.0,
+          "simultaneousLower95": -0.18084243175631753
+        },
+        "27": {
+          "applicants": 24,
+          "controlExact": 0,
+          "assignedExact": 0,
+          "assignedOnly": 0,
+          "controlOnly": 0,
+          "difference": 0.0,
+          "simultaneousLower95": -0.18084243175631753
+        }
+      },
+      "pairedExactFieldFraction": {
+        "difference": -0.304093567251462,
+        "pairedWithinTemplatePercentile95": [
+          -0.38084795321637427,
+          -0.22514619883040934
+        ],
+        "differenceByTemplate": {
+          "applicant-email": -0.2631578947368421,
+          "intake-note": -0.3567251461988304,
+          "cover-letter": -0.33333333333333337,
+          "interview": -0.26315789473684215
+        }
+      }
+    }
+  }
+}
