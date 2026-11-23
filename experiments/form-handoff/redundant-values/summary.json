@@ -1,0 +1,259 @@
+{
+  "protocolSha256": "b6d20e043feca05b78b03144740e3f897d65068bbb9ac06f0ef24f73df22b610",
+  "originalStudy": "06b452c018a75fcd",
+  "assignedStudy": "3efb562e6fb5fdf7",
+  "benchmarkRevision": "b7ef0d669d77d2afd41ff4d51ab31becbdeff30b",
+  "teacher": {
+    "model": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+    "revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b"
+  },
+  "tracesSha256BySource": {
+    "assigned": "897f223d5b1ee3581003315aaa8ca5d8717f07a0c755913c1b8279cc458241db",
+    "relay": "788d7e9c3f65bd0d2ab446a8812b310def9b59d171cc767777141d2a5f56fe35",
+    "whole": "b94ca8d52d811f50dff911efc824ea16f7ff25583cf76b694a25bddb0d72853b"
+  },
+  "outcomes": {
+    "assigned": {
+      "applicants": 23,
+      "fields": 437,
+      "exactFields": 380,
+      "explicit": 23,
+      "nativeAcceptedExplicit": 23,
+      "allFieldsExact": 1,
+      "completed": 1
+    },
+    "relay": {
+      "applicants": 23,
+      "fields": 437,
+      "exactFields": 260,
+      "explicit": 9,
+      "nativeAcceptedExplicit": 9,
+      "allFieldsExact": 1,
+      "completed": 1
+    },
+    "whole": {
+      "applicants": 23,
+      "fields": 437,
+      "exactFields": 233,
+      "explicit": 8,
+      "nativeAcceptedExplicit": 8,
+      "allFieldsExact": 1,
+      "completed": 1
+    },
+    "vote": {
+      "applicants": 23,
+      "fields": 437,
+      "exactFields": 380,
+      "explicit": 23,
+      "nativeAcceptedExplicit": 23,
+      "allFieldsExact": 1,
+      "completed": 1
+    },
+    "withoutWhole": {
+      "applicants": 23,
+      "fields": 437,
+      "exactFields": 380,
+      "explicit": 23,
+      "nativeAcceptedExplicit": 23,
+      "allFieldsExact": 1,
+      "completed": 1
+    },
+    "withoutRelay": {
+      "applicants": 23,
+      "fields": 437,
+      "exactFields": 380,
+      "explicit": 23,
+      "nativeAcceptedExplicit": 23,
+      "allFieldsExact": 1,
+      "completed": 1
+    },
+    "withoutAssigned": {
+      "applicants": 23,
+      "fields": 437,
+      "exactFields": 273,
+      "explicit": 23,
+      "nativeAcceptedExplicit": 23,
+      "allFieldsExact": 1,
+      "completed": 1
+    },
+    "oracle": {
+      "applicants": 23,
+      "fields": 437,
+      "exactFields": 381,
+      "explicit": 23,
+      "nativeAcceptedExplicit": 23,
+      "allFieldsExact": 1,
+      "completed": 1
+    }
+  },
+  "versusAssigned": {
+    "vote": {
+      "applicants": 23,
+      "gainedApplications": 0,
+      "lostApplications": 0,
+      "applicantsMoreFields": 0,
+      "applicantsFewerFields": 0,
+      "applicantsSameCount": 23,
+      "correctedFields": 0,
+      "spoiledFields": 0
+    },
+    "withoutWhole": {
+      "applicants": 23,
+      "gainedApplications": 0,
+      "lostApplications": 0,
+      "applicantsMoreFields": 0,
+      "applicantsFewerFields": 0,
+      "applicantsSameCount": 23,
+      "correctedFields": 0,
+      "spoiledFields": 0
+    },
+    "withoutRelay": {
+      "applicants": 23,
+      "gainedApplications": 0,
+      "lostApplications": 0,
+      "applicantsMoreFields": 0,
+      "applicantsFewerFields": 0,
+      "applicantsSameCount": 23,
+      "correctedFields": 0,
+      "spoiledFields": 0
+    },
+    "withoutAssigned": {
+      "applicants": 23,
+      "gainedApplications": 0,
+      "lostApplications": 0,
+      "applicantsMoreFields": 0,
+      "applicantsFewerFields": 12,
+      "applicantsSameCount": 11,
+      "correctedFields": 0,
+      "spoiledFields": 107
+    },
+    "oracle": {
+      "applicants": 23,
+      "gainedApplications": 0,
+      "lostApplications": 0,
+      "applicantsMoreFields": 1,
+      "applicantsFewerFields": 0,
+      "applicantsSameCount": 22,
+      "correctedFields": 1,
+      "spoiledFields": 0
+    }
+  },
+  "agreement": {
+    "none": {
+      "cells": 17,
+      "fusedCorrect": 0,
+      "corrected": 0,
+      "spoiled": 0,
+      "fusedWrong": 17
+    },
+    "one": {
+      "cells": 131,
+      "fusedCorrect": 117,
+      "corrected": 0,
+      "spoiled": 0,
+      "fusedWrong": 14
+    },
+    "twoAgree": {
+      "cells": 61,
+      "fusedCorrect": 54,
+      "corrected": 0,
+      "spoiled": 0,
+      "fusedWrong": 7
+    },
+    "twoDisagree": {
+      "cells": 0,
+      "fusedCorrect": 0,
+      "corrected": 0,
+      "spoiled": 0,
+      "fusedWrong": 0
+    },
+    "threeUnanimous": {
+      "cells": 227,
+      "fusedCorrect": 209,
+      "corrected": 0,
+      "spoiled": 0,
+      "fusedWrong": 18
+    },
+    "threeMajority": {
+      "cells": 1,
+      "fusedCorrect": 0,
+      "corrected": 0,
+      "spoiled": 0,
+      "fusedWrong": 1
+    },
+    "threeDifferent": {
+      "cells": 0,
+      "fusedCorrect": 0,
+      "corrected": 0,
+      "spoiled": 0,
+      "fusedWrong": 0
+    }
+  },
+  "availability": {
+    "cellsByCountOfCorrectSourceSnapshots": [
+      56,
+      108,
+      54,
+      219
+    ],
+    "correctFallbackOnly": 0,
+    "cellsWithCorrectEligibleBallot": 381,
+    "allThreeSuppliedWrongNonempty": 18,
+    "applicantsWithAll19Available": 1
+  },
+  "sourceWork": {
+    "assigned": {
+      "sessionsOrAssignedJobs": 230,
+      "fieldProposals": 437,
+      "modelControlDecisions": 0,
+      "modelValuePrompts": 437,
+      "originalSubmissionDecisions": 23,
+      "modelInputTokens": 138924,
+      "eligibleBallots": 420,
+      "abstentions": {
+        "neverProposed": 0,
+        "onlyRejected": 1,
+        "emptyAfterAccepted": 16
+      },
+      "modelPrompts": 437
+    },
+    "relay": {
+      "sessionsOrAssignedJobs": 307,
+      "fieldProposals": 596,
+      "modelControlDecisions": 605,
+      "modelValuePrompts": 596,
+      "originalSubmissionDecisions": 9,
+      "modelInputTokens": null,
+      "eligibleBallots": 273,
+      "abstentions": {
+        "neverProposed": 154,
+        "onlyRejected": 1,
+        "emptyAfterAccepted": 9
+      },
+      "modelPrompts": 1201
+    },
+    "whole": {
+      "sessionsOrAssignedJobs": 23,
+      "fieldProposals": 600,
+      "modelControlDecisions": 608,
+      "modelValuePrompts": 600,
+      "originalSubmissionDecisions": 8,
+      "modelInputTokens": null,
+      "eligibleBallots": 244,
+      "abstentions": {
+        "neverProposed": 183,
+        "onlyRejected": 1,
+        "emptyAfterAccepted": 9
+      },
+      "modelPrompts": 1208
+    }
+  },
+  "combinedWork": {
+    "sessionsOrAssignedJobs": 560,
+    "fieldProposals": 1633,
+    "modelControlDecisions": 1213,
+    "modelValuePrompts": 1633,
+    "modelPrompts": 2846,
+    "originalSubmissionDecisions": 40
+  }
+}
