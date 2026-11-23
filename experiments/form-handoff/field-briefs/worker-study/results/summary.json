@@ -1,0 +1,2991 @@
+{
+  "method": {
+    "primary": "both native field values exact in the nine two-field jobs",
+    "contrast": "brief minus full",
+    "bootstrapUnit": "paired applicant, unstratified within cohort",
+    "bootstrapReplicates": 10000,
+    "bootstrapSeed": 19031,
+    "interval": "two-sided percentile 95%, linearly interpolated empirical quantiles",
+    "templateResults": "descriptive within-template applicant bootstrap"
+  },
+  "cohorts": {
+    "public": {
+      "primary": {
+        "applicants": 23,
+        "totalPairJobs": 207,
+        "fullCorrect": 166,
+        "briefCorrect": 139,
+        "fullFraction": 0.8019323671497585,
+        "briefFraction": 0.6714975845410628,
+        "pairedJobOutcomes": {
+          "bothCorrect": 128,
+          "briefOnly": 11,
+          "fullOnly": 38,
+          "neitherCorrect": 30
+        },
+        "briefMinusFull": {
+          "difference": -0.13043478260869565,
+          "pairedApplicantPercentile95": [
+            -0.19806763285024154,
+            -0.057971014492753624
+          ]
+        }
+      },
+      "arms": {
+        "full": {
+          "applicants": 23,
+          "fields": 437,
+          "exactFields": 385,
+          "acceptedFieldProposals": 437,
+          "explicitSubmits": 23,
+          "nativeAcceptedExplicitSubmits": 23,
+          "allFieldsExact": 2,
+          "complete": 2,
+          "exactSingletonComments": 13,
+          "sourceWordsPerJob": {
+            "n": 230,
+            "total": 31880,
+            "min": 106,
+            "mean": 138.6086956521739,
+            "median": 131,
+            "p90NearestRank": 164,
+            "max": 183
+          },
+          "visibleWordsPerJob": {
+            "n": 230,
+            "total": 33214,
+            "min": 108,
+            "mean": 144.40869565217392,
+            "median": 137,
+            "p90NearestRank": 170,
+            "max": 196
+          },
+          "lexicalSupportVsCorrectAllFields": {
+            "supportedCorrect": 369,
+            "supportedWrong": 44,
+            "unsupportedCorrect": 16,
+            "unsupportedWrong": 8
+          },
+          "lexicalSupportVsCorrectTwoFieldJobs": {
+            "supportedCorrect": 151,
+            "supportedWrong": 37,
+            "unsupportedCorrect": 15,
+            "unsupportedWrong": 4
+          },
+          "byField": {
+            "Full Name": {
+              "fields": 23,
+              "exact": 23,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 23,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              }
+            },
+            "Email Address": {
+              "fields": 23,
+              "exact": 22,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 22,
+                "supportedWrong": 1,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              }
+            },
+            "Phone Number": {
+              "fields": 23,
+              "exact": 23,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 23,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              }
+            },
+            "Date of Birth": {
+              "fields": 23,
+              "exact": 22,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 22,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 1
+              }
+            },
+            "Street Address": {
+              "fields": 23,
+              "exact": 12,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 12,
+                "supportedWrong": 11,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              }
+            },
+            "City": {
+              "fields": 23,
+              "exact": 22,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 22,
+                "supportedWrong": 1,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              }
+            },
+            "State": {
+              "fields": 23,
+              "exact": 19,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 19,
+                "supportedWrong": 4,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              }
+            },
+            "ZIP Code": {
+              "fields": 23,
+              "exact": 23,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 23,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              }
+            },
+            "Current Employer": {
+              "fields": 23,
+              "exact": 20,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 20,
+                "supportedWrong": 3,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              }
+            },
+            "Job Title": {
+              "fields": 23,
+              "exact": 23,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 23,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              }
+            },
+            "Monthly Income (USD)": {
+              "fields": 23,
+              "exact": 23,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 23,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              }
+            },
+            "Length of Employment": {
+              "fields": 23,
+              "exact": 22,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 12,
+                "supportedWrong": 1,
+                "unsupportedCorrect": 10,
+                "unsupportedWrong": 0
+              }
+            },
+            "Preferred Move-in Date": {
+              "fields": 23,
+              "exact": 23,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 23,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              }
+            },
+            "Preferred Lease Term": {
+              "fields": 23,
+              "exact": 23,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 23,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              }
+            },
+            "Maximum Monthly Rent (USD)": {
+              "fields": 23,
+              "exact": 23,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 20,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 3,
+                "unsupportedWrong": 0
+              }
+            },
+            "Preferred Area": {
+              "fields": 23,
+              "exact": 18,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 18,
+                "supportedWrong": 5,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              }
+            },
+            "Do you have any pets?": {
+              "fields": 23,
+              "exact": 20,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 17,
+                "supportedWrong": 1,
+                "unsupportedCorrect": 3,
+                "unsupportedWrong": 2
+              }
+            },
+            "If yes, please describe your pets": {
+              "fields": 23,
+              "exact": 11,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 11,
+                "supportedWrong": 12,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              }
+            },
+            "Additional Comments": {
+              "fields": 23,
+              "exact": 13,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 13,
+                "supportedWrong": 5,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 5
+              }
+            }
+          },
+          "byJob": [
+            {
+              "labels": [
+                "Full Name",
+                "Email Address"
+              ],
+              "jobs": 23,
+              "allExact": 22,
+              "allAccepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 22,
+                "supportedWrong": 1,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              },
+              "sourceWords": {
+                "n": 23,
+                "total": 3188,
+                "min": 106,
+                "mean": 138.6086956521739,
+                "median": 131,
+                "p90NearestRank": 164,
+                "max": 183
+              },
+              "visibleWords": {
+                "n": 23,
+                "total": 3280,
+                "min": 110,
+                "mean": 142.6086956521739,
+                "median": 135,
+                "p90NearestRank": 168,
+                "max": 187
+              }
+            },
+            {
+              "labels": [
+                "Phone Number",
+                "Date of Birth"
+              ],
+              "jobs": 23,
+              "allExact": 22,
+              "allAccepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 22,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 1
+              },
+              "sourceWords": {
+                "n": 23,
+                "total": 3188,
+                "min": 106,
+                "mean": 138.6086956521739,
+                "median": 131,
+                "p90NearestRank": 164,
+                "max": 183
+              },
+              "visibleWords": {
+                "n": 23,
+                "total": 3303,
+                "min": 111,
+                "mean": 143.6086956521739,
+                "median": 136,
+                "p90NearestRank": 169,
+                "max": 188
+              }
+            },
+            {
+              "labels": [
+                "Street Address",
+                "City"
+              ],
+              "jobs": 23,
+              "allExact": 11,
+              "allAccepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 11,
+                "supportedWrong": 12,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              },
+              "sourceWords": {
+                "n": 23,
+                "total": 3188,
+                "min": 106,
+                "mean": 138.6086956521739,
+                "median": 131,
+                "p90NearestRank": 164,
+                "max": 183
+              },
+              "visibleWords": {
+                "n": 23,
+                "total": 3257,
+                "min": 109,
+                "mean": 141.6086956521739,
+                "median": 134,
+                "p90NearestRank": 167,
+                "max": 186
+              }
+            },
+            {
+              "labels": [
+                "State",
+                "ZIP Code"
+              ],
+              "jobs": 23,
+              "allExact": 19,
+              "allAccepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 19,
+                "supportedWrong": 4,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              },
+              "sourceWords": {
+                "n": 23,
+                "total": 3188,
+                "min": 106,
+                "mean": 138.6086956521739,
+                "median": 131,
+                "p90NearestRank": 164,
+                "max": 183
+              },
+              "visibleWords": {
+                "n": 23,
+                "total": 3257,
+                "min": 109,
+                "mean": 141.6086956521739,
+                "median": 134,
+                "p90NearestRank": 167,
+                "max": 186
+              }
+            },
+            {
+              "labels": [
+                "Current Employer",
+                "Job Title"
+              ],
+              "jobs": 23,
+              "allExact": 20,
+              "allAccepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 20,
+                "supportedWrong": 3,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              },
+              "sourceWords": {
+                "n": 23,
+                "total": 3188,
+                "min": 106,
+                "mean": 138.6086956521739,
+                "median": 131,
+                "p90NearestRank": 164,
+                "max": 183
+              },
+              "visibleWords": {
+                "n": 23,
+                "total": 3280,
+                "min": 110,
+                "mean": 142.6086956521739,
+                "median": 135,
+                "p90NearestRank": 168,
+                "max": 187
+              }
+            },
+            {
+              "labels": [
+                "Monthly Income (USD)",
+                "Length of Employment"
+              ],
+              "jobs": 23,
+              "allExact": 22,
+              "allAccepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 12,
+                "supportedWrong": 1,
+                "unsupportedCorrect": 10,
+                "unsupportedWrong": 0
+              },
+              "sourceWords": {
+                "n": 23,
+                "total": 3188,
+                "min": 106,
+                "mean": 138.6086956521739,
+                "median": 131,
+                "p90NearestRank": 164,
+                "max": 183
+              },
+              "visibleWords": {
+                "n": 23,
+                "total": 3326,
+                "min": 112,
+                "mean": 144.6086956521739,
+                "median": 137,
+                "p90NearestRank": 170,
+                "max": 189
+              }
+            },
+            {
+              "labels": [
+                "Preferred Move-in Date",
+                "Preferred Lease Term"
+              ],
+              "jobs": 23,
+              "allExact": 23,
+              "allAccepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 23,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              },
+              "sourceWords": {
+                "n": 23,
+                "total": 3188,
+                "min": 106,
+                "mean": 138.6086956521739,
+                "median": 131,
+                "p90NearestRank": 164,
+                "max": 183
+              },
+              "visibleWords": {
+                "n": 23,
+                "total": 3464,
+                "min": 118,
+                "mean": 150.6086956521739,
+                "median": 143,
+                "p90NearestRank": 176,
+                "max": 195
+              }
+            },
+            {
+              "labels": [
+                "Maximum Monthly Rent (USD)",
+                "Preferred Area"
+              ],
+              "jobs": 23,
+              "allExact": 18,
+              "allAccepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 15,
+                "supportedWrong": 5,
+                "unsupportedCorrect": 3,
+                "unsupportedWrong": 0
+              },
+              "sourceWords": {
+                "n": 23,
+                "total": 3188,
+                "min": 106,
+                "mean": 138.6086956521739,
+                "median": 131,
+                "p90NearestRank": 164,
+                "max": 183
+              },
+              "visibleWords": {
+                "n": 23,
+                "total": 3326,
+                "min": 112,
+                "mean": 144.6086956521739,
+                "median": 137,
+                "p90NearestRank": 170,
+                "max": 189
+              }
+            },
+            {
+              "labels": [
+                "Do you have any pets?",
+                "If yes, please describe your pets"
+              ],
+              "jobs": 23,
+              "allExact": 9,
+              "allAccepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 7,
+                "supportedWrong": 11,
+                "unsupportedCorrect": 2,
+                "unsupportedWrong": 3
+              },
+              "sourceWords": {
+                "n": 23,
+                "total": 3188,
+                "min": 106,
+                "mean": 138.6086956521739,
+                "median": 131,
+                "p90NearestRank": 164,
+                "max": 183
+              },
+              "visibleWords": {
+                "n": 23,
+                "total": 3487,
+                "min": 119,
+                "mean": 151.6086956521739,
+                "median": 144,
+                "p90NearestRank": 177,
+                "max": 196
+              }
+            },
+            {
+              "labels": [
+                "Additional Comments"
+              ],
+              "jobs": 23,
+              "allExact": 13,
+              "allAccepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 13,
+                "supportedWrong": 5,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 5
+              },
+              "sourceWords": {
+                "n": 23,
+                "total": 3188,
+                "min": 106,
+                "mean": 138.6086956521739,
+                "median": 131,
+                "p90NearestRank": 164,
+                "max": 183
+              },
+              "visibleWords": {
+                "n": 23,
+                "total": 3234,
+                "min": 108,
+                "mean": 140.6086956521739,
+                "median": 133,
+                "p90NearestRank": 166,
+                "max": 185
+              }
+            }
+          ]
+        },
+        "brief": {
+          "applicants": 23,
+          "fields": 437,
+          "exactFields": 353,
+          "acceptedFieldProposals": 437,
+          "explicitSubmits": 23,
+          "nativeAcceptedExplicitSubmits": 23,
+          "allFieldsExact": 2,
+          "complete": 2,
+          "exactSingletonComments": 12,
+          "sourceWordsPerJob": {
+            "n": 230,
+            "total": 5088,
+            "min": 15,
+            "mean": 22.121739130434783,
+            "median": 21,
+            "p90NearestRank": 30,
+            "max": 30
+          },
+          "visibleWordsPerJob": {
+            "n": 230,
+            "total": 6460,
+            "min": 18,
+            "mean": 28.08695652173913,
+            "median": 29,
+            "p90NearestRank": 36,
+            "max": 43
+          },
+          "lexicalSupportVsCorrectAllFields": {
+            "supportedCorrect": 327,
+            "supportedWrong": 50,
+            "unsupportedCorrect": 26,
+            "unsupportedWrong": 34
+          },
+          "lexicalSupportVsCorrectTwoFieldJobs": {
+            "supportedCorrect": 118,
+            "supportedWrong": 41,
+            "unsupportedCorrect": 21,
+            "unsupportedWrong": 27
+          },
+          "byField": {
+            "Full Name": {
+              "fields": 23,
+              "exact": 23,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 23,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              }
+            },
+            "Email Address": {
+              "fields": 23,
+              "exact": 23,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 23,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              }
+            },
+            "Phone Number": {
+              "fields": 23,
+              "exact": 23,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 23,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              }
+            },
+            "Date of Birth": {
+              "fields": 23,
+              "exact": 20,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 20,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 3
+              }
+            },
+            "Street Address": {
+              "fields": 23,
+              "exact": 9,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 9,
+                "supportedWrong": 14,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              }
+            },
+            "City": {
+              "fields": 23,
+              "exact": 23,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 23,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              }
+            },
+            "State": {
+              "fields": 23,
+              "exact": 21,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 21,
+                "supportedWrong": 2,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              }
+            },
+            "ZIP Code": {
+              "fields": 23,
+              "exact": 21,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 21,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 2
+              }
+            },
+            "Current Employer": {
+              "fields": 23,
+              "exact": 14,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 14,
+                "supportedWrong": 8,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 1
+              }
+            },
+            "Job Title": {
+              "fields": 23,
+              "exact": 19,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 19,
+                "supportedWrong": 3,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 1
+              }
+            },
+            "Monthly Income (USD)": {
+              "fields": 23,
+              "exact": 21,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 19,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 2,
+                "unsupportedWrong": 2
+              }
+            },
+            "Length of Employment": {
+              "fields": 23,
+              "exact": 13,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 8,
+                "supportedWrong": 3,
+                "unsupportedCorrect": 5,
+                "unsupportedWrong": 7
+              }
+            },
+            "Preferred Move-in Date": {
+              "fields": 23,
+              "exact": 23,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 20,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 3,
+                "unsupportedWrong": 0
+              }
+            },
+            "Preferred Lease Term": {
+              "fields": 23,
+              "exact": 20,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 14,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 6,
+                "unsupportedWrong": 3
+              }
+            },
+            "Maximum Monthly Rent (USD)": {
+              "fields": 23,
+              "exact": 23,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 19,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 4,
+                "unsupportedWrong": 0
+              }
+            },
+            "Preferred Area": {
+              "fields": 23,
+              "exact": 16,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 16,
+                "supportedWrong": 5,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 2
+              }
+            },
+            "Do you have any pets?": {
+              "fields": 23,
+              "exact": 20,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 14,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 6,
+                "unsupportedWrong": 3
+              }
+            },
+            "If yes, please describe your pets": {
+              "fields": 23,
+              "exact": 9,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 9,
+                "supportedWrong": 11,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 3
+              }
+            },
+            "Additional Comments": {
+              "fields": 23,
+              "exact": 12,
+              "accepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 12,
+                "supportedWrong": 4,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 7
+              }
+            }
+          },
+          "byJob": [
+            {
+              "labels": [
+                "Full Name",
+                "Email Address"
+              ],
+              "jobs": 23,
+              "allExact": 23,
+              "allAccepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 23,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              },
+              "sourceWords": {
+                "n": 23,
+                "total": 651,
+                "min": 15,
+                "mean": 28.304347826086957,
+                "median": 30,
+                "p90NearestRank": 30,
+                "max": 30
+              },
+              "visibleWords": {
+                "n": 23,
+                "total": 760,
+                "min": 19,
+                "mean": 33.04347826086956,
+                "median": 35,
+                "p90NearestRank": 35,
+                "max": 35
+              }
+            },
+            {
+              "labels": [
+                "Phone Number",
+                "Date of Birth"
+              ],
+              "jobs": 23,
+              "allExact": 20,
+              "allAccepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 20,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 3
+              },
+              "sourceWords": {
+                "n": 23,
+                "total": 576,
+                "min": 16,
+                "mean": 25.043478260869566,
+                "median": 28,
+                "p90NearestRank": 30,
+                "max": 30
+              },
+              "visibleWords": {
+                "n": 23,
+                "total": 701,
+                "min": 21,
+                "mean": 30.47826086956522,
+                "median": 33,
+                "p90NearestRank": 36,
+                "max": 36
+              }
+            },
+            {
+              "labels": [
+                "Street Address",
+                "City"
+              ],
+              "jobs": 23,
+              "allExact": 9,
+              "allAccepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 9,
+                "supportedWrong": 14,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              },
+              "sourceWords": {
+                "n": 23,
+                "total": 364,
+                "min": 15,
+                "mean": 15.826086956521738,
+                "median": 15,
+                "p90NearestRank": 17,
+                "max": 18
+              },
+              "visibleWords": {
+                "n": 23,
+                "total": 433,
+                "min": 18,
+                "mean": 18.82608695652174,
+                "median": 18,
+                "p90NearestRank": 20,
+                "max": 21
+              }
+            },
+            {
+              "labels": [
+                "State",
+                "ZIP Code"
+              ],
+              "jobs": 23,
+              "allExact": 19,
+              "allAccepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 19,
+                "supportedWrong": 2,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 2
+              },
+              "sourceWords": {
+                "n": 23,
+                "total": 379,
+                "min": 15,
+                "mean": 16.47826086956522,
+                "median": 16,
+                "p90NearestRank": 18,
+                "max": 24
+              },
+              "visibleWords": {
+                "n": 23,
+                "total": 448,
+                "min": 18,
+                "mean": 19.47826086956522,
+                "median": 19,
+                "p90NearestRank": 21,
+                "max": 27
+              }
+            },
+            {
+              "labels": [
+                "Current Employer",
+                "Job Title"
+              ],
+              "jobs": 23,
+              "allExact": 13,
+              "allAccepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 13,
+                "supportedWrong": 8,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 2
+              },
+              "sourceWords": {
+                "n": 23,
+                "total": 424,
+                "min": 15,
+                "mean": 18.434782608695652,
+                "median": 18,
+                "p90NearestRank": 21,
+                "max": 30
+              },
+              "visibleWords": {
+                "n": 23,
+                "total": 517,
+                "min": 19,
+                "mean": 22.47826086956522,
+                "median": 22,
+                "p90NearestRank": 25,
+                "max": 35
+              }
+            },
+            {
+              "labels": [
+                "Monthly Income (USD)",
+                "Length of Employment"
+              ],
+              "jobs": 23,
+              "allExact": 12,
+              "allAccepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 6,
+                "supportedWrong": 3,
+                "unsupportedCorrect": 6,
+                "unsupportedWrong": 8
+              },
+              "sourceWords": {
+                "n": 23,
+                "total": 556,
+                "min": 15,
+                "mean": 24.17391304347826,
+                "median": 24,
+                "p90NearestRank": 30,
+                "max": 30
+              },
+              "visibleWords": {
+                "n": 23,
+                "total": 699,
+                "min": 21,
+                "mean": 30.391304347826086,
+                "median": 30,
+                "p90NearestRank": 37,
+                "max": 37
+              }
+            },
+            {
+              "labels": [
+                "Preferred Move-in Date",
+                "Preferred Lease Term"
+              ],
+              "jobs": 23,
+              "allExact": 20,
+              "allAccepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 11,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 9,
+                "unsupportedWrong": 3
+              },
+              "sourceWords": {
+                "n": 23,
+                "total": 507,
+                "min": 15,
+                "mean": 22.043478260869566,
+                "median": 23,
+                "p90NearestRank": 30,
+                "max": 30
+              },
+              "visibleWords": {
+                "n": 23,
+                "total": 784,
+                "min": 27,
+                "mean": 34.08695652173913,
+                "median": 35,
+                "p90NearestRank": 42,
+                "max": 43
+              }
+            },
+            {
+              "labels": [
+                "Maximum Monthly Rent (USD)",
+                "Preferred Area"
+              ],
+              "jobs": 23,
+              "allExact": 16,
+              "allAccepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 12,
+                "supportedWrong": 5,
+                "unsupportedCorrect": 4,
+                "unsupportedWrong": 2
+              },
+              "sourceWords": {
+                "n": 23,
+                "total": 564,
+                "min": 15,
+                "mean": 24.52173913043478,
+                "median": 25,
+                "p90NearestRank": 30,
+                "max": 30
+              },
+              "visibleWords": {
+                "n": 23,
+                "total": 706,
+                "min": 21,
+                "mean": 30.695652173913043,
+                "median": 31,
+                "p90NearestRank": 37,
+                "max": 37
+              }
+            },
+            {
+              "labels": [
+                "Do you have any pets?",
+                "If yes, please describe your pets"
+              ],
+              "jobs": 23,
+              "allExact": 7,
+              "allAccepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 5,
+                "supportedWrong": 9,
+                "unsupportedCorrect": 2,
+                "unsupportedWrong": 7
+              },
+              "sourceWords": {
+                "n": 23,
+                "total": 377,
+                "min": 15,
+                "mean": 16.391304347826086,
+                "median": 16,
+                "p90NearestRank": 19,
+                "max": 25
+              },
+              "visibleWords": {
+                "n": 23,
+                "total": 676,
+                "min": 28,
+                "mean": 29.391304347826086,
+                "median": 29,
+                "p90NearestRank": 32,
+                "max": 38
+              }
+            },
+            {
+              "labels": [
+                "Additional Comments"
+              ],
+              "jobs": 23,
+              "allExact": 12,
+              "allAccepted": 23,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 12,
+                "supportedWrong": 4,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 7
+              },
+              "sourceWords": {
+                "n": 23,
+                "total": 690,
+                "min": 30,
+                "mean": 30,
+                "median": 30,
+                "p90NearestRank": 30,
+                "max": 30
+              },
+              "visibleWords": {
+                "n": 23,
+                "total": 736,
+                "min": 32,
+                "mean": 32,
+                "median": 32,
+                "p90NearestRank": 32,
+                "max": 32
+              }
+            }
+          ]
+        }
+      },
+      "paired": {
+        "allFields": {
+          "bothCorrect": 339,
+          "briefOnly": 14,
+          "fullOnly": 46,
+          "neitherCorrect": 38
+        },
+        "byField": {
+          "Full Name": {
+            "bothCorrect": 23,
+            "briefOnly": 0,
+            "fullOnly": 0,
+            "neitherCorrect": 0
+          },
+          "Email Address": {
+            "bothCorrect": 22,
+            "briefOnly": 1,
+            "fullOnly": 0,
+            "neitherCorrect": 0
+          },
+          "Phone Number": {
+            "bothCorrect": 23,
+            "briefOnly": 0,
+            "fullOnly": 0,
+            "neitherCorrect": 0
+          },
+          "Date of Birth": {
+            "bothCorrect": 20,
+            "briefOnly": 0,
+            "fullOnly": 2,
+            "neitherCorrect": 1
+          },
+          "Street Address": {
+            "bothCorrect": 7,
+            "briefOnly": 2,
+            "fullOnly": 5,
+            "neitherCorrect": 9
+          },
+          "City": {
+            "bothCorrect": 22,
+            "briefOnly": 1,
+            "fullOnly": 0,
+            "neitherCorrect": 0
+          },
+          "State": {
+            "bothCorrect": 18,
+            "briefOnly": 3,
+            "fullOnly": 1,
+            "neitherCorrect": 1
+          },
+          "ZIP Code": {
+            "bothCorrect": 21,
+            "briefOnly": 0,
+            "fullOnly": 2,
+            "neitherCorrect": 0
+          },
+          "Current Employer": {
+            "bothCorrect": 13,
+            "briefOnly": 1,
+            "fullOnly": 7,
+            "neitherCorrect": 2
+          },
+          "Job Title": {
+            "bothCorrect": 19,
+            "briefOnly": 0,
+            "fullOnly": 4,
+            "neitherCorrect": 0
+          },
+          "Monthly Income (USD)": {
+            "bothCorrect": 21,
+            "briefOnly": 0,
+            "fullOnly": 2,
+            "neitherCorrect": 0
+          },
+          "Length of Employment": {
+            "bothCorrect": 13,
+            "briefOnly": 0,
+            "fullOnly": 9,
+            "neitherCorrect": 1
+          },
+          "Preferred Move-in Date": {
+            "bothCorrect": 23,
+            "briefOnly": 0,
+            "fullOnly": 0,
+            "neitherCorrect": 0
+          },
+          "Preferred Lease Term": {
+            "bothCorrect": 20,
+            "briefOnly": 0,
+            "fullOnly": 3,
+            "neitherCorrect": 0
+          },
+          "Maximum Monthly Rent (USD)": {
+            "bothCorrect": 23,
+            "briefOnly": 0,
+            "fullOnly": 0,
+            "neitherCorrect": 0
+          },
+          "Preferred Area": {
+            "bothCorrect": 13,
+            "briefOnly": 3,
+            "fullOnly": 5,
+            "neitherCorrect": 2
+          },
+          "Do you have any pets?": {
+            "bothCorrect": 20,
+            "briefOnly": 0,
+            "fullOnly": 0,
+            "neitherCorrect": 3
+          },
+          "If yes, please describe your pets": {
+            "bothCorrect": 7,
+            "briefOnly": 2,
+            "fullOnly": 4,
+            "neitherCorrect": 10
+          },
+          "Additional Comments": {
+            "bothCorrect": 11,
+            "briefOnly": 1,
+            "fullOnly": 2,
+            "neitherCorrect": 9
+          }
+        },
+        "byJob": [
+          {
+            "labels": [
+              "Full Name",
+              "Email Address"
+            ],
+            "bothCorrect": 22,
+            "briefOnly": 1,
+            "fullOnly": 0,
+            "neitherCorrect": 0
+          },
+          {
+            "labels": [
+              "Phone Number",
+              "Date of Birth"
+            ],
+            "bothCorrect": 20,
+            "briefOnly": 0,
+            "fullOnly": 2,
+            "neitherCorrect": 1
+          },
+          {
+            "labels": [
+              "Street Address",
+              "City"
+            ],
+            "bothCorrect": 7,
+            "briefOnly": 2,
+            "fullOnly": 4,
+            "neitherCorrect": 10
+          },
+          {
+            "labels": [
+              "State",
+              "ZIP Code"
+            ],
+            "bothCorrect": 16,
+            "briefOnly": 3,
+            "fullOnly": 3,
+            "neitherCorrect": 1
+          },
+          {
+            "labels": [
+              "Current Employer",
+              "Job Title"
+            ],
+            "bothCorrect": 12,
+            "briefOnly": 1,
+            "fullOnly": 8,
+            "neitherCorrect": 2
+          },
+          {
+            "labels": [
+              "Monthly Income (USD)",
+              "Length of Employment"
+            ],
+            "bothCorrect": 12,
+            "briefOnly": 0,
+            "fullOnly": 10,
+            "neitherCorrect": 1
+          },
+          {
+            "labels": [
+              "Preferred Move-in Date",
+              "Preferred Lease Term"
+            ],
+            "bothCorrect": 20,
+            "briefOnly": 0,
+            "fullOnly": 3,
+            "neitherCorrect": 0
+          },
+          {
+            "labels": [
+              "Maximum Monthly Rent (USD)",
+              "Preferred Area"
+            ],
+            "bothCorrect": 13,
+            "briefOnly": 3,
+            "fullOnly": 5,
+            "neitherCorrect": 2
+          },
+          {
+            "labels": [
+              "Do you have any pets?",
+              "If yes, please describe your pets"
+            ],
+            "bothCorrect": 6,
+            "briefOnly": 1,
+            "fullOnly": 3,
+            "neitherCorrect": 13
+          },
+          {
+            "labels": [
+              "Additional Comments"
+            ],
+            "bothCorrect": 11,
+            "briefOnly": 1,
+            "fullOnly": 2,
+            "neitherCorrect": 9
+          }
+        ],
+        "nativeAcceptedExplicitSubmits": {
+          "bothCorrect": 23,
+          "briefOnly": 0,
+          "fullOnly": 0,
+          "neitherCorrect": 0
+        },
+        "complete": {
+          "bothCorrect": 1,
+          "briefOnly": 1,
+          "fullOnly": 1,
+          "neitherCorrect": 20
+        }
+      }
+    },
+    "synthetic": {
+      "primary": {
+        "applicants": 24,
+        "totalPairJobs": 216,
+        "fullCorrect": 171,
+        "briefCorrect": 104,
+        "fullFraction": 0.7916666666666666,
+        "briefFraction": 0.48148148148148145,
+        "pairedJobOutcomes": {
+          "bothCorrect": 91,
+          "briefOnly": 13,
+          "fullOnly": 80,
+          "neitherCorrect": 32
+        },
+        "briefMinusFull": {
+          "difference": -0.3101851851851852,
+          "pairedApplicantPercentile95": [
+            -0.35659722222222207,
+            -0.25462962962962965
+          ]
+        }
+      },
+      "arms": {
+        "full": {
+          "applicants": 24,
+          "fields": 456,
+          "exactFields": 411,
+          "acceptedFieldProposals": 456,
+          "explicitSubmits": 24,
+          "nativeAcceptedExplicitSubmits": 24,
+          "allFieldsExact": 2,
+          "complete": 2,
+          "exactSingletonComments": 24,
+          "sourceWordsPerJob": {
+            "n": 240,
+            "total": 24480,
+            "min": 89,
+            "mean": 102,
+            "median": 100,
+            "p90NearestRank": 115,
+            "max": 116
+          },
+          "visibleWordsPerJob": {
+            "n": 240,
+            "total": 25872,
+            "min": 91,
+            "mean": 107.8,
+            "median": 105,
+            "p90NearestRank": 120,
+            "max": 129
+          },
+          "lexicalSupportVsCorrectAllFields": {
+            "supportedCorrect": 353,
+            "supportedWrong": 43,
+            "unsupportedCorrect": 58,
+            "unsupportedWrong": 2
+          },
+          "lexicalSupportVsCorrectTwoFieldJobs": {
+            "supportedCorrect": 133,
+            "supportedWrong": 35,
+            "unsupportedCorrect": 38,
+            "unsupportedWrong": 10
+          },
+          "byField": {
+            "Full Name": {
+              "fields": 24,
+              "exact": 24,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 24,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              }
+            },
+            "Email Address": {
+              "fields": 24,
+              "exact": 24,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 24,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              }
+            },
+            "Phone Number": {
+              "fields": 24,
+              "exact": 24,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 24,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              }
+            },
+            "Date of Birth": {
+              "fields": 24,
+              "exact": 24,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 24,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              }
+            },
+            "Street Address": {
+              "fields": 24,
+              "exact": 23,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 23,
+                "supportedWrong": 1,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              }
+            },
+            "City": {
+              "fields": 24,
+              "exact": 24,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 24,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              }
+            },
+            "State": {
+              "fields": 24,
+              "exact": 11,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 11,
+                "supportedWrong": 13,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              }
+            },
+            "ZIP Code": {
+              "fields": 24,
+              "exact": 24,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 24,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              }
+            },
+            "Current Employer": {
+              "fields": 24,
+              "exact": 22,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 22,
+                "supportedWrong": 2,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              }
+            },
+            "Job Title": {
+              "fields": 24,
+              "exact": 21,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 21,
+                "supportedWrong": 3,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              }
+            },
+            "Monthly Income (USD)": {
+              "fields": 24,
+              "exact": 24,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 18,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 6,
+                "unsupportedWrong": 0
+              }
+            },
+            "Length of Employment": {
+              "fields": 24,
+              "exact": 22,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 6,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 16,
+                "unsupportedWrong": 2
+              }
+            },
+            "Preferred Move-in Date": {
+              "fields": 24,
+              "exact": 24,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 18,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 6,
+                "unsupportedWrong": 0
+              }
+            },
+            "Preferred Lease Term": {
+              "fields": 24,
+              "exact": 24,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 12,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 12,
+                "unsupportedWrong": 0
+              }
+            },
+            "Maximum Monthly Rent (USD)": {
+              "fields": 24,
+              "exact": 24,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 12,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 12,
+                "unsupportedWrong": 0
+              }
+            },
+            "Preferred Area": {
+              "fields": 24,
+              "exact": 8,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 8,
+                "supportedWrong": 16,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              }
+            },
+            "Do you have any pets?": {
+              "fields": 24,
+              "exact": 24,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 18,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 6,
+                "unsupportedWrong": 0
+              }
+            },
+            "If yes, please describe your pets": {
+              "fields": 24,
+              "exact": 16,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 16,
+                "supportedWrong": 8,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              }
+            },
+            "Additional Comments": {
+              "fields": 24,
+              "exact": 24,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 24,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              }
+            }
+          },
+          "byJob": [
+            {
+              "labels": [
+                "Full Name",
+                "Email Address"
+              ],
+              "jobs": 24,
+              "allExact": 24,
+              "allAccepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 24,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              },
+              "sourceWords": {
+                "n": 24,
+                "total": 2448,
+                "min": 89,
+                "mean": 102,
+                "median": 100,
+                "p90NearestRank": 115,
+                "max": 116
+              },
+              "visibleWords": {
+                "n": 24,
+                "total": 2544,
+                "min": 93,
+                "mean": 106,
+                "median": 104,
+                "p90NearestRank": 119,
+                "max": 120
+              }
+            },
+            {
+              "labels": [
+                "Phone Number",
+                "Date of Birth"
+              ],
+              "jobs": 24,
+              "allExact": 24,
+              "allAccepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 24,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              },
+              "sourceWords": {
+                "n": 24,
+                "total": 2448,
+                "min": 89,
+                "mean": 102,
+                "median": 100,
+                "p90NearestRank": 115,
+                "max": 116
+              },
+              "visibleWords": {
+                "n": 24,
+                "total": 2568,
+                "min": 94,
+                "mean": 107,
+                "median": 105,
+                "p90NearestRank": 120,
+                "max": 121
+              }
+            },
+            {
+              "labels": [
+                "Street Address",
+                "City"
+              ],
+              "jobs": 24,
+              "allExact": 23,
+              "allAccepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 23,
+                "supportedWrong": 1,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              },
+              "sourceWords": {
+                "n": 24,
+                "total": 2448,
+                "min": 89,
+                "mean": 102,
+                "median": 100,
+                "p90NearestRank": 115,
+                "max": 116
+              },
+              "visibleWords": {
+                "n": 24,
+                "total": 2520,
+                "min": 92,
+                "mean": 105,
+                "median": 103,
+                "p90NearestRank": 118,
+                "max": 119
+              }
+            },
+            {
+              "labels": [
+                "State",
+                "ZIP Code"
+              ],
+              "jobs": 24,
+              "allExact": 11,
+              "allAccepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 11,
+                "supportedWrong": 13,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              },
+              "sourceWords": {
+                "n": 24,
+                "total": 2448,
+                "min": 89,
+                "mean": 102,
+                "median": 100,
+                "p90NearestRank": 115,
+                "max": 116
+              },
+              "visibleWords": {
+                "n": 24,
+                "total": 2520,
+                "min": 92,
+                "mean": 105,
+                "median": 103,
+                "p90NearestRank": 118,
+                "max": 119
+              }
+            },
+            {
+              "labels": [
+                "Current Employer",
+                "Job Title"
+              ],
+              "jobs": 24,
+              "allExact": 19,
+              "allAccepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 19,
+                "supportedWrong": 5,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              },
+              "sourceWords": {
+                "n": 24,
+                "total": 2448,
+                "min": 89,
+                "mean": 102,
+                "median": 100,
+                "p90NearestRank": 115,
+                "max": 116
+              },
+              "visibleWords": {
+                "n": 24,
+                "total": 2544,
+                "min": 93,
+                "mean": 106,
+                "median": 104,
+                "p90NearestRank": 119,
+                "max": 120
+              }
+            },
+            {
+              "labels": [
+                "Monthly Income (USD)",
+                "Length of Employment"
+              ],
+              "jobs": 24,
+              "allExact": 22,
+              "allAccepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 6,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 16,
+                "unsupportedWrong": 2
+              },
+              "sourceWords": {
+                "n": 24,
+                "total": 2448,
+                "min": 89,
+                "mean": 102,
+                "median": 100,
+                "p90NearestRank": 115,
+                "max": 116
+              },
+              "visibleWords": {
+                "n": 24,
+                "total": 2592,
+                "min": 95,
+                "mean": 108,
+                "median": 106,
+                "p90NearestRank": 121,
+                "max": 122
+              }
+            },
+            {
+              "labels": [
+                "Preferred Move-in Date",
+                "Preferred Lease Term"
+              ],
+              "jobs": 24,
+              "allExact": 24,
+              "allAccepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 12,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 12,
+                "unsupportedWrong": 0
+              },
+              "sourceWords": {
+                "n": 24,
+                "total": 2448,
+                "min": 89,
+                "mean": 102,
+                "median": 100,
+                "p90NearestRank": 115,
+                "max": 116
+              },
+              "visibleWords": {
+                "n": 24,
+                "total": 2736,
+                "min": 101,
+                "mean": 114,
+                "median": 112,
+                "p90NearestRank": 127,
+                "max": 128
+              }
+            },
+            {
+              "labels": [
+                "Maximum Monthly Rent (USD)",
+                "Preferred Area"
+              ],
+              "jobs": 24,
+              "allExact": 8,
+              "allAccepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 3,
+                "supportedWrong": 9,
+                "unsupportedCorrect": 5,
+                "unsupportedWrong": 7
+              },
+              "sourceWords": {
+                "n": 24,
+                "total": 2448,
+                "min": 89,
+                "mean": 102,
+                "median": 100,
+                "p90NearestRank": 115,
+                "max": 116
+              },
+              "visibleWords": {
+                "n": 24,
+                "total": 2592,
+                "min": 95,
+                "mean": 108,
+                "median": 106,
+                "p90NearestRank": 121,
+                "max": 122
+              }
+            },
+            {
+              "labels": [
+                "Do you have any pets?",
+                "If yes, please describe your pets"
+              ],
+              "jobs": 24,
+              "allExact": 16,
+              "allAccepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 11,
+                "supportedWrong": 7,
+                "unsupportedCorrect": 5,
+                "unsupportedWrong": 1
+              },
+              "sourceWords": {
+                "n": 24,
+                "total": 2448,
+                "min": 89,
+                "mean": 102,
+                "median": 100,
+                "p90NearestRank": 115,
+                "max": 116
+              },
+              "visibleWords": {
+                "n": 24,
+                "total": 2760,
+                "min": 102,
+                "mean": 115,
+                "median": 113,
+                "p90NearestRank": 128,
+                "max": 129
+              }
+            },
+            {
+              "labels": [
+                "Additional Comments"
+              ],
+              "jobs": 24,
+              "allExact": 24,
+              "allAccepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 24,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              },
+              "sourceWords": {
+                "n": 24,
+                "total": 2448,
+                "min": 89,
+                "mean": 102,
+                "median": 100,
+                "p90NearestRank": 115,
+                "max": 116
+              },
+              "visibleWords": {
+                "n": 24,
+                "total": 2496,
+                "min": 91,
+                "mean": 104,
+                "median": 102,
+                "p90NearestRank": 117,
+                "max": 118
+              }
+            }
+          ]
+        },
+        "brief": {
+          "applicants": 24,
+          "fields": 456,
+          "exactFields": 302,
+          "acceptedFieldProposals": 456,
+          "explicitSubmits": 24,
+          "nativeAcceptedExplicitSubmits": 24,
+          "allFieldsExact": 0,
+          "complete": 0,
+          "exactSingletonComments": 14,
+          "sourceWordsPerJob": {
+            "n": 240,
+            "total": 5707,
+            "min": 15,
+            "mean": 23.779166666666665,
+            "median": 24.5,
+            "p90NearestRank": 30,
+            "max": 30
+          },
+          "visibleWordsPerJob": {
+            "n": 240,
+            "total": 7172,
+            "min": 18,
+            "mean": 29.883333333333333,
+            "median": 31.5,
+            "p90NearestRank": 37,
+            "max": 43
+          },
+          "lexicalSupportVsCorrectAllFields": {
+            "supportedCorrect": 259,
+            "supportedWrong": 38,
+            "unsupportedCorrect": 43,
+            "unsupportedWrong": 116
+          },
+          "lexicalSupportVsCorrectTwoFieldJobs": {
+            "supportedCorrect": 86,
+            "supportedWrong": 29,
+            "unsupportedCorrect": 18,
+            "unsupportedWrong": 83
+          },
+          "byField": {
+            "Full Name": {
+              "fields": 24,
+              "exact": 15,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 15,
+                "supportedWrong": 8,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 1
+              }
+            },
+            "Email Address": {
+              "fields": 24,
+              "exact": 23,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 23,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 1
+              }
+            },
+            "Phone Number": {
+              "fields": 24,
+              "exact": 22,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 22,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 2
+              }
+            },
+            "Date of Birth": {
+              "fields": 24,
+              "exact": 13,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 12,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 1,
+                "unsupportedWrong": 11
+              }
+            },
+            "Street Address": {
+              "fields": 24,
+              "exact": 23,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 23,
+                "supportedWrong": 1,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              }
+            },
+            "City": {
+              "fields": 24,
+              "exact": 24,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 24,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              }
+            },
+            "State": {
+              "fields": 24,
+              "exact": 21,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 21,
+                "supportedWrong": 3,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              }
+            },
+            "ZIP Code": {
+              "fields": 24,
+              "exact": 24,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 24,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              }
+            },
+            "Current Employer": {
+              "fields": 24,
+              "exact": 2,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 2,
+                "supportedWrong": 10,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 12
+              }
+            },
+            "Job Title": {
+              "fields": 24,
+              "exact": 14,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 14,
+                "supportedWrong": 4,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 6
+              }
+            },
+            "Monthly Income (USD)": {
+              "fields": 24,
+              "exact": 11,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 3,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 8,
+                "unsupportedWrong": 13
+              }
+            },
+            "Length of Employment": {
+              "fields": 24,
+              "exact": 12,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 6,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 6,
+                "unsupportedWrong": 12
+              }
+            },
+            "Preferred Move-in Date": {
+              "fields": 24,
+              "exact": 14,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 11,
+                "supportedWrong": 1,
+                "unsupportedCorrect": 3,
+                "unsupportedWrong": 9
+              }
+            },
+            "Preferred Lease Term": {
+              "fields": 24,
+              "exact": 20,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 10,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 10,
+                "unsupportedWrong": 4
+              }
+            },
+            "Maximum Monthly Rent (USD)": {
+              "fields": 24,
+              "exact": 9,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 3,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 6,
+                "unsupportedWrong": 15
+              }
+            },
+            "Preferred Area": {
+              "fields": 24,
+              "exact": 5,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 5,
+                "supportedWrong": 1,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 18
+              }
+            },
+            "Do you have any pets?": {
+              "fields": 24,
+              "exact": 24,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 15,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 9,
+                "unsupportedWrong": 0
+              }
+            },
+            "If yes, please describe your pets": {
+              "fields": 24,
+              "exact": 12,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 12,
+                "supportedWrong": 9,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 3
+              }
+            },
+            "Additional Comments": {
+              "fields": 24,
+              "exact": 14,
+              "accepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 14,
+                "supportedWrong": 1,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 9
+              }
+            }
+          },
+          "byJob": [
+            {
+              "labels": [
+                "Full Name",
+                "Email Address"
+              ],
+              "jobs": 24,
+              "allExact": 15,
+              "allAccepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 15,
+                "supportedWrong": 8,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 1
+              },
+              "sourceWords": {
+                "n": 24,
+                "total": 664,
+                "min": 15,
+                "mean": 27.666666666666668,
+                "median": 30,
+                "p90NearestRank": 30,
+                "max": 30
+              },
+              "visibleWords": {
+                "n": 24,
+                "total": 773,
+                "min": 19,
+                "mean": 32.208333333333336,
+                "median": 35,
+                "p90NearestRank": 35,
+                "max": 35
+              }
+            },
+            {
+              "labels": [
+                "Phone Number",
+                "Date of Birth"
+              ],
+              "jobs": 24,
+              "allExact": 12,
+              "allAccepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 11,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 1,
+                "unsupportedWrong": 12
+              },
+              "sourceWords": {
+                "n": 24,
+                "total": 593,
+                "min": 15,
+                "mean": 24.708333333333332,
+                "median": 30,
+                "p90NearestRank": 30,
+                "max": 30
+              },
+              "visibleWords": {
+                "n": 24,
+                "total": 726,
+                "min": 20,
+                "mean": 30.25,
+                "median": 36,
+                "p90NearestRank": 36,
+                "max": 36
+              }
+            },
+            {
+              "labels": [
+                "Street Address",
+                "City"
+              ],
+              "jobs": 24,
+              "allExact": 23,
+              "allAccepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 23,
+                "supportedWrong": 1,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              },
+              "sourceWords": {
+                "n": 24,
+                "total": 505,
+                "min": 15,
+                "mean": 21.041666666666668,
+                "median": 20,
+                "p90NearestRank": 28,
+                "max": 28
+              },
+              "visibleWords": {
+                "n": 24,
+                "total": 577,
+                "min": 18,
+                "mean": 24.041666666666668,
+                "median": 23,
+                "p90NearestRank": 31,
+                "max": 31
+              }
+            },
+            {
+              "labels": [
+                "State",
+                "ZIP Code"
+              ],
+              "jobs": 24,
+              "allExact": 21,
+              "allAccepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 21,
+                "supportedWrong": 3,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 0
+              },
+              "sourceWords": {
+                "n": 24,
+                "total": 426,
+                "min": 15,
+                "mean": 17.75,
+                "median": 16,
+                "p90NearestRank": 25,
+                "max": 25
+              },
+              "visibleWords": {
+                "n": 24,
+                "total": 498,
+                "min": 18,
+                "mean": 20.75,
+                "median": 19,
+                "p90NearestRank": 28,
+                "max": 28
+              }
+            },
+            {
+              "labels": [
+                "Current Employer",
+                "Job Title"
+              ],
+              "jobs": 24,
+              "allExact": 2,
+              "allAccepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 2,
+                "supportedWrong": 10,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 12
+              },
+              "sourceWords": {
+                "n": 24,
+                "total": 600,
+                "min": 15,
+                "mean": 25,
+                "median": 30,
+                "p90NearestRank": 30,
+                "max": 30
+              },
+              "visibleWords": {
+                "n": 24,
+                "total": 710,
+                "min": 19,
+                "mean": 29.583333333333332,
+                "median": 35,
+                "p90NearestRank": 35,
+                "max": 35
+              }
+            },
+            {
+              "labels": [
+                "Monthly Income (USD)",
+                "Length of Employment"
+              ],
+              "jobs": 24,
+              "allExact": 5,
+              "allAccepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 0,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 5,
+                "unsupportedWrong": 19
+              },
+              "sourceWords": {
+                "n": 24,
+                "total": 593,
+                "min": 15,
+                "mean": 24.708333333333332,
+                "median": 29.5,
+                "p90NearestRank": 30,
+                "max": 30
+              },
+              "visibleWords": {
+                "n": 24,
+                "total": 749,
+                "min": 21,
+                "mean": 31.208333333333332,
+                "median": 36,
+                "p90NearestRank": 37,
+                "max": 37
+              }
+            },
+            {
+              "labels": [
+                "Preferred Move-in Date",
+                "Preferred Lease Term"
+              ],
+              "jobs": 24,
+              "allExact": 14,
+              "allAccepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 5,
+                "supportedWrong": 1,
+                "unsupportedCorrect": 9,
+                "unsupportedWrong": 9
+              },
+              "sourceWords": {
+                "n": 24,
+                "total": 592,
+                "min": 16,
+                "mean": 24.666666666666668,
+                "median": 26,
+                "p90NearestRank": 30,
+                "max": 30
+              },
+              "visibleWords": {
+                "n": 24,
+                "total": 892,
+                "min": 28,
+                "mean": 37.166666666666664,
+                "median": 38.5,
+                "p90NearestRank": 43,
+                "max": 43
+              }
+            },
+            {
+              "labels": [
+                "Maximum Monthly Rent (USD)",
+                "Preferred Area"
+              ],
+              "jobs": 24,
+              "allExact": 0,
+              "allAccepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 0,
+                "supportedWrong": 0,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 24
+              },
+              "sourceWords": {
+                "n": 24,
+                "total": 609,
+                "min": 16,
+                "mean": 25.375,
+                "median": 27.5,
+                "p90NearestRank": 30,
+                "max": 30
+              },
+              "visibleWords": {
+                "n": 24,
+                "total": 762,
+                "min": 22,
+                "mean": 31.75,
+                "median": 33.5,
+                "p90NearestRank": 37,
+                "max": 37
+              }
+            },
+            {
+              "labels": [
+                "Do you have any pets?",
+                "If yes, please describe your pets"
+              ],
+              "jobs": 24,
+              "allExact": 12,
+              "allAccepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 9,
+                "supportedWrong": 6,
+                "unsupportedCorrect": 3,
+                "unsupportedWrong": 6
+              },
+              "sourceWords": {
+                "n": 24,
+                "total": 405,
+                "min": 15,
+                "mean": 16.875,
+                "median": 15,
+                "p90NearestRank": 21,
+                "max": 23
+              },
+              "visibleWords": {
+                "n": 24,
+                "total": 717,
+                "min": 28,
+                "mean": 29.875,
+                "median": 28,
+                "p90NearestRank": 34,
+                "max": 36
+              }
+            },
+            {
+              "labels": [
+                "Additional Comments"
+              ],
+              "jobs": 24,
+              "allExact": 14,
+              "allAccepted": 24,
+              "lexicalSupportVsCorrect": {
+                "supportedCorrect": 14,
+                "supportedWrong": 1,
+                "unsupportedCorrect": 0,
+                "unsupportedWrong": 9
+              },
+              "sourceWords": {
+                "n": 24,
+                "total": 720,
+                "min": 30,
+                "mean": 30,
+                "median": 30,
+                "p90NearestRank": 30,
+                "max": 30
+              },
+              "visibleWords": {
+                "n": 24,
+                "total": 768,
+                "min": 32,
+                "mean": 32,
+                "median": 32,
+                "p90NearestRank": 32,
+                "max": 32
+              }
+            }
+          ]
+        }
+      },
+      "paired": {
+        "allFields": {
+          "bothCorrect": 285,
+          "briefOnly": 17,
+          "fullOnly": 126,
+          "neitherCorrect": 28
+        },
+        "byField": {
+          "Full Name": {
+            "bothCorrect": 15,
+            "briefOnly": 0,
+            "fullOnly": 9,
+            "neitherCorrect": 0
+          },
+          "Email Address": {
+            "bothCorrect": 23,
+            "briefOnly": 0,
+            "fullOnly": 1,
+            "neitherCorrect": 0
+          },
+          "Phone Number": {
+            "bothCorrect": 22,
+            "briefOnly": 0,
+            "fullOnly": 2,
+            "neitherCorrect": 0
+          },
+          "Date of Birth": {
+            "bothCorrect": 13,
+            "briefOnly": 0,
+            "fullOnly": 11,
+            "neitherCorrect": 0
+          },
+          "Street Address": {
+            "bothCorrect": 22,
+            "briefOnly": 1,
+            "fullOnly": 1,
+            "neitherCorrect": 0
+          },
+          "City": {
+            "bothCorrect": 24,
+            "briefOnly": 0,
+            "fullOnly": 0,
+            "neitherCorrect": 0
+          },
+          "State": {
+            "bothCorrect": 11,
+            "briefOnly": 10,
+            "fullOnly": 0,
+            "neitherCorrect": 3
+          },
+          "ZIP Code": {
+            "bothCorrect": 24,
+            "briefOnly": 0,
+            "fullOnly": 0,
+            "neitherCorrect": 0
+          },
+          "Current Employer": {
+            "bothCorrect": 2,
+            "briefOnly": 0,
+            "fullOnly": 20,
+            "neitherCorrect": 2
+          },
+          "Job Title": {
+            "bothCorrect": 12,
+            "briefOnly": 2,
+            "fullOnly": 9,
+            "neitherCorrect": 1
+          },
+          "Monthly Income (USD)": {
+            "bothCorrect": 11,
+            "briefOnly": 0,
+            "fullOnly": 13,
+            "neitherCorrect": 0
+          },
+          "Length of Employment": {
+            "bothCorrect": 11,
+            "briefOnly": 1,
+            "fullOnly": 11,
+            "neitherCorrect": 1
+          },
+          "Preferred Move-in Date": {
+            "bothCorrect": 14,
+            "briefOnly": 0,
+            "fullOnly": 10,
+            "neitherCorrect": 0
+          },
+          "Preferred Lease Term": {
+            "bothCorrect": 20,
+            "briefOnly": 0,
+            "fullOnly": 4,
+            "neitherCorrect": 0
+          },
+          "Maximum Monthly Rent (USD)": {
+            "bothCorrect": 9,
+            "briefOnly": 0,
+            "fullOnly": 15,
+            "neitherCorrect": 0
+          },
+          "Preferred Area": {
+            "bothCorrect": 2,
+            "briefOnly": 3,
+            "fullOnly": 6,
+            "neitherCorrect": 13
+          },
+          "Do you have any pets?": {
+            "bothCorrect": 24,
+            "briefOnly": 0,
+            "fullOnly": 0,
+            "neitherCorrect": 0
+          },
+          "If yes, please describe your pets": {
+            "bothCorrect": 12,
+            "briefOnly": 0,
+            "fullOnly": 4,
+            "neitherCorrect": 8
+          },
+          "Additional Comments": {
+            "bothCorrect": 14,
+            "briefOnly": 0,
+            "fullOnly": 10,
+            "neitherCorrect": 0
+          }
+        },
+        "byJob": [
+          {
+            "labels": [
+              "Full Name",
+              "Email Address"
+            ],
+            "bothCorrect": 15,
+            "briefOnly": 0,
+            "fullOnly": 9,
+            "neitherCorrect": 0
+          },
+          {
+            "labels": [
+              "Phone Number",
+              "Date of Birth"
+            ],
+            "bothCorrect": 12,
+            "briefOnly": 0,
+            "fullOnly": 12,
+            "neitherCorrect": 0
+          },
+          {
+            "labels": [
+              "Street Address",
+              "City"
+            ],
+            "bothCorrect": 22,
+            "briefOnly": 1,
+            "fullOnly": 1,
+            "neitherCorrect": 0
+          },
+          {
+            "labels": [
+              "State",
+              "ZIP Code"
+            ],
+            "bothCorrect": 11,
+            "briefOnly": 10,
+            "fullOnly": 0,
+            "neitherCorrect": 3
+          },
+          {
+            "labels": [
+              "Current Employer",
+              "Job Title"
+            ],
+            "bothCorrect": 1,
+            "briefOnly": 1,
+            "fullOnly": 18,
+            "neitherCorrect": 4
+          },
+          {
+            "labels": [
+              "Monthly Income (USD)",
+              "Length of Employment"
+            ],
+            "bothCorrect": 4,
+            "briefOnly": 1,
+            "fullOnly": 18,
+            "neitherCorrect": 1
+          },
+          {
+            "labels": [
+              "Preferred Move-in Date",
+              "Preferred Lease Term"
+            ],
+            "bothCorrect": 14,
+            "briefOnly": 0,
+            "fullOnly": 10,
+            "neitherCorrect": 0
+          },
+          {
+            "labels": [
+              "Maximum Monthly Rent (USD)",
+              "Preferred Area"
+            ],
+            "bothCorrect": 0,
+            "briefOnly": 0,
+            "fullOnly": 8,
+            "neitherCorrect": 16
+          },
+          {
+            "labels": [
+              "Do you have any pets?",
+              "If yes, please describe your pets"
+            ],
+            "bothCorrect": 12,
+            "briefOnly": 0,
+            "fullOnly": 4,
+            "neitherCorrect": 8
+          },
+          {
+            "labels": [
+              "Additional Comments"
+            ],
+            "bothCorrect": 14,
+            "briefOnly": 0,
+            "fullOnly": 10,
+            "neitherCorrect": 0
+          }
+        ],
+        "nativeAcceptedExplicitSubmits": {
+          "bothCorrect": 24,
+          "briefOnly": 0,
+          "fullOnly": 0,
+          "neitherCorrect": 0
+        },
+        "complete": {
+          "bothCorrect": 0,
+          "briefOnly": 0,
+          "fullOnly": 2,
+          "neitherCorrect": 22
+        }
+      }
+    }
+  },
+  "syntheticByTemplate": {
+    "applicant-email": {
+      "applicants": 6,
+      "totalPairJobs": 54,
+      "fullCorrect": 49,
+      "briefCorrect": 34,
+      "fullFraction": 0.9074074074074074,
+      "briefFraction": 0.6296296296296297,
+      "pairedJobOutcomes": {
+        "bothCorrect": 33,
+        "briefOnly": 1,
+        "fullOnly": 16,
+        "neitherCorrect": 4
+      },
+      "briefMinusFull": {
+        "difference": -0.2777777777777778,
+        "pairedApplicantPercentile95": [
+          -0.3333333333333333,
+          -0.2037037037037037
+        ]
+      }
+    },
+    "intake-note": {
+      "applicants": 6,
+      "totalPairJobs": 54,
+      "fullCorrect": 42,
+      "briefCorrect": 24,
+      "fullFraction": 0.7777777777777778,
+      "briefFraction": 0.4444444444444444,
+      "pairedJobOutcomes": {
+        "bothCorrect": 19,
+        "briefOnly": 5,
+        "fullOnly": 23,
+        "neitherCorrect": 7
+      },
+      "briefMinusFull": {
+        "difference": -0.3333333333333333,
+        "pairedApplicantPercentile95": [
+          -0.42592592592592593,
+          -0.2222222222222222
+        ]
+      }
+    },
+    "cover-letter": {
+      "applicants": 6,
+      "totalPairJobs": 54,
+      "fullCorrect": 42,
+      "briefCorrect": 25,
+      "fullFraction": 0.7777777777777778,
+      "briefFraction": 0.46296296296296297,
+      "pairedJobOutcomes": {
+        "bothCorrect": 23,
+        "briefOnly": 2,
+        "fullOnly": 19,
+        "neitherCorrect": 10
+      },
+      "briefMinusFull": {
+        "difference": -0.3148148148148148,
+        "pairedApplicantPercentile95": [
+          -0.42592592592592593,
+          -0.18518518518518517
+        ]
+      }
+    },
+    "interview": {
+      "applicants": 6,
+      "totalPairJobs": 54,
+      "fullCorrect": 38,
+      "briefCorrect": 21,
+      "fullFraction": 0.7037037037037037,
+      "briefFraction": 0.3888888888888889,
+      "pairedJobOutcomes": {
+        "bothCorrect": 16,
+        "briefOnly": 5,
+        "fullOnly": 22,
+        "neitherCorrect": 11
+      },
+      "briefMinusFull": {
+        "difference": -0.3148148148148148,
+        "pairedApplicantPercentile95": [
+          -0.4074074074074074,
+          -0.2222222222222222
+        ]
+      }
+    }
+  },
+  "hash": "828f673811fa3b00",
+  "teacher": {
+    "ok": true,
+    "model": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+    "revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+    "device": "Apple M2 Max",
+    "max_value_tokens": 40
+  },
+  "inference": {
+    "full": {
+      "generationSeconds": 495.739478956908,
+      "cohorts": {
+        "public": {
+          "prompts": 437,
+          "promptTokens": 136625
+        },
+        "synthetic": {
+          "prompts": 456,
+          "promptTokens": 120930
+        }
+      }
+    },
+    "brief": {
+      "generationSeconds": 253.9314008280635,
+      "cohorts": {
+        "public": {
+          "prompts": 437,
+          "promptTokens": 53568
+        },
+        "synthetic": {
+          "prompts": 456,
+          "promptTokens": 57991
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "briefStudyHash": "828f673811fa3b00",
+  "flightProcess": {
+    "pid": 19531,
+    "started": "Mon Nov 23 11:23:51 2026",
+    "entryPoint": "experiments/flight-handoff/multi-collection/run.cjs --run"
+  },
+  "verifiedAt": "2026-11-23T21:24:25.344181+00:00",
+  "flight": {
+    "verified": true,
+    "policies": 25,
+    "episodes": 16025,
+    "publicScoreFileSha256": "0f0c421bbb41f0d52ec1e5385c6d71b30bb2f174956d990850a612b2f7056f66",
+    "summarySha256": "4a54fd55522aef9eb5b96dea14280c38fabb5291afaa91576d36fd7eeda714de",
+    "auditedLocalTraces": false,
+    "verifierSha256": "a6fb0793ba626835a5abc4a00c3a76a197b96f098290cb6b58fa39e8eaf5f18f",
+    "flightLockSha256": "768345cf710bddbd928675d8fad028476549bfd4599e21a5672af4197ef8eb01"
+  },
+  "briefSummarySha256": "084899648244f9cad7cc71f0861aa40d8311824f5904ee27e36fc14c70df6f2c",
+  "completedAt": "2026-11-23T21:37:18.683294+00:00"
+}
