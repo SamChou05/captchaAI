@@ -1,0 +1,818 @@
+{
+  "designLockSha256": "e2e4184cf1ab973e74f1e5a9250a94b5d6cb5fecd2157b1439569aa462ac5226",
+  "training": {
+    "draw-7-158": {
+      "tasks": 158,
+      "tasksWithLabels": 158,
+      "websites": 58,
+      "rawAnnotatedSteps": 1235,
+      "supervisedSteps": 1159,
+      "positiveCandidateRows": 1209,
+      "candidateRows": 38297
+    },
+    "draw-7-315": {
+      "tasks": 315,
+      "tasksWithLabels": 315,
+      "websites": 59,
+      "rawAnnotatedSteps": 2339,
+      "supervisedSteps": 2193,
+      "positiveCandidateRows": 2452,
+      "candidateRows": 72628
+    },
+    "all-630": {
+      "tasks": 630,
+      "tasksWithLabels": 630,
+      "websites": 59,
+      "rawAnnotatedSteps": 4724,
+      "supervisedSteps": 4434,
+      "positiveCandidateRows": 4938,
+      "candidateRows": 146826
+    },
+    "draw-17-158": {
+      "tasks": 158,
+      "tasksWithLabels": 158,
+      "websites": 54,
+      "rawAnnotatedSteps": 1200,
+      "supervisedSteps": 1130,
+      "positiveCandidateRows": 1222,
+      "candidateRows": 37382
+    },
+    "draw-17-315": {
+      "tasks": 315,
+      "tasksWithLabels": 315,
+      "websites": 59,
+      "rawAnnotatedSteps": 2298,
+      "supervisedSteps": 2164,
+      "positiveCandidateRows": 2421,
+      "candidateRows": 71669
+    },
+    "draw-27-158": {
+      "tasks": 158,
+      "tasksWithLabels": 158,
+      "websites": 56,
+      "rawAnnotatedSteps": 1159,
+      "supervisedSteps": 1086,
+      "positiveCandidateRows": 1128,
+      "candidateRows": 35880
+    },
+    "draw-27-315": {
+      "tasks": 315,
+      "tasksWithLabels": 315,
+      "websites": 58,
+      "rawAnnotatedSteps": 2305,
+      "supervisedSteps": 2168,
+      "positiveCandidateRows": 2404,
+      "candidateRows": 71780
+    }
+  },
+  "fresh": {
+    "tasks": 177,
+    "websites": 10,
+    "testSteps": 1373,
+    "testCandidates": 871201,
+    "noPositiveSteps": 59,
+    "taskAverageTopOne": {
+      "draw-7-158/full/full": 0.11890507944844933,
+      "draw-7-158/fragment/full": 0.10464263682110142,
+      "draw-7-315/full/full": 0.11805847504169206,
+      "draw-7-315/fragment/full": 0.10009047440503073,
+      "all-630/full/full": 0.11358204342584537,
+      "all-630/fragment/full": 0.1081135088155693,
+      "draw-17-158/full/full": 0.11724290473875054,
+      "draw-17-158/fragment/full": 0.08774099609510044,
+      "draw-17-315/full/full": 0.12145390843047874,
+      "draw-17-315/fragment/full": 0.09728275398763932,
+      "draw-27-158/full/full": 0.1263747594920742,
+      "draw-27-158/fragment/full": 0.09280648176460739,
+      "draw-27-315/full/full": 0.11627470221272147,
+      "draw-27-315/fragment/full": 0.09721223995899968,
+      "draw-7-158/full/fragment": 0.09998339148389,
+      "draw-7-158/fragment/fragment": 0.11002475731621625,
+      "draw-7-315/full/fragment": 0.09314429523801408,
+      "draw-7-315/fragment/fragment": 0.10559389283217797,
+      "all-630/full/fragment": 0.09119694618614524,
+      "all-630/fragment/fragment": 0.10944298599250411,
+      "draw-17-158/full/fragment": 0.097936858293289,
+      "draw-17-158/fragment/fragment": 0.08852567908317326,
+      "draw-17-315/full/fragment": 0.10103464688875123,
+      "draw-17-315/fragment/fragment": 0.09681453106178928,
+      "draw-27-158/full/fragment": 0.09739818405072642,
+      "draw-27-158/fragment/fragment": 0.09056159858752083,
+      "draw-27-315/full/fragment": 0.09628247323494914,
+      "draw-27-315/fragment/fragment": 0.095468607989379
+    },
+    "comparisons": {
+      "7": {
+        "630fragmentMinus315fullSharedFull": {
+          "left": "all-630/fragment/full",
+          "right": "draw-7-315/full/full",
+          "difference": -0.009944966226122757,
+          "pairedWebsitePercentile95": [
+            -0.044659397577679665,
+            0.019673445707631125
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "630fragmentMinus315fullMatchingDeployments": {
+          "left": "all-630/fragment/fragment",
+          "right": "draw-7-315/full/full",
+          "difference": -0.008615489049187953,
+          "pairedWebsitePercentile95": [
+            -0.04458875587853612,
+            0.021643548898556277
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "315fragmentMinus158fullSharedFull": {
+          "left": "draw-7-315/fragment/full",
+          "right": "draw-7-158/full/full",
+          "difference": -0.018814605043418604,
+          "pairedWebsitePercentile95": [
+            -0.04511414099880383,
+            0.004515879955374344
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "equal158FullMinusFragmentSharedFull": {
+          "left": "draw-7-158/full/full",
+          "right": "draw-7-158/fragment/full",
+          "difference": 0.014262442627347912,
+          "pairedWebsitePercentile95": [
+            0.0031278676141174755,
+            0.025534241321849803
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "equal315FullMinusFragmentSharedFull": {
+          "left": "draw-7-315/full/full",
+          "right": "draw-7-315/fragment/full",
+          "difference": 0.017968000636661322,
+          "pairedWebsitePercentile95": [
+            0.0014162635120774953,
+            0.03518540479889916
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "equal630FullMinusFragmentSharedFull": {
+          "left": "all-630/full/full",
+          "right": "all-630/fragment/full",
+          "difference": 0.005468534610276051,
+          "pairedWebsitePercentile95": [
+            -0.033609889078696525,
+            0.04269019348042336
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "full315Minus158SharedFull": {
+          "left": "draw-7-315/full/full",
+          "right": "draw-7-158/full/full",
+          "difference": -0.0008466044067572823,
+          "pairedWebsitePercentile95": [
+            -0.018501310265857652,
+            0.017243344890403713
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "full630Minus315SharedFull": {
+          "left": "all-630/full/full",
+          "right": "draw-7-315/full/full",
+          "difference": -0.004476431615846705,
+          "pairedWebsitePercentile95": [
+            -0.023987825485180064,
+            0.016392503865593273
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "fragment315Minus158SharedFull": {
+          "left": "draw-7-315/fragment/full",
+          "right": "draw-7-158/fragment/full",
+          "difference": -0.00455216241607069,
+          "pairedWebsitePercentile95": [
+            -0.03405253395417329,
+            0.016630531708640213
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "fragment630Minus315SharedFull": {
+          "left": "all-630/fragment/full",
+          "right": "draw-7-315/fragment/full",
+          "difference": 0.008023034410538563,
+          "pairedWebsitePercentile95": [
+            -0.02692362558208929,
+            0.04733268169134182
+          ],
+          "tasks": 177,
+          "websites": 10
+        }
+      },
+      "17": {
+        "630fragmentMinus315fullSharedFull": {
+          "left": "all-630/fragment/full",
+          "right": "draw-17-315/full/full",
+          "difference": -0.01334039961490942,
+          "pairedWebsitePercentile95": [
+            -0.03974133880796054,
+            0.017460471505668252
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "630fragmentMinus315fullMatchingDeployments": {
+          "left": "all-630/fragment/fragment",
+          "right": "draw-17-315/full/full",
+          "difference": -0.012010922437974613,
+          "pairedWebsitePercentile95": [
+            -0.03916943093183656,
+            0.018560563739858916
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "315fragmentMinus158fullSharedFull": {
+          "left": "draw-17-315/fragment/full",
+          "right": "draw-17-158/full/full",
+          "difference": -0.019960150751111204,
+          "pairedWebsitePercentile95": [
+            -0.03819387099733921,
+            -0.0025596245434122136
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "equal158FullMinusFragmentSharedFull": {
+          "left": "draw-17-158/full/full",
+          "right": "draw-17-158/fragment/full",
+          "difference": 0.02950190864365009,
+          "pairedWebsitePercentile95": [
+            0.01000310318419061,
+            0.050811878165938205
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "equal315FullMinusFragmentSharedFull": {
+          "left": "draw-17-315/full/full",
+          "right": "draw-17-315/fragment/full",
+          "difference": 0.024171154442839387,
+          "pairedWebsitePercentile95": [
+            0.014363648867433208,
+            0.03273582096365951
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "equal630FullMinusFragmentSharedFull": {
+          "left": "all-630/full/full",
+          "right": "all-630/fragment/full",
+          "difference": 0.005468534610276051,
+          "pairedWebsitePercentile95": [
+            -0.033609889078696525,
+            0.04269019348042336
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "full315Minus158SharedFull": {
+          "left": "draw-17-315/full/full",
+          "right": "draw-17-158/full/full",
+          "difference": 0.004211003691728185,
+          "pairedWebsitePercentile95": [
+            -0.01438126959949127,
+            0.022671589627681045
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "full630Minus315SharedFull": {
+          "left": "all-630/full/full",
+          "right": "draw-17-315/full/full",
+          "difference": -0.007871865004633367,
+          "pairedWebsitePercentile95": [
+            -0.020562396803160347,
+            0.01039390809357597
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "fragment315Minus158SharedFull": {
+          "left": "draw-17-315/fragment/full",
+          "right": "draw-17-158/fragment/full",
+          "difference": 0.009541757892538883,
+          "pairedWebsitePercentile95": [
+            -0.006614572935557388,
+            0.025321265575230758
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "fragment630Minus315SharedFull": {
+          "left": "all-630/fragment/full",
+          "right": "draw-17-315/fragment/full",
+          "difference": 0.01083075482792997,
+          "pairedWebsitePercentile95": [
+            -0.016232701993866533,
+            0.04228372722056232
+          ],
+          "tasks": 177,
+          "websites": 10
+        }
+      },
+      "27": {
+        "630fragmentMinus315fullSharedFull": {
+          "left": "all-630/fragment/full",
+          "right": "draw-27-315/full/full",
+          "difference": -0.008161193397152188,
+          "pairedWebsitePercentile95": [
+            -0.03693042524592582,
+            0.022645385743210938
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "630fragmentMinus315fullMatchingDeployments": {
+          "left": "all-630/fragment/fragment",
+          "right": "draw-27-315/full/full",
+          "difference": -0.006831716220217385,
+          "pairedWebsitePercentile95": [
+            -0.03705076599984944,
+            0.02400444287894246
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "315fragmentMinus158fullSharedFull": {
+          "left": "draw-27-315/fragment/full",
+          "right": "draw-27-158/full/full",
+          "difference": -0.029162519533074537,
+          "pairedWebsitePercentile95": [
+            -0.052387774220352915,
+            -0.00829571393472366
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "equal158FullMinusFragmentSharedFull": {
+          "left": "draw-27-158/full/full",
+          "right": "draw-27-158/fragment/full",
+          "difference": 0.03356827772746682,
+          "pairedWebsitePercentile95": [
+            0.014790822226743628,
+            0.053562479341661515
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "equal315FullMinusFragmentSharedFull": {
+          "left": "draw-27-315/full/full",
+          "right": "draw-27-315/fragment/full",
+          "difference": 0.01906246225372181,
+          "pairedWebsitePercentile95": [
+            0.008067918207541472,
+            0.03235464029142999
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "equal630FullMinusFragmentSharedFull": {
+          "left": "all-630/full/full",
+          "right": "all-630/fragment/full",
+          "difference": 0.005468534610276051,
+          "pairedWebsitePercentile95": [
+            -0.033609889078696525,
+            0.04269019348042336
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "full315Minus158SharedFull": {
+          "left": "draw-27-315/full/full",
+          "right": "draw-27-158/full/full",
+          "difference": -0.010100057279352726,
+          "pairedWebsitePercentile95": [
+            -0.033422739933781115,
+            0.011422242599546465
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "full630Minus315SharedFull": {
+          "left": "all-630/full/full",
+          "right": "draw-27-315/full/full",
+          "difference": -0.002692658786876136,
+          "pairedWebsitePercentile95": [
+            -0.023193965154478642,
+            0.022218677040591345
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "fragment315Minus158SharedFull": {
+          "left": "draw-27-315/fragment/full",
+          "right": "draw-27-158/fragment/full",
+          "difference": 0.004405758194392291,
+          "pairedWebsitePercentile95": [
+            -0.007960948413115926,
+            0.015078559979766613
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "fragment630Minus315SharedFull": {
+          "left": "all-630/fragment/full",
+          "right": "draw-27-315/fragment/full",
+          "difference": 0.01090126885656962,
+          "pairedWebsitePercentile95": [
+            -0.009445497148273117,
+            0.038035298643089625
+          ],
+          "tasks": 177,
+          "websites": 10
+        }
+      }
+    }
+  },
+  "allOfficial": {
+    "tasks": 177,
+    "websites": 10,
+    "testSteps": 1373,
+    "testCandidates": 871201,
+    "noPositiveSteps": 59,
+    "taskAverageTopOne": {
+      "draw-7-158/full/full": 0.11890507944844933,
+      "draw-7-158/fragment/full": 0.10464263682110142,
+      "draw-7-315/full/full": 0.11805847504169206,
+      "draw-7-315/fragment/full": 0.10009047440503073,
+      "all-630/full/full": 0.11358204342584537,
+      "all-630/fragment/full": 0.1081135088155693,
+      "draw-17-158/full/full": 0.11724290473875054,
+      "draw-17-158/fragment/full": 0.08774099609510044,
+      "draw-17-315/full/full": 0.12145390843047874,
+      "draw-17-315/fragment/full": 0.09728275398763932,
+      "draw-27-158/full/full": 0.1263747594920742,
+      "draw-27-158/fragment/full": 0.09280648176460739,
+      "draw-27-315/full/full": 0.11627470221272147,
+      "draw-27-315/fragment/full": 0.09721223995899968,
+      "draw-7-158/full/fragment": 0.09998339148389,
+      "draw-7-158/fragment/fragment": 0.11002475731621625,
+      "draw-7-315/full/fragment": 0.09314429523801408,
+      "draw-7-315/fragment/fragment": 0.10559389283217797,
+      "all-630/full/fragment": 0.09119694618614524,
+      "all-630/fragment/fragment": 0.10944298599250411,
+      "draw-17-158/full/fragment": 0.097936858293289,
+      "draw-17-158/fragment/fragment": 0.08852567908317326,
+      "draw-17-315/full/fragment": 0.10103464688875123,
+      "draw-17-315/fragment/fragment": 0.09681453106178928,
+      "draw-27-158/full/fragment": 0.09739818405072642,
+      "draw-27-158/fragment/fragment": 0.09056159858752083,
+      "draw-27-315/full/fragment": 0.09628247323494914,
+      "draw-27-315/fragment/fragment": 0.095468607989379
+    },
+    "comparisons": {
+      "7": {
+        "630fragmentMinus315fullSharedFull": {
+          "left": "all-630/fragment/full",
+          "right": "draw-7-315/full/full",
+          "difference": -0.009944966226122757,
+          "pairedWebsitePercentile95": [
+            -0.044659397577679665,
+            0.019673445707631125
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "630fragmentMinus315fullMatchingDeployments": {
+          "left": "all-630/fragment/fragment",
+          "right": "draw-7-315/full/full",
+          "difference": -0.008615489049187953,
+          "pairedWebsitePercentile95": [
+            -0.04458875587853612,
+            0.021643548898556277
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "315fragmentMinus158fullSharedFull": {
+          "left": "draw-7-315/fragment/full",
+          "right": "draw-7-158/full/full",
+          "difference": -0.018814605043418604,
+          "pairedWebsitePercentile95": [
+            -0.04511414099880383,
+            0.004515879955374344
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "equal158FullMinusFragmentSharedFull": {
+          "left": "draw-7-158/full/full",
+          "right": "draw-7-158/fragment/full",
+          "difference": 0.014262442627347912,
+          "pairedWebsitePercentile95": [
+            0.0031278676141174755,
+            0.025534241321849803
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "equal315FullMinusFragmentSharedFull": {
+          "left": "draw-7-315/full/full",
+          "right": "draw-7-315/fragment/full",
+          "difference": 0.017968000636661322,
+          "pairedWebsitePercentile95": [
+            0.0014162635120774953,
+            0.03518540479889916
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "equal630FullMinusFragmentSharedFull": {
+          "left": "all-630/full/full",
+          "right": "all-630/fragment/full",
+          "difference": 0.005468534610276051,
+          "pairedWebsitePercentile95": [
+            -0.033609889078696525,
+            0.04269019348042336
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "full315Minus158SharedFull": {
+          "left": "draw-7-315/full/full",
+          "right": "draw-7-158/full/full",
+          "difference": -0.0008466044067572823,
+          "pairedWebsitePercentile95": [
+            -0.018501310265857652,
+            0.017243344890403713
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "full630Minus315SharedFull": {
+          "left": "all-630/full/full",
+          "right": "draw-7-315/full/full",
+          "difference": -0.004476431615846705,
+          "pairedWebsitePercentile95": [
+            -0.023987825485180064,
+            0.016392503865593273
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "fragment315Minus158SharedFull": {
+          "left": "draw-7-315/fragment/full",
+          "right": "draw-7-158/fragment/full",
+          "difference": -0.00455216241607069,
+          "pairedWebsitePercentile95": [
+            -0.03405253395417329,
+            0.016630531708640213
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "fragment630Minus315SharedFull": {
+          "left": "all-630/fragment/full",
+          "right": "draw-7-315/fragment/full",
+          "difference": 0.008023034410538563,
+          "pairedWebsitePercentile95": [
+            -0.02692362558208929,
+            0.04733268169134182
+          ],
+          "tasks": 177,
+          "websites": 10
+        }
+      },
+      "17": {
+        "630fragmentMinus315fullSharedFull": {
+          "left": "all-630/fragment/full",
+          "right": "draw-17-315/full/full",
+          "difference": -0.01334039961490942,
+          "pairedWebsitePercentile95": [
+            -0.03974133880796054,
+            0.017460471505668252
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "630fragmentMinus315fullMatchingDeployments": {
+          "left": "all-630/fragment/fragment",
+          "right": "draw-17-315/full/full",
+          "difference": -0.012010922437974613,
+          "pairedWebsitePercentile95": [
+            -0.03916943093183656,
+            0.018560563739858916
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "315fragmentMinus158fullSharedFull": {
+          "left": "draw-17-315/fragment/full",
+          "right": "draw-17-158/full/full",
+          "difference": -0.019960150751111204,
+          "pairedWebsitePercentile95": [
+            -0.03819387099733921,
+            -0.0025596245434122136
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "equal158FullMinusFragmentSharedFull": {
+          "left": "draw-17-158/full/full",
+          "right": "draw-17-158/fragment/full",
+          "difference": 0.02950190864365009,
+          "pairedWebsitePercentile95": [
+            0.01000310318419061,
+            0.050811878165938205
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "equal315FullMinusFragmentSharedFull": {
+          "left": "draw-17-315/full/full",
+          "right": "draw-17-315/fragment/full",
+          "difference": 0.024171154442839387,
+          "pairedWebsitePercentile95": [
+            0.014363648867433208,
+            0.03273582096365951
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "equal630FullMinusFragmentSharedFull": {
+          "left": "all-630/full/full",
+          "right": "all-630/fragment/full",
+          "difference": 0.005468534610276051,
+          "pairedWebsitePercentile95": [
+            -0.033609889078696525,
+            0.04269019348042336
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "full315Minus158SharedFull": {
+          "left": "draw-17-315/full/full",
+          "right": "draw-17-158/full/full",
+          "difference": 0.004211003691728185,
+          "pairedWebsitePercentile95": [
+            -0.01438126959949127,
+            0.022671589627681045
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "full630Minus315SharedFull": {
+          "left": "all-630/full/full",
+          "right": "draw-17-315/full/full",
+          "difference": -0.007871865004633367,
+          "pairedWebsitePercentile95": [
+            -0.020562396803160347,
+            0.01039390809357597
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "fragment315Minus158SharedFull": {
+          "left": "draw-17-315/fragment/full",
+          "right": "draw-17-158/fragment/full",
+          "difference": 0.009541757892538883,
+          "pairedWebsitePercentile95": [
+            -0.006614572935557388,
+            0.025321265575230758
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "fragment630Minus315SharedFull": {
+          "left": "all-630/fragment/full",
+          "right": "draw-17-315/fragment/full",
+          "difference": 0.01083075482792997,
+          "pairedWebsitePercentile95": [
+            -0.016232701993866533,
+            0.04228372722056232
+          ],
+          "tasks": 177,
+          "websites": 10
+        }
+      },
+      "27": {
+        "630fragmentMinus315fullSharedFull": {
+          "left": "all-630/fragment/full",
+          "right": "draw-27-315/full/full",
+          "difference": -0.008161193397152188,
+          "pairedWebsitePercentile95": [
+            -0.03693042524592582,
+            0.022645385743210938
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "630fragmentMinus315fullMatchingDeployments": {
+          "left": "all-630/fragment/fragment",
+          "right": "draw-27-315/full/full",
+          "difference": -0.006831716220217385,
+          "pairedWebsitePercentile95": [
+            -0.03705076599984944,
+            0.02400444287894246
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "315fragmentMinus158fullSharedFull": {
+          "left": "draw-27-315/fragment/full",
+          "right": "draw-27-158/full/full",
+          "difference": -0.029162519533074537,
+          "pairedWebsitePercentile95": [
+            -0.052387774220352915,
+            -0.00829571393472366
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "equal158FullMinusFragmentSharedFull": {
+          "left": "draw-27-158/full/full",
+          "right": "draw-27-158/fragment/full",
+          "difference": 0.03356827772746682,
+          "pairedWebsitePercentile95": [
+            0.014790822226743628,
+            0.053562479341661515
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "equal315FullMinusFragmentSharedFull": {
+          "left": "draw-27-315/full/full",
+          "right": "draw-27-315/fragment/full",
+          "difference": 0.01906246225372181,
+          "pairedWebsitePercentile95": [
+            0.008067918207541472,
+            0.03235464029142999
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "equal630FullMinusFragmentSharedFull": {
+          "left": "all-630/full/full",
+          "right": "all-630/fragment/full",
+          "difference": 0.005468534610276051,
+          "pairedWebsitePercentile95": [
+            -0.033609889078696525,
+            0.04269019348042336
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "full315Minus158SharedFull": {
+          "left": "draw-27-315/full/full",
+          "right": "draw-27-158/full/full",
+          "difference": -0.010100057279352726,
+          "pairedWebsitePercentile95": [
+            -0.033422739933781115,
+            0.011422242599546465
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "full630Minus315SharedFull": {
+          "left": "all-630/full/full",
+          "right": "draw-27-315/full/full",
+          "difference": -0.002692658786876136,
+          "pairedWebsitePercentile95": [
+            -0.023193965154478642,
+            0.022218677040591345
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "fragment315Minus158SharedFull": {
+          "left": "draw-27-315/fragment/full",
+          "right": "draw-27-158/fragment/full",
+          "difference": 0.004405758194392291,
+          "pairedWebsitePercentile95": [
+            -0.007960948413115926,
+            0.015078559979766613
+          ],
+          "tasks": 177,
+          "websites": 10
+        },
+        "fragment630Minus315SharedFull": {
+          "left": "all-630/fragment/full",
+          "right": "draw-27-315/fragment/full",
+          "difference": 0.01090126885656962,
+          "pairedWebsitePercentile95": [
+            -0.009445497148273117,
+            0.038035298643089625
+          ],
+          "tasks": 177,
+          "websites": 10
+        }
+      }
+    }
+  }
+}
