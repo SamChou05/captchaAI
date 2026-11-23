@@ -1,0 +1,312 @@
+{
+  "designHash": "d95f088c9d1b0ee0",
+  "design": {
+    "originalStudy": "06b452c018a75fcd",
+    "sharedCohortStudy": "54f34227fb682f1b",
+    "revision": "b7ef0d669d77d2afd41ff4d51ab31becbdeff30b",
+    "goldBlob": "e3a5d8fec79ed3eede487b56a2496db46b0d6160",
+    "train": [
+      8,
+      45,
+      6,
+      27,
+      13,
+      43,
+      12,
+      31,
+      24,
+      26,
+      29,
+      20,
+      30,
+      11,
+      19,
+      37,
+      33,
+      17,
+      49,
+      36,
+      25,
+      50,
+      41
+    ],
+    "cohort": [
+      {
+        "caseId": 1001,
+        "template": "applicant-email",
+        "documentHash": "c2c54ed5a79ca3a5efb55855aa14cefed7ea43babe41366f8813d7883292e677",
+        "referenceHash": "93fd07c29383339fa2f08a946c22e177bfa99ece7e61bae042d343b8132f3411"
+      },
+      {
+        "caseId": 1002,
+        "template": "intake-note",
+        "documentHash": "666160c345b461d4560197c134fd3efa06eb1d8b666a0fd2f244741ff7460950",
+        "referenceHash": "ff06c544eabda26dec36a4ee0ed5aa4a016332627702e662927ee566530f6444"
+      },
+      {
+        "caseId": 1003,
+        "template": "cover-letter",
+        "documentHash": "b4dafd1af77c43100d892fa23cffed4e7aa3557dfccdfd5547a9a67533a2f8e7",
+        "referenceHash": "36f54fdd9f75fd0d0cfba7d6096198682a5bc038741e11c745b14149b19ef07d"
+      },
+      {
+        "caseId": 1004,
+        "template": "interview",
+        "documentHash": "bb2598d0a7cf1d3a673aa7ced721847ffac3a70f2dc0e3215de71ff879d82c57",
+        "referenceHash": "1891ecede491ba60c8fc43d842e0a7d7316cda9eeaf16ac77f548bfc830364da"
+      },
+      {
+        "caseId": 1005,
+        "template": "applicant-email",
+        "documentHash": "d8968c8db6e023a1069c6f1c7d328152bd1fde263badef65477decb20de479dd",
+        "referenceHash": "018cf8fdb77900ad376ed37953776422878ba340181bef03159e724f17e46012"
+      },
+      {
+        "caseId": 1006,
+        "template": "intake-note",
+        "documentHash": "47ea7d141a9553d7a647dbd15df1dc44cc61dc1852dfb391da449275a6f1bf13",
+        "referenceHash": "bc46f03f4fc1e8bbfe1d529a33d88620f858c147bf09cacadf736a107346d0d1"
+      },
+      {
+        "caseId": 1007,
+        "template": "cover-letter",
+        "documentHash": "2e6a1d9e7cd958d4d3bad1ec2ec4c9ddb1af3e28538cdf2951c534d433aa74e0",
+        "referenceHash": "daedd91a72c9860794ca6b1329ccc925ae0f19935ea84c75fb9f71c8cea30150"
+      },
+      {
+        "caseId": 1008,
+        "template": "interview",
+        "documentHash": "fe0a0086d2b939b551d95762befeeb62bec6e7937886fead7da73ba31fc62705",
+        "referenceHash": "97c36f12033f96941d3159a57aac0b1ff7ccde905c73787a4cf4dc6310c6bf6c"
+      },
+      {
+        "caseId": 1009,
+        "template": "applicant-email",
+        "documentHash": "f7fa20b58502a909585123813fb60d714c456d28283585eda1700ec5f228830f",
+        "referenceHash": "d4fb1848ce623966ef9947620088cb7f13702e6a47f2528b69c28e810d96da4a"
+      },
+      {
+        "caseId": 1010,
+        "template": "intake-note",
+        "documentHash": "60da5855490d5c23062c0072f1b99f09bf3e44b50b15ad968c457527748075a6",
+        "referenceHash": "d5b9af032d1fc627061f360dbb4aeb8630be0584f773d3d859208137521a611b"
+      },
+      {
+        "caseId": 1011,
+        "template": "cover-letter",
+        "documentHash": "623e6d3b81f612361fc6ced204e2fb3957c5b410eade97330390179224185af4",
+        "referenceHash": "5a4a9c8c769fd603ee94d3d4a244e7c3c49c102b85c1cf9ece61215341d3be55"
+      },
+      {
+        "caseId": 1012,
+        "template": "interview",
+        "documentHash": "3520cb9c96404cc53b18b78a3d98a24ee8b2c6b37b911efc308ad5a6df4ddc72",
+        "referenceHash": "ab00565240dd5b1c380395cfe477122f23df7a7422017caee6a0e735f6470882"
+      },
+      {
+        "caseId": 1013,
+        "template": "applicant-email",
+        "documentHash": "37de6a837915d999877df3cb2a89e1414b72fa6848a7183ef4fae93a72fb5715",
+        "referenceHash": "4bd130bd806e22850a18388c0836e4144a2f5d959f61989d5574b4ccb36bc9fa"
+      },
+      {
+        "caseId": 1014,
+        "template": "intake-note",
+        "documentHash": "8d1d9f02e041442976e1537717100acd18a5f6391e23f3e23bfb7c409c4d4cfa",
+        "referenceHash": "c2b9038ecb130482f65ef75c3ab4ddea05c7f722a648ef96fe8393819bac6a1a"
+      },
+      {
+        "caseId": 1015,
+        "template": "cover-letter",
+        "documentHash": "052b7db061c204f50a08dc03849e2736ca34b5ab1c7de0a4dc4918e6531774ee",
+        "referenceHash": "e5f02f8f0ffeb2d1bc1ac1f5837cb4ed1365396420e6d1761ec992b070dfdac6"
+      },
+      {
+        "caseId": 1016,
+        "template": "interview",
+        "documentHash": "3cc69e2236fe666285ad1c7b8bff7fe9ab6b95c3062dbea6bc9b130c3e015902",
+        "referenceHash": "f0bf87b0bdde331b861abd4bd4e48b393ba8886b7efd69887f34d7d0cc2f6297"
+      },
+      {
+        "caseId": 1017,
+        "template": "applicant-email",
+        "documentHash": "16f1bc50e5a0558373fc568bffd4303cc8ec763db2e8503de38704f03a51e7c5",
+        "referenceHash": "3a960ee90bf7bad3d22b8114870cbf6b8db88d02fe19a9e647160e144116c930"
+      },
+      {
+        "caseId": 1018,
+        "template": "intake-note",
+        "documentHash": "f311443ea4947333fd2fbb934ecaf4ac7791bfab15bb128b60ea314cea61b30a",
+        "referenceHash": "d992c8ec15cc566ccc8341d64b4954be7064dd5fc2d47ae209517d86d294de27"
+      },
+      {
+        "caseId": 1019,
+        "template": "cover-letter",
+        "documentHash": "c2ab1560ad5e264c1fb44be9309fc2d8137d9440cd954470cd924fb66edebba6",
+        "referenceHash": "639f8e1bdbe6431c3e36a7f0941c4b4a08c28fb05a787562e6de93b0ca46717e"
+      },
+      {
+        "caseId": 1020,
+        "template": "interview",
+        "documentHash": "16291fb1ac01ab9b5baa76cea5fbbf8e8c2b4bfceda9d006f371742db34ac084",
+        "referenceHash": "b2a54f7d40459909e99d0533669e4605d6ad8efb84fb4781ac9ebe28f4da7601"
+      },
+      {
+        "caseId": 1021,
+        "template": "applicant-email",
+        "documentHash": "f83155d4caa595725e22f9f72ace300041af1a590a8f2a4f3e1df19bfb90c097",
+        "referenceHash": "1592e2cc01b37fff30ade9d6e97aa6e0a984f791588e08bf7e845798ddb1a21c"
+      },
+      {
+        "caseId": 1022,
+        "template": "intake-note",
+        "documentHash": "80817b6e6f9d31eb851f87ec0f71b1207931f4a0aed0b22a28109399939909c0",
+        "referenceHash": "cda2e3cc481a830875cad60d39f1d00a88d2052769d97acef3c260314e9d8326"
+      },
+      {
+        "caseId": 1023,
+        "template": "cover-letter",
+        "documentHash": "6818197850023b8a74fefe67d3b2a56b834953c947067ade1084270a24f9772a",
+        "referenceHash": "3f8f7dcd71efd51b8a3263b3f3939baaeafa39bbebed5bad340e89d48e413780"
+      },
+      {
+        "caseId": 1024,
+        "template": "interview",
+        "documentHash": "788cf49216d82b82aaf8ddd07f9e5d22c606ede5059ab58425ab1afa33155506",
+        "referenceHash": "fe0cc984df08720737d089ecd31d7d5e49a1550e3d2efdf2209fc20600f944c9"
+      }
+    ],
+    "seeds": [
+      7,
+      17,
+      27
+    ],
+    "originalAllowances": [
+      {
+        "caseId": 8,
+        "kept": 19
+      },
+      {
+        "caseId": 45,
+        "kept": 30
+      },
+      {
+        "caseId": 6,
+        "kept": 20
+      },
+      {
+        "caseId": 27,
+        "kept": 19
+      },
+      {
+        "caseId": 13,
+        "kept": 30
+      },
+      {
+        "caseId": 43,
+        "kept": 30
+      },
+      {
+        "caseId": 12,
+        "kept": 30
+      },
+      {
+        "caseId": 31,
+        "kept": 30
+      },
+      {
+        "caseId": 24,
+        "kept": 30
+      },
+      {
+        "caseId": 26,
+        "kept": 23
+      },
+      {
+        "caseId": 29,
+        "kept": 30
+      },
+      {
+        "caseId": 20,
+        "kept": 23
+      },
+      {
+        "caseId": 30,
+        "kept": 30
+      },
+      {
+        "caseId": 11,
+        "kept": 30
+      },
+      {
+        "caseId": 19,
+        "kept": 20
+      },
+      {
+        "caseId": 37,
+        "kept": 21
+      },
+      {
+        "caseId": 33,
+        "kept": 30
+      },
+      {
+        "caseId": 17,
+        "kept": 19
+      },
+      {
+        "caseId": 49,
+        "kept": 30
+      },
+      {
+        "caseId": 36,
+        "kept": 19
+      },
+      {
+        "caseId": 25,
+        "kept": 30
+      },
+      {
+        "caseId": 50,
+        "kept": 19
+      },
+      {
+        "caseId": 41,
+        "kept": 21
+      }
+    ],
+    "student": {
+      "ok": true,
+      "model": "mlx-community/Qwen2.5-0.5B-Instruct-4bit",
+      "revision": "a5339a4131f135d0fdc6a5c8b5bbed2753bbe0f3",
+      "device": "Apple M2 Max",
+      "max_value_tokens": 40
+    },
+    "fitConfig": {
+      "epochs": 3,
+      "batch_size": 4
+    },
+    "maxProposals": 30,
+    "batch": 4,
+    "matchedLabels": 583,
+    "updatesPerFit": 438,
+    "exposuresPerFit": 1749,
+    "sources": {
+      "expert-control/control.cjs": "9f9b22a7884cfa33960eeb2b2e42c3ff3b53a06a235ba690094c7a05a36fa5a5",
+      "expert-control/coverage.py": "60550b203b4d49e12a5bdfec5782e664b844d7f5a4ee986f6b271a913f0b9122",
+      "expert-control/design.md": "fb2fec9b328d0223eaa8a45066eb166aa8d92ca12819856985e4c84ca4d2b9ed",
+      "study.cjs": "168534348a41780c7d1db37abcb23309155a3a9d64dd1179270cb28c8f4ae2ed",
+      "environment.cjs": "1e85029cfcffb3772eeafd8c0ebf19aa809a74e85c94cbec81dbc298045673aa",
+      "grade.py": "ab18ec2547c1d06456e7189fd072cabbb3d365e755d72c618dbe10c8acb28092",
+      "narrative_coverage.py": "037032e2eaa14d8fe9e754b1bf0b3058c56480d7da75ee3dbc7772fceba48c12",
+      "model.py": "6dbacbfd4c3f70fe62d88d038296bfeddb080afa2a4cdf5ef9bd85f0caa54ec1",
+      "followup-environment.cjs": "71f19028ddaaa3e1747d9c4b322dfe89f5b45ea2ba26a4a4d21b4d4c2f36e979",
+      "followup-cases.cjs": "d8dbae0fe9fc493384e7a13efc5545a7a01997db7e0c0893a980ea0219d0ba6a",
+      "../flight-handoff/browser.cjs": "a2d63f647a55ff072bca959e7d8b2e8f6b13a5315a6369ef97874b7642aac0b0",
+      "../flight-handoff/language.py": "7c60b44a5e919ba154f00e54f129b2f88255886d2ded5f90d0d2e9f77d315bff",
+      "../flight-handoff/language-requirements.txt": "b391704a225476ef9fa244465d59e284081860e4dd410ee5383bf05e09440b17",
+      "../flight-handoff/package-lock.json": "c9ce940c4f114c7554783e464208317868914f7b8e132da87c05fad5535d3db9"
+    },
+    "primary": "Explicit submission accepted by native validation with all published scored fields matching."
+  }
+}
