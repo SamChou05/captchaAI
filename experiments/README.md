@@ -1,6 +1,17 @@
 # Can two-action handoffs produce useful training data?
 
-**The relay produced data a smaller model could learn from. These experiments did not establish that it can reliably replace whole-run demonstrations or reduce human collection costs.** The flight comparison found a seven-point average gap in exact completion. The longer application exposed a more basic failure: students trained either way repeatedly edited the same field and almost never submitted.
+**Joined histories contain learnable information. The case for collecting them from visitors depends on whether that information survives a real handoff and what it costs to obtain.**
+
+| Product question | Measurement |
+|---|---|
+| Do earlier contributors' actions contain useful information beyond the current screen? | On 183 held-out human web tasks, giving a trained ranker the history across two-action cuts raised next-element accuracy from 11.18% to 13.84%. On 196 tasks from unseen sites, accuracy rose from 11.47% to 14.54%. Each original human worked continuously. [Data, controls and intervals](human-action-history/) |
+| Can a small student use independently generated pieces to finish an entire task? | On 72 new flight requests, students trained on model-contributed fragments averaged 18.1% exact completion, versus 0% before training and 25.0% from whole-session data. All students struggled on the longer rental form. [Flight comparison](flight-handoff/results/qwen-flight/) · [Rental comparison](form-handoff/results/qwen-rental/) |
+| Can visitors do this in five seconds? | On 255 recorded human workflows, 187 could fit if split every two actions with instantaneous handoffs. Adding two seconds of orientation per handoff lowered that to 156. On separate recordings, allowing earlier stops fit 62/119 workflows versus 47/119 at fixed two-action stops with the same two-second assumption. [Timing](human-session-budgets/) · [Adaptive stops](human-session-budgets/adaptive/) |
+| Can multiple visitors start at the same time? | When the original action plan was supplied, independently replaying form edits from blank reproduced all 23 serial rental outcomes, including failures. On flights, combining recorded field values lost eight perfect trips because separate passenger increments overwrote each other. [Native replay and conflict analysis](stale-checkpoints/) |
+
+Repeating the same kind of task also mattered. In a separate sample of submitted Mechanical Turk assignments, the second trial's first deliberate input came 1.07 seconds sooner on average after giving each of seven task types equal weight. A first-time visitor entering another person's workflow may behave differently. [First and repeated trials](human-session-budgets/repeated-trials/)
+
+## Original whole-session and relay training comparisons
 
 | Held-out measure | Base student | Whole-run training | Joined relay training |
 |---|---:|---:|---:|
