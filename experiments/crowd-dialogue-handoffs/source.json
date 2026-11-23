@@ -1,0 +1,102 @@
+{
+  "repository": "https://github.com/budzianowski/multiwoz",
+  "commit": "fe0c8e65cfcd8462bd33c86e35f21addc84ca82b",
+  "files": {
+    "LICENSE": {
+      "gitBlob": "112676056d81319c99d2ecac0ef8031acba32070",
+      "size": 1086
+    },
+    "README.md": {
+      "gitBlob": "eb2cd0dbc9d0c7a9972ab61c8f48f1178804f498",
+      "size": 29873
+    },
+    "data/MultiWOZ_2.2/README.md": {
+      "gitBlob": "1e78846af6b9bce251d025e229be66ed21564379",
+      "size": 7230
+    },
+    "data/MultiWOZ_2.2/convert_to_multiwoz_format.py": {
+      "gitBlob": "5493f233c913ccd48ae683e78cea0a612ab4aaeb",
+      "size": 4297
+    },
+    "data/MultiWOZ_2.2/schema.json": {
+      "gitBlob": "73776eb237d964f08dfc825a0239ce6d9856b80f",
+      "size": 18123
+    },
+    "data/MultiWOZ_2.2/test/dialogues_001.json": {
+      "gitBlob": "fd420005cc9dc259892f541b001d9d48608bd38d",
+      "size": 11781808
+    },
+    "data/MultiWOZ_2.2/test/dialogues_002.json": {
+      "gitBlob": "8ce97bc17acc3d1105d92d8d936520b8c93892ba",
+      "size": 10771758
+    },
+    "data/MultiWOZ_2.2/train/dialogues_001.json": {
+      "gitBlob": "1ab08d377750e83493095b0eb1249df81a99ba21",
+      "size": 10678768
+    },
+    "data/MultiWOZ_2.2/train/dialogues_002.json": {
+      "gitBlob": "d182eae43341a44ebe3807ed61e829d73dc34a84",
+      "size": 10779713
+    },
+    "data/MultiWOZ_2.2/train/dialogues_003.json": {
+      "gitBlob": "2544e4c90a5eeef4c290fe2cf0c4c4d70c4f69ff",
+      "size": 9980098
+    },
+    "data/MultiWOZ_2.2/train/dialogues_004.json": {
+      "gitBlob": "ec487da741ebc423770ae2d09c9cb5c70b81bd1f",
+      "size": 10267341
+    },
+    "data/MultiWOZ_2.2/train/dialogues_005.json": {
+      "gitBlob": "34d733cbc334bb39c79e6f06652b1d1aa997307e",
+      "size": 10518980
+    },
+    "data/MultiWOZ_2.2/train/dialogues_006.json": {
+      "gitBlob": "8d390b5dac386dd87c927eafaec63699fde304ea",
+      "size": 10567400
+    },
+    "data/MultiWOZ_2.2/train/dialogues_007.json": {
+      "gitBlob": "ee6a677c78d8416779840e2dd306d668851061b6",
+      "size": 10362425
+    },
+    "data/MultiWOZ_2.2/train/dialogues_008.json": {
+      "gitBlob": "cf849daab0a6f0caa3f543a6f6d171e443a80dce",
+      "size": 10207271
+    },
+    "data/MultiWOZ_2.2/train/dialogues_009.json": {
+      "gitBlob": "ee088d84d2c274c6f3fb3e119346bfd3321c986e",
+      "size": 10168917
+    },
+    "data/MultiWOZ_2.2/train/dialogues_010.json": {
+      "gitBlob": "8b6252a34be01fa9500511dc5cc30121cb1ac7f7",
+      "size": 10539061
+    },
+    "data/MultiWOZ_2.2/train/dialogues_011.json": {
+      "gitBlob": "c24eb2c071e3d2ab3f12f742eb591a2526d0c19f",
+      "size": 10326640
+    },
+    "data/MultiWOZ_2.2/train/dialogues_012.json": {
+      "gitBlob": "89937591b044fa964a0430480cd9f91dfc681a6a",
+      "size": 10584880
+    },
+    "data/MultiWOZ_2.2/train/dialogues_013.json": {
+      "gitBlob": "c39aa0c69fda70278ff37de94f2189f2bb3f9e69",
+      "size": 10471034
+    },
+    "data/MultiWOZ_2.2/train/dialogues_014.json": {
+      "gitBlob": "d0399d022e916ae79b40df7adb92cb17fe97ad57",
+      "size": 10260484
+    },
+    "data/MultiWOZ_2.2/train/dialogues_015.json": {
+      "gitBlob": "e1db3d9ab1475ffffd725d1e8326f7b1df2adf38",
+      "size": 10423185
+    },
+    "data/MultiWOZ_2.2/train/dialogues_016.json": {
+      "gitBlob": "079e9f5881429c398626c8615cb979b67c46329d",
+      "size": 10218682
+    },
+    "data/MultiWOZ_2.2/train/dialogues_017.json": {
+      "gitBlob": "2cdad94fbcbf80c21e67cb57d40eece195fe3181",
+      "size": 5020445
+    }
+  }
+}
