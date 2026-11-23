@@ -1,0 +1,14 @@
+{
+  "repository": "https://github.com/budzianowski/multiwoz",
+  "commit": "fe0c8e65cfcd8462bd33c86e35f21addc84ca82b",
+  "files": {
+    "data/MultiWOZ_2.2/dev/dialogues_001.json": {
+      "gitBlob": "994fec69745c3dfd469835e90bf5cba2d1c4af47",
+      "size": 11771811
+    },
+    "data/MultiWOZ_2.2/dev/dialogues_002.json": {
+      "gitBlob": "90e368c50db6bb8d6fbec2fa396e71396ca5a3f7",
+      "size": 10708830
+    }
+  }
+}
