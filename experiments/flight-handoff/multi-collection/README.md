@@ -25,4 +25,6 @@ The completed export in `../results/qwen-flight-multi-collection/` contains `sco
 
 Run `python3 verify.py` to independently recompute the published rates, paired counts, bootstrap intervals and archived noninferiority tests from the score export. Add `--run-directory RUN_DIRECTORY` to audit all browser traces, replay checks, retained training labels and adapter hashes against that export.
 
+The [results report](../results/qwen-flight-multi-collection/README.md) includes individual fits and collection costs. Run `python3 plot.py` with Matplotlib installed to redraw its figure from the published numerical summary.
+
 The protocol measures whether independently prompted two-action contributors produce competitive demonstrations on one fixed interface. The initial card and current form stay visible to each contributor. Both students later work alone and receive their complete action history. No human time or website conversion is measured in this experiment.

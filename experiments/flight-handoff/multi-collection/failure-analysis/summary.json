@@ -1,0 +1,4469 @@
+{
+  "protocolSha256": "65ef4f468ee4ea38dcf43c540cebf52baca7603138c726ecdbfe93b09ff80b87",
+  "primaryLockSha256": "768345cf710bddbd928675d8fad028476549bfd4599e21a5672af4197ef8eb01",
+  "rawScoresSha256": "4facdee6a49df70645fceb6f85fc45129bf299fb233cfd3d4c84a33e9d1beeed",
+  "panelTrips": 375,
+  "matchedFitPairs": 9,
+  "byArm": {
+    "whole": {
+      "all": {
+        "episodes": 3375,
+        "passengerCorrect": 919,
+        "cabinCorrect": 2706,
+        "bothCorrect": 769,
+        "passengerDirection": {
+          "under": 973,
+          "match": 919,
+          "over": 1483,
+          "missing": 0
+        },
+        "passengerRequestedObserved": [
+          {
+            "requested": 1,
+            "observed": 1,
+            "count": 266
+          },
+          {
+            "requested": 1,
+            "observed": 2,
+            "count": 569
+          },
+          {
+            "requested": 1,
+            "observed": 3,
+            "count": 179
+          },
+          {
+            "requested": 1,
+            "observed": 4,
+            "count": 41
+          },
+          {
+            "requested": 1,
+            "observed": 5,
+            "count": 37
+          },
+          {
+            "requested": 1,
+            "observed": 6,
+            "count": 56
+          },
+          {
+            "requested": 1,
+            "observed": 7,
+            "count": 76
+          },
+          {
+            "requested": 2,
+            "observed": 1,
+            "count": 237
+          },
+          {
+            "requested": 2,
+            "observed": 2,
+            "count": 474
+          },
+          {
+            "requested": 2,
+            "observed": 3,
+            "count": 180
+          },
+          {
+            "requested": 2,
+            "observed": 4,
+            "count": 27
+          },
+          {
+            "requested": 2,
+            "observed": 5,
+            "count": 27
+          },
+          {
+            "requested": 2,
+            "observed": 6,
+            "count": 58
+          },
+          {
+            "requested": 2,
+            "observed": 7,
+            "count": 59
+          },
+          {
+            "requested": 3,
+            "observed": 1,
+            "count": 255
+          },
+          {
+            "requested": 3,
+            "observed": 2,
+            "count": 481
+          },
+          {
+            "requested": 3,
+            "observed": 3,
+            "count": 179
+          },
+          {
+            "requested": 3,
+            "observed": 4,
+            "count": 40
+          },
+          {
+            "requested": 3,
+            "observed": 5,
+            "count": 31
+          },
+          {
+            "requested": 3,
+            "observed": 6,
+            "count": 41
+          },
+          {
+            "requested": 3,
+            "observed": 7,
+            "count": 62
+          }
+        ],
+        "cabinRequestedObserved": {
+          "Coach": {
+            "Coach": 1614,
+            "First": 60,
+            "missing": 0
+          },
+          "First": {
+            "Coach": 609,
+            "First": 1092,
+            "missing": 0
+          }
+        }
+      },
+      "submitted": {
+        "episodes": 3170,
+        "passengerCorrect": 915,
+        "cabinCorrect": 2574,
+        "bothCorrect": 765,
+        "passengerDirection": {
+          "under": 971,
+          "match": 915,
+          "over": 1284,
+          "missing": 0
+        },
+        "passengerRequestedObserved": [
+          {
+            "requested": 1,
+            "observed": 1,
+            "count": 262
+          },
+          {
+            "requested": 1,
+            "observed": 2,
+            "count": 569
+          },
+          {
+            "requested": 1,
+            "observed": 3,
+            "count": 179
+          },
+          {
+            "requested": 1,
+            "observed": 4,
+            "count": 41
+          },
+          {
+            "requested": 1,
+            "observed": 5,
+            "count": 37
+          },
+          {
+            "requested": 1,
+            "observed": 6,
+            "count": 42
+          },
+          {
+            "requested": 1,
+            "observed": 7,
+            "count": 17
+          },
+          {
+            "requested": 2,
+            "observed": 1,
+            "count": 236
+          },
+          {
+            "requested": 2,
+            "observed": 2,
+            "count": 474
+          },
+          {
+            "requested": 2,
+            "observed": 3,
+            "count": 180
+          },
+          {
+            "requested": 2,
+            "observed": 4,
+            "count": 27
+          },
+          {
+            "requested": 2,
+            "observed": 5,
+            "count": 26
+          },
+          {
+            "requested": 2,
+            "observed": 6,
+            "count": 42
+          },
+          {
+            "requested": 2,
+            "observed": 7,
+            "count": 17
+          },
+          {
+            "requested": 3,
+            "observed": 1,
+            "count": 254
+          },
+          {
+            "requested": 3,
+            "observed": 2,
+            "count": 481
+          },
+          {
+            "requested": 3,
+            "observed": 3,
+            "count": 179
+          },
+          {
+            "requested": 3,
+            "observed": 4,
+            "count": 39
+          },
+          {
+            "requested": 3,
+            "observed": 5,
+            "count": 31
+          },
+          {
+            "requested": 3,
+            "observed": 6,
+            "count": 25
+          },
+          {
+            "requested": 3,
+            "observed": 7,
+            "count": 12
+          }
+        ],
+        "cabinRequestedObserved": {
+          "Coach": {
+            "Coach": 1488,
+            "First": 60,
+            "missing": 0
+          },
+          "First": {
+            "Coach": 536,
+            "First": 1086,
+            "missing": 0
+          }
+        }
+      },
+      "notSubmitted": {
+        "episodes": 205,
+        "passengerCorrect": 4,
+        "cabinCorrect": 132,
+        "bothCorrect": 4,
+        "passengerDirection": {
+          "under": 2,
+          "match": 4,
+          "over": 199,
+          "missing": 0
+        },
+        "passengerRequestedObserved": [
+          {
+            "requested": 1,
+            "observed": 1,
+            "count": 4
+          },
+          {
+            "requested": 1,
+            "observed": 6,
+            "count": 14
+          },
+          {
+            "requested": 1,
+            "observed": 7,
+            "count": 59
+          },
+          {
+            "requested": 2,
+            "observed": 1,
+            "count": 1
+          },
+          {
+            "requested": 2,
+            "observed": 5,
+            "count": 1
+          },
+          {
+            "requested": 2,
+            "observed": 6,
+            "count": 16
+          },
+          {
+            "requested": 2,
+            "observed": 7,
+            "count": 42
+          },
+          {
+            "requested": 3,
+            "observed": 1,
+            "count": 1
+          },
+          {
+            "requested": 3,
+            "observed": 4,
+            "count": 1
+          },
+          {
+            "requested": 3,
+            "observed": 6,
+            "count": 16
+          },
+          {
+            "requested": 3,
+            "observed": 7,
+            "count": 50
+          }
+        ],
+        "cabinRequestedObserved": {
+          "Coach": {
+            "Coach": 126,
+            "First": 0,
+            "missing": 0
+          },
+          "First": {
+            "Coach": 73,
+            "First": 6,
+            "missing": 0
+          }
+        }
+      },
+      "nativePerfect": 702,
+      "nativeTimeout": 0,
+      "submittedPartialOrFailed": 2468,
+      "bothVisibleCorrectButImperfectSubmission": 63,
+      "nativePerfectButVisibleConflict": 0,
+      "stops": {
+        "action-budget": 189,
+        "repeated-no-op": 16,
+        "submitted": 3170
+      },
+      "visibleStateSource": {
+        "afterLastExecutedAction": 205,
+        "preSubmit": 3170
+      },
+      "rawRewardsOnSubmit": {
+        "0.3333333333333333": 1,
+        "0.5": 42,
+        "0.5714285714285714": 11,
+        "0.6666666666666666": 389,
+        "0.7142857142857143": 197,
+        "0.8333333333333334": 899,
+        "0.8571428571428571": 929,
+        "1": 702
+      }
+    },
+    "relay": {
+      "all": {
+        "episodes": 3375,
+        "passengerCorrect": 1128,
+        "cabinCorrect": 3091,
+        "bothCorrect": 1012,
+        "passengerDirection": {
+          "under": 1119,
+          "match": 1128,
+          "over": 1128,
+          "missing": 0
+        },
+        "passengerRequestedObserved": [
+          {
+            "requested": 1,
+            "observed": 1,
+            "count": 396
+          },
+          {
+            "requested": 1,
+            "observed": 2,
+            "count": 471
+          },
+          {
+            "requested": 1,
+            "observed": 3,
+            "count": 353
+          },
+          {
+            "requested": 1,
+            "observed": 4,
+            "count": 4
+          },
+          {
+            "requested": 2,
+            "observed": 1,
+            "count": 346
+          },
+          {
+            "requested": 2,
+            "observed": 2,
+            "count": 417
+          },
+          {
+            "requested": 2,
+            "observed": 3,
+            "count": 297
+          },
+          {
+            "requested": 2,
+            "observed": 4,
+            "count": 2
+          },
+          {
+            "requested": 3,
+            "observed": 1,
+            "count": 390
+          },
+          {
+            "requested": 3,
+            "observed": 2,
+            "count": 383
+          },
+          {
+            "requested": 3,
+            "observed": 3,
+            "count": 315
+          },
+          {
+            "requested": 3,
+            "observed": 4,
+            "count": 1
+          }
+        ],
+        "cabinRequestedObserved": {
+          "Coach": {
+            "Coach": 1665,
+            "First": 9,
+            "missing": 0
+          },
+          "First": {
+            "Coach": 275,
+            "First": 1426,
+            "missing": 0
+          }
+        }
+      },
+      "submitted": {
+        "episodes": 3373,
+        "passengerCorrect": 1127,
+        "cabinCorrect": 3090,
+        "bothCorrect": 1012,
+        "passengerDirection": {
+          "under": 1118,
+          "match": 1127,
+          "over": 1128,
+          "missing": 0
+        },
+        "passengerRequestedObserved": [
+          {
+            "requested": 1,
+            "observed": 1,
+            "count": 395
+          },
+          {
+            "requested": 1,
+            "observed": 2,
+            "count": 471
+          },
+          {
+            "requested": 1,
+            "observed": 3,
+            "count": 353
+          },
+          {
+            "requested": 1,
+            "observed": 4,
+            "count": 4
+          },
+          {
+            "requested": 2,
+            "observed": 1,
+            "count": 345
+          },
+          {
+            "requested": 2,
+            "observed": 2,
+            "count": 417
+          },
+          {
+            "requested": 2,
+            "observed": 3,
+            "count": 297
+          },
+          {
+            "requested": 2,
+            "observed": 4,
+            "count": 2
+          },
+          {
+            "requested": 3,
+            "observed": 1,
+            "count": 390
+          },
+          {
+            "requested": 3,
+            "observed": 2,
+            "count": 383
+          },
+          {
+            "requested": 3,
+            "observed": 3,
+            "count": 315
+          },
+          {
+            "requested": 3,
+            "observed": 4,
+            "count": 1
+          }
+        ],
+        "cabinRequestedObserved": {
+          "Coach": {
+            "Coach": 1664,
+            "First": 9,
+            "missing": 0
+          },
+          "First": {
+            "Coach": 274,
+            "First": 1426,
+            "missing": 0
+          }
+        }
+      },
+      "notSubmitted": {
+        "episodes": 2,
+        "passengerCorrect": 1,
+        "cabinCorrect": 1,
+        "bothCorrect": 0,
+        "passengerDirection": {
+          "under": 1,
+          "match": 1,
+          "over": 0,
+          "missing": 0
+        },
+        "passengerRequestedObserved": [
+          {
+            "requested": 1,
+            "observed": 1,
+            "count": 1
+          },
+          {
+            "requested": 2,
+            "observed": 1,
+            "count": 1
+          }
+        ],
+        "cabinRequestedObserved": {
+          "Coach": {
+            "Coach": 1,
+            "First": 0,
+            "missing": 0
+          },
+          "First": {
+            "Coach": 1,
+            "First": 0,
+            "missing": 0
+          }
+        }
+      },
+      "nativePerfect": 923,
+      "nativeTimeout": 0,
+      "submittedPartialOrFailed": 2450,
+      "bothVisibleCorrectButImperfectSubmission": 89,
+      "nativePerfectButVisibleConflict": 0,
+      "stops": {
+        "submitted": 3373,
+        "ui-action-timeout": 2
+      },
+      "visibleStateSource": {
+        "beforeUncertainUIAction": 2,
+        "preSubmit": 3373
+      },
+      "rawRewardsOnSubmit": {
+        "-1": 3,
+        "0.5": 14,
+        "0.5714285714285714": 4,
+        "0.6666666666666666": 211,
+        "0.7142857142857143": 160,
+        "0.8333333333333334": 1083,
+        "0.8571428571428571": 975,
+        "1": 923
+      }
+    }
+  },
+  "byMatchedFit": {
+    "a-7": {
+      "byArm": {
+        "whole": {
+          "all": {
+            "episodes": 375,
+            "passengerCorrect": 123,
+            "cabinCorrect": 367,
+            "bothCorrect": 122,
+            "passengerDirection": {
+              "under": 110,
+              "match": 123,
+              "over": 142,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 1,
+                "count": 56
+              },
+              {
+                "requested": 1,
+                "observed": 2,
+                "count": 17
+              },
+              {
+                "requested": 1,
+                "observed": 3,
+                "count": 63
+              },
+              {
+                "requested": 2,
+                "observed": 1,
+                "count": 42
+              },
+              {
+                "requested": 2,
+                "observed": 2,
+                "count": 14
+              },
+              {
+                "requested": 2,
+                "observed": 3,
+                "count": 61
+              },
+              {
+                "requested": 2,
+                "observed": 4,
+                "count": 1
+              },
+              {
+                "requested": 3,
+                "observed": 1,
+                "count": 54
+              },
+              {
+                "requested": 3,
+                "observed": 2,
+                "count": 14
+              },
+              {
+                "requested": 3,
+                "observed": 3,
+                "count": 53
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 178,
+                "First": 8,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 0,
+                "First": 189,
+                "missing": 0
+              }
+            }
+          },
+          "submitted": {
+            "episodes": 375,
+            "passengerCorrect": 123,
+            "cabinCorrect": 367,
+            "bothCorrect": 122,
+            "passengerDirection": {
+              "under": 110,
+              "match": 123,
+              "over": 142,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 1,
+                "count": 56
+              },
+              {
+                "requested": 1,
+                "observed": 2,
+                "count": 17
+              },
+              {
+                "requested": 1,
+                "observed": 3,
+                "count": 63
+              },
+              {
+                "requested": 2,
+                "observed": 1,
+                "count": 42
+              },
+              {
+                "requested": 2,
+                "observed": 2,
+                "count": 14
+              },
+              {
+                "requested": 2,
+                "observed": 3,
+                "count": 61
+              },
+              {
+                "requested": 2,
+                "observed": 4,
+                "count": 1
+              },
+              {
+                "requested": 3,
+                "observed": 1,
+                "count": 54
+              },
+              {
+                "requested": 3,
+                "observed": 2,
+                "count": 14
+              },
+              {
+                "requested": 3,
+                "observed": 3,
+                "count": 53
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 178,
+                "First": 8,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 0,
+                "First": 189,
+                "missing": 0
+              }
+            }
+          },
+          "notSubmitted": {
+            "episodes": 0,
+            "passengerCorrect": 0,
+            "cabinCorrect": 0,
+            "bothCorrect": 0,
+            "passengerDirection": {
+              "under": 0,
+              "match": 0,
+              "over": 0,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 0,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 0,
+                "First": 0,
+                "missing": 0
+              }
+            }
+          },
+          "nativePerfect": 113,
+          "nativeTimeout": 0,
+          "submittedPartialOrFailed": 262,
+          "bothVisibleCorrectButImperfectSubmission": 9,
+          "nativePerfectButVisibleConflict": 0,
+          "stops": {
+            "submitted": 375
+          },
+          "visibleStateSource": {
+            "preSubmit": 375
+          },
+          "rawRewardsOnSubmit": {
+            "0.6666666666666666": 21,
+            "0.7142857142857143": 14,
+            "0.8333333333333334": 114,
+            "0.8571428571428571": 113,
+            "1": 113
+          }
+        },
+        "relay": {
+          "all": {
+            "episodes": 375,
+            "passengerCorrect": 125,
+            "cabinCorrect": 375,
+            "bothCorrect": 125,
+            "passengerDirection": {
+              "under": 150,
+              "match": 125,
+              "over": 100,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 1,
+                "count": 36
+              },
+              {
+                "requested": 1,
+                "observed": 2,
+                "count": 100
+              },
+              {
+                "requested": 2,
+                "observed": 1,
+                "count": 31
+              },
+              {
+                "requested": 2,
+                "observed": 2,
+                "count": 87
+              },
+              {
+                "requested": 3,
+                "observed": 1,
+                "count": 38
+              },
+              {
+                "requested": 3,
+                "observed": 2,
+                "count": 81
+              },
+              {
+                "requested": 3,
+                "observed": 3,
+                "count": 2
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 186,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 0,
+                "First": 189,
+                "missing": 0
+              }
+            }
+          },
+          "submitted": {
+            "episodes": 374,
+            "passengerCorrect": 125,
+            "cabinCorrect": 374,
+            "bothCorrect": 125,
+            "passengerDirection": {
+              "under": 149,
+              "match": 125,
+              "over": 100,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 1,
+                "count": 36
+              },
+              {
+                "requested": 1,
+                "observed": 2,
+                "count": 100
+              },
+              {
+                "requested": 2,
+                "observed": 1,
+                "count": 30
+              },
+              {
+                "requested": 2,
+                "observed": 2,
+                "count": 87
+              },
+              {
+                "requested": 3,
+                "observed": 1,
+                "count": 38
+              },
+              {
+                "requested": 3,
+                "observed": 2,
+                "count": 81
+              },
+              {
+                "requested": 3,
+                "observed": 3,
+                "count": 2
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 185,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 0,
+                "First": 189,
+                "missing": 0
+              }
+            }
+          },
+          "notSubmitted": {
+            "episodes": 1,
+            "passengerCorrect": 0,
+            "cabinCorrect": 1,
+            "bothCorrect": 0,
+            "passengerDirection": {
+              "under": 1,
+              "match": 0,
+              "over": 0,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 2,
+                "observed": 1,
+                "count": 1
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 1,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 0,
+                "First": 0,
+                "missing": 0
+              }
+            }
+          },
+          "nativePerfect": 110,
+          "nativeTimeout": 0,
+          "submittedPartialOrFailed": 264,
+          "bothVisibleCorrectButImperfectSubmission": 15,
+          "nativePerfectButVisibleConflict": 0,
+          "stops": {
+            "submitted": 374,
+            "ui-action-timeout": 1
+          },
+          "visibleStateSource": {
+            "beforeUncertainUIAction": 1,
+            "preSubmit": 374
+          },
+          "rawRewardsOnSubmit": {
+            "0.6666666666666666": 12,
+            "0.7142857142857143": 9,
+            "0.8333333333333334": 135,
+            "0.8571428571428571": 108,
+            "1": 110
+          }
+        }
+      },
+      "paired": {
+        "passengerCorrect": {
+          "wholeOnly": 72,
+          "relayOnly": 74,
+          "bothCorrect": 51,
+          "neitherCorrect": 178
+        },
+        "cabinCorrect": {
+          "wholeOnly": 0,
+          "relayOnly": 8,
+          "bothCorrect": 367,
+          "neitherCorrect": 0
+        },
+        "bothCorrect": {
+          "wholeOnly": 72,
+          "relayOnly": 75,
+          "bothCorrect": 50,
+          "neitherCorrect": 178
+        }
+      }
+    },
+    "a-17": {
+      "byArm": {
+        "whole": {
+          "all": {
+            "episodes": 375,
+            "passengerCorrect": 123,
+            "cabinCorrect": 372,
+            "bothCorrect": 120,
+            "passengerDirection": {
+              "under": 81,
+              "match": 123,
+              "over": 171,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 1,
+                "count": 18
+              },
+              {
+                "requested": 1,
+                "observed": 2,
+                "count": 70
+              },
+              {
+                "requested": 1,
+                "observed": 3,
+                "count": 48
+              },
+              {
+                "requested": 2,
+                "observed": 1,
+                "count": 7
+              },
+              {
+                "requested": 2,
+                "observed": 2,
+                "count": 58
+              },
+              {
+                "requested": 2,
+                "observed": 3,
+                "count": 53
+              },
+              {
+                "requested": 3,
+                "observed": 1,
+                "count": 3
+              },
+              {
+                "requested": 3,
+                "observed": 2,
+                "count": 71
+              },
+              {
+                "requested": 3,
+                "observed": 3,
+                "count": 47
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 186,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 3,
+                "First": 186,
+                "missing": 0
+              }
+            }
+          },
+          "submitted": {
+            "episodes": 375,
+            "passengerCorrect": 123,
+            "cabinCorrect": 372,
+            "bothCorrect": 120,
+            "passengerDirection": {
+              "under": 81,
+              "match": 123,
+              "over": 171,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 1,
+                "count": 18
+              },
+              {
+                "requested": 1,
+                "observed": 2,
+                "count": 70
+              },
+              {
+                "requested": 1,
+                "observed": 3,
+                "count": 48
+              },
+              {
+                "requested": 2,
+                "observed": 1,
+                "count": 7
+              },
+              {
+                "requested": 2,
+                "observed": 2,
+                "count": 58
+              },
+              {
+                "requested": 2,
+                "observed": 3,
+                "count": 53
+              },
+              {
+                "requested": 3,
+                "observed": 1,
+                "count": 3
+              },
+              {
+                "requested": 3,
+                "observed": 2,
+                "count": 71
+              },
+              {
+                "requested": 3,
+                "observed": 3,
+                "count": 47
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 186,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 3,
+                "First": 186,
+                "missing": 0
+              }
+            }
+          },
+          "notSubmitted": {
+            "episodes": 0,
+            "passengerCorrect": 0,
+            "cabinCorrect": 0,
+            "bothCorrect": 0,
+            "passengerDirection": {
+              "under": 0,
+              "match": 0,
+              "over": 0,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 0,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 0,
+                "First": 0,
+                "missing": 0
+              }
+            }
+          },
+          "nativePerfect": 109,
+          "nativeTimeout": 0,
+          "submittedPartialOrFailed": 266,
+          "bothVisibleCorrectButImperfectSubmission": 11,
+          "nativePerfectButVisibleConflict": 0,
+          "stops": {
+            "submitted": 375
+          },
+          "visibleStateSource": {
+            "preSubmit": 375
+          },
+          "rawRewardsOnSubmit": {
+            "0.6666666666666666": 12,
+            "0.7142857142857143": 13,
+            "0.8333333333333334": 136,
+            "0.8571428571428571": 105,
+            "1": 109
+          }
+        },
+        "relay": {
+          "all": {
+            "episodes": 375,
+            "passengerCorrect": 112,
+            "cabinCorrect": 375,
+            "bothCorrect": 112,
+            "passengerDirection": {
+              "under": 92,
+              "match": 112,
+              "over": 171,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 1,
+                "count": 28
+              },
+              {
+                "requested": 1,
+                "observed": 2,
+                "count": 39
+              },
+              {
+                "requested": 1,
+                "observed": 3,
+                "count": 69
+              },
+              {
+                "requested": 2,
+                "observed": 1,
+                "count": 24
+              },
+              {
+                "requested": 2,
+                "observed": 2,
+                "count": 31
+              },
+              {
+                "requested": 2,
+                "observed": 3,
+                "count": 63
+              },
+              {
+                "requested": 3,
+                "observed": 1,
+                "count": 35
+              },
+              {
+                "requested": 3,
+                "observed": 2,
+                "count": 33
+              },
+              {
+                "requested": 3,
+                "observed": 3,
+                "count": 53
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 186,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 0,
+                "First": 189,
+                "missing": 0
+              }
+            }
+          },
+          "submitted": {
+            "episodes": 375,
+            "passengerCorrect": 112,
+            "cabinCorrect": 375,
+            "bothCorrect": 112,
+            "passengerDirection": {
+              "under": 92,
+              "match": 112,
+              "over": 171,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 1,
+                "count": 28
+              },
+              {
+                "requested": 1,
+                "observed": 2,
+                "count": 39
+              },
+              {
+                "requested": 1,
+                "observed": 3,
+                "count": 69
+              },
+              {
+                "requested": 2,
+                "observed": 1,
+                "count": 24
+              },
+              {
+                "requested": 2,
+                "observed": 2,
+                "count": 31
+              },
+              {
+                "requested": 2,
+                "observed": 3,
+                "count": 63
+              },
+              {
+                "requested": 3,
+                "observed": 1,
+                "count": 35
+              },
+              {
+                "requested": 3,
+                "observed": 2,
+                "count": 33
+              },
+              {
+                "requested": 3,
+                "observed": 3,
+                "count": 53
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 186,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 0,
+                "First": 189,
+                "missing": 0
+              }
+            }
+          },
+          "notSubmitted": {
+            "episodes": 0,
+            "passengerCorrect": 0,
+            "cabinCorrect": 0,
+            "bothCorrect": 0,
+            "passengerDirection": {
+              "under": 0,
+              "match": 0,
+              "over": 0,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 0,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 0,
+                "First": 0,
+                "missing": 0
+              }
+            }
+          },
+          "nativePerfect": 100,
+          "nativeTimeout": 0,
+          "submittedPartialOrFailed": 275,
+          "bothVisibleCorrectButImperfectSubmission": 12,
+          "nativePerfectButVisibleConflict": 0,
+          "stops": {
+            "submitted": 375
+          },
+          "visibleStateSource": {
+            "preSubmit": 375
+          },
+          "rawRewardsOnSubmit": {
+            "0.6666666666666666": 12,
+            "0.7142857142857143": 13,
+            "0.8333333333333334": 136,
+            "0.8571428571428571": 114,
+            "1": 100
+          }
+        }
+      },
+      "paired": {
+        "passengerCorrect": {
+          "wholeOnly": 30,
+          "relayOnly": 19,
+          "bothCorrect": 93,
+          "neitherCorrect": 233
+        },
+        "cabinCorrect": {
+          "wholeOnly": 0,
+          "relayOnly": 3,
+          "bothCorrect": 372,
+          "neitherCorrect": 0
+        },
+        "bothCorrect": {
+          "wholeOnly": 27,
+          "relayOnly": 19,
+          "bothCorrect": 93,
+          "neitherCorrect": 236
+        }
+      }
+    },
+    "a-27": {
+      "byArm": {
+        "whole": {
+          "all": {
+            "episodes": 375,
+            "passengerCorrect": 122,
+            "cabinCorrect": 323,
+            "bothCorrect": 104,
+            "passengerDirection": {
+              "under": 106,
+              "match": 122,
+              "over": 147,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 1,
+                "count": 26
+              },
+              {
+                "requested": 1,
+                "observed": 2,
+                "count": 68
+              },
+              {
+                "requested": 1,
+                "observed": 3,
+                "count": 42
+              },
+              {
+                "requested": 2,
+                "observed": 1,
+                "count": 23
+              },
+              {
+                "requested": 2,
+                "observed": 2,
+                "count": 58
+              },
+              {
+                "requested": 2,
+                "observed": 3,
+                "count": 37
+              },
+              {
+                "requested": 3,
+                "observed": 1,
+                "count": 35
+              },
+              {
+                "requested": 3,
+                "observed": 2,
+                "count": 48
+              },
+              {
+                "requested": 3,
+                "observed": 3,
+                "count": 38
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 134,
+                "First": 52,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 0,
+                "First": 189,
+                "missing": 0
+              }
+            }
+          },
+          "submitted": {
+            "episodes": 369,
+            "passengerCorrect": 118,
+            "cabinCorrect": 317,
+            "bothCorrect": 100,
+            "passengerDirection": {
+              "under": 104,
+              "match": 118,
+              "over": 147,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 1,
+                "count": 22
+              },
+              {
+                "requested": 1,
+                "observed": 2,
+                "count": 68
+              },
+              {
+                "requested": 1,
+                "observed": 3,
+                "count": 42
+              },
+              {
+                "requested": 2,
+                "observed": 1,
+                "count": 22
+              },
+              {
+                "requested": 2,
+                "observed": 2,
+                "count": 58
+              },
+              {
+                "requested": 2,
+                "observed": 3,
+                "count": 37
+              },
+              {
+                "requested": 3,
+                "observed": 1,
+                "count": 34
+              },
+              {
+                "requested": 3,
+                "observed": 2,
+                "count": 48
+              },
+              {
+                "requested": 3,
+                "observed": 3,
+                "count": 38
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 134,
+                "First": 52,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 0,
+                "First": 183,
+                "missing": 0
+              }
+            }
+          },
+          "notSubmitted": {
+            "episodes": 6,
+            "passengerCorrect": 4,
+            "cabinCorrect": 6,
+            "bothCorrect": 4,
+            "passengerDirection": {
+              "under": 2,
+              "match": 4,
+              "over": 0,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 1,
+                "count": 4
+              },
+              {
+                "requested": 2,
+                "observed": 1,
+                "count": 1
+              },
+              {
+                "requested": 3,
+                "observed": 1,
+                "count": 1
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 0,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 0,
+                "First": 6,
+                "missing": 0
+              }
+            }
+          },
+          "nativePerfect": 92,
+          "nativeTimeout": 0,
+          "submittedPartialOrFailed": 277,
+          "bothVisibleCorrectButImperfectSubmission": 8,
+          "nativePerfectButVisibleConflict": 0,
+          "stops": {
+            "repeated-no-op": 6,
+            "submitted": 369
+          },
+          "visibleStateSource": {
+            "afterLastExecutedAction": 6,
+            "preSubmit": 369
+          },
+          "rawRewardsOnSubmit": {
+            "0.3333333333333333": 1,
+            "0.5": 5,
+            "0.6666666666666666": 32,
+            "0.7142857142857143": 17,
+            "0.8333333333333334": 119,
+            "0.8571428571428571": 103,
+            "1": 92
+          }
+        },
+        "relay": {
+          "all": {
+            "episodes": 375,
+            "passengerCorrect": 131,
+            "cabinCorrect": 280,
+            "bothCorrect": 94,
+            "passengerDirection": {
+              "under": 4,
+              "match": 131,
+              "over": 240,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 1,
+                "count": 1
+              },
+              {
+                "requested": 1,
+                "observed": 2,
+                "count": 5
+              },
+              {
+                "requested": 1,
+                "observed": 3,
+                "count": 127
+              },
+              {
+                "requested": 1,
+                "observed": 4,
+                "count": 3
+              },
+              {
+                "requested": 2,
+                "observed": 2,
+                "count": 14
+              },
+              {
+                "requested": 2,
+                "observed": 3,
+                "count": 102
+              },
+              {
+                "requested": 2,
+                "observed": 4,
+                "count": 2
+              },
+              {
+                "requested": 3,
+                "observed": 1,
+                "count": 1
+              },
+              {
+                "requested": 3,
+                "observed": 2,
+                "count": 3
+              },
+              {
+                "requested": 3,
+                "observed": 3,
+                "count": 116
+              },
+              {
+                "requested": 3,
+                "observed": 4,
+                "count": 1
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 177,
+                "First": 9,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 86,
+                "First": 103,
+                "missing": 0
+              }
+            }
+          },
+          "submitted": {
+            "episodes": 375,
+            "passengerCorrect": 131,
+            "cabinCorrect": 280,
+            "bothCorrect": 94,
+            "passengerDirection": {
+              "under": 4,
+              "match": 131,
+              "over": 240,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 1,
+                "count": 1
+              },
+              {
+                "requested": 1,
+                "observed": 2,
+                "count": 5
+              },
+              {
+                "requested": 1,
+                "observed": 3,
+                "count": 127
+              },
+              {
+                "requested": 1,
+                "observed": 4,
+                "count": 3
+              },
+              {
+                "requested": 2,
+                "observed": 2,
+                "count": 14
+              },
+              {
+                "requested": 2,
+                "observed": 3,
+                "count": 102
+              },
+              {
+                "requested": 2,
+                "observed": 4,
+                "count": 2
+              },
+              {
+                "requested": 3,
+                "observed": 1,
+                "count": 1
+              },
+              {
+                "requested": 3,
+                "observed": 2,
+                "count": 3
+              },
+              {
+                "requested": 3,
+                "observed": 3,
+                "count": 116
+              },
+              {
+                "requested": 3,
+                "observed": 4,
+                "count": 1
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 177,
+                "First": 9,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 86,
+                "First": 103,
+                "missing": 0
+              }
+            }
+          },
+          "notSubmitted": {
+            "episodes": 0,
+            "passengerCorrect": 0,
+            "cabinCorrect": 0,
+            "bothCorrect": 0,
+            "passengerDirection": {
+              "under": 0,
+              "match": 0,
+              "over": 0,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 0,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 0,
+                "First": 0,
+                "missing": 0
+              }
+            }
+          },
+          "nativePerfect": 83,
+          "nativeTimeout": 0,
+          "submittedPartialOrFailed": 292,
+          "bothVisibleCorrectButImperfectSubmission": 11,
+          "nativePerfectButVisibleConflict": 0,
+          "stops": {
+            "submitted": 375
+          },
+          "visibleStateSource": {
+            "preSubmit": 375
+          },
+          "rawRewardsOnSubmit": {
+            "0.5": 4,
+            "0.5714285714285714": 2,
+            "0.6666666666666666": 32,
+            "0.7142857142857143": 39,
+            "0.8333333333333334": 116,
+            "0.8571428571428571": 99,
+            "1": 83
+          }
+        }
+      },
+      "paired": {
+        "passengerCorrect": {
+          "wholeOnly": 73,
+          "relayOnly": 82,
+          "bothCorrect": 49,
+          "neitherCorrect": 171
+        },
+        "cabinCorrect": {
+          "wholeOnly": 87,
+          "relayOnly": 44,
+          "bothCorrect": 236,
+          "neitherCorrect": 8
+        },
+        "bothCorrect": {
+          "wholeOnly": 57,
+          "relayOnly": 47,
+          "bothCorrect": 47,
+          "neitherCorrect": 224
+        }
+      }
+    },
+    "b-7": {
+      "byArm": {
+        "whole": {
+          "all": {
+            "episodes": 375,
+            "passengerCorrect": 4,
+            "cabinCorrect": 260,
+            "bothCorrect": 4,
+            "passengerDirection": {
+              "under": 1,
+              "match": 4,
+              "over": 370,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 2,
+                "count": 2
+              },
+              {
+                "requested": 1,
+                "observed": 3,
+                "count": 2
+              },
+              {
+                "requested": 1,
+                "observed": 4,
+                "count": 19
+              },
+              {
+                "requested": 1,
+                "observed": 5,
+                "count": 14
+              },
+              {
+                "requested": 1,
+                "observed": 6,
+                "count": 23
+              },
+              {
+                "requested": 1,
+                "observed": 7,
+                "count": 76
+              },
+              {
+                "requested": 2,
+                "observed": 3,
+                "count": 5
+              },
+              {
+                "requested": 2,
+                "observed": 4,
+                "count": 12
+              },
+              {
+                "requested": 2,
+                "observed": 5,
+                "count": 14
+              },
+              {
+                "requested": 2,
+                "observed": 6,
+                "count": 29
+              },
+              {
+                "requested": 2,
+                "observed": 7,
+                "count": 58
+              },
+              {
+                "requested": 3,
+                "observed": 2,
+                "count": 1
+              },
+              {
+                "requested": 3,
+                "observed": 3,
+                "count": 4
+              },
+              {
+                "requested": 3,
+                "observed": 4,
+                "count": 25
+              },
+              {
+                "requested": 3,
+                "observed": 5,
+                "count": 6
+              },
+              {
+                "requested": 3,
+                "observed": 6,
+                "count": 23
+              },
+              {
+                "requested": 3,
+                "observed": 7,
+                "count": 62
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 186,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 115,
+                "First": 74,
+                "missing": 0
+              }
+            }
+          },
+          "submitted": {
+            "episodes": 176,
+            "passengerCorrect": 4,
+            "cabinCorrect": 134,
+            "bothCorrect": 4,
+            "passengerDirection": {
+              "under": 1,
+              "match": 4,
+              "over": 171,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 2,
+                "count": 2
+              },
+              {
+                "requested": 1,
+                "observed": 3,
+                "count": 2
+              },
+              {
+                "requested": 1,
+                "observed": 4,
+                "count": 19
+              },
+              {
+                "requested": 1,
+                "observed": 5,
+                "count": 14
+              },
+              {
+                "requested": 1,
+                "observed": 6,
+                "count": 9
+              },
+              {
+                "requested": 1,
+                "observed": 7,
+                "count": 17
+              },
+              {
+                "requested": 2,
+                "observed": 3,
+                "count": 5
+              },
+              {
+                "requested": 2,
+                "observed": 4,
+                "count": 12
+              },
+              {
+                "requested": 2,
+                "observed": 5,
+                "count": 13
+              },
+              {
+                "requested": 2,
+                "observed": 6,
+                "count": 13
+              },
+              {
+                "requested": 2,
+                "observed": 7,
+                "count": 16
+              },
+              {
+                "requested": 3,
+                "observed": 2,
+                "count": 1
+              },
+              {
+                "requested": 3,
+                "observed": 3,
+                "count": 4
+              },
+              {
+                "requested": 3,
+                "observed": 4,
+                "count": 24
+              },
+              {
+                "requested": 3,
+                "observed": 5,
+                "count": 6
+              },
+              {
+                "requested": 3,
+                "observed": 6,
+                "count": 7
+              },
+              {
+                "requested": 3,
+                "observed": 7,
+                "count": 12
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 60,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 42,
+                "First": 74,
+                "missing": 0
+              }
+            }
+          },
+          "notSubmitted": {
+            "episodes": 199,
+            "passengerCorrect": 0,
+            "cabinCorrect": 126,
+            "bothCorrect": 0,
+            "passengerDirection": {
+              "under": 0,
+              "match": 0,
+              "over": 199,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 6,
+                "count": 14
+              },
+              {
+                "requested": 1,
+                "observed": 7,
+                "count": 59
+              },
+              {
+                "requested": 2,
+                "observed": 5,
+                "count": 1
+              },
+              {
+                "requested": 2,
+                "observed": 6,
+                "count": 16
+              },
+              {
+                "requested": 2,
+                "observed": 7,
+                "count": 42
+              },
+              {
+                "requested": 3,
+                "observed": 4,
+                "count": 1
+              },
+              {
+                "requested": 3,
+                "observed": 6,
+                "count": 16
+              },
+              {
+                "requested": 3,
+                "observed": 7,
+                "count": 50
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 126,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 73,
+                "First": 0,
+                "missing": 0
+              }
+            }
+          },
+          "nativePerfect": 4,
+          "nativeTimeout": 0,
+          "submittedPartialOrFailed": 172,
+          "bothVisibleCorrectButImperfectSubmission": 0,
+          "nativePerfectButVisibleConflict": 0,
+          "stops": {
+            "action-budget": 189,
+            "repeated-no-op": 10,
+            "submitted": 176
+          },
+          "visibleStateSource": {
+            "afterLastExecutedAction": 199,
+            "preSubmit": 176
+          },
+          "rawRewardsOnSubmit": {
+            "0.5": 7,
+            "0.5714285714285714": 1,
+            "0.6666666666666666": 32,
+            "0.7142857142857143": 16,
+            "0.8333333333333334": 11,
+            "0.8571428571428571": 105,
+            "1": 4
+          }
+        },
+        "relay": {
+          "all": {
+            "episodes": 375,
+            "passengerCorrect": 123,
+            "cabinCorrect": 375,
+            "bothCorrect": 123,
+            "passengerDirection": {
+              "under": 76,
+              "match": 123,
+              "over": 176,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 2,
+                "count": 83
+              },
+              {
+                "requested": 1,
+                "observed": 3,
+                "count": 52
+              },
+              {
+                "requested": 1,
+                "observed": 4,
+                "count": 1
+              },
+              {
+                "requested": 2,
+                "observed": 2,
+                "count": 78
+              },
+              {
+                "requested": 2,
+                "observed": 3,
+                "count": 40
+              },
+              {
+                "requested": 3,
+                "observed": 2,
+                "count": 76
+              },
+              {
+                "requested": 3,
+                "observed": 3,
+                "count": 45
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 186,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 0,
+                "First": 189,
+                "missing": 0
+              }
+            }
+          },
+          "submitted": {
+            "episodes": 375,
+            "passengerCorrect": 123,
+            "cabinCorrect": 375,
+            "bothCorrect": 123,
+            "passengerDirection": {
+              "under": 76,
+              "match": 123,
+              "over": 176,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 2,
+                "count": 83
+              },
+              {
+                "requested": 1,
+                "observed": 3,
+                "count": 52
+              },
+              {
+                "requested": 1,
+                "observed": 4,
+                "count": 1
+              },
+              {
+                "requested": 2,
+                "observed": 2,
+                "count": 78
+              },
+              {
+                "requested": 2,
+                "observed": 3,
+                "count": 40
+              },
+              {
+                "requested": 3,
+                "observed": 2,
+                "count": 76
+              },
+              {
+                "requested": 3,
+                "observed": 3,
+                "count": 45
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 186,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 0,
+                "First": 189,
+                "missing": 0
+              }
+            }
+          },
+          "notSubmitted": {
+            "episodes": 0,
+            "passengerCorrect": 0,
+            "cabinCorrect": 0,
+            "bothCorrect": 0,
+            "passengerDirection": {
+              "under": 0,
+              "match": 0,
+              "over": 0,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 0,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 0,
+                "First": 0,
+                "missing": 0
+              }
+            }
+          },
+          "nativePerfect": 110,
+          "nativeTimeout": 0,
+          "submittedPartialOrFailed": 265,
+          "bothVisibleCorrectButImperfectSubmission": 13,
+          "nativePerfectButVisibleConflict": 0,
+          "stops": {
+            "submitted": 375
+          },
+          "visibleStateSource": {
+            "preSubmit": 375
+          },
+          "rawRewardsOnSubmit": {
+            "0.6666666666666666": 15,
+            "0.7142857142857143": 10,
+            "0.8333333333333334": 130,
+            "0.8571428571428571": 110,
+            "1": 110
+          }
+        }
+      },
+      "paired": {
+        "passengerCorrect": {
+          "wholeOnly": 4,
+          "relayOnly": 123,
+          "bothCorrect": 0,
+          "neitherCorrect": 248
+        },
+        "cabinCorrect": {
+          "wholeOnly": 0,
+          "relayOnly": 115,
+          "bothCorrect": 260,
+          "neitherCorrect": 0
+        },
+        "bothCorrect": {
+          "wholeOnly": 4,
+          "relayOnly": 123,
+          "bothCorrect": 0,
+          "neitherCorrect": 248
+        }
+      }
+    },
+    "b-17": {
+      "byArm": {
+        "whole": {
+          "all": {
+            "episodes": 375,
+            "passengerCorrect": 60,
+            "cabinCorrect": 269,
+            "bothCorrect": 57,
+            "passengerDirection": {
+              "under": 118,
+              "match": 60,
+              "over": 197,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 1,
+                "count": 56
+              },
+              {
+                "requested": 1,
+                "observed": 3,
+                "count": 2
+              },
+              {
+                "requested": 1,
+                "observed": 4,
+                "count": 22
+              },
+              {
+                "requested": 1,
+                "observed": 5,
+                "count": 23
+              },
+              {
+                "requested": 1,
+                "observed": 6,
+                "count": 33
+              },
+              {
+                "requested": 2,
+                "observed": 1,
+                "count": 59
+              },
+              {
+                "requested": 2,
+                "observed": 3,
+                "count": 2
+              },
+              {
+                "requested": 2,
+                "observed": 4,
+                "count": 14
+              },
+              {
+                "requested": 2,
+                "observed": 5,
+                "count": 13
+              },
+              {
+                "requested": 2,
+                "observed": 6,
+                "count": 29
+              },
+              {
+                "requested": 2,
+                "observed": 7,
+                "count": 1
+              },
+              {
+                "requested": 3,
+                "observed": 1,
+                "count": 59
+              },
+              {
+                "requested": 3,
+                "observed": 3,
+                "count": 4
+              },
+              {
+                "requested": 3,
+                "observed": 4,
+                "count": 15
+              },
+              {
+                "requested": 3,
+                "observed": 5,
+                "count": 25
+              },
+              {
+                "requested": 3,
+                "observed": 6,
+                "count": 18
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 186,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 106,
+                "First": 83,
+                "missing": 0
+              }
+            }
+          },
+          "submitted": {
+            "episodes": 375,
+            "passengerCorrect": 60,
+            "cabinCorrect": 269,
+            "bothCorrect": 57,
+            "passengerDirection": {
+              "under": 118,
+              "match": 60,
+              "over": 197,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 1,
+                "count": 56
+              },
+              {
+                "requested": 1,
+                "observed": 3,
+                "count": 2
+              },
+              {
+                "requested": 1,
+                "observed": 4,
+                "count": 22
+              },
+              {
+                "requested": 1,
+                "observed": 5,
+                "count": 23
+              },
+              {
+                "requested": 1,
+                "observed": 6,
+                "count": 33
+              },
+              {
+                "requested": 2,
+                "observed": 1,
+                "count": 59
+              },
+              {
+                "requested": 2,
+                "observed": 3,
+                "count": 2
+              },
+              {
+                "requested": 2,
+                "observed": 4,
+                "count": 14
+              },
+              {
+                "requested": 2,
+                "observed": 5,
+                "count": 13
+              },
+              {
+                "requested": 2,
+                "observed": 6,
+                "count": 29
+              },
+              {
+                "requested": 2,
+                "observed": 7,
+                "count": 1
+              },
+              {
+                "requested": 3,
+                "observed": 1,
+                "count": 59
+              },
+              {
+                "requested": 3,
+                "observed": 3,
+                "count": 4
+              },
+              {
+                "requested": 3,
+                "observed": 4,
+                "count": 15
+              },
+              {
+                "requested": 3,
+                "observed": 5,
+                "count": 25
+              },
+              {
+                "requested": 3,
+                "observed": 6,
+                "count": 18
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 186,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 106,
+                "First": 83,
+                "missing": 0
+              }
+            }
+          },
+          "notSubmitted": {
+            "episodes": 0,
+            "passengerCorrect": 0,
+            "cabinCorrect": 0,
+            "bothCorrect": 0,
+            "passengerDirection": {
+              "under": 0,
+              "match": 0,
+              "over": 0,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 0,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 0,
+                "First": 0,
+                "missing": 0
+              }
+            }
+          },
+          "nativePerfect": 52,
+          "nativeTimeout": 0,
+          "submittedPartialOrFailed": 323,
+          "bothVisibleCorrectButImperfectSubmission": 5,
+          "nativePerfectButVisibleConflict": 0,
+          "stops": {
+            "submitted": 375
+          },
+          "visibleStateSource": {
+            "preSubmit": 375
+          },
+          "rawRewardsOnSubmit": {
+            "0.5": 14,
+            "0.6666666666666666": 96,
+            "0.7142857142857143": 10,
+            "0.8333333333333334": 90,
+            "0.8571428571428571": 113,
+            "1": 52
+          }
+        },
+        "relay": {
+          "all": {
+            "episodes": 375,
+            "passengerCorrect": 124,
+            "cabinCorrect": 375,
+            "bothCorrect": 124,
+            "passengerDirection": {
+              "under": 212,
+              "match": 124,
+              "over": 39,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 1,
+                "count": 97
+              },
+              {
+                "requested": 1,
+                "observed": 2,
+                "count": 39
+              },
+              {
+                "requested": 2,
+                "observed": 1,
+                "count": 91
+              },
+              {
+                "requested": 2,
+                "observed": 2,
+                "count": 27
+              },
+              {
+                "requested": 3,
+                "observed": 1,
+                "count": 92
+              },
+              {
+                "requested": 3,
+                "observed": 2,
+                "count": 29
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 186,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 0,
+                "First": 189,
+                "missing": 0
+              }
+            }
+          },
+          "submitted": {
+            "episodes": 375,
+            "passengerCorrect": 124,
+            "cabinCorrect": 375,
+            "bothCorrect": 124,
+            "passengerDirection": {
+              "under": 212,
+              "match": 124,
+              "over": 39,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 1,
+                "count": 97
+              },
+              {
+                "requested": 1,
+                "observed": 2,
+                "count": 39
+              },
+              {
+                "requested": 2,
+                "observed": 1,
+                "count": 91
+              },
+              {
+                "requested": 2,
+                "observed": 2,
+                "count": 27
+              },
+              {
+                "requested": 3,
+                "observed": 1,
+                "count": 92
+              },
+              {
+                "requested": 3,
+                "observed": 2,
+                "count": 29
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 186,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 0,
+                "First": 189,
+                "missing": 0
+              }
+            }
+          },
+          "notSubmitted": {
+            "episodes": 0,
+            "passengerCorrect": 0,
+            "cabinCorrect": 0,
+            "bothCorrect": 0,
+            "passengerDirection": {
+              "under": 0,
+              "match": 0,
+              "over": 0,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 0,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 0,
+                "First": 0,
+                "missing": 0
+              }
+            }
+          },
+          "nativePerfect": 114,
+          "nativeTimeout": 0,
+          "submittedPartialOrFailed": 261,
+          "bothVisibleCorrectButImperfectSubmission": 10,
+          "nativePerfectButVisibleConflict": 0,
+          "stops": {
+            "submitted": 375
+          },
+          "visibleStateSource": {
+            "preSubmit": 375
+          },
+          "rawRewardsOnSubmit": {
+            "0.6666666666666666": 17,
+            "0.7142857142857143": 10,
+            "0.8333333333333334": 120,
+            "0.8571428571428571": 114,
+            "1": 114
+          }
+        }
+      },
+      "paired": {
+        "passengerCorrect": {
+          "wholeOnly": 4,
+          "relayOnly": 68,
+          "bothCorrect": 56,
+          "neitherCorrect": 247
+        },
+        "cabinCorrect": {
+          "wholeOnly": 0,
+          "relayOnly": 106,
+          "bothCorrect": 269,
+          "neitherCorrect": 0
+        },
+        "bothCorrect": {
+          "wholeOnly": 1,
+          "relayOnly": 68,
+          "bothCorrect": 56,
+          "neitherCorrect": 250
+        }
+      }
+    },
+    "b-27": {
+      "byArm": {
+        "whole": {
+          "all": {
+            "episodes": 375,
+            "passengerCorrect": 124,
+            "cabinCorrect": 375,
+            "bothCorrect": 124,
+            "passengerDirection": {
+              "under": 212,
+              "match": 124,
+              "over": 39,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 1,
+                "count": 97
+              },
+              {
+                "requested": 1,
+                "observed": 2,
+                "count": 39
+              },
+              {
+                "requested": 2,
+                "observed": 1,
+                "count": 91
+              },
+              {
+                "requested": 2,
+                "observed": 2,
+                "count": 27
+              },
+              {
+                "requested": 3,
+                "observed": 1,
+                "count": 90
+              },
+              {
+                "requested": 3,
+                "observed": 2,
+                "count": 31
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 186,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 0,
+                "First": 189,
+                "missing": 0
+              }
+            }
+          },
+          "submitted": {
+            "episodes": 375,
+            "passengerCorrect": 124,
+            "cabinCorrect": 375,
+            "bothCorrect": 124,
+            "passengerDirection": {
+              "under": 212,
+              "match": 124,
+              "over": 39,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 1,
+                "count": 97
+              },
+              {
+                "requested": 1,
+                "observed": 2,
+                "count": 39
+              },
+              {
+                "requested": 2,
+                "observed": 1,
+                "count": 91
+              },
+              {
+                "requested": 2,
+                "observed": 2,
+                "count": 27
+              },
+              {
+                "requested": 3,
+                "observed": 1,
+                "count": 90
+              },
+              {
+                "requested": 3,
+                "observed": 2,
+                "count": 31
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 186,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 0,
+                "First": 189,
+                "missing": 0
+              }
+            }
+          },
+          "notSubmitted": {
+            "episodes": 0,
+            "passengerCorrect": 0,
+            "cabinCorrect": 0,
+            "bothCorrect": 0,
+            "passengerDirection": {
+              "under": 0,
+              "match": 0,
+              "over": 0,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 0,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 0,
+                "First": 0,
+                "missing": 0
+              }
+            }
+          },
+          "nativePerfect": 115,
+          "nativeTimeout": 0,
+          "submittedPartialOrFailed": 260,
+          "bothVisibleCorrectButImperfectSubmission": 9,
+          "nativePerfectButVisibleConflict": 0,
+          "stops": {
+            "submitted": 375
+          },
+          "visibleStateSource": {
+            "preSubmit": 375
+          },
+          "rawRewardsOnSubmit": {
+            "0.6666666666666666": 17,
+            "0.7142857142857143": 10,
+            "0.8333333333333334": 120,
+            "0.8571428571428571": 113,
+            "1": 115
+          }
+        },
+        "relay": {
+          "all": {
+            "episodes": 375,
+            "passengerCorrect": 127,
+            "cabinCorrect": 374,
+            "bothCorrect": 126,
+            "passengerDirection": {
+              "under": 214,
+              "match": 127,
+              "over": 34,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 1,
+                "count": 103
+              },
+              {
+                "requested": 1,
+                "observed": 2,
+                "count": 33
+              },
+              {
+                "requested": 2,
+                "observed": 1,
+                "count": 93
+              },
+              {
+                "requested": 2,
+                "observed": 2,
+                "count": 24
+              },
+              {
+                "requested": 2,
+                "observed": 3,
+                "count": 1
+              },
+              {
+                "requested": 3,
+                "observed": 1,
+                "count": 92
+              },
+              {
+                "requested": 3,
+                "observed": 2,
+                "count": 29
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 186,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 1,
+                "First": 188,
+                "missing": 0
+              }
+            }
+          },
+          "submitted": {
+            "episodes": 374,
+            "passengerCorrect": 126,
+            "cabinCorrect": 374,
+            "bothCorrect": 126,
+            "passengerDirection": {
+              "under": 214,
+              "match": 126,
+              "over": 34,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 1,
+                "count": 102
+              },
+              {
+                "requested": 1,
+                "observed": 2,
+                "count": 33
+              },
+              {
+                "requested": 2,
+                "observed": 1,
+                "count": 93
+              },
+              {
+                "requested": 2,
+                "observed": 2,
+                "count": 24
+              },
+              {
+                "requested": 2,
+                "observed": 3,
+                "count": 1
+              },
+              {
+                "requested": 3,
+                "observed": 1,
+                "count": 92
+              },
+              {
+                "requested": 3,
+                "observed": 2,
+                "count": 29
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 186,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 0,
+                "First": 188,
+                "missing": 0
+              }
+            }
+          },
+          "notSubmitted": {
+            "episodes": 1,
+            "passengerCorrect": 1,
+            "cabinCorrect": 0,
+            "bothCorrect": 0,
+            "passengerDirection": {
+              "under": 0,
+              "match": 1,
+              "over": 0,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 1,
+                "count": 1
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 0,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 1,
+                "First": 0,
+                "missing": 0
+              }
+            }
+          },
+          "nativePerfect": 117,
+          "nativeTimeout": 0,
+          "submittedPartialOrFailed": 257,
+          "bothVisibleCorrectButImperfectSubmission": 9,
+          "nativePerfectButVisibleConflict": 0,
+          "stops": {
+            "submitted": 374,
+            "ui-action-timeout": 1
+          },
+          "visibleStateSource": {
+            "beforeUncertainUIAction": 1,
+            "preSubmit": 374
+          },
+          "rawRewardsOnSubmit": {
+            "0.6666666666666666": 17,
+            "0.7142857142857143": 10,
+            "0.8333333333333334": 117,
+            "0.8571428571428571": 113,
+            "1": 117
+          }
+        }
+      },
+      "paired": {
+        "passengerCorrect": {
+          "wholeOnly": 3,
+          "relayOnly": 6,
+          "bothCorrect": 121,
+          "neitherCorrect": 245
+        },
+        "cabinCorrect": {
+          "wholeOnly": 1,
+          "relayOnly": 0,
+          "bothCorrect": 374,
+          "neitherCorrect": 0
+        },
+        "bothCorrect": {
+          "wholeOnly": 4,
+          "relayOnly": 6,
+          "bothCorrect": 120,
+          "neitherCorrect": 245
+        }
+      }
+    },
+    "c-7": {
+      "byArm": {
+        "whole": {
+          "all": {
+            "episodes": 375,
+            "passengerCorrect": 130,
+            "cabinCorrect": 192,
+            "bothCorrect": 65,
+            "passengerDirection": {
+              "under": 89,
+              "match": 130,
+              "over": 156,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 1,
+                "count": 2
+              },
+              {
+                "requested": 1,
+                "observed": 2,
+                "count": 112
+              },
+              {
+                "requested": 1,
+                "observed": 3,
+                "count": 22
+              },
+              {
+                "requested": 2,
+                "observed": 1,
+                "count": 1
+              },
+              {
+                "requested": 2,
+                "observed": 2,
+                "count": 95
+              },
+              {
+                "requested": 2,
+                "observed": 3,
+                "count": 22
+              },
+              {
+                "requested": 3,
+                "observed": 1,
+                "count": 1
+              },
+              {
+                "requested": 3,
+                "observed": 2,
+                "count": 87
+              },
+              {
+                "requested": 3,
+                "observed": 3,
+                "count": 33
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 186,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 183,
+                "First": 6,
+                "missing": 0
+              }
+            }
+          },
+          "submitted": {
+            "episodes": 375,
+            "passengerCorrect": 130,
+            "cabinCorrect": 192,
+            "bothCorrect": 65,
+            "passengerDirection": {
+              "under": 89,
+              "match": 130,
+              "over": 156,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 1,
+                "count": 2
+              },
+              {
+                "requested": 1,
+                "observed": 2,
+                "count": 112
+              },
+              {
+                "requested": 1,
+                "observed": 3,
+                "count": 22
+              },
+              {
+                "requested": 2,
+                "observed": 1,
+                "count": 1
+              },
+              {
+                "requested": 2,
+                "observed": 2,
+                "count": 95
+              },
+              {
+                "requested": 2,
+                "observed": 3,
+                "count": 22
+              },
+              {
+                "requested": 3,
+                "observed": 1,
+                "count": 1
+              },
+              {
+                "requested": 3,
+                "observed": 2,
+                "count": 87
+              },
+              {
+                "requested": 3,
+                "observed": 3,
+                "count": 33
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 186,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 183,
+                "First": 6,
+                "missing": 0
+              }
+            }
+          },
+          "notSubmitted": {
+            "episodes": 0,
+            "passengerCorrect": 0,
+            "cabinCorrect": 0,
+            "bothCorrect": 0,
+            "passengerDirection": {
+              "under": 0,
+              "match": 0,
+              "over": 0,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 0,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 0,
+                "First": 0,
+                "missing": 0
+              }
+            }
+          },
+          "nativePerfect": 60,
+          "nativeTimeout": 0,
+          "submittedPartialOrFailed": 315,
+          "bothVisibleCorrectButImperfectSubmission": 5,
+          "nativePerfectButVisibleConflict": 0,
+          "stops": {
+            "submitted": 375
+          },
+          "visibleStateSource": {
+            "preSubmit": 375
+          },
+          "rawRewardsOnSubmit": {
+            "0.5": 8,
+            "0.5714285714285714": 3,
+            "0.6666666666666666": 79,
+            "0.7142857142857143": 49,
+            "0.8333333333333334": 88,
+            "0.8571428571428571": 88,
+            "1": 60
+          }
+        },
+        "relay": {
+          "all": {
+            "episodes": 375,
+            "passengerCorrect": 141,
+            "cabinCorrect": 187,
+            "bothCorrect": 63,
+            "passengerDirection": {
+              "under": 51,
+              "match": 141,
+              "over": 183,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 2,
+                "count": 70
+              },
+              {
+                "requested": 1,
+                "observed": 3,
+                "count": 66
+              },
+              {
+                "requested": 2,
+                "observed": 2,
+                "count": 71
+              },
+              {
+                "requested": 2,
+                "observed": 3,
+                "count": 47
+              },
+              {
+                "requested": 3,
+                "observed": 2,
+                "count": 51
+              },
+              {
+                "requested": 3,
+                "observed": 3,
+                "count": 70
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 186,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 188,
+                "First": 1,
+                "missing": 0
+              }
+            }
+          },
+          "submitted": {
+            "episodes": 375,
+            "passengerCorrect": 141,
+            "cabinCorrect": 187,
+            "bothCorrect": 63,
+            "passengerDirection": {
+              "under": 51,
+              "match": 141,
+              "over": 183,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 2,
+                "count": 70
+              },
+              {
+                "requested": 1,
+                "observed": 3,
+                "count": 66
+              },
+              {
+                "requested": 2,
+                "observed": 2,
+                "count": 71
+              },
+              {
+                "requested": 2,
+                "observed": 3,
+                "count": 47
+              },
+              {
+                "requested": 3,
+                "observed": 2,
+                "count": 51
+              },
+              {
+                "requested": 3,
+                "observed": 3,
+                "count": 70
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 186,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 188,
+                "First": 1,
+                "missing": 0
+              }
+            }
+          },
+          "notSubmitted": {
+            "episodes": 0,
+            "passengerCorrect": 0,
+            "cabinCorrect": 0,
+            "bothCorrect": 0,
+            "passengerDirection": {
+              "under": 0,
+              "match": 0,
+              "over": 0,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 0,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 0,
+                "First": 0,
+                "missing": 0
+              }
+            }
+          },
+          "nativePerfect": 58,
+          "nativeTimeout": 0,
+          "submittedPartialOrFailed": 317,
+          "bothVisibleCorrectButImperfectSubmission": 5,
+          "nativePerfectButVisibleConflict": 0,
+          "stops": {
+            "submitted": 375
+          },
+          "visibleStateSource": {
+            "preSubmit": 375
+          },
+          "rawRewardsOnSubmit": {
+            "-1": 3,
+            "0.5": 10,
+            "0.5714285714285714": 2,
+            "0.6666666666666666": 72,
+            "0.7142857142857143": 44,
+            "0.8333333333333334": 91,
+            "0.8571428571428571": 95,
+            "1": 58
+          }
+        }
+      },
+      "paired": {
+        "passengerCorrect": {
+          "wholeOnly": 51,
+          "relayOnly": 62,
+          "bothCorrect": 79,
+          "neitherCorrect": 183
+        },
+        "cabinCorrect": {
+          "wholeOnly": 6,
+          "relayOnly": 1,
+          "bothCorrect": 186,
+          "neitherCorrect": 182
+        },
+        "bothCorrect": {
+          "wholeOnly": 12,
+          "relayOnly": 10,
+          "bothCorrect": 53,
+          "neitherCorrect": 300
+        }
+      }
+    },
+    "c-17": {
+      "byArm": {
+        "whole": {
+          "all": {
+            "episodes": 375,
+            "passengerCorrect": 118,
+            "cabinCorrect": 186,
+            "bothCorrect": 63,
+            "passengerDirection": {
+              "under": 121,
+              "match": 118,
+              "over": 136,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 2,
+                "count": 136
+              },
+              {
+                "requested": 2,
+                "observed": 2,
+                "count": 118
+              },
+              {
+                "requested": 3,
+                "observed": 2,
+                "count": 121
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 186,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 189,
+                "First": 0,
+                "missing": 0
+              }
+            }
+          },
+          "submitted": {
+            "episodes": 375,
+            "passengerCorrect": 118,
+            "cabinCorrect": 186,
+            "bothCorrect": 63,
+            "passengerDirection": {
+              "under": 121,
+              "match": 118,
+              "over": 136,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 2,
+                "count": 136
+              },
+              {
+                "requested": 2,
+                "observed": 2,
+                "count": 118
+              },
+              {
+                "requested": 3,
+                "observed": 2,
+                "count": 121
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 186,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 189,
+                "First": 0,
+                "missing": 0
+              }
+            }
+          },
+          "notSubmitted": {
+            "episodes": 0,
+            "passengerCorrect": 0,
+            "cabinCorrect": 0,
+            "bothCorrect": 0,
+            "passengerDirection": {
+              "under": 0,
+              "match": 0,
+              "over": 0,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 0,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 0,
+                "First": 0,
+                "missing": 0
+              }
+            }
+          },
+          "nativePerfect": 58,
+          "nativeTimeout": 0,
+          "submittedPartialOrFailed": 317,
+          "bothVisibleCorrectButImperfectSubmission": 5,
+          "nativePerfectButVisibleConflict": 0,
+          "stops": {
+            "submitted": 375
+          },
+          "visibleStateSource": {
+            "preSubmit": 375
+          },
+          "rawRewardsOnSubmit": {
+            "0.5": 7,
+            "0.5714285714285714": 7,
+            "0.6666666666666666": 80,
+            "0.7142857142857143": 57,
+            "0.8333333333333334": 88,
+            "0.8571428571428571": 78,
+            "1": 58
+          }
+        },
+        "relay": {
+          "all": {
+            "episodes": 375,
+            "passengerCorrect": 116,
+            "cabinCorrect": 375,
+            "bothCorrect": 116,
+            "passengerDirection": {
+              "under": 155,
+              "match": 116,
+              "over": 104,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 1,
+                "count": 65
+              },
+              {
+                "requested": 1,
+                "observed": 2,
+                "count": 43
+              },
+              {
+                "requested": 1,
+                "observed": 3,
+                "count": 28
+              },
+              {
+                "requested": 2,
+                "observed": 1,
+                "count": 53
+              },
+              {
+                "requested": 2,
+                "observed": 2,
+                "count": 32
+              },
+              {
+                "requested": 2,
+                "observed": 3,
+                "count": 33
+              },
+              {
+                "requested": 3,
+                "observed": 1,
+                "count": 66
+              },
+              {
+                "requested": 3,
+                "observed": 2,
+                "count": 36
+              },
+              {
+                "requested": 3,
+                "observed": 3,
+                "count": 19
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 186,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 0,
+                "First": 189,
+                "missing": 0
+              }
+            }
+          },
+          "submitted": {
+            "episodes": 375,
+            "passengerCorrect": 116,
+            "cabinCorrect": 375,
+            "bothCorrect": 116,
+            "passengerDirection": {
+              "under": 155,
+              "match": 116,
+              "over": 104,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 1,
+                "count": 65
+              },
+              {
+                "requested": 1,
+                "observed": 2,
+                "count": 43
+              },
+              {
+                "requested": 1,
+                "observed": 3,
+                "count": 28
+              },
+              {
+                "requested": 2,
+                "observed": 1,
+                "count": 53
+              },
+              {
+                "requested": 2,
+                "observed": 2,
+                "count": 32
+              },
+              {
+                "requested": 2,
+                "observed": 3,
+                "count": 33
+              },
+              {
+                "requested": 3,
+                "observed": 1,
+                "count": 66
+              },
+              {
+                "requested": 3,
+                "observed": 2,
+                "count": 36
+              },
+              {
+                "requested": 3,
+                "observed": 3,
+                "count": 19
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 186,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 0,
+                "First": 189,
+                "missing": 0
+              }
+            }
+          },
+          "notSubmitted": {
+            "episodes": 0,
+            "passengerCorrect": 0,
+            "cabinCorrect": 0,
+            "bothCorrect": 0,
+            "passengerDirection": {
+              "under": 0,
+              "match": 0,
+              "over": 0,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 0,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 0,
+                "First": 0,
+                "missing": 0
+              }
+            }
+          },
+          "nativePerfect": 110,
+          "nativeTimeout": 0,
+          "submittedPartialOrFailed": 265,
+          "bothVisibleCorrectButImperfectSubmission": 6,
+          "nativePerfectButVisibleConflict": 0,
+          "stops": {
+            "submitted": 375
+          },
+          "visibleStateSource": {
+            "preSubmit": 375
+          },
+          "rawRewardsOnSubmit": {
+            "0.6666666666666666": 17,
+            "0.7142857142857143": 13,
+            "0.8333333333333334": 119,
+            "0.8571428571428571": 116,
+            "1": 110
+          }
+        }
+      },
+      "paired": {
+        "passengerCorrect": {
+          "wholeOnly": 86,
+          "relayOnly": 84,
+          "bothCorrect": 32,
+          "neitherCorrect": 173
+        },
+        "cabinCorrect": {
+          "wholeOnly": 0,
+          "relayOnly": 189,
+          "bothCorrect": 186,
+          "neitherCorrect": 0
+        },
+        "bothCorrect": {
+          "wholeOnly": 33,
+          "relayOnly": 86,
+          "bothCorrect": 30,
+          "neitherCorrect": 226
+        }
+      }
+    },
+    "c-27": {
+      "byArm": {
+        "whole": {
+          "all": {
+            "episodes": 375,
+            "passengerCorrect": 115,
+            "cabinCorrect": 362,
+            "bothCorrect": 110,
+            "passengerDirection": {
+              "under": 135,
+              "match": 115,
+              "over": 125,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 1,
+                "count": 11
+              },
+              {
+                "requested": 1,
+                "observed": 2,
+                "count": 125
+              },
+              {
+                "requested": 2,
+                "observed": 1,
+                "count": 14
+              },
+              {
+                "requested": 2,
+                "observed": 2,
+                "count": 104
+              },
+              {
+                "requested": 3,
+                "observed": 1,
+                "count": 13
+              },
+              {
+                "requested": 3,
+                "observed": 2,
+                "count": 108
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 186,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 13,
+                "First": 176,
+                "missing": 0
+              }
+            }
+          },
+          "submitted": {
+            "episodes": 375,
+            "passengerCorrect": 115,
+            "cabinCorrect": 362,
+            "bothCorrect": 110,
+            "passengerDirection": {
+              "under": 135,
+              "match": 115,
+              "over": 125,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 1,
+                "count": 11
+              },
+              {
+                "requested": 1,
+                "observed": 2,
+                "count": 125
+              },
+              {
+                "requested": 2,
+                "observed": 1,
+                "count": 14
+              },
+              {
+                "requested": 2,
+                "observed": 2,
+                "count": 104
+              },
+              {
+                "requested": 3,
+                "observed": 1,
+                "count": 13
+              },
+              {
+                "requested": 3,
+                "observed": 2,
+                "count": 108
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 186,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 13,
+                "First": 176,
+                "missing": 0
+              }
+            }
+          },
+          "notSubmitted": {
+            "episodes": 0,
+            "passengerCorrect": 0,
+            "cabinCorrect": 0,
+            "bothCorrect": 0,
+            "passengerDirection": {
+              "under": 0,
+              "match": 0,
+              "over": 0,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 0,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 0,
+                "First": 0,
+                "missing": 0
+              }
+            }
+          },
+          "nativePerfect": 99,
+          "nativeTimeout": 0,
+          "submittedPartialOrFailed": 276,
+          "bothVisibleCorrectButImperfectSubmission": 11,
+          "nativePerfectButVisibleConflict": 0,
+          "stops": {
+            "submitted": 375
+          },
+          "visibleStateSource": {
+            "preSubmit": 375
+          },
+          "rawRewardsOnSubmit": {
+            "0.5": 1,
+            "0.6666666666666666": 20,
+            "0.7142857142857143": 11,
+            "0.8333333333333334": 133,
+            "0.8571428571428571": 111,
+            "1": 99
+          }
+        },
+        "relay": {
+          "all": {
+            "episodes": 375,
+            "passengerCorrect": 129,
+            "cabinCorrect": 375,
+            "bothCorrect": 129,
+            "passengerDirection": {
+              "under": 165,
+              "match": 129,
+              "over": 81,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 1,
+                "count": 66
+              },
+              {
+                "requested": 1,
+                "observed": 2,
+                "count": 59
+              },
+              {
+                "requested": 1,
+                "observed": 3,
+                "count": 11
+              },
+              {
+                "requested": 2,
+                "observed": 1,
+                "count": 54
+              },
+              {
+                "requested": 2,
+                "observed": 2,
+                "count": 53
+              },
+              {
+                "requested": 2,
+                "observed": 3,
+                "count": 11
+              },
+              {
+                "requested": 3,
+                "observed": 1,
+                "count": 66
+              },
+              {
+                "requested": 3,
+                "observed": 2,
+                "count": 45
+              },
+              {
+                "requested": 3,
+                "observed": 3,
+                "count": 10
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 186,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 0,
+                "First": 189,
+                "missing": 0
+              }
+            }
+          },
+          "submitted": {
+            "episodes": 375,
+            "passengerCorrect": 129,
+            "cabinCorrect": 375,
+            "bothCorrect": 129,
+            "passengerDirection": {
+              "under": 165,
+              "match": 129,
+              "over": 81,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [
+              {
+                "requested": 1,
+                "observed": 1,
+                "count": 66
+              },
+              {
+                "requested": 1,
+                "observed": 2,
+                "count": 59
+              },
+              {
+                "requested": 1,
+                "observed": 3,
+                "count": 11
+              },
+              {
+                "requested": 2,
+                "observed": 1,
+                "count": 54
+              },
+              {
+                "requested": 2,
+                "observed": 2,
+                "count": 53
+              },
+              {
+                "requested": 2,
+                "observed": 3,
+                "count": 11
+              },
+              {
+                "requested": 3,
+                "observed": 1,
+                "count": 66
+              },
+              {
+                "requested": 3,
+                "observed": 2,
+                "count": 45
+              },
+              {
+                "requested": 3,
+                "observed": 3,
+                "count": 10
+              }
+            ],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 186,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 0,
+                "First": 189,
+                "missing": 0
+              }
+            }
+          },
+          "notSubmitted": {
+            "episodes": 0,
+            "passengerCorrect": 0,
+            "cabinCorrect": 0,
+            "bothCorrect": 0,
+            "passengerDirection": {
+              "under": 0,
+              "match": 0,
+              "over": 0,
+              "missing": 0
+            },
+            "passengerRequestedObserved": [],
+            "cabinRequestedObserved": {
+              "Coach": {
+                "Coach": 0,
+                "First": 0,
+                "missing": 0
+              },
+              "First": {
+                "Coach": 0,
+                "First": 0,
+                "missing": 0
+              }
+            }
+          },
+          "nativePerfect": 121,
+          "nativeTimeout": 0,
+          "submittedPartialOrFailed": 254,
+          "bothVisibleCorrectButImperfectSubmission": 8,
+          "nativePerfectButVisibleConflict": 0,
+          "stops": {
+            "submitted": 375
+          },
+          "visibleStateSource": {
+            "preSubmit": 375
+          },
+          "rawRewardsOnSubmit": {
+            "0.6666666666666666": 17,
+            "0.7142857142857143": 12,
+            "0.8333333333333334": 119,
+            "0.8571428571428571": 106,
+            "1": 121
+          }
+        }
+      },
+      "paired": {
+        "passengerCorrect": {
+          "wholeOnly": 52,
+          "relayOnly": 66,
+          "bothCorrect": 63,
+          "neitherCorrect": 194
+        },
+        "cabinCorrect": {
+          "wholeOnly": 0,
+          "relayOnly": 13,
+          "bothCorrect": 362,
+          "neitherCorrect": 0
+        },
+        "bothCorrect": {
+          "wholeOnly": 47,
+          "relayOnly": 66,
+          "bothCorrect": 63,
+          "neitherCorrect": 199
+        }
+      }
+    }
+  },
+  "matched": {
+    "passengerCorrect": {
+      "wholeCorrect": 919,
+      "relayCorrect": 1128,
+      "matchedFitTrips": 3375,
+      "distinctTrips": 375,
+      "wholeOnly": 375,
+      "relayOnly": 584,
+      "bothCorrect": 544,
+      "neitherCorrect": 1872,
+      "relayMinusWhole": 0.061925925925925926,
+      "conditionalPairedTripPercentile95": [
+        0.04562962962962963,
+        0.07851851851851852
+      ]
+    },
+    "cabinCorrect": {
+      "wholeCorrect": 2706,
+      "relayCorrect": 3091,
+      "matchedFitTrips": 3375,
+      "distinctTrips": 375,
+      "wholeOnly": 94,
+      "relayOnly": 479,
+      "bothCorrect": 2612,
+      "neitherCorrect": 190,
+      "relayMinusWhole": 0.11407407407407408,
+      "conditionalPairedTripPercentile95": [
+        0.10014814814814815,
+        0.1285925925925926
+      ]
+    },
+    "bothCorrect": {
+      "wholeCorrect": 769,
+      "relayCorrect": 1012,
+      "matchedFitTrips": 3375,
+      "distinctTrips": 375,
+      "wholeOnly": 257,
+      "relayOnly": 500,
+      "bothCorrect": 512,
+      "neitherCorrect": 2106,
+      "relayMinusWhole": 0.072,
+      "conditionalPairedTripPercentile95": [
+        0.060148148148148145,
+        0.08414814814814815
+      ]
+    }
+  },
+  "training": {
+    "a": {
+      "whole": {
+        "trainTrips": 48,
+        "allAttemptedDecisions": 348,
+        "allExecutedActions": 348,
+        "allRetainedLabels": 315,
+        "retainedLabelsSha256": "73ce1a26970bd9807a53b5b931625d3d5e53e03ee58b0bffea8654fe43945275",
+        "morePassengers": {
+          "attempted": 61,
+          "executed": 61,
+          "retained": 52,
+          "distinctRetainedTrips": 33,
+          "distinctRetainedTripsWithActionTowardTarget": 33,
+          "preActionCountVsRequested": {
+            "below": 52,
+            "equal": 0,
+            "above": 0
+          }
+        },
+        "fewerPassengers": {
+          "attempted": 16,
+          "executed": 16,
+          "retained": 16,
+          "distinctRetainedTrips": 16,
+          "distinctRetainedTripsWithActionTowardTarget": 0,
+          "preActionCountVsRequested": {
+            "below": 16,
+            "equal": 0,
+            "above": 0
+          }
+        }
+      },
+      "relay": {
+        "trainTrips": 48,
+        "allAttemptedDecisions": 318,
+        "allExecutedActions": 318,
+        "allRetainedLabels": 315,
+        "retainedLabelsSha256": "8998612989097c83727719dba77b3cf00d3651ae96544a67a9dab3c5c60f77eb",
+        "morePassengers": {
+          "attempted": 53,
+          "executed": 53,
+          "retained": 52,
+          "distinctRetainedTrips": 32,
+          "distinctRetainedTripsWithActionTowardTarget": 32,
+          "preActionCountVsRequested": {
+            "below": 52,
+            "equal": 0,
+            "above": 0
+          }
+        },
+        "fewerPassengers": {
+          "attempted": 0,
+          "executed": 0,
+          "retained": 0,
+          "distinctRetainedTrips": 0,
+          "distinctRetainedTripsWithActionTowardTarget": 0,
+          "preActionCountVsRequested": {
+            "below": 0,
+            "equal": 0,
+            "above": 0
+          }
+        }
+      }
+    },
+    "b": {
+      "whole": {
+        "trainTrips": 48,
+        "allAttemptedDecisions": 330,
+        "allExecutedActions": 330,
+        "allRetainedLabels": 299,
+        "retainedLabelsSha256": "1907f8a846454d9dbfaead89e9c5c03a72a0608691cdf7be7a5114d00da8762c",
+        "morePassengers": {
+          "attempted": 43,
+          "executed": 43,
+          "retained": 36,
+          "distinctRetainedTrips": 27,
+          "distinctRetainedTripsWithActionTowardTarget": 27,
+          "preActionCountVsRequested": {
+            "below": 36,
+            "equal": 0,
+            "above": 0
+          }
+        },
+        "fewerPassengers": {
+          "attempted": 12,
+          "executed": 12,
+          "retained": 7,
+          "distinctRetainedTrips": 7,
+          "distinctRetainedTripsWithActionTowardTarget": 0,
+          "preActionCountVsRequested": {
+            "below": 7,
+            "equal": 0,
+            "above": 0
+          }
+        }
+      },
+      "relay": {
+        "trainTrips": 48,
+        "allAttemptedDecisions": 301,
+        "allExecutedActions": 301,
+        "allRetainedLabels": 299,
+        "retainedLabelsSha256": "7adfd4f94dff9ea4e40af9cba379fe930ad3033095c35294e8b50a31ece673b4",
+        "morePassengers": {
+          "attempted": 36,
+          "executed": 36,
+          "retained": 36,
+          "distinctRetainedTrips": 27,
+          "distinctRetainedTripsWithActionTowardTarget": 27,
+          "preActionCountVsRequested": {
+            "below": 36,
+            "equal": 0,
+            "above": 0
+          }
+        },
+        "fewerPassengers": {
+          "attempted": 0,
+          "executed": 0,
+          "retained": 0,
+          "distinctRetainedTrips": 0,
+          "distinctRetainedTripsWithActionTowardTarget": 0,
+          "preActionCountVsRequested": {
+            "below": 0,
+            "equal": 0,
+            "above": 0
+          }
+        }
+      }
+    },
+    "c": {
+      "whole": {
+        "trainTrips": 48,
+        "allAttemptedDecisions": 337,
+        "allExecutedActions": 337,
+        "allRetainedLabels": 311,
+        "retainedLabelsSha256": "9a9ceaf153801fe349643cccca2ab7d4038196cb47cb58742e0838ec7cae7d15",
+        "morePassengers": {
+          "attempted": 56,
+          "executed": 56,
+          "retained": 51,
+          "distinctRetainedTrips": 32,
+          "distinctRetainedTripsWithActionTowardTarget": 32,
+          "preActionCountVsRequested": {
+            "below": 51,
+            "equal": 0,
+            "above": 0
+          }
+        },
+        "fewerPassengers": {
+          "attempted": 16,
+          "executed": 16,
+          "retained": 13,
+          "distinctRetainedTrips": 13,
+          "distinctRetainedTripsWithActionTowardTarget": 0,
+          "preActionCountVsRequested": {
+            "below": 13,
+            "equal": 0,
+            "above": 0
+          }
+        }
+      },
+      "relay": {
+        "trainTrips": 48,
+        "allAttemptedDecisions": 315,
+        "allExecutedActions": 315,
+        "allRetainedLabels": 311,
+        "retainedLabelsSha256": "6453e0b2975fe6985d8b3533109579bb9c13c4734e721fd559b4cad6638c3a61",
+        "morePassengers": {
+          "attempted": 48,
+          "executed": 48,
+          "retained": 47,
+          "distinctRetainedTrips": 31,
+          "distinctRetainedTripsWithActionTowardTarget": 31,
+          "preActionCountVsRequested": {
+            "below": 47,
+            "equal": 0,
+            "above": 0
+          }
+        },
+        "fewerPassengers": {
+          "attempted": 0,
+          "executed": 0,
+          "retained": 0,
+          "distinctRetainedTrips": 0,
+          "distinctRetainedTripsWithActionTowardTarget": 0,
+          "preActionCountVsRequested": {
+            "below": 0,
+            "equal": 0,
+            "above": 0
+          }
+        }
+      }
+    }
+  }
+}
