@@ -4,10 +4,12 @@ const assert = require('node:assert/strict');
 const {execFileSync} = require('node:child_process');
 const {createServer} = require('node:http');
 const path = require('node:path');
+const {once} = require('node:events');
 const {playwright, listen, closeServer} = require('../../relay/tests/browser_fixture.cjs');
 
 const revision = 'bed526657a62a64a163f80deb4a8627cb63871a3';
-const checkout = path.resolve(process.argv[2] || path.join(__dirname, '.local', 'wge'));
+const preview = process.argv[2] === '--preview';
+const checkout = path.resolve(process.argv[preview ? 3 : 2] || path.join(__dirname, '.local', 'wge'));
 const html = 'third-party/miniwob-sandbox/html';
 const taskPath = '/flight/Alaska-auto/wrapper.html';
 const types = {
@@ -34,7 +36,11 @@ function benchmarkServer() {
     }
     try {
       const bytes = execFileSync('git', ['-C', checkout, 'cat-file', 'blob', blobs.get(file)]);
-      res.writeHead(200, {'Content-Type': type}).end(bytes);
+      res.writeHead(200, {
+        'Content-Type': type,
+        'Content-Security-Policy': "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; form-action 'self'; frame-ancestors 'self'",
+        'Referrer-Policy': 'no-referrer'
+      }).end(bytes);
     } catch {
       res.writeHead(500).end('Could not read pinned benchmark asset');
     }
@@ -102,6 +108,12 @@ async function runCase(browser, origin, {seed, action, expectedReward}) {
 
 async function main() {
   const server = benchmarkServer();
+  if (preview) {
+    server.listen(8801, '127.0.0.1');
+    await once(server, 'listening');
+    console.log('Unrecorded practice: http://127.0.0.1:8801' + taskPath);
+    return;
+  }
   const port = await listen(server);
   let browser;
   try {
