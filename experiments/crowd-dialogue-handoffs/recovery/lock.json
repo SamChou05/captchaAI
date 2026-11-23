@@ -1,0 +1,28 @@
+{
+  "designHash": "ae19500afb77db30",
+  "design": {
+    "originalStudy": "f240ad70b0b9f4a5",
+    "folds": 3,
+    "foldSalt": "multiwoz-checkpoint-rollin-v1/",
+    "sourceHashes": {
+      "design.md": "28fa1d0fc227e38b77364c1dba23aeabb4e9c58bde50cc8d465aa2d44b122a1b",
+      "source.json": "633d92dc72b8dad2992c62ff2b2a8851f6b24ca6caeda6602e2353e1a871dd68",
+      "fetch_dev.py": "01156f4516fd3922b75c62e4d49aaa9dcc80a3e910b52cde08271a15da8ce54f",
+      "run.py": "ed88a31a0b83c473f2bb4f46b8edc770038f16ee8544c20cee542c91bef0ce82",
+      "../results.json": "a9ccdaf528c1769e8f14fa930d63be2cebf6c090ae9386611453d944796cb3b8",
+      "../source.json": "fed837d54cc0ba1e9c05f46692e2d2e28eb4e84b9d24d2d6ffba24b0efce2331",
+      "../study.py": "1032382a04d6541bc23c9859c6ebfbe55bf62e8988ff7f33b88946b676dec556",
+      "../fetch.py": "a1e98167e20b8165b5099e14942b6a15509f7180a4265dbcc8e0bbd80ea2b04e"
+    },
+    "passes": 8,
+    "seed": 41,
+    "bootstrapSamples": 10000,
+    "bootstrapSeed": 20261123,
+    "weightRule": "noncopy = clip(sqrt(copy / noncopy), 1, 8)",
+    "packages": {
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.6.1"
+    }
+  }
+}
