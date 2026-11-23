@@ -1,0 +1,36 @@
+{
+  "designHash": "f240ad70b0b9f4a5",
+  "design": {
+    "sources": {
+      "source.json": "fed837d54cc0ba1e9c05f46692e2d2e28eb4e84b9d24d2d6ffba24b0efce2331",
+      "fetch.py": "a1e98167e20b8165b5099e14942b6a15509f7180a4265dbcc8e0bbd80ea2b04e",
+      "study.py": "1032382a04d6541bc23c9859c6ebfbe55bf62e8988ff7f33b88946b676dec556",
+      "design.md": "fb8ebf07c9dbb58223602c42ce536289f1afae18668b647db9181b789c27c0f0",
+      "requirements.txt": "1d02dad0003a9d441702994d65e7d1f9f20fe2335123c80d6c5921c62336d4a1"
+    },
+    "upstreamCommit": "fe0c8e65cfcd8462bd33c86e35f21addc84ca82b",
+    "domains": [
+      "hotel",
+      "restaurant",
+      "attraction"
+    ],
+    "models": [
+      "local",
+      "two",
+      "linked",
+      "compact",
+      "linkedCompact"
+    ],
+    "hashWidthPerRoleWindow": 8192,
+    "oldExchangeDecay": 0.8,
+    "passes": 8,
+    "seed": 41,
+    "bootstrapSeed": 20261123,
+    "bootstrapSamples": 10000,
+    "packages": {
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.6.1"
+    }
+  }
+}
