@@ -1,0 +1,119 @@
+{
+  "heldOutApplicants": 23,
+  "byField": {
+    "Full Name": {
+      "cases": 23,
+      "emptyTargets": 0,
+      "literalPresent": 23,
+      "literalAbsent": 0
+    },
+    "Email Address": {
+      "cases": 23,
+      "emptyTargets": 0,
+      "literalPresent": 23,
+      "literalAbsent": 0
+    },
+    "Phone Number": {
+      "cases": 23,
+      "emptyTargets": 0,
+      "literalPresent": 23,
+      "literalAbsent": 0
+    },
+    "Date of Birth": {
+      "cases": 23,
+      "emptyTargets": 0,
+      "literalPresent": 16,
+      "literalAbsent": 7
+    },
+    "Street Address": {
+      "cases": 23,
+      "emptyTargets": 0,
+      "literalPresent": 23,
+      "literalAbsent": 0
+    },
+    "City": {
+      "cases": 23,
+      "emptyTargets": 0,
+      "literalPresent": 23,
+      "literalAbsent": 0
+    },
+    "State": {
+      "cases": 23,
+      "emptyTargets": 0,
+      "literalPresent": 23,
+      "literalAbsent": 0
+    },
+    "ZIP Code": {
+      "cases": 23,
+      "emptyTargets": 0,
+      "literalPresent": 23,
+      "literalAbsent": 0
+    },
+    "Current Employer": {
+      "cases": 23,
+      "emptyTargets": 0,
+      "literalPresent": 23,
+      "literalAbsent": 0
+    },
+    "Job Title": {
+      "cases": 23,
+      "emptyTargets": 0,
+      "literalPresent": 23,
+      "literalAbsent": 0
+    },
+    "Monthly Income (USD)": {
+      "cases": 23,
+      "emptyTargets": 0,
+      "literalPresent": 23,
+      "literalAbsent": 0
+    },
+    "Length of Employment": {
+      "cases": 23,
+      "emptyTargets": 0,
+      "literalPresent": 22,
+      "literalAbsent": 1
+    },
+    "Preferred Move-in Date": {
+      "cases": 23,
+      "emptyTargets": 0,
+      "literalPresent": 17,
+      "literalAbsent": 6
+    },
+    "Preferred Lease Term": {
+      "cases": 23,
+      "emptyTargets": 0,
+      "literalPresent": 22,
+      "literalAbsent": 1
+    },
+    "Maximum Monthly Rent (USD)": {
+      "cases": 23,
+      "emptyTargets": 0,
+      "literalPresent": 23,
+      "literalAbsent": 0
+    },
+    "Preferred Area": {
+      "cases": 23,
+      "emptyTargets": 0,
+      "literalPresent": 23,
+      "literalAbsent": 0
+    },
+    "Do you have any pets?": {
+      "cases": 23,
+      "emptyTargets": 0,
+      "literalPresent": 15,
+      "literalAbsent": 8
+    },
+    "If yes, please describe your pets": {
+      "cases": 23,
+      "emptyTargets": 0,
+      "literalPresent": 21,
+      "literalAbsent": 2
+    },
+    "Additional Comments": {
+      "cases": 23,
+      "emptyTargets": 0,
+      "literalPresent": 16,
+      "literalAbsent": 7
+    }
+  }
+}

@@ -1,6 +1,7 @@
 """Export applicant-level scores and a paired analysis of the rental-form study."""
 
 import argparse
+from collections import Counter
 import gzip
 import json
 from pathlib import Path
@@ -68,6 +69,29 @@ def collection_effort(source, arm, rows):
     }
 
 
+def action_diagnostics(source, phase, cases):
+    no_change = Counter()
+    field_proposals = changed = consecutive_repeats = 0
+    for case in cases:
+        raw = json.loads((source / phase / f"{case['caseId']}.json").read_text())
+        previous = None
+        for segment in sorted(raw['segments'], key=lambda s: s['index']):
+            for step in segment['decisions']:
+                action = step['action']
+                if action['field'] == '$submit':
+                    continue
+                field_proposals += 1
+                consecutive_repeats += previous == action
+                previous = action
+                if step['before'] == step['after']:
+                    no_change[action['field']] += 1
+                else:
+                    changed += 1
+    return {'fieldProposals': field_proposals, 'changedForm': changed,
+            'consecutiveIdenticalFieldAndValue': consecutive_repeats,
+            'unchangedProposalsByControl': dict(no_change.most_common())}
+
+
 def export(source, destination):
     raw = json.loads((source / 'summary.json').read_text())
     design = raw['design']['split']
@@ -112,6 +136,9 @@ def export(source, destination):
     report['perFieldExactRates'] = field_means
     report['collectionEffort'] = {arm: collection_effort(source, arm, rows)
                                   for arm, rows in raw['perCaseTraining'].items()}
+    report['actionDiagnostics'] = {phase + '-' + name: action_diagnostics(source, phase + '-' + name, rows)
+                                   for phase, policies in [('collect', raw['perCaseTraining']), ('eval', evaluation)]
+                                   for name, rows in policies.items()}
     destination.mkdir(parents=True, exist_ok=True)
     (destination / 'summary.json').write_text(json.dumps(report, indent=2) + '\n')
     records = ''.join(json.dumps(case, separators=(',', ':')) + '\n' for case in cases).encode()

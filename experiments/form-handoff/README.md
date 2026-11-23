@@ -1,5 +1,7 @@
 # Handoffs on a longer rental application
 
+The [completed comparison](results/qwen-rental/) includes training-seed results, replay costs, per-field error analysis and downloadable case-level scores.
+
 This study compares demonstrations from one continuous model session with demonstrations from successive two-operation sessions on FormFactory's published rental application. Each session reads the applicant's supplied narrative and the current form. It must choose a real control and supply the actual value. The source includes free text, numbers, dates and a pet-ownership choice. Full-task grading uses each applicant's own reference row. [Original benchmark](https://github.com/formfactory-ai/formfactory) · [Authors' results and form statistics](https://formfactory-ai.github.io/)
 
 ## Design fixed before the main run

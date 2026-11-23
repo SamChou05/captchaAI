@@ -2,6 +2,7 @@
 
 Captcha AI distributes short tasks across websites and lets an operator inspect how individual responses contribute to a longer task. The first collection environment is a collaborative video edit.
 
+- [Read the whole-versus-relay experiment results](experiments/) for the two completed local model studies, their datasets, and the implications for a human pilot.
 - [Run the local app](relay/README.md#run-the-pilot) to try the repeatable one-button challenge and inspect its records in the studio.
 - [Embed a challenge](relay/README.md#host-the-widget-on-another-website) on a publisher page.
 - [Explore the research prototypes](research/) behind the collection experiments.

@@ -1,0 +1,943 @@
+{
+  "designHash": "06b452c018a75fcd",
+  "design": {
+    "revision": "b7ef0d669d77d2afd41ff4d51ab31becbdeff30b",
+    "split": {
+      "train": [
+        8,
+        45,
+        6,
+        27,
+        13,
+        43,
+        12,
+        31,
+        24,
+        26,
+        29,
+        20,
+        30,
+        11,
+        19,
+        37,
+        33,
+        17,
+        49,
+        36,
+        25,
+        50,
+        41
+      ],
+      "test": [
+        10,
+        28,
+        47,
+        35,
+        44,
+        42,
+        46,
+        9,
+        7,
+        21,
+        48,
+        5,
+        23,
+        22,
+        15,
+        14,
+        34,
+        18,
+        16,
+        32,
+        40,
+        38,
+        39
+      ],
+      "seeds": [
+        7,
+        17,
+        27
+      ]
+    },
+    "development": false,
+    "batch": 4,
+    "maxProposals": 30,
+    "proposalsPerSession": 2,
+    "fitConfig": {
+      "epochs": 3,
+      "batch_size": 4
+    },
+    "sources": {
+      "study.cjs": "4a6f2a26043c448ffeae4131965d18d8ded4f1aa2ee0e917a74b8cc3571b1d41",
+      "environment.cjs": "1e85029cfcffb3772eeafd8c0ebf19aa809a74e85c94cbec81dbc298045673aa",
+      "grade.py": "ab18ec2547c1d06456e7189fd072cabbb3d365e755d72c618dbe10c8acb28092",
+      "model.py": "6dbacbfd4c3f70fe62d88d038296bfeddb080afa2a4cdf5ef9bd85f0caa54ec1",
+      "../flight-handoff/language.py": "7c60b44a5e919ba154f00e54f129b2f88255886d2ded5f90d0d2e9f77d315bff",
+      "../flight-handoff/browser.cjs": "a2d63f647a55ff072bca959e7d8b2e8f6b13a5315a6369ef97874b7642aac0b0"
+    },
+    "treatment": "Whole history or new independent session with restored browser after two proposed field edits.",
+    "primary": "Explicit submission accepted by native validation with all published scored fields matching.",
+    "secondary": [
+      "per-applicant fraction of exact fields",
+      "upstream evaluator similarity",
+      "attempted edits, actual edits and yield"
+    ]
+  },
+  "teacher": {
+    "ok": true,
+    "model": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+    "revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+    "device": "Apple M2 Max",
+    "max_value_tokens": 40
+  },
+  "student": {
+    "ok": true,
+    "model": "mlx-community/Qwen2.5-0.5B-Instruct-4bit",
+    "revision": "a5339a4131f135d0fdc6a5c8b5bbed2753bbe0f3",
+    "device": "Apple M2 Max",
+    "max_value_tokens": 40
+  },
+  "fits": {
+    "whole-7": {
+      "ok": true,
+      "adapter": "whole-7",
+      "examples": 583,
+      "examples_seen": 1749,
+      "updates": 438,
+      "first_loss": 2.147495985031128,
+      "last_loss": 0.9078253507614136,
+      "mean_loss": 0.380314021911387,
+      "seed": 7,
+      "batch_size": 4,
+      "model_revision": "a5339a4131f135d0fdc6a5c8b5bbed2753bbe0f3",
+      "trainable_parameters": 90112,
+      "prompt_tokens_per_epoch": 532997,
+      "target_tokens_per_epoch": 3784,
+      "seconds": 404.65
+    },
+    "relay-7": {
+      "ok": true,
+      "adapter": "relay-7",
+      "examples": 583,
+      "examples_seen": 1749,
+      "updates": 438,
+      "first_loss": 1.3892402648925781,
+      "last_loss": 0.08121315389871597,
+      "mean_loss": 0.4293930297462295,
+      "seed": 7,
+      "batch_size": 4,
+      "model_revision": "a5339a4131f135d0fdc6a5c8b5bbed2753bbe0f3",
+      "trainable_parameters": 90112,
+      "prompt_tokens_per_epoch": 538847,
+      "target_tokens_per_epoch": 3698,
+      "seconds": 413.63
+    },
+    "whole-17": {
+      "ok": true,
+      "adapter": "whole-17",
+      "examples": 583,
+      "examples_seen": 1749,
+      "updates": 438,
+      "first_loss": 1.8804434537887573,
+      "last_loss": 0.46073922514915466,
+      "mean_loss": 0.34823673715194065,
+      "seed": 17,
+      "batch_size": 4,
+      "model_revision": "a5339a4131f135d0fdc6a5c8b5bbed2753bbe0f3",
+      "trainable_parameters": 90112,
+      "prompt_tokens_per_epoch": 532997,
+      "target_tokens_per_epoch": 3784,
+      "seconds": 403.41
+    },
+    "relay-17": {
+      "ok": true,
+      "adapter": "relay-17",
+      "examples": 583,
+      "examples_seen": 1749,
+      "updates": 438,
+      "first_loss": 2.4623098373413086,
+      "last_loss": 0.14771881699562073,
+      "mean_loss": 0.42481860881841416,
+      "seed": 17,
+      "batch_size": 4,
+      "model_revision": "a5339a4131f135d0fdc6a5c8b5bbed2753bbe0f3",
+      "trainable_parameters": 90112,
+      "prompt_tokens_per_epoch": 538847,
+      "target_tokens_per_epoch": 3698,
+      "seconds": 405.04
+    },
+    "whole-27": {
+      "ok": true,
+      "adapter": "whole-27",
+      "examples": 583,
+      "examples_seen": 1749,
+      "updates": 438,
+      "first_loss": 1.8481853008270264,
+      "last_loss": 0.41476818919181824,
+      "mean_loss": 0.3684201943539253,
+      "seed": 27,
+      "batch_size": 4,
+      "model_revision": "a5339a4131f135d0fdc6a5c8b5bbed2753bbe0f3",
+      "trainable_parameters": 90112,
+      "prompt_tokens_per_epoch": 532997,
+      "target_tokens_per_epoch": 3784,
+      "seconds": 401.29
+    },
+    "relay-27": {
+      "ok": true,
+      "adapter": "relay-27",
+      "examples": 583,
+      "examples_seen": 1749,
+      "updates": 438,
+      "first_loss": 1.8597050905227661,
+      "last_loss": 0.2609825134277344,
+      "mean_loss": 0.4526432179952185,
+      "seed": 27,
+      "batch_size": 4,
+      "model_revision": "a5339a4131f135d0fdc6a5c8b5bbed2753bbe0f3",
+      "trainable_parameters": 90112,
+      "prompt_tokens_per_epoch": 538847,
+      "target_tokens_per_epoch": 3698,
+      "seconds": 405.31
+    }
+  },
+  "training": {
+    "whole": {
+      "attempts": 23,
+      "modelSubmitted": 8,
+      "allFieldsExact": 1,
+      "fullSuccess": 1,
+      "decisions": 608,
+      "fieldProposals": 600,
+      "rejected": 26,
+      "changedEdits": 244,
+      "nonemptyEdits": 244,
+      "distinctEdited": 244,
+      "finalNonempty": 262,
+      "handoffs": 0,
+      "fields": 437,
+      "exactFields": 233,
+      "inferenceSeconds": 1023.3123565080003,
+      "forcedFinalSnapshots": 15,
+      "nativeValidSubmissions": 8,
+      "completePer100Decisions": 0.16447368421052633,
+      "meanExactFieldFraction": 0.5331807780320366,
+      "meanFuzzyF1": 0.5684581457297512,
+      "meanRawFuzzyF1": 0.543938348212242
+    },
+    "relay": {
+      "attempts": 23,
+      "modelSubmitted": 9,
+      "allFieldsExact": 1,
+      "fullSuccess": 1,
+      "decisions": 605,
+      "fieldProposals": 596,
+      "rejected": 26,
+      "changedEdits": 273,
+      "nonemptyEdits": 273,
+      "distinctEdited": 273,
+      "finalNonempty": 290,
+      "handoffs": 284,
+      "fields": 437,
+      "exactFields": 260,
+      "inferenceSeconds": 900.2908760459992,
+      "forcedFinalSnapshots": 14,
+      "nativeValidSubmissions": 9,
+      "completePer100Decisions": 0.1652892561983471,
+      "meanExactFieldFraction": 0.5949656750572083,
+      "meanFuzzyF1": 0.633328781399836,
+      "meanRawFuzzyF1": 0.6030673570880686
+    }
+  },
+  "matchedCounts": [
+    {
+      "caseId": 8,
+      "whole": 19,
+      "relay": 19,
+      "kept": 19
+    },
+    {
+      "caseId": 45,
+      "whole": 30,
+      "relay": 30,
+      "kept": 30
+    },
+    {
+      "caseId": 6,
+      "whole": 20,
+      "relay": 30,
+      "kept": 20
+    },
+    {
+      "caseId": 27,
+      "whole": 19,
+      "relay": 19,
+      "kept": 19
+    },
+    {
+      "caseId": 13,
+      "whole": 30,
+      "relay": 30,
+      "kept": 30
+    },
+    {
+      "caseId": 43,
+      "whole": 30,
+      "relay": 30,
+      "kept": 30
+    },
+    {
+      "caseId": 12,
+      "whole": 30,
+      "relay": 30,
+      "kept": 30
+    },
+    {
+      "caseId": 31,
+      "whole": 30,
+      "relay": 30,
+      "kept": 30
+    },
+    {
+      "caseId": 24,
+      "whole": 30,
+      "relay": 30,
+      "kept": 30
+    },
+    {
+      "caseId": 26,
+      "whole": 30,
+      "relay": 23,
+      "kept": 23
+    },
+    {
+      "caseId": 29,
+      "whole": 30,
+      "relay": 30,
+      "kept": 30
+    },
+    {
+      "caseId": 20,
+      "whole": 23,
+      "relay": 23,
+      "kept": 23
+    },
+    {
+      "caseId": 30,
+      "whole": 30,
+      "relay": 30,
+      "kept": 30
+    },
+    {
+      "caseId": 11,
+      "whole": 30,
+      "relay": 30,
+      "kept": 30
+    },
+    {
+      "caseId": 19,
+      "whole": 20,
+      "relay": 21,
+      "kept": 20
+    },
+    {
+      "caseId": 37,
+      "whole": 30,
+      "relay": 21,
+      "kept": 21
+    },
+    {
+      "caseId": 33,
+      "whole": 30,
+      "relay": 30,
+      "kept": 30
+    },
+    {
+      "caseId": 17,
+      "whole": 19,
+      "relay": 19,
+      "kept": 19
+    },
+    {
+      "caseId": 49,
+      "whole": 30,
+      "relay": 30,
+      "kept": 30
+    },
+    {
+      "caseId": 36,
+      "whole": 19,
+      "relay": 19,
+      "kept": 19
+    },
+    {
+      "caseId": 25,
+      "whole": 30,
+      "relay": 30,
+      "kept": 30
+    },
+    {
+      "caseId": 50,
+      "whole": 19,
+      "relay": 30,
+      "kept": 19
+    },
+    {
+      "caseId": 41,
+      "whole": 30,
+      "relay": 21,
+      "kept": 21
+    }
+  ],
+  "labelsPerArm": 583,
+  "evaluation": {
+    "base": {
+      "attempts": 23,
+      "modelSubmitted": 0,
+      "allFieldsExact": 0,
+      "fullSuccess": 0,
+      "decisions": 690,
+      "fieldProposals": 690,
+      "rejected": 0,
+      "changedEdits": 35,
+      "nonemptyEdits": 35,
+      "distinctEdited": 35,
+      "finalNonempty": 58,
+      "handoffs": 0,
+      "fields": 437,
+      "exactFields": 41,
+      "inferenceSeconds": 89.1569991740009,
+      "forcedFinalSnapshots": 23,
+      "nativeValidSubmissions": 0,
+      "completePer100Decisions": 0,
+      "meanExactFieldFraction": 0.09382151029748283,
+      "meanFuzzyF1": 0.09980076382627637,
+      "meanRawFuzzyF1": 0.09980076382627637
+    },
+    "whole-7": {
+      "attempts": 23,
+      "modelSubmitted": 0,
+      "allFieldsExact": 0,
+      "fullSuccess": 0,
+      "decisions": 690,
+      "fieldProposals": 690,
+      "rejected": 0,
+      "changedEdits": 24,
+      "nonemptyEdits": 24,
+      "distinctEdited": 24,
+      "finalNonempty": 46,
+      "handoffs": 0,
+      "fields": 437,
+      "exactFields": 21,
+      "inferenceSeconds": 114.67279646100195,
+      "forcedFinalSnapshots": 23,
+      "nativeValidSubmissions": 0,
+      "completePer100Decisions": 0,
+      "meanExactFieldFraction": 0.04805491990846682,
+      "meanFuzzyF1": 0.07080600218915113,
+      "meanRawFuzzyF1": 0.07080600218915113
+    },
+    "relay-7": {
+      "attempts": 23,
+      "modelSubmitted": 0,
+      "allFieldsExact": 0,
+      "fullSuccess": 0,
+      "decisions": 690,
+      "fieldProposals": 690,
+      "rejected": 60,
+      "changedEdits": 128,
+      "nonemptyEdits": 128,
+      "distinctEdited": 128,
+      "finalNonempty": 150,
+      "handoffs": 0,
+      "fields": 437,
+      "exactFields": 115,
+      "inferenceSeconds": 108.92702704400102,
+      "forcedFinalSnapshots": 23,
+      "nativeValidSubmissions": 0,
+      "completePer100Decisions": 0,
+      "meanExactFieldFraction": 0.26315789473684204,
+      "meanFuzzyF1": 0.2918975787406552,
+      "meanRawFuzzyF1": 0.2814174918303623
+    },
+    "whole-17": {
+      "attempts": 23,
+      "modelSubmitted": 2,
+      "allFieldsExact": 0,
+      "fullSuccess": 0,
+      "decisions": 668,
+      "fieldProposals": 666,
+      "rejected": 99,
+      "changedEdits": 137,
+      "nonemptyEdits": 137,
+      "distinctEdited": 137,
+      "finalNonempty": 160,
+      "handoffs": 0,
+      "fields": 437,
+      "exactFields": 135,
+      "inferenceSeconds": 104.23084850499964,
+      "forcedFinalSnapshots": 21,
+      "nativeValidSubmissions": 2,
+      "completePer100Decisions": 0,
+      "meanExactFieldFraction": 0.30892448512585813,
+      "meanFuzzyF1": 0.32122880469720005,
+      "meanRawFuzzyF1": 0.31067012869229965
+    },
+    "relay-17": {
+      "attempts": 23,
+      "modelSubmitted": 0,
+      "allFieldsExact": 0,
+      "fullSuccess": 0,
+      "decisions": 690,
+      "fieldProposals": 690,
+      "rejected": 0,
+      "changedEdits": 28,
+      "nonemptyEdits": 28,
+      "distinctEdited": 28,
+      "finalNonempty": 51,
+      "handoffs": 0,
+      "fields": 437,
+      "exactFields": 28,
+      "inferenceSeconds": 116.71824884200146,
+      "forcedFinalSnapshots": 23,
+      "nativeValidSubmissions": 0,
+      "completePer100Decisions": 0,
+      "meanExactFieldFraction": 0.06407322654462241,
+      "meanFuzzyF1": 0.0800027871778186,
+      "meanRawFuzzyF1": 0.07954512127392843
+    },
+    "whole-27": {
+      "attempts": 23,
+      "modelSubmitted": 0,
+      "allFieldsExact": 0,
+      "fullSuccess": 0,
+      "decisions": 690,
+      "fieldProposals": 690,
+      "rejected": 63,
+      "changedEdits": 71,
+      "nonemptyEdits": 71,
+      "distinctEdited": 71,
+      "finalNonempty": 92,
+      "handoffs": 0,
+      "fields": 437,
+      "exactFields": 66,
+      "inferenceSeconds": 99.76532366100324,
+      "forcedFinalSnapshots": 23,
+      "nativeValidSubmissions": 0,
+      "completePer100Decisions": 0,
+      "meanExactFieldFraction": 0.15102974828375287,
+      "meanFuzzyF1": 0.16791321368037082,
+      "meanRawFuzzyF1": 0.16516721825702985
+    },
+    "relay-27": {
+      "attempts": 23,
+      "modelSubmitted": 0,
+      "allFieldsExact": 0,
+      "fullSuccess": 0,
+      "decisions": 690,
+      "fieldProposals": 690,
+      "rejected": 17,
+      "changedEdits": 39,
+      "nonemptyEdits": 39,
+      "distinctEdited": 39,
+      "finalNonempty": 62,
+      "handoffs": 0,
+      "fields": 437,
+      "exactFields": 42,
+      "inferenceSeconds": 97.64235775199532,
+      "forcedFinalSnapshots": 23,
+      "nativeValidSubmissions": 0,
+      "completePer100Decisions": 0,
+      "meanExactFieldFraction": 0.09610983981693365,
+      "meanFuzzyF1": 0.10786944139750708,
+      "meanRawFuzzyF1": 0.10533609881839792
+    }
+  },
+  "paired": {
+    "7": {
+      "both": 0,
+      "wholeOnly": 0,
+      "relayOnly": 0,
+      "neither": 23
+    },
+    "17": {
+      "both": 0,
+      "wholeOnly": 0,
+      "relayOnly": 0,
+      "neither": 23
+    },
+    "27": {
+      "both": 0,
+      "wholeOnly": 0,
+      "relayOnly": 0,
+      "neither": 23
+    }
+  },
+  "fullCompletionPairedInference": {
+    "7": {
+      "trips": 23,
+      "wholeExact": 0,
+      "relayExact": 0,
+      "relayOnly": 0,
+      "wholeOnly": 0,
+      "difference": 0.0,
+      "simultaneousLower95": -0.1879162590617114,
+      "clearsTenPointMargin": false
+    },
+    "17": {
+      "trips": 23,
+      "wholeExact": 0,
+      "relayExact": 0,
+      "relayOnly": 0,
+      "wholeOnly": 0,
+      "difference": 0.0,
+      "simultaneousLower95": -0.1879162590617114,
+      "clearsTenPointMargin": false
+    },
+    "27": {
+      "trips": 23,
+      "wholeExact": 0,
+      "relayExact": 0,
+      "relayOnly": 0,
+      "wholeOnly": 0,
+      "difference": 0.0,
+      "simultaneousLower95": -0.1879162590617114,
+      "clearsTenPointMargin": false
+    }
+  },
+  "exactFieldFractionPairedInference": {
+    "relayMinusWhole": {
+      "difference": -0.02822273073989321,
+      "pairedApplicantPercentile95": [
+        -0.07780320366132723,
+        0.02135774218154081
+      ]
+    },
+    "wholeMinusBase": {
+      "difference": 0.07551487414187642,
+      "pairedApplicantPercentile95": [
+        0.04042715484363082,
+        0.11289092295957284
+      ]
+    },
+    "relayMinusBase": {
+      "difference": 0.04729214340198322,
+      "pairedApplicantPercentile95": [
+        0.006864988558352405,
+        0.09229595728451563
+      ]
+    }
+  },
+  "perFieldExactRates": {
+    "collection/whole": {
+      "Full Name": 0.8695652173913043,
+      "Email Address": 0.9565217391304348,
+      "Phone Number": 0.9130434782608695,
+      "Date of Birth": 0.7391304347826086,
+      "Street Address": 0.6086956521739131,
+      "City": 0.6956521739130435,
+      "State": 0.391304347826087,
+      "ZIP Code": 0.5652173913043478,
+      "Current Employer": 0.34782608695652173,
+      "Job Title": 0.391304347826087,
+      "Monthly Income (USD)": 0.391304347826087,
+      "Length of Employment": 0.34782608695652173,
+      "Preferred Move-in Date": 0.391304347826087,
+      "Preferred Lease Term": 0.34782608695652173,
+      "Maximum Monthly Rent (USD)": 0.391304347826087,
+      "Preferred Area": 0.4782608695652174,
+      "Do you have any pets?": 0.6521739130434783,
+      "If yes, please describe your pets": 0.43478260869565216,
+      "Additional Comments": 0.21739130434782608
+    },
+    "collection/relay": {
+      "Full Name": 0.8695652173913043,
+      "Email Address": 0.9130434782608695,
+      "Phone Number": 0.9130434782608695,
+      "Date of Birth": 0.7391304347826086,
+      "Street Address": 0.5652173913043478,
+      "City": 0.7391304347826086,
+      "State": 0.4782608695652174,
+      "ZIP Code": 0.6956521739130435,
+      "Current Employer": 0.43478260869565216,
+      "Job Title": 0.5217391304347826,
+      "Monthly Income (USD)": 0.4782608695652174,
+      "Length of Employment": 0.4782608695652174,
+      "Preferred Move-in Date": 0.5217391304347826,
+      "Preferred Lease Term": 0.4782608695652174,
+      "Maximum Monthly Rent (USD)": 0.5652173913043478,
+      "Preferred Area": 0.5217391304347826,
+      "Do you have any pets?": 0.6956521739130435,
+      "If yes, please describe your pets": 0.43478260869565216,
+      "Additional Comments": 0.2608695652173913
+    },
+    "evaluation/base": {
+      "Full Name": 0.391304347826087,
+      "Email Address": 0,
+      "Phone Number": 0,
+      "Date of Birth": 0,
+      "Street Address": 0,
+      "City": 0,
+      "State": 0,
+      "ZIP Code": 0,
+      "Current Employer": 0.8260869565217391,
+      "Job Title": 0,
+      "Monthly Income (USD)": 0,
+      "Length of Employment": 0,
+      "Preferred Move-in Date": 0,
+      "Preferred Lease Term": 0,
+      "Maximum Monthly Rent (USD)": 0,
+      "Preferred Area": 0,
+      "Do you have any pets?": 0.5652173913043478,
+      "If yes, please describe your pets": 0,
+      "Additional Comments": 0
+    },
+    "evaluation/whole-7": {
+      "Full Name": 0,
+      "Email Address": 0,
+      "Phone Number": 0,
+      "Date of Birth": 0,
+      "Street Address": 0,
+      "City": 0,
+      "State": 0,
+      "ZIP Code": 0,
+      "Current Employer": 0,
+      "Job Title": 0,
+      "Monthly Income (USD)": 0,
+      "Length of Employment": 0,
+      "Preferred Move-in Date": 0,
+      "Preferred Lease Term": 0,
+      "Maximum Monthly Rent (USD)": 0,
+      "Preferred Area": 0,
+      "Do you have any pets?": 0.5217391304347826,
+      "If yes, please describe your pets": 0.391304347826087,
+      "Additional Comments": 0
+    },
+    "evaluation/relay-7": {
+      "Full Name": 0.5217391304347826,
+      "Email Address": 0.4782608695652174,
+      "Phone Number": 0.4782608695652174,
+      "Date of Birth": 0.4782608695652174,
+      "Street Address": 0.4782608695652174,
+      "City": 0.21739130434782608,
+      "State": 0.17391304347826086,
+      "ZIP Code": 0.30434782608695654,
+      "Current Employer": 0.13043478260869565,
+      "Job Title": 0.043478260869565216,
+      "Monthly Income (USD)": 0.17391304347826086,
+      "Length of Employment": 0.17391304347826086,
+      "Preferred Move-in Date": 0.08695652173913043,
+      "Preferred Lease Term": 0.08695652173913043,
+      "Maximum Monthly Rent (USD)": 0.08695652173913043,
+      "Preferred Area": 0.043478260869565216,
+      "Do you have any pets?": 0.5217391304347826,
+      "If yes, please describe your pets": 0.4782608695652174,
+      "Additional Comments": 0.043478260869565216
+    },
+    "evaluation/whole-17": {
+      "Full Name": 0.782608695652174,
+      "Email Address": 0.782608695652174,
+      "Phone Number": 0.7391304347826086,
+      "Date of Birth": 0.6086956521739131,
+      "Street Address": 0.5652173913043478,
+      "City": 0.391304347826087,
+      "State": 0.043478260869565216,
+      "ZIP Code": 0.30434782608695654,
+      "Current Employer": 0.13043478260869565,
+      "Job Title": 0.043478260869565216,
+      "Monthly Income (USD)": 0.13043478260869565,
+      "Length of Employment": 0.13043478260869565,
+      "Preferred Move-in Date": 0.08695652173913043,
+      "Preferred Lease Term": 0.08695652173913043,
+      "Maximum Monthly Rent (USD)": 0.043478260869565216,
+      "Preferred Area": 0.13043478260869565,
+      "Do you have any pets?": 0.5652173913043478,
+      "If yes, please describe your pets": 0.21739130434782608,
+      "Additional Comments": 0.08695652173913043
+    },
+    "evaluation/relay-17": {
+      "Full Name": 0.043478260869565216,
+      "Email Address": 0.043478260869565216,
+      "Phone Number": 0.043478260869565216,
+      "Date of Birth": 0.043478260869565216,
+      "Street Address": 0.043478260869565216,
+      "City": 0,
+      "State": 0,
+      "ZIP Code": 0,
+      "Current Employer": 0,
+      "Job Title": 0,
+      "Monthly Income (USD)": 0,
+      "Length of Employment": 0,
+      "Preferred Move-in Date": 0,
+      "Preferred Lease Term": 0,
+      "Maximum Monthly Rent (USD)": 0,
+      "Preferred Area": 0,
+      "Do you have any pets?": 0.5652173913043478,
+      "If yes, please describe your pets": 0.43478260869565216,
+      "Additional Comments": 0
+    },
+    "evaluation/whole-27": {
+      "Full Name": 0.34782608695652173,
+      "Email Address": 0.34782608695652173,
+      "Phone Number": 0.30434782608695654,
+      "Date of Birth": 0.2608695652173913,
+      "Street Address": 0.2608695652173913,
+      "City": 0.13043478260869565,
+      "State": 0.08695652173913043,
+      "ZIP Code": 0.043478260869565216,
+      "Current Employer": 0.043478260869565216,
+      "Job Title": 0,
+      "Monthly Income (USD)": 0.08695652173913043,
+      "Length of Employment": 0.08695652173913043,
+      "Preferred Move-in Date": 0,
+      "Preferred Lease Term": 0,
+      "Maximum Monthly Rent (USD)": 0,
+      "Preferred Area": 0,
+      "Do you have any pets?": 0.5652173913043478,
+      "If yes, please describe your pets": 0.30434782608695654,
+      "Additional Comments": 0
+    },
+    "evaluation/relay-27": {
+      "Full Name": 0.08695652173913043,
+      "Email Address": 0.08695652173913043,
+      "Phone Number": 0.08695652173913043,
+      "Date of Birth": 0.08695652173913043,
+      "Street Address": 0.08695652173913043,
+      "City": 0,
+      "State": 0.043478260869565216,
+      "ZIP Code": 0,
+      "Current Employer": 0.043478260869565216,
+      "Job Title": 0,
+      "Monthly Income (USD)": 0.043478260869565216,
+      "Length of Employment": 0.043478260869565216,
+      "Preferred Move-in Date": 0,
+      "Preferred Lease Term": 0,
+      "Maximum Monthly Rent (USD)": 0,
+      "Preferred Area": 0,
+      "Do you have any pets?": 0.5652173913043478,
+      "If yes, please describe your pets": 0.6521739130434783,
+      "Additional Comments": 0
+    }
+  },
+  "collectionEffort": {
+    "whole": {
+      "sessions": 23,
+      "extraNativeEditsReplayedAtHandoffs": 0,
+      "nativeEditsReplayedDuringFinalAudit": 574,
+      "medianDistinctFieldsChanged": 8,
+      "casesWithAtLeast16DistinctFieldsChanged": 8
+    },
+    "relay": {
+      "sessions": 307,
+      "extraNativeEditsReplayedAtHandoffs": 3738,
+      "nativeEditsReplayedDuringFinalAudit": 570,
+      "medianDistinctFieldsChanged": 10,
+      "casesWithAtLeast16DistinctFieldsChanged": 11
+    }
+  },
+  "actionDiagnostics": {
+    "collect-whole": {
+      "fieldProposals": 600,
+      "changedForm": 244,
+      "consecutiveIdenticalFieldAndValue": 322,
+      "unchangedProposalsByControl": {
+        "pet_details": 123,
+        "date_of_birth": 77,
+        "current_city": 60,
+        "current_state": 58,
+        "current_zip": 21,
+        "preferred_area": 17
+      }
+    },
+    "collect-relay": {
+      "fieldProposals": 596,
+      "changedForm": 273,
+      "consecutiveIdenticalFieldAndValue": 306,
+      "unchangedProposalsByControl": {
+        "current_state": 110,
+        "pet_details": 78,
+        "date_of_birth": 51,
+        "preferred_area": 38,
+        "current_zip": 24,
+        "current_city": 21,
+        "additional_info": 1
+      }
+    },
+    "eval-base": {
+      "fieldProposals": 690,
+      "changedForm": 35,
+      "consecutiveIdenticalFieldAndValue": 587,
+      "unchangedProposalsByControl": {
+        "employer_name": 494,
+        "full_name": 161
+      }
+    },
+    "eval-whole-7": {
+      "fieldProposals": 690,
+      "changedForm": 24,
+      "consecutiveIdenticalFieldAndValue": 665,
+      "unchangedProposalsByControl": {
+        "pet_details": 666
+      }
+    },
+    "eval-relay-7": {
+      "fieldProposals": 690,
+      "changedForm": 128,
+      "consecutiveIdenticalFieldAndValue": 541,
+      "unchangedProposalsByControl": {
+        "pet_details": 341,
+        "current_state": 72,
+        "current_city": 46,
+        "preferred_move_date": 34,
+        "date_of_birth": 27,
+        "current_zip": 23,
+        "pets": 16,
+        "phone": 3
+      }
+    },
+    "eval-whole-17": {
+      "fieldProposals": 666,
+      "changedForm": 137,
+      "consecutiveIdenticalFieldAndValue": 503,
+      "unchangedProposalsByControl": {
+        "current_state": 195,
+        "pet_details": 153,
+        "date_of_birth": 108,
+        "current_city": 25,
+        "current_zip": 21,
+        "preferred_move_date": 18,
+        "preferred_area": 9
+      }
+    },
+    "eval-relay-17": {
+      "fieldProposals": 690,
+      "changedForm": 28,
+      "consecutiveIdenticalFieldAndValue": 661,
+      "unchangedProposalsByControl": {
+        "pet_details": 638,
+        "current_state": 24
+      }
+    },
+    "eval-whole-27": {
+      "fieldProposals": 690,
+      "changedForm": 71,
+      "consecutiveIdenticalFieldAndValue": 609,
+      "unchangedProposalsByControl": {
+        "pet_details": 433,
+        "current_state": 96,
+        "date_of_birth": 54,
+        "preferred_move_date": 36
+      }
+    },
+    "eval-relay-27": {
+      "fieldProposals": 690,
+      "changedForm": 39,
+      "consecutiveIdenticalFieldAndValue": 648,
+      "unchangedProposalsByControl": {
+        "pet_details": 609,
+        "current_city": 25,
+        "preferred_move_date": 17
+      }
+    }
+  }
+}
