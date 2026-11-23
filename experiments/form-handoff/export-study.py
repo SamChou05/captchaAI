@@ -5,7 +5,7 @@ import gzip
 import json
 from pathlib import Path
 import random
-from statistics import mean
+from statistics import mean, median
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -43,6 +43,29 @@ def paired_fields(evaluation, comparisons):
             delta = field_fraction(row) - field_fraction(rows[row['caseId']])
             by_case.setdefault(row['caseId'], []).append(delta)
     return case_bootstrap([mean(values) for values in by_case.values()])
+
+
+def collection_effort(source, arm, rows):
+    replayed_at_handoffs = accepted = 0
+    for case in rows:
+        raw = json.loads((source / ('collect-' + arm) / f"{case['caseId']}.json").read_text())
+        segments = sorted(raw['segments'], key=lambda segment: segment['index'])
+        if len(segments) != case['handoffs'] + 1:
+            raise ValueError('Unexpected number of saved sessions')
+        prior = 0
+        for index, segment in enumerate(segments):
+            if index:
+                replayed_at_handoffs += prior
+            prior += sum(step['accepted'] and step['action']['field'] != '$submit'
+                         for step in segment['decisions'])
+        accepted += prior
+    return {
+        'sessions': sum(row['handoffs'] + 1 for row in rows),
+        'extraNativeEditsReplayedAtHandoffs': replayed_at_handoffs,
+        'nativeEditsReplayedDuringFinalAudit': accepted,
+        'medianDistinctFieldsChanged': median(row['distinctEdited'] for row in rows),
+        'casesWithAtLeast16DistinctFieldsChanged': sum(row['distinctEdited'] >= 16 for row in rows),
+    }
 
 
 def export(source, destination):
@@ -87,6 +110,8 @@ def export(source, destination):
         'relayMinusBase': paired_fields(evaluation, [('base', b) for _, b in pairs]),
     }
     report['perFieldExactRates'] = field_means
+    report['collectionEffort'] = {arm: collection_effort(source, arm, rows)
+                                  for arm, rows in raw['perCaseTraining'].items()}
     destination.mkdir(parents=True, exist_ok=True)
     (destination / 'summary.json').write_text(json.dumps(report, indent=2) + '\n')
     records = ''.join(json.dumps(case, separators=(',', ':')) + '\n' for case in cases).encode()
