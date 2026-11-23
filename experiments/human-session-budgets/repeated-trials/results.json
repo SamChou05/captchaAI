@@ -1,0 +1,466 @@
+{
+  "sampleLockSha256": "fd407c4bdf940573a7caeee63c0199ab281ba33585953232aea95c657afcf1af",
+  "assignmentCount": 336,
+  "issuesAcrossLoadedTrials": {
+    "missing initial state": 27,
+    "no countable action": 2
+  },
+  "selectedDuplicateAudit": {
+    "symlinkVariants": 162,
+    "differentCompressedBlobs": 162,
+    "differentDecodedContents": 0,
+    "differentTimingOutcomeMetrics": 0
+  },
+  "trialLevels": {
+    "1": {
+      "firstInput": {
+        "measured": 314,
+        "missing": 22,
+        "mean": 4764.633757961784,
+        "median": 3882.0
+      },
+      "firstCaptured": {
+        "measured": 320,
+        "missing": 16,
+        "mean": 4265.696875,
+        "median": 3586.0
+      },
+      "firstGrouped": {
+        "measured": 320,
+        "missing": 16,
+        "mean": 4388.30625,
+        "median": 3680.5
+      },
+      "firstTwo": {
+        "measured": 297,
+        "missing": 39,
+        "mean": 6694.070707070707,
+        "median": 5864
+      },
+      "fullReward": {
+        "measured": 330,
+        "missing": 6,
+        "mean": 0.6484848484848484,
+        "median": 1.0,
+        "true": 214
+      },
+      "readyInFive": {
+        "measured": 324,
+        "missing": 12,
+        "mean": 0.38580246913580246,
+        "median": 0.0,
+        "true": 125
+      }
+    },
+    "2": {
+      "firstInput": {
+        "measured": 320,
+        "missing": 16,
+        "mean": 3722.309375,
+        "median": 2969.0
+      },
+      "firstCaptured": {
+        "measured": 321,
+        "missing": 15,
+        "mean": 2929.956386292835,
+        "median": 2507
+      },
+      "firstGrouped": {
+        "measured": 321,
+        "missing": 15,
+        "mean": 3065.3333333333335,
+        "median": 2613
+      },
+      "firstTwo": {
+        "measured": 306,
+        "missing": 30,
+        "mean": 5300.591503267974,
+        "median": 4648.5
+      },
+      "fullReward": {
+        "measured": 330,
+        "missing": 6,
+        "mean": 0.7454545454545455,
+        "median": 1.0,
+        "true": 246
+      },
+      "readyInFive": {
+        "measured": 322,
+        "missing": 14,
+        "mean": 0.5652173913043478,
+        "median": 1.0,
+        "true": 182
+      }
+    },
+    "5": {
+      "firstInput": {
+        "measured": 316,
+        "missing": 20,
+        "mean": 3416.6360759493673,
+        "median": 2839.0
+      },
+      "firstCaptured": {
+        "measured": 316,
+        "missing": 20,
+        "mean": 2603.1392405063293,
+        "median": 2210.5
+      },
+      "firstGrouped": {
+        "measured": 316,
+        "missing": 20,
+        "mean": 2759.3322784810125,
+        "median": 2302.5
+      },
+      "firstTwo": {
+        "measured": 300,
+        "missing": 36,
+        "mean": 4967.333333333333,
+        "median": 4659.0
+      },
+      "fullReward": {
+        "measured": 326,
+        "missing": 10,
+        "mean": 0.7638036809815951,
+        "median": 1.0,
+        "true": 249
+      },
+      "readyInFive": {
+        "measured": 320,
+        "missing": 16,
+        "mean": 0.58125,
+        "median": 1.0,
+        "true": 186
+      }
+    }
+  },
+  "pairedComparisons": {
+    "d2MinusD1": {
+      "firstInput": {
+        "allAssignments": 336,
+        "observedPairs": 309,
+        "higher": 89,
+        "lower": 220,
+        "pairedMean": -1079.2783171521035,
+        "pairedMedian": -715,
+        "equalTaskMean": -1071.287688196384,
+        "equalTaskPercentile95": [
+          -1607.1400824596476,
+          -606.4868811012196
+        ]
+      },
+      "firstCaptured": {
+        "allAssignments": 336,
+        "observedPairs": 316,
+        "higher": 81,
+        "lower": 235,
+        "pairedMean": -1353.0791139240507,
+        "pairedMedian": -988.5,
+        "equalTaskMean": -1360.1365863604995,
+        "equalTaskPercentile95": [
+          -2262.8933677330997,
+          -678.0600903978332
+        ]
+      },
+      "firstGrouped": {
+        "allAssignments": 336,
+        "observedPairs": 316,
+        "higher": 80,
+        "lower": 235,
+        "pairedMean": -1340.8101265822784,
+        "pairedMedian": -972.0,
+        "equalTaskMean": -1348.5349053505852,
+        "equalTaskPercentile95": [
+          -2256.2846660739815,
+          -676.5174713969349
+        ]
+      },
+      "firstTwo": {
+        "allAssignments": 336,
+        "observedPairs": 282,
+        "higher": 79,
+        "lower": 203,
+        "pairedMean": -1449.9219858156027,
+        "pairedMedian": -1152.5,
+        "equalTaskMean": -1465.1293889986825,
+        "equalTaskPercentile95": [
+          -2116.8209627329193,
+          -930.0388198757764
+        ]
+      },
+      "fullReward": {
+        "allAssignments": 336,
+        "observedPairs": 326,
+        "higher": 70,
+        "lower": 38,
+        "pairedMean": 0.09815950920245399,
+        "pairedMedian": 0.0,
+        "equalTaskMean": 0.09809039249372274,
+        "allAssignmentDifferenceBounds": [
+          0.07738095238095238,
+          0.1130952380952381
+        ],
+        "equalTaskPercentile95": [
+          0.0005286110744020081,
+          0.1931935817805383
+        ]
+      },
+      "readyInFive": {
+        "allAssignments": 336,
+        "observedPairs": 317,
+        "higher": 81,
+        "lower": 25,
+        "pairedMean": 0.17665615141955837,
+        "pairedMedian": 0,
+        "equalTaskMean": 0.1763668801134111,
+        "allAssignmentDifferenceBounds": [
+          0.13392857142857142,
+          0.2113095238095238
+        ],
+        "equalTaskPercentile95": [
+          0.10347261434217957,
+          0.2544241142761032
+        ]
+      }
+    },
+    "d5MinusD1": {
+      "firstInput": {
+        "allAssignments": 336,
+        "observedPairs": 305,
+        "higher": 72,
+        "lower": 233,
+        "pairedMean": -1410.0918032786885,
+        "pairedMedian": -947,
+        "equalTaskMean": -1410.703044649012,
+        "equalTaskPercentile95": [
+          -1948.2835959905728,
+          -927.3778867676938
+        ]
+      },
+      "firstCaptured": {
+        "allAssignments": 336,
+        "observedPairs": 311,
+        "higher": 65,
+        "lower": 246,
+        "pairedMean": -1659.5659163987139,
+        "pairedMedian": -1059,
+        "equalTaskMean": -1656.1777699237373,
+        "equalTaskPercentile95": [
+          -2598.9382059800664,
+          -932.6535080071943
+        ]
+      },
+      "firstGrouped": {
+        "allAssignments": 336,
+        "observedPairs": 311,
+        "higher": 66,
+        "lower": 245,
+        "pairedMean": -1621.1736334405145,
+        "pairedMedian": -1065,
+        "equalTaskMean": -1618.1465202673514,
+        "equalTaskPercentile95": [
+          -2575.9255154214084,
+          -896.7475821336286
+        ]
+      },
+      "firstTwo": {
+        "allAssignments": 336,
+        "observedPairs": 277,
+        "higher": 71,
+        "lower": 206,
+        "pairedMean": -1817.2635379061371,
+        "pairedMedian": -1264,
+        "equalTaskMean": -1828.142819108312,
+        "equalTaskPercentile95": [
+          -2546.5608797448517,
+          -1255.3956499019623
+        ]
+      },
+      "fullReward": {
+        "allAssignments": 336,
+        "observedPairs": 322,
+        "higher": 75,
+        "lower": 36,
+        "pairedMean": 0.12111801242236025,
+        "pairedMedian": 0.0,
+        "equalTaskMean": 0.12110676492412825,
+        "allAssignmentDifferenceBounds": [
+          0.08630952380952381,
+          0.13392857142857142
+        ],
+        "equalTaskPercentile95": [
+          0.015235609263533454,
+          0.223769468202917
+        ]
+      },
+      "readyInFive": {
+        "allAssignments": 336,
+        "observedPairs": 314,
+        "higher": 89,
+        "lower": 26,
+        "pairedMean": 0.20063694267515925,
+        "pairedMedian": 0.0,
+        "equalTaskMean": 0.2024167224132803,
+        "allAssignmentDifferenceBounds": [
+          0.14583333333333334,
+          0.22916666666666666
+        ],
+        "equalTaskPercentile95": [
+          0.12999222449989398,
+          0.2738697096634407
+        ]
+      }
+    }
+  },
+  "fullRewardPairSensitivity": {
+    "d2MinusD1": {
+      "allAssignments": 172,
+      "observedPairs": 167,
+      "higher": 50,
+      "lower": 117,
+      "pairedMean": -873.3592814371258,
+      "pairedMedian": -531,
+      "equalTaskMean": -1011.2530912364946
+    },
+    "d5MinusD1": {
+      "allAssignments": 170,
+      "observedPairs": 166,
+      "higher": 44,
+      "lower": 122,
+      "pairedMean": -1022.3012048192771,
+      "pairedMedian": -641.5,
+      "equalTaskMean": -939.3491326530612
+    }
+  },
+  "firstInputChangeByTask": {
+    "d2MinusD1": {
+      "choose-date-nodelay": {
+        "allAssignments": 48,
+        "observedPairs": 44,
+        "higher": 14,
+        "lower": 30,
+        "pairedMean": -260.5,
+        "pairedMedian": -287.5,
+        "equalTaskMean": -260.5
+      },
+      "click-checkboxes-large": {
+        "allAssignments": 48,
+        "observedPairs": 47,
+        "higher": 13,
+        "lower": 34,
+        "pairedMean": -821,
+        "pairedMedian": -1107,
+        "equalTaskMean": -821
+      },
+      "click-checkboxes-soft": {
+        "allAssignments": 48,
+        "observedPairs": 45,
+        "higher": 16,
+        "lower": 29,
+        "pairedMean": -1193.8444444444444,
+        "pairedMedian": -1209,
+        "equalTaskMean": -1193.8444444444444
+      },
+      "click-tab-2-hard": {
+        "allAssignments": 48,
+        "observedPairs": 44,
+        "higher": 14,
+        "lower": 30,
+        "pairedMean": -1082.909090909091,
+        "pairedMedian": -750.5,
+        "equalTaskMean": -1082.909090909091
+      },
+      "email-inbox-nl-turk": {
+        "allAssignments": 48,
+        "observedPairs": 46,
+        "higher": 10,
+        "lower": 36,
+        "pairedMean": -2189.695652173913,
+        "pairedMedian": -1560.5,
+        "equalTaskMean": -2189.695652173913
+      },
+      "enter-time": {
+        "allAssignments": 48,
+        "observedPairs": 46,
+        "higher": 8,
+        "lower": 38,
+        "pairedMean": -1017.9565217391304,
+        "pairedMedian": -644.0,
+        "equalTaskMean": -1017.9565217391304
+      },
+      "social-media": {
+        "allAssignments": 48,
+        "observedPairs": 37,
+        "higher": 14,
+        "lower": 23,
+        "pairedMean": -933.1081081081081,
+        "pairedMedian": -1340,
+        "equalTaskMean": -933.1081081081081
+      }
+    },
+    "d5MinusD1": {
+      "choose-date-nodelay": {
+        "allAssignments": 48,
+        "observedPairs": 43,
+        "higher": 8,
+        "lower": 35,
+        "pairedMean": -620.3953488372093,
+        "pairedMedian": -396,
+        "equalTaskMean": -620.3953488372093
+      },
+      "click-checkboxes-large": {
+        "allAssignments": 48,
+        "observedPairs": 47,
+        "higher": 12,
+        "lower": 35,
+        "pairedMean": -781.3617021276596,
+        "pairedMedian": -1048,
+        "equalTaskMean": -781.3617021276596
+      },
+      "click-checkboxes-soft": {
+        "allAssignments": 48,
+        "observedPairs": 45,
+        "higher": 10,
+        "lower": 35,
+        "pairedMean": -1642.0444444444445,
+        "pairedMedian": -1177,
+        "equalTaskMean": -1642.0444444444445
+      },
+      "click-tab-2-hard": {
+        "allAssignments": 48,
+        "observedPairs": 43,
+        "higher": 8,
+        "lower": 35,
+        "pairedMean": -1623.2790697674418,
+        "pairedMedian": -1149,
+        "equalTaskMean": -1623.2790697674418
+      },
+      "email-inbox-nl-turk": {
+        "allAssignments": 48,
+        "observedPairs": 45,
+        "higher": 14,
+        "lower": 31,
+        "pairedMean": -2430.911111111111,
+        "pairedMedian": -1924,
+        "equalTaskMean": -2430.911111111111
+      },
+      "enter-time": {
+        "allAssignments": 48,
+        "observedPairs": 43,
+        "higher": 6,
+        "lower": 37,
+        "pairedMean": -1323.1860465116279,
+        "pairedMedian": -819,
+        "equalTaskMean": -1323.1860465116279
+      },
+      "social-media": {
+        "allAssignments": 48,
+        "observedPairs": 39,
+        "higher": 14,
+        "lower": 25,
+        "pairedMean": -1453.7435897435898,
+        "pairedMedian": -1375,
+        "equalTaskMean": -1453.7435897435898
+      }
+    }
+  }
+}

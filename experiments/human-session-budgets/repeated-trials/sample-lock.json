@@ -1,0 +1,23 @@
+{
+  "revision": "6506e1a444f32af99c487bd59be5b925476d9108",
+  "designSha256": "ace07c215c35da852baa05a14b9efb4ade5150ee1fb5ac6fb444bfcb3e01acb4",
+  "priorAssignmentsExcluded": 681,
+  "eligibleNewAssignments": 1506,
+  "selectedAssignments": 336,
+  "byTask": {
+    "choose-date-nodelay": 48,
+    "click-checkboxes-large": 48,
+    "click-checkboxes-soft": 48,
+    "click-tab-2-hard": 48,
+    "email-inbox-nl-turk": 48,
+    "enter-time": 48,
+    "social-media": 48
+  },
+  "filesAvailable": {
+    "1": 330,
+    "2": 330,
+    "5": 326
+  },
+  "conflictingBlobsAtSameLogicalTrialInFrame": 2061,
+  "selectionSha256": "33fcfa71afd3e1ff618c62018a82be223ddd3d1a3bab560e5fedd80395016be7"
+}
