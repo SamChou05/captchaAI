@@ -24,6 +24,8 @@ The four fits used identical targets from 630 training tasks. Evaluation ranked 
 
 The human who recorded each original task had access to its full history. This study varies the history supplied to a predictor after recording. The scores concern next-element choices given human-created checkpoints. They do not measure whether a new contributor can produce that checkpoint or finish an entire task.
 
+On a stricter descriptive measure, the full-history ranker selected the recorded element at every step on 0/183 tasks from seen websites and 0/196 tasks from unseen websites. Each step was evaluated on the screen produced by the original human, even after a wrong prediction. [Per-task scores](results/task-scores.jsonl.gz)
+
 ## Run on a CPU
 
 Run from this directory with Python 3.12. The training download is approximately 5.9 GB. The local environment, dataset shards and extracted examples are excluded from Git. The release's CC BY 4.0 license is attributed to Deng et al. above.
