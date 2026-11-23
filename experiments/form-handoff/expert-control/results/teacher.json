@@ -1,0 +1,599 @@
+{
+  "designHash": "d95f088c9d1b0ee0",
+  "labelsSha256": "9c650ca62e2bf45db1fb083e89958d5bab79a0e939d3d4d9c12b66c166980715",
+  "applicants": 23,
+  "nativeSubmits": 23,
+  "fullSuccess": 23,
+  "exactFields": 437,
+  "fields": 437,
+  "uniqueActions": 450,
+  "slotsPerEpoch": 583,
+  "literalCoverage": {
+    "present": 389,
+    "absent": 48,
+    "empty": 0
+  },
+  "allTargetsLiteralApplicants": 7,
+  "literalCoverageByField": {
+    "Full Name": {
+      "present": 23,
+      "absent": 0,
+      "empty": 0
+    },
+    "Email Address": {
+      "present": 23,
+      "absent": 0,
+      "empty": 0
+    },
+    "Phone Number": {
+      "present": 22,
+      "absent": 1,
+      "empty": 0
+    },
+    "Date of Birth": {
+      "present": 13,
+      "absent": 10,
+      "empty": 0
+    },
+    "Street Address": {
+      "present": 23,
+      "absent": 0,
+      "empty": 0
+    },
+    "City": {
+      "present": 23,
+      "absent": 0,
+      "empty": 0
+    },
+    "State": {
+      "present": 23,
+      "absent": 0,
+      "empty": 0
+    },
+    "ZIP Code": {
+      "present": 22,
+      "absent": 1,
+      "empty": 0
+    },
+    "Current Employer": {
+      "present": 22,
+      "absent": 1,
+      "empty": 0
+    },
+    "Job Title": {
+      "present": 23,
+      "absent": 0,
+      "empty": 0
+    },
+    "Monthly Income (USD)": {
+      "present": 23,
+      "absent": 0,
+      "empty": 0
+    },
+    "Length of Employment": {
+      "present": 22,
+      "absent": 1,
+      "empty": 0
+    },
+    "Preferred Move-in Date": {
+      "present": 15,
+      "absent": 8,
+      "empty": 0
+    },
+    "Preferred Lease Term": {
+      "present": 18,
+      "absent": 5,
+      "empty": 0
+    },
+    "Maximum Monthly Rent (USD)": {
+      "present": 23,
+      "absent": 0,
+      "empty": 0
+    },
+    "Preferred Area": {
+      "present": 23,
+      "absent": 0,
+      "empty": 0
+    },
+    "Do you have any pets?": {
+      "present": 14,
+      "absent": 9,
+      "empty": 0
+    },
+    "If yes, please describe your pets": {
+      "present": 21,
+      "absent": 2,
+      "empty": 0
+    },
+    "Additional Comments": {
+      "present": 13,
+      "absent": 10,
+      "empty": 0
+    }
+  },
+  "perApplicant": [
+    {
+      "caseId": 8,
+      "unique": 19,
+      "original": 19,
+      "slots": 19,
+      "minCopies": 1,
+      "maxCopies": 1,
+      "submitSlots": 1,
+      "nativeSubmitted": true,
+      "fullSuccess": true,
+      "rejected": 0,
+      "effectiveEdits": 18,
+      "exactFields": 19,
+      "wrongFields": [],
+      "unrepresentable": [],
+      "literalCoverage": {
+        "present": 19,
+        "absent": 0,
+        "empty": 0
+      }
+    },
+    {
+      "caseId": 45,
+      "unique": 20,
+      "original": 30,
+      "slots": 30,
+      "minCopies": 1,
+      "maxCopies": 2,
+      "submitSlots": 1,
+      "nativeSubmitted": true,
+      "fullSuccess": true,
+      "rejected": 0,
+      "effectiveEdits": 19,
+      "exactFields": 19,
+      "wrongFields": [],
+      "unrepresentable": [],
+      "literalCoverage": {
+        "present": 15,
+        "absent": 4,
+        "empty": 0
+      }
+    },
+    {
+      "caseId": 6,
+      "unique": 20,
+      "original": 20,
+      "slots": 20,
+      "minCopies": 1,
+      "maxCopies": 1,
+      "submitSlots": 1,
+      "nativeSubmitted": true,
+      "fullSuccess": true,
+      "rejected": 0,
+      "effectiveEdits": 19,
+      "exactFields": 19,
+      "wrongFields": [],
+      "unrepresentable": [],
+      "literalCoverage": {
+        "present": 18,
+        "absent": 1,
+        "empty": 0
+      }
+    },
+    {
+      "caseId": 27,
+      "unique": 19,
+      "original": 19,
+      "slots": 19,
+      "minCopies": 1,
+      "maxCopies": 1,
+      "submitSlots": 1,
+      "nativeSubmitted": true,
+      "fullSuccess": true,
+      "rejected": 0,
+      "effectiveEdits": 18,
+      "exactFields": 19,
+      "wrongFields": [],
+      "unrepresentable": [],
+      "literalCoverage": {
+        "present": 18,
+        "absent": 1,
+        "empty": 0
+      }
+    },
+    {
+      "caseId": 13,
+      "unique": 19,
+      "original": 30,
+      "slots": 30,
+      "minCopies": 1,
+      "maxCopies": 2,
+      "submitSlots": 1,
+      "nativeSubmitted": true,
+      "fullSuccess": true,
+      "rejected": 0,
+      "effectiveEdits": 18,
+      "exactFields": 19,
+      "wrongFields": [],
+      "unrepresentable": [],
+      "literalCoverage": {
+        "present": 19,
+        "absent": 0,
+        "empty": 0
+      }
+    },
+    {
+      "caseId": 43,
+      "unique": 20,
+      "original": 30,
+      "slots": 30,
+      "minCopies": 1,
+      "maxCopies": 2,
+      "submitSlots": 2,
+      "nativeSubmitted": true,
+      "fullSuccess": true,
+      "rejected": 0,
+      "effectiveEdits": 19,
+      "exactFields": 19,
+      "wrongFields": [],
+      "unrepresentable": [],
+      "literalCoverage": {
+        "present": 13,
+        "absent": 6,
+        "empty": 0
+      }
+    },
+    {
+      "caseId": 12,
+      "unique": 20,
+      "original": 30,
+      "slots": 30,
+      "minCopies": 1,
+      "maxCopies": 2,
+      "submitSlots": 1,
+      "nativeSubmitted": true,
+      "fullSuccess": true,
+      "rejected": 0,
+      "effectiveEdits": 19,
+      "exactFields": 19,
+      "wrongFields": [],
+      "unrepresentable": [],
+      "literalCoverage": {
+        "present": 16,
+        "absent": 3,
+        "empty": 0
+      }
+    },
+    {
+      "caseId": 31,
+      "unique": 20,
+      "original": 30,
+      "slots": 30,
+      "minCopies": 1,
+      "maxCopies": 2,
+      "submitSlots": 2,
+      "nativeSubmitted": true,
+      "fullSuccess": true,
+      "rejected": 0,
+      "effectiveEdits": 19,
+      "exactFields": 19,
+      "wrongFields": [],
+      "unrepresentable": [],
+      "literalCoverage": {
+        "present": 16,
+        "absent": 3,
+        "empty": 0
+      }
+    },
+    {
+      "caseId": 24,
+      "unique": 19,
+      "original": 30,
+      "slots": 30,
+      "minCopies": 1,
+      "maxCopies": 2,
+      "submitSlots": 2,
+      "nativeSubmitted": true,
+      "fullSuccess": true,
+      "rejected": 0,
+      "effectiveEdits": 18,
+      "exactFields": 19,
+      "wrongFields": [],
+      "unrepresentable": [],
+      "literalCoverage": {
+        "present": 14,
+        "absent": 5,
+        "empty": 0
+      }
+    },
+    {
+      "caseId": 26,
+      "unique": 20,
+      "original": 23,
+      "slots": 23,
+      "minCopies": 1,
+      "maxCopies": 2,
+      "submitSlots": 1,
+      "nativeSubmitted": true,
+      "fullSuccess": true,
+      "rejected": 0,
+      "effectiveEdits": 19,
+      "exactFields": 19,
+      "wrongFields": [],
+      "unrepresentable": [],
+      "literalCoverage": {
+        "present": 17,
+        "absent": 2,
+        "empty": 0
+      }
+    },
+    {
+      "caseId": 29,
+      "unique": 20,
+      "original": 30,
+      "slots": 30,
+      "minCopies": 1,
+      "maxCopies": 2,
+      "submitSlots": 1,
+      "nativeSubmitted": true,
+      "fullSuccess": true,
+      "rejected": 0,
+      "effectiveEdits": 19,
+      "exactFields": 19,
+      "wrongFields": [],
+      "unrepresentable": [],
+      "literalCoverage": {
+        "present": 14,
+        "absent": 5,
+        "empty": 0
+      }
+    },
+    {
+      "caseId": 20,
+      "unique": 20,
+      "original": 23,
+      "slots": 23,
+      "minCopies": 1,
+      "maxCopies": 2,
+      "submitSlots": 2,
+      "nativeSubmitted": true,
+      "fullSuccess": true,
+      "rejected": 0,
+      "effectiveEdits": 19,
+      "exactFields": 19,
+      "wrongFields": [],
+      "unrepresentable": [],
+      "literalCoverage": {
+        "present": 16,
+        "absent": 3,
+        "empty": 0
+      }
+    },
+    {
+      "caseId": 30,
+      "unique": 19,
+      "original": 30,
+      "slots": 30,
+      "minCopies": 1,
+      "maxCopies": 2,
+      "submitSlots": 2,
+      "nativeSubmitted": true,
+      "fullSuccess": true,
+      "rejected": 0,
+      "effectiveEdits": 18,
+      "exactFields": 19,
+      "wrongFields": [],
+      "unrepresentable": [],
+      "literalCoverage": {
+        "present": 19,
+        "absent": 0,
+        "empty": 0
+      }
+    },
+    {
+      "caseId": 11,
+      "unique": 20,
+      "original": 30,
+      "slots": 30,
+      "minCopies": 1,
+      "maxCopies": 2,
+      "submitSlots": 1,
+      "nativeSubmitted": true,
+      "fullSuccess": true,
+      "rejected": 0,
+      "effectiveEdits": 19,
+      "exactFields": 19,
+      "wrongFields": [],
+      "unrepresentable": [],
+      "literalCoverage": {
+        "present": 16,
+        "absent": 3,
+        "empty": 0
+      }
+    },
+    {
+      "caseId": 19,
+      "unique": 20,
+      "original": 20,
+      "slots": 20,
+      "minCopies": 1,
+      "maxCopies": 1,
+      "submitSlots": 1,
+      "nativeSubmitted": true,
+      "fullSuccess": true,
+      "rejected": 0,
+      "effectiveEdits": 19,
+      "exactFields": 19,
+      "wrongFields": [],
+      "unrepresentable": [],
+      "literalCoverage": {
+        "present": 16,
+        "absent": 3,
+        "empty": 0
+      }
+    },
+    {
+      "caseId": 37,
+      "unique": 20,
+      "original": 21,
+      "slots": 21,
+      "minCopies": 1,
+      "maxCopies": 2,
+      "submitSlots": 1,
+      "nativeSubmitted": true,
+      "fullSuccess": true,
+      "rejected": 0,
+      "effectiveEdits": 19,
+      "exactFields": 19,
+      "wrongFields": [],
+      "unrepresentable": [],
+      "literalCoverage": {
+        "present": 16,
+        "absent": 3,
+        "empty": 0
+      }
+    },
+    {
+      "caseId": 33,
+      "unique": 19,
+      "original": 30,
+      "slots": 30,
+      "minCopies": 1,
+      "maxCopies": 2,
+      "submitSlots": 1,
+      "nativeSubmitted": true,
+      "fullSuccess": true,
+      "rejected": 0,
+      "effectiveEdits": 18,
+      "exactFields": 19,
+      "wrongFields": [],
+      "unrepresentable": [],
+      "literalCoverage": {
+        "present": 17,
+        "absent": 2,
+        "empty": 0
+      }
+    },
+    {
+      "caseId": 17,
+      "unique": 19,
+      "original": 19,
+      "slots": 19,
+      "minCopies": 1,
+      "maxCopies": 1,
+      "submitSlots": 1,
+      "nativeSubmitted": true,
+      "fullSuccess": true,
+      "rejected": 0,
+      "effectiveEdits": 18,
+      "exactFields": 19,
+      "wrongFields": [],
+      "unrepresentable": [],
+      "literalCoverage": {
+        "present": 19,
+        "absent": 0,
+        "empty": 0
+      }
+    },
+    {
+      "caseId": 49,
+      "unique": 20,
+      "original": 30,
+      "slots": 30,
+      "minCopies": 1,
+      "maxCopies": 2,
+      "submitSlots": 2,
+      "nativeSubmitted": true,
+      "fullSuccess": true,
+      "rejected": 0,
+      "effectiveEdits": 19,
+      "exactFields": 19,
+      "wrongFields": [],
+      "unrepresentable": [],
+      "literalCoverage": {
+        "present": 16,
+        "absent": 3,
+        "empty": 0
+      }
+    },
+    {
+      "caseId": 36,
+      "unique": 19,
+      "original": 19,
+      "slots": 19,
+      "minCopies": 1,
+      "maxCopies": 1,
+      "submitSlots": 1,
+      "nativeSubmitted": true,
+      "fullSuccess": true,
+      "rejected": 0,
+      "effectiveEdits": 18,
+      "exactFields": 19,
+      "wrongFields": [],
+      "unrepresentable": [],
+      "literalCoverage": {
+        "present": 19,
+        "absent": 0,
+        "empty": 0
+      }
+    },
+    {
+      "caseId": 25,
+      "unique": 19,
+      "original": 30,
+      "slots": 30,
+      "minCopies": 1,
+      "maxCopies": 2,
+      "submitSlots": 1,
+      "nativeSubmitted": true,
+      "fullSuccess": true,
+      "rejected": 0,
+      "effectiveEdits": 18,
+      "exactFields": 19,
+      "wrongFields": [],
+      "unrepresentable": [],
+      "literalCoverage": {
+        "present": 19,
+        "absent": 0,
+        "empty": 0
+      }
+    },
+    {
+      "caseId": 50,
+      "unique": 19,
+      "original": 19,
+      "slots": 19,
+      "minCopies": 1,
+      "maxCopies": 1,
+      "submitSlots": 1,
+      "nativeSubmitted": true,
+      "fullSuccess": true,
+      "rejected": 0,
+      "effectiveEdits": 18,
+      "exactFields": 19,
+      "wrongFields": [],
+      "unrepresentable": [],
+      "literalCoverage": {
+        "present": 18,
+        "absent": 1,
+        "empty": 0
+      }
+    },
+    {
+      "caseId": 41,
+      "unique": 20,
+      "original": 21,
+      "slots": 21,
+      "minCopies": 1,
+      "maxCopies": 2,
+      "submitSlots": 1,
+      "nativeSubmitted": true,
+      "fullSuccess": true,
+      "rejected": 0,
+      "effectiveEdits": 19,
+      "exactFields": 19,
+      "wrongFields": [],
+      "unrepresentable": [],
+      "literalCoverage": {
+        "present": 19,
+        "absent": 0,
+        "empty": 0
+      }
+    }
+  ]
+}
