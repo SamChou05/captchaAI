@@ -1,0 +1,266 @@
+{
+  "hash": "21c936033c3414ff",
+  "protocol": "rental-brief-worker-v1",
+  "lexicalHash": "84a149c4c9fcf5fb",
+  "assignedHash": "3efb562e6fb5fdf7",
+  "teacher": {
+    "ok": true,
+    "model": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+    "revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+    "device": "Apple M2 Max",
+    "max_value_tokens": 40
+  },
+  "train": [
+    8,
+    45,
+    6,
+    27,
+    13,
+    43,
+    12,
+    31,
+    24,
+    26,
+    29,
+    20,
+    30,
+    11,
+    19,
+    37,
+    33,
+    17,
+    49,
+    36,
+    25,
+    50,
+    41
+  ],
+  "primary": [
+    10,
+    28,
+    47,
+    35,
+    44,
+    42,
+    46,
+    9,
+    7,
+    21,
+    48,
+    5,
+    23,
+    22,
+    15,
+    14,
+    34,
+    18,
+    16,
+    32,
+    40,
+    38,
+    39
+  ],
+  "synthetic": [
+    {
+      "caseId": 1001,
+      "template": "applicant-email",
+      "documentHash": "c2c54ed5a79ca3a5efb55855aa14cefed7ea43babe41366f8813d7883292e677",
+      "referenceHash": "93fd07c29383339fa2f08a946c22e177bfa99ece7e61bae042d343b8132f3411"
+    },
+    {
+      "caseId": 1002,
+      "template": "intake-note",
+      "documentHash": "666160c345b461d4560197c134fd3efa06eb1d8b666a0fd2f244741ff7460950",
+      "referenceHash": "ff06c544eabda26dec36a4ee0ed5aa4a016332627702e662927ee566530f6444"
+    },
+    {
+      "caseId": 1003,
+      "template": "cover-letter",
+      "documentHash": "b4dafd1af77c43100d892fa23cffed4e7aa3557dfccdfd5547a9a67533a2f8e7",
+      "referenceHash": "36f54fdd9f75fd0d0cfba7d6096198682a5bc038741e11c745b14149b19ef07d"
+    },
+    {
+      "caseId": 1004,
+      "template": "interview",
+      "documentHash": "bb2598d0a7cf1d3a673aa7ced721847ffac3a70f2dc0e3215de71ff879d82c57",
+      "referenceHash": "1891ecede491ba60c8fc43d842e0a7d7316cda9eeaf16ac77f548bfc830364da"
+    },
+    {
+      "caseId": 1005,
+      "template": "applicant-email",
+      "documentHash": "d8968c8db6e023a1069c6f1c7d328152bd1fde263badef65477decb20de479dd",
+      "referenceHash": "018cf8fdb77900ad376ed37953776422878ba340181bef03159e724f17e46012"
+    },
+    {
+      "caseId": 1006,
+      "template": "intake-note",
+      "documentHash": "47ea7d141a9553d7a647dbd15df1dc44cc61dc1852dfb391da449275a6f1bf13",
+      "referenceHash": "bc46f03f4fc1e8bbfe1d529a33d88620f858c147bf09cacadf736a107346d0d1"
+    },
+    {
+      "caseId": 1007,
+      "template": "cover-letter",
+      "documentHash": "2e6a1d9e7cd958d4d3bad1ec2ec4c9ddb1af3e28538cdf2951c534d433aa74e0",
+      "referenceHash": "daedd91a72c9860794ca6b1329ccc925ae0f19935ea84c75fb9f71c8cea30150"
+    },
+    {
+      "caseId": 1008,
+      "template": "interview",
+      "documentHash": "fe0a0086d2b939b551d95762befeeb62bec6e7937886fead7da73ba31fc62705",
+      "referenceHash": "97c36f12033f96941d3159a57aac0b1ff7ccde905c73787a4cf4dc6310c6bf6c"
+    },
+    {
+      "caseId": 1009,
+      "template": "applicant-email",
+      "documentHash": "f7fa20b58502a909585123813fb60d714c456d28283585eda1700ec5f228830f",
+      "referenceHash": "d4fb1848ce623966ef9947620088cb7f13702e6a47f2528b69c28e810d96da4a"
+    },
+    {
+      "caseId": 1010,
+      "template": "intake-note",
+      "documentHash": "60da5855490d5c23062c0072f1b99f09bf3e44b50b15ad968c457527748075a6",
+      "referenceHash": "d5b9af032d1fc627061f360dbb4aeb8630be0584f773d3d859208137521a611b"
+    },
+    {
+      "caseId": 1011,
+      "template": "cover-letter",
+      "documentHash": "623e6d3b81f612361fc6ced204e2fb3957c5b410eade97330390179224185af4",
+      "referenceHash": "5a4a9c8c769fd603ee94d3d4a244e7c3c49c102b85c1cf9ece61215341d3be55"
+    },
+    {
+      "caseId": 1012,
+      "template": "interview",
+      "documentHash": "3520cb9c96404cc53b18b78a3d98a24ee8b2c6b37b911efc308ad5a6df4ddc72",
+      "referenceHash": "ab00565240dd5b1c380395cfe477122f23df7a7422017caee6a0e735f6470882"
+    },
+    {
+      "caseId": 1013,
+      "template": "applicant-email",
+      "documentHash": "37de6a837915d999877df3cb2a89e1414b72fa6848a7183ef4fae93a72fb5715",
+      "referenceHash": "4bd130bd806e22850a18388c0836e4144a2f5d959f61989d5574b4ccb36bc9fa"
+    },
+    {
+      "caseId": 1014,
+      "template": "intake-note",
+      "documentHash": "8d1d9f02e041442976e1537717100acd18a5f6391e23f3e23bfb7c409c4d4cfa",
+      "referenceHash": "c2b9038ecb130482f65ef75c3ab4ddea05c7f722a648ef96fe8393819bac6a1a"
+    },
+    {
+      "caseId": 1015,
+      "template": "cover-letter",
+      "documentHash": "052b7db061c204f50a08dc03849e2736ca34b5ab1c7de0a4dc4918e6531774ee",
+      "referenceHash": "e5f02f8f0ffeb2d1bc1ac1f5837cb4ed1365396420e6d1761ec992b070dfdac6"
+    },
+    {
+      "caseId": 1016,
+      "template": "interview",
+      "documentHash": "3cc69e2236fe666285ad1c7b8bff7fe9ab6b95c3062dbea6bc9b130c3e015902",
+      "referenceHash": "f0bf87b0bdde331b861abd4bd4e48b393ba8886b7efd69887f34d7d0cc2f6297"
+    },
+    {
+      "caseId": 1017,
+      "template": "applicant-email",
+      "documentHash": "16f1bc50e5a0558373fc568bffd4303cc8ec763db2e8503de38704f03a51e7c5",
+      "referenceHash": "3a960ee90bf7bad3d22b8114870cbf6b8db88d02fe19a9e647160e144116c930"
+    },
+    {
+      "caseId": 1018,
+      "template": "intake-note",
+      "documentHash": "f311443ea4947333fd2fbb934ecaf4ac7791bfab15bb128b60ea314cea61b30a",
+      "referenceHash": "d992c8ec15cc566ccc8341d64b4954be7064dd5fc2d47ae209517d86d294de27"
+    },
+    {
+      "caseId": 1019,
+      "template": "cover-letter",
+      "documentHash": "c2ab1560ad5e264c1fb44be9309fc2d8137d9440cd954470cd924fb66edebba6",
+      "referenceHash": "639f8e1bdbe6431c3e36a7f0941c4b4a08c28fb05a787562e6de93b0ca46717e"
+    },
+    {
+      "caseId": 1020,
+      "template": "interview",
+      "documentHash": "16291fb1ac01ab9b5baa76cea5fbbf8e8c2b4bfceda9d006f371742db34ac084",
+      "referenceHash": "b2a54f7d40459909e99d0533669e4605d6ad8efb84fb4781ac9ebe28f4da7601"
+    },
+    {
+      "caseId": 1021,
+      "template": "applicant-email",
+      "documentHash": "f83155d4caa595725e22f9f72ace300041af1a590a8f2a4f3e1df19bfb90c097",
+      "referenceHash": "1592e2cc01b37fff30ade9d6e97aa6e0a984f791588e08bf7e845798ddb1a21c"
+    },
+    {
+      "caseId": 1022,
+      "template": "intake-note",
+      "documentHash": "80817b6e6f9d31eb851f87ec0f71b1207931f4a0aed0b22a28109399939909c0",
+      "referenceHash": "cda2e3cc481a830875cad60d39f1d00a88d2052769d97acef3c260314e9d8326"
+    },
+    {
+      "caseId": 1023,
+      "template": "cover-letter",
+      "documentHash": "6818197850023b8a74fefe67d3b2a56b834953c947067ade1084270a24f9772a",
+      "referenceHash": "3f8f7dcd71efd51b8a3263b3f3939baaeafa39bbebed5bad340e89d48e413780"
+    },
+    {
+      "caseId": 1024,
+      "template": "interview",
+      "documentHash": "788cf49216d82b82aaf8ddd07f9e5d22c606ede5059ab58425ab1afa33155506",
+      "referenceHash": "fe0cc984df08720737d089ecd31d7d5e49a1550e3d2efdf2209fc20600f944c9"
+    }
+  ],
+  "budget": 30,
+  "batchAssignments": 3,
+  "temperature": 0,
+  "seed": 413,
+  "weights": {
+    "added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+    "chat_template.jinja": "40c21f34cf67d8c760ef72f8ad3ae5afad514299d4b06e91dd9a8d705af7b541",
+    "config.json": "574349e5a343236546fda55e4744a76e181f534182d7dc60ff1bad7e7a502849",
+    "generation_config.json": "835fffe355c9438e7a25be099b3fccaa98350b83451f9fd2d99512e74f1ade48",
+    "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+    "model.safetensors": "2a73c6c248601ab904e035548abd8e6abb65ea27dcb5f342fb0a8910eb44173f",
+    "model.safetensors.index.json": "388d811b8b7c2608dd04cce1bcb04a8bf715d19b42790894e6d3427ff429a777",
+    "special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "tokenizer_config.json": "4397cc477eb6d79715ccd2000accd6b3531928f30029665832fa1b255f24d2b9",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  "files": {
+    "design.md": "d75ff9f80de1d2ed73195951958ec277ca8baa695c2703511c414141398689f9",
+    "briefs.py": "4bee917a41d31f7d5560b27cac59b93eaffd87556d97733e6b8b91f1009821a5",
+    "worker.py": "cbd4a43493855b6879273feee3a27b79179f8f4e39ebf4c4061142d6a21acac8",
+    "run.cjs": "6447af9c8472082b0edc46f4fbf98f8b8a5635003ded8e12326d4e1c2a6ed62a",
+    "report.py": "a340653ea27941020f75c5b851a57af89c1efcfd9482219e3e5a4aedccbbeee1",
+    "flight_gate.py": "d7c03134e5cd71b4a2908f18548fa2683134be9953f30e1c05d4ee8715199577",
+    "../lock.json": "cf37650313d58ce07ab911a00872ec6a39e8c07af6b3c9b4d8327eab943b7e08",
+    "../results.json": "336254085656c70ced80fd6ffab6a191a6ba0e11099f7b93d37a72feca2ac191",
+    "../../assigned-fields/design.json": "a4a3a72be12023f0a82565adc49839126cffe12a4292b8c584b1e60a3bf919cc",
+    "../../../flight-handoff/multi-collection/verify.py": "5249fce556a08785fe978241f412d272e426d25cfc6a518148df7d2c0d822421"
+  },
+  "dependencies": {
+    "assigned-fields/design.md": "d1970ad08d48505bdfb57621e2858565fff976705811c4fdc7af28c0a102e5df",
+    "assigned-fields/run.cjs": "29081dec6f94359023ec78e91574eec0b97fac33cf8330b9388dca892ceebb4a",
+    "assigned-fields/worker.py": "fc5df0ec89834317560c95c6503b9084a5065dfc47c186fda047cf52249d6f6a",
+    "expert-control/control.cjs": "9f9b22a7884cfa33960eeb2b2e42c3ff3b53a06a235ba690094c7a05a36fa5a5",
+    "study.cjs": "168534348a41780c7d1db37abcb23309155a3a9d64dd1179270cb28c8f4ae2ed",
+    "environment.cjs": "1e85029cfcffb3772eeafd8c0ebf19aa809a74e85c94cbec81dbc298045673aa",
+    "grade.py": "ab18ec2547c1d06456e7189fd072cabbb3d365e755d72c618dbe10c8acb28092",
+    "model.py": "6dbacbfd4c3f70fe62d88d038296bfeddb080afa2a4cdf5ef9bd85f0caa54ec1",
+    "followup-cases.cjs": "d8dbae0fe9fc493384e7a13efc5545a7a01997db7e0c0893a980ea0219d0ba6a",
+    "followup-environment.cjs": "71f19028ddaaa3e1747d9c4b322dfe89f5b45ea2ba26a4a4d21b4d4c2f36e979",
+    "../flight-handoff/browser.cjs": "a2d63f647a55ff072bca959e7d8b2e8f6b13a5315a6369ef97874b7642aac0b0",
+    "../flight-handoff/language.py": "7c60b44a5e919ba154f00e54f129b2f88255886d2ded5f90d0d2e9f77d315bff",
+    "../flight-handoff/language-requirements.txt": "b391704a225476ef9fa244465d59e284081860e4dd410ee5383bf05e09440b17",
+    "../flight-handoff/package-lock.json": "c9ce940c4f114c7554783e464208317868914f7b8e132da87c05fad5535d3db9",
+    "field-briefs/design.md": "6a00fe842c5a5a3a65c693281b433856d6966a2ccb5efde99e4a8f33ce30c7fd",
+    "field-briefs/evidence.py": "5d31db76ce594885ca1b3a9da650acf98e28625458f4e925df157e0438f2f3eb",
+    "field-briefs/study.py": "aa9f024383ca343a091db71805c8be62aa934bc89a7f0fcc628d588035871962",
+    "narrative_coverage.py": "037032e2eaa14d8fe9e754b1bf0b3058c56480d7da75ee3dbc7772fceba48c12",
+    "design.json": "bdffe76e70c830aa8f3c096fdf2b1ef80d2523767a3ef4b14ff373ced688117c",
+    "assigned-fields/design.json": "a4a3a72be12023f0a82565adc49839126cffe12a4292b8c584b1e60a3bf919cc",
+    "results/qwen-pruned/design.json": "752d0d93152c0d6fdf77b42947ffbc4aea23d0c1fb4bffd620f7d60bfc3caf52"
+  },
+  "jobsSha256": "18d90e359208d64908788265be6f55068ac0eef3c0740af789764e4ecc89beea",
+  "routesSha256": "7086d7bb43ba4d9a7a887f332add34bacbf66f375623eb08ebb380a0e68ef50a",
+  "fieldSchemaSha256": "bb42a3a344ddfcf65085beaee147f07bae1f940c1aacef40fcde6f8c23177193",
+  "jobsPerArm": 470,
+  "decisionsPerArm": 893
+}
