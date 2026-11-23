@@ -1,0 +1,33 @@
+{
+  "officialLockSha256": "2a3f0fe1c8b2be1d760ae0e577ee875ac1b628e486c6afb6cfbfe17e2911e5fc",
+  "sourcesSha256": {
+    "volume.py": "ebf431f5d3defd7dc48b0049c0b3f1ac9c8d69e751716ae4e541357bdf463d39",
+    "design.md": "da84cd6f724ff1928b4a12f2ad6718ff12ccc477c59744181cef3453c03497ea"
+  },
+  "trainMembershipsSha256": {
+    "draw-7-158": "74f4bf3d637b1f26e885fcba71c44863e827c1e7a526695622be53520fad6783",
+    "draw-7-315": "941cb2fbd0b3318e2335d08dd7164012d2c485872aa1afa68a314acfc375bd79",
+    "all-630": "7530fcdb5d89d683f2d2405a8daf8d59292916393e3b90240ad307646c6a34be",
+    "draw-17-158": "ad23a9a7092e7b18a683286cbc41cde2ca550eb1f96d3b585689c909786df322",
+    "draw-17-315": "c28da045592b76e83c9d01b790e40bc9060e5e1c654f2e879ea97a654ee01997",
+    "draw-27-158": "c8c481a25166ec9e0749b3bcb20f41582e5f7824ec8dfd426e272ee69cfb4586",
+    "draw-27-315": "29c22a1641ab4b742f5be27c0fd15d08ca1cce1ea165e0933416fe3d90c2ed36"
+  },
+  "officialTasks": 177,
+  "freshTasks": 177,
+  "freshWebsites": 10,
+  "freshSelectionSha256": "2e8dd6bb9297197781d63973c72d04a89e1c1cd99509cf297e45f94512eaf868",
+  "numericalThreads": 1,
+  "boostingIterations": 75,
+  "modelSeed": 713,
+  "sizes": [
+    158,
+    315,
+    630
+  ],
+  "subsetSalts": [
+    7,
+    17,
+    27
+  ]
+}
