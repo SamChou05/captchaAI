@@ -1,0 +1,3227 @@
+{
+  "sampleLockSha256": "34aa34145640e29009a81930345cb318f2a3bb232f95f0299bb7f27b882d70d6",
+  "sampled": 491,
+  "exclusions": {
+    "missing initial state": 4,
+    "internal task identity differs": 8
+  },
+  "groups": {
+    "allUsable": {
+      "tasks": 54,
+      "episodes": 479,
+      "rawRewardOne": 457,
+      "actions": {
+        "count": 479,
+        "mean": 3.939,
+        "p10": 1.0,
+        "p50": 3.0,
+        "p90": 8.0,
+        "max": 57
+      },
+      "handoffs": {
+        "count": 479,
+        "mean": 1.305,
+        "p10": 0.0,
+        "p50": 1.0,
+        "p90": 3.0,
+        "max": 28
+      },
+      "wholeMs": {
+        "count": 479,
+        "mean": 5552.789,
+        "p10": 1431.0,
+        "p50": 4261.0,
+        "p90": 12041.8,
+        "max": 29983
+      },
+      "allChunksMs": {
+        "count": 1104,
+        "mean": 2409.226,
+        "p10": 449.2,
+        "p50": 1925.0,
+        "p90": 4964.3,
+        "max": 13874
+      },
+      "laterChunksMs": {
+        "count": 625,
+        "mean": 1688.043,
+        "p10": 313.4,
+        "p50": 1271.0,
+        "p90": 3540.0,
+        "max": 10908
+      },
+      "firstChunkMs": {
+        "count": 479,
+        "mean": 3350.228,
+        "p10": 1343.6,
+        "p50": 2847.0,
+        "p90": 5949.8,
+        "max": 13874
+      },
+      "firstCapturedMs": {
+        "count": 479,
+        "mean": 2007.038,
+        "p10": 621.2,
+        "p50": 1596.0,
+        "p90": 3944.2,
+        "max": 10067
+      },
+      "firstGroupedActionMs": {
+        "count": 479,
+        "mean": 2123.286,
+        "p10": 708.8,
+        "p50": 1729.0,
+        "p90": 4103.0,
+        "max": 10175
+      },
+      "observedTailMs": {
+        "count": 479,
+        "mean": 3.445,
+        "p10": 0.0,
+        "p50": 1.0,
+        "p90": 8.0,
+        "max": 132
+      },
+      "budgetSeconds": {
+        "3": {
+          "byOverheadSeconds": {
+            "0": {
+              "wholeWithinBudget": 172,
+              "chunksWithinBudget": 797,
+              "totalChunks": 1104,
+              "allChunksWithinBudget": 241,
+              "episodes": 479
+            },
+            "1": {
+              "wholeWithinBudget": 172,
+              "chunksWithinBudget": 696,
+              "totalChunks": 1104,
+              "allChunksWithinBudget": 222,
+              "episodes": 479
+            },
+            "2": {
+              "wholeWithinBudget": 172,
+              "chunksWithinBudget": 504,
+              "totalChunks": 1104,
+              "allChunksWithinBudget": 178,
+              "episodes": 479
+            },
+            "4": {
+              "wholeWithinBudget": 172,
+              "chunksWithinBudget": 257,
+              "totalChunks": 1104,
+              "allChunksWithinBudget": 150,
+              "episodes": 479
+            }
+          },
+          "multivisitEpisodesWhoseFirstChunkFits": 107,
+          "laterOverheadHeadroomMsGivenFirstFits": {
+            "count": 107,
+            "mean": 1087.168,
+            "p10": -814.6,
+            "p50": 1490.0,
+            "p90": 2429.6,
+            "max": 2787
+          },
+          "tasksWithAnyAllChunksFitEpisode": 50,
+          "tasksWithEveryEpisodeAllChunksFit": 6
+        },
+        "5": {
+          "byOverheadSeconds": {
+            "0": {
+              "wholeWithinBudget": 283,
+              "chunksWithinBudget": 998,
+              "totalChunks": 1104,
+              "allChunksWithinBudget": 386,
+              "episodes": 479
+            },
+            "1": {
+              "wholeWithinBudget": 283,
+              "chunksWithinBudget": 975,
+              "totalChunks": 1104,
+              "allChunksWithinBudget": 372,
+              "episodes": 479
+            },
+            "2": {
+              "wholeWithinBudget": 283,
+              "chunksWithinBudget": 939,
+              "totalChunks": 1104,
+              "allChunksWithinBudget": 355,
+              "episodes": 479
+            },
+            "4": {
+              "wholeWithinBudget": 283,
+              "chunksWithinBudget": 646,
+              "totalChunks": 1104,
+              "allChunksWithinBudget": 244,
+              "episodes": 479
+            }
+          },
+          "multivisitEpisodesWhoseFirstChunkFits": 200,
+          "laterOverheadHeadroomMsGivenFirstFits": {
+            "count": 200,
+            "mean": 2799.285,
+            "p10": 805.4,
+            "p50": 3242.0,
+            "p90": 4327.6,
+            "max": 4985
+          },
+          "tasksWithAnyAllChunksFitEpisode": 53,
+          "tasksWithEveryEpisodeAllChunksFit": 21
+        },
+        "10": {
+          "byOverheadSeconds": {
+            "0": {
+              "wholeWithinBudget": 407,
+              "chunksWithinBudget": 1095,
+              "totalChunks": 1104,
+              "allChunksWithinBudget": 470,
+              "episodes": 479
+            },
+            "1": {
+              "wholeWithinBudget": 407,
+              "chunksWithinBudget": 1093,
+              "totalChunks": 1104,
+              "allChunksWithinBudget": 468,
+              "episodes": 479
+            },
+            "2": {
+              "wholeWithinBudget": 407,
+              "chunksWithinBudget": 1088,
+              "totalChunks": 1104,
+              "allChunksWithinBudget": 464,
+              "episodes": 479
+            },
+            "4": {
+              "wholeWithinBudget": 407,
+              "chunksWithinBudget": 1078,
+              "totalChunks": 1104,
+              "allChunksWithinBudget": 454,
+              "episodes": 479
+            }
+          },
+          "multivisitEpisodesWhoseFirstChunkFits": 250,
+          "laterOverheadHeadroomMsGivenFirstFits": {
+            "count": 250,
+            "mean": 7556.032,
+            "p10": 5373.8,
+            "p50": 8097.5,
+            "p90": 9292.0,
+            "max": 9985
+          },
+          "tasksWithAnyAllChunksFitEpisode": 54,
+          "tasksWithEveryEpisodeAllChunksFit": 47
+        },
+        "15": {
+          "byOverheadSeconds": {
+            "0": {
+              "wholeWithinBudget": 452,
+              "chunksWithinBudget": 1104,
+              "totalChunks": 1104,
+              "allChunksWithinBudget": 479,
+              "episodes": 479
+            },
+            "1": {
+              "wholeWithinBudget": 452,
+              "chunksWithinBudget": 1104,
+              "totalChunks": 1104,
+              "allChunksWithinBudget": 479,
+              "episodes": 479
+            },
+            "2": {
+              "wholeWithinBudget": 452,
+              "chunksWithinBudget": 1104,
+              "totalChunks": 1104,
+              "allChunksWithinBudget": 479,
+              "episodes": 479
+            },
+            "4": {
+              "wholeWithinBudget": 452,
+              "chunksWithinBudget": 1104,
+              "totalChunks": 1104,
+              "allChunksWithinBudget": 479,
+              "episodes": 479
+            }
+          },
+          "multivisitEpisodesWhoseFirstChunkFits": 255,
+          "laterOverheadHeadroomMsGivenFirstFits": {
+            "count": 255,
+            "mean": 12559.302,
+            "p10": 10399.8,
+            "p50": 13112.0,
+            "p90": 14292.0,
+            "max": 14985
+          },
+          "tasksWithAnyAllChunksFitEpisode": 54,
+          "tasksWithEveryEpisodeAllChunksFit": 54
+        }
+      },
+      "taskBalanced": {
+        "3": {
+          "chunkFit": {
+            "rate": 0.68269,
+            "hierarchicalPercentile95": [
+              0.61633,
+              0.7437
+            ]
+          },
+          "everyChunkFits": {
+            "rate": 0.50313,
+            "hierarchicalPercentile95": [
+              0.40833,
+              0.59195
+            ]
+          },
+          "wholeFits": {
+            "rate": 0.35728,
+            "hierarchicalPercentile95": [
+              0.25807,
+              0.45602
+            ]
+          }
+        },
+        "5": {
+          "chunkFit": {
+            "rate": 0.89172,
+            "hierarchicalPercentile95": [
+              0.84782,
+              0.92926
+            ]
+          },
+          "everyChunkFits": {
+            "rate": 0.79746,
+            "hierarchicalPercentile95": [
+              0.71986,
+              0.86434
+            ]
+          },
+          "wholeFits": {
+            "rate": 0.58177,
+            "hierarchicalPercentile95": [
+              0.47743,
+              0.68115
+            ]
+          }
+        },
+        "10": {
+          "chunkFit": {
+            "rate": 0.98965,
+            "hierarchicalPercentile95": [
+              0.97685,
+              0.99815
+            ]
+          },
+          "everyChunkFits": {
+            "rate": 0.98266,
+            "hierarchicalPercentile95": [
+              0.96399,
+              0.9963
+            ]
+          },
+          "wholeFits": {
+            "rate": 0.83714,
+            "hierarchicalPercentile95": [
+              0.75432,
+              0.91137
+            ]
+          }
+        },
+        "15": {
+          "chunkFit": {
+            "rate": 1.0,
+            "hierarchicalPercentile95": [
+              1.0,
+              1.0
+            ]
+          },
+          "everyChunkFits": {
+            "rate": 1,
+            "hierarchicalPercentile95": [
+              1.0,
+              1.0
+            ]
+          },
+          "wholeFits": {
+            "rate": 0.93086,
+            "hierarchicalPercentile95": [
+              0.87726,
+              0.97438
+            ]
+          }
+        }
+      }
+    },
+    "multipleVisits": {
+      "tasks": 38,
+      "episodes": 255,
+      "rawRewardOne": 234,
+      "actions": {
+        "count": 255,
+        "mean": 6.239,
+        "p10": 3.0,
+        "p50": 4.0,
+        "p90": 11.0,
+        "max": 57
+      },
+      "handoffs": {
+        "count": 255,
+        "mean": 2.451,
+        "p10": 1.0,
+        "p50": 1.0,
+        "p90": 5.0,
+        "max": 28
+      },
+      "wholeMs": {
+        "count": 255,
+        "mean": 7942.141,
+        "p10": 3346.6,
+        "p50": 6508.0,
+        "p90": 15205.6,
+        "max": 29983
+      },
+      "allChunksMs": {
+        "count": 880,
+        "mean": 2301.416,
+        "p10": 359.6,
+        "p50": 1779.0,
+        "p90": 4828.0,
+        "max": 13874
+      },
+      "laterChunksMs": {
+        "count": 625,
+        "mean": 1688.043,
+        "p10": 313.4,
+        "p50": 1271.0,
+        "p90": 3540.0,
+        "max": 10908
+      },
+      "firstChunkMs": {
+        "count": 255,
+        "mean": 3804.78,
+        "p10": 1739.6,
+        "p50": 3280.0,
+        "p90": 6422.4,
+        "max": 13874
+      },
+      "firstCapturedMs": {
+        "count": 255,
+        "mean": 1808.957,
+        "p10": 487.4,
+        "p50": 1436.0,
+        "p90": 3533.8,
+        "max": 10067
+      },
+      "firstGroupedActionMs": {
+        "count": 255,
+        "mean": 1939.322,
+        "p10": 573.6,
+        "p50": 1519.0,
+        "p90": 3607.0,
+        "max": 10175
+      },
+      "observedTailMs": {
+        "count": 255,
+        "mean": 3.031,
+        "p10": 0.0,
+        "p50": 1.0,
+        "p90": 5.6,
+        "max": 132
+      },
+      "budgetSeconds": {
+        "3": {
+          "byOverheadSeconds": {
+            "0": {
+              "wholeWithinBudget": 22,
+              "chunksWithinBudget": 647,
+              "totalChunks": 880,
+              "allChunksWithinBudget": 91,
+              "episodes": 255
+            },
+            "1": {
+              "wholeWithinBudget": 22,
+              "chunksWithinBudget": 546,
+              "totalChunks": 880,
+              "allChunksWithinBudget": 72,
+              "episodes": 255
+            },
+            "2": {
+              "wholeWithinBudget": 22,
+              "chunksWithinBudget": 354,
+              "totalChunks": 880,
+              "allChunksWithinBudget": 28,
+              "episodes": 255
+            },
+            "4": {
+              "wholeWithinBudget": 22,
+              "chunksWithinBudget": 107,
+              "totalChunks": 880,
+              "allChunksWithinBudget": 0,
+              "episodes": 255
+            }
+          },
+          "multivisitEpisodesWhoseFirstChunkFits": 107,
+          "laterOverheadHeadroomMsGivenFirstFits": {
+            "count": 107,
+            "mean": 1087.168,
+            "p10": -814.6,
+            "p50": 1490.0,
+            "p90": 2429.6,
+            "max": 2787
+          },
+          "tasksWithAnyAllChunksFitEpisode": 31,
+          "tasksWithEveryEpisodeAllChunksFit": 5
+        },
+        "5": {
+          "byOverheadSeconds": {
+            "0": {
+              "wholeWithinBudget": 84,
+              "chunksWithinBudget": 799,
+              "totalChunks": 880,
+              "allChunksWithinBudget": 187,
+              "episodes": 255
+            },
+            "1": {
+              "wholeWithinBudget": 84,
+              "chunksWithinBudget": 776,
+              "totalChunks": 880,
+              "allChunksWithinBudget": 173,
+              "episodes": 255
+            },
+            "2": {
+              "wholeWithinBudget": 84,
+              "chunksWithinBudget": 740,
+              "totalChunks": 880,
+              "allChunksWithinBudget": 156,
+              "episodes": 255
+            },
+            "4": {
+              "wholeWithinBudget": 84,
+              "chunksWithinBudget": 447,
+              "totalChunks": 880,
+              "allChunksWithinBudget": 45,
+              "episodes": 255
+            }
+          },
+          "multivisitEpisodesWhoseFirstChunkFits": 200,
+          "laterOverheadHeadroomMsGivenFirstFits": {
+            "count": 200,
+            "mean": 2799.285,
+            "p10": 805.4,
+            "p50": 3242.0,
+            "p90": 4327.6,
+            "max": 4985
+          },
+          "tasksWithAnyAllChunksFitEpisode": 37,
+          "tasksWithEveryEpisodeAllChunksFit": 13
+        },
+        "10": {
+          "byOverheadSeconds": {
+            "0": {
+              "wholeWithinBudget": 186,
+              "chunksWithinBudget": 874,
+              "totalChunks": 880,
+              "allChunksWithinBudget": 249,
+              "episodes": 255
+            },
+            "1": {
+              "wholeWithinBudget": 186,
+              "chunksWithinBudget": 872,
+              "totalChunks": 880,
+              "allChunksWithinBudget": 247,
+              "episodes": 255
+            },
+            "2": {
+              "wholeWithinBudget": 186,
+              "chunksWithinBudget": 867,
+              "totalChunks": 880,
+              "allChunksWithinBudget": 243,
+              "episodes": 255
+            },
+            "4": {
+              "wholeWithinBudget": 186,
+              "chunksWithinBudget": 857,
+              "totalChunks": 880,
+              "allChunksWithinBudget": 233,
+              "episodes": 255
+            }
+          },
+          "multivisitEpisodesWhoseFirstChunkFits": 250,
+          "laterOverheadHeadroomMsGivenFirstFits": {
+            "count": 250,
+            "mean": 7556.032,
+            "p10": 5373.8,
+            "p50": 8097.5,
+            "p90": 9292.0,
+            "max": 9985
+          },
+          "tasksWithAnyAllChunksFitEpisode": 38,
+          "tasksWithEveryEpisodeAllChunksFit": 33
+        },
+        "15": {
+          "byOverheadSeconds": {
+            "0": {
+              "wholeWithinBudget": 228,
+              "chunksWithinBudget": 880,
+              "totalChunks": 880,
+              "allChunksWithinBudget": 255,
+              "episodes": 255
+            },
+            "1": {
+              "wholeWithinBudget": 228,
+              "chunksWithinBudget": 880,
+              "totalChunks": 880,
+              "allChunksWithinBudget": 255,
+              "episodes": 255
+            },
+            "2": {
+              "wholeWithinBudget": 228,
+              "chunksWithinBudget": 880,
+              "totalChunks": 880,
+              "allChunksWithinBudget": 255,
+              "episodes": 255
+            },
+            "4": {
+              "wholeWithinBudget": 228,
+              "chunksWithinBudget": 880,
+              "totalChunks": 880,
+              "allChunksWithinBudget": 255,
+              "episodes": 255
+            }
+          },
+          "multivisitEpisodesWhoseFirstChunkFits": 255,
+          "laterOverheadHeadroomMsGivenFirstFits": {
+            "count": 255,
+            "mean": 12559.302,
+            "p10": 10399.8,
+            "p50": 13112.0,
+            "p90": 14292.0,
+            "max": 14985
+          },
+          "tasksWithAnyAllChunksFitEpisode": 38,
+          "tasksWithEveryEpisodeAllChunksFit": 38
+        }
+      },
+      "taskBalanced": {
+        "3": {
+          "chunkFit": {
+            "rate": 0.69939,
+            "hierarchicalPercentile95": [
+              0.63306,
+              0.76162
+            ]
+          },
+          "everyChunkFits": {
+            "rate": 0.38674,
+            "hierarchicalPercentile95": [
+              0.27506,
+              0.50055
+            ]
+          },
+          "wholeFits": {
+            "rate": 0.11147,
+            "hierarchicalPercentile95": [
+              0.04336,
+              0.18859
+            ]
+          }
+        },
+        "5": {
+          "chunkFit": {
+            "rate": 0.90303,
+            "hierarchicalPercentile95": [
+              0.85946,
+              0.94151
+            ]
+          },
+          "everyChunkFits": {
+            "rate": 0.74691,
+            "hierarchicalPercentile95": [
+              0.64408,
+              0.84044
+            ]
+          },
+          "wholeFits": {
+            "rate": 0.39216,
+            "hierarchicalPercentile95": [
+              0.27448,
+              0.51147
+            ]
+          }
+        },
+        "10": {
+          "chunkFit": {
+            "rate": 0.99248,
+            "hierarchicalPercentile95": [
+              0.98079,
+              1.0
+            ]
+          },
+          "everyChunkFits": {
+            "rate": 0.98082,
+            "hierarchicalPercentile95": [
+              0.9541,
+              1.0
+            ]
+          },
+          "wholeFits": {
+            "rate": 0.75435,
+            "hierarchicalPercentile95": [
+              0.63417,
+              0.85761
+            ]
+          }
+        },
+        "15": {
+          "chunkFit": {
+            "rate": 1.0,
+            "hierarchicalPercentile95": [
+              1.0,
+              1.0
+            ]
+          },
+          "everyChunkFits": {
+            "rate": 1,
+            "hierarchicalPercentile95": [
+              1.0,
+              1.0
+            ]
+          },
+          "wholeFits": {
+            "rate": 0.88683,
+            "hierarchicalPercentile95": [
+              0.79971,
+              0.95309
+            ]
+          }
+        }
+      }
+    },
+    "atLeastSixActions": {
+      "tasks": 27,
+      "episodes": 97,
+      "rawRewardOne": 84,
+      "actions": {
+        "count": 97,
+        "mean": 10.567,
+        "p10": 6.0,
+        "p50": 8.0,
+        "p90": 15.0,
+        "max": 57
+      },
+      "handoffs": {
+        "count": 97,
+        "mean": 4.567,
+        "p10": 2.0,
+        "p50": 3.0,
+        "p90": 7.0,
+        "max": 28
+      },
+      "wholeMs": {
+        "count": 97,
+        "mean": 11279.505,
+        "p10": 5131.8,
+        "p50": 11020.0,
+        "p90": 18856.6,
+        "max": 29983
+      },
+      "allChunksMs": {
+        "count": 540,
+        "mean": 2026.133,
+        "p10": 285.4,
+        "p50": 1516.5,
+        "p90": 4448.7,
+        "max": 13874
+      },
+      "laterChunksMs": {
+        "count": 443,
+        "mean": 1643.946,
+        "p10": 206.0,
+        "p50": 1245.0,
+        "p90": 3528.8,
+        "max": 9630
+      },
+      "firstChunkMs": {
+        "count": 97,
+        "mean": 3771.588,
+        "p10": 1540.8,
+        "p50": 3208.0,
+        "p90": 7058.8,
+        "max": 13874
+      },
+      "firstCapturedMs": {
+        "count": 97,
+        "mean": 1806.278,
+        "p10": 6.0,
+        "p50": 1511.0,
+        "p90": 3520.4,
+        "max": 9686
+      },
+      "firstGroupedActionMs": {
+        "count": 97,
+        "mean": 1923.918,
+        "p10": 6.0,
+        "p50": 1607.0,
+        "p90": 3646.2,
+        "max": 9686
+      },
+      "observedTailMs": {
+        "count": 97,
+        "mean": 2.351,
+        "p10": 0.0,
+        "p50": 2.0,
+        "p90": 5.0,
+        "max": 15
+      },
+      "budgetSeconds": {
+        "3": {
+          "byOverheadSeconds": {
+            "0": {
+              "wholeWithinBudget": 2,
+              "chunksWithinBudget": 428,
+              "totalChunks": 540,
+              "allChunksWithinBudget": 32,
+              "episodes": 97
+            },
+            "1": {
+              "wholeWithinBudget": 2,
+              "chunksWithinBudget": 353,
+              "totalChunks": 540,
+              "allChunksWithinBudget": 21,
+              "episodes": 97
+            },
+            "2": {
+              "wholeWithinBudget": 2,
+              "chunksWithinBudget": 228,
+              "totalChunks": 540,
+              "allChunksWithinBudget": 3,
+              "episodes": 97
+            },
+            "4": {
+              "wholeWithinBudget": 2,
+              "chunksWithinBudget": 43,
+              "totalChunks": 540,
+              "allChunksWithinBudget": 0,
+              "episodes": 97
+            }
+          },
+          "multivisitEpisodesWhoseFirstChunkFits": 43,
+          "laterOverheadHeadroomMsGivenFirstFits": {
+            "count": 43,
+            "mean": 367.977,
+            "p10": -2134.2,
+            "p50": 984.0,
+            "p90": 1830.0,
+            "max": 2416
+          },
+          "tasksWithAnyAllChunksFitEpisode": 16,
+          "tasksWithEveryEpisodeAllChunksFit": 5
+        },
+        "5": {
+          "byOverheadSeconds": {
+            "0": {
+              "wholeWithinBudget": 8,
+              "chunksWithinBudget": 497,
+              "totalChunks": 540,
+              "allChunksWithinBudget": 64,
+              "episodes": 97
+            },
+            "1": {
+              "wholeWithinBudget": 8,
+              "chunksWithinBudget": 483,
+              "totalChunks": 540,
+              "allChunksWithinBudget": 56,
+              "episodes": 97
+            },
+            "2": {
+              "wholeWithinBudget": 8,
+              "chunksWithinBudget": 459,
+              "totalChunks": 540,
+              "allChunksWithinBudget": 48,
+              "episodes": 97
+            },
+            "4": {
+              "wholeWithinBudget": 8,
+              "chunksWithinBudget": 259,
+              "totalChunks": 540,
+              "allChunksWithinBudget": 3,
+              "episodes": 97
+            }
+          },
+          "multivisitEpisodesWhoseFirstChunkFits": 74,
+          "laterOverheadHeadroomMsGivenFirstFits": {
+            "count": 74,
+            "mean": 1988.824,
+            "p10": -1033.8,
+            "p50": 2553.5,
+            "p90": 3699.6,
+            "max": 4416
+          },
+          "tasksWithAnyAllChunksFitEpisode": 22,
+          "tasksWithEveryEpisodeAllChunksFit": 13
+        },
+        "10": {
+          "byOverheadSeconds": {
+            "0": {
+              "wholeWithinBudget": 43,
+              "chunksWithinBudget": 538,
+              "totalChunks": 540,
+              "allChunksWithinBudget": 95,
+              "episodes": 97
+            },
+            "1": {
+              "wholeWithinBudget": 43,
+              "chunksWithinBudget": 536,
+              "totalChunks": 540,
+              "allChunksWithinBudget": 93,
+              "episodes": 97
+            },
+            "2": {
+              "wholeWithinBudget": 43,
+              "chunksWithinBudget": 532,
+              "totalChunks": 540,
+              "allChunksWithinBudget": 90,
+              "episodes": 97
+            },
+            "4": {
+              "wholeWithinBudget": 43,
+              "chunksWithinBudget": 524,
+              "totalChunks": 540,
+              "allChunksWithinBudget": 82,
+              "episodes": 97
+            }
+          },
+          "multivisitEpisodesWhoseFirstChunkFits": 95,
+          "laterOverheadHeadroomMsGivenFirstFits": {
+            "count": 95,
+            "mean": 6699.863,
+            "p10": 3500.6,
+            "p50": 7393.0,
+            "p90": 8637.4,
+            "max": 9416
+          },
+          "tasksWithAnyAllChunksFitEpisode": 27,
+          "tasksWithEveryEpisodeAllChunksFit": 25
+        },
+        "15": {
+          "byOverheadSeconds": {
+            "0": {
+              "wholeWithinBudget": 73,
+              "chunksWithinBudget": 540,
+              "totalChunks": 540,
+              "allChunksWithinBudget": 97,
+              "episodes": 97
+            },
+            "1": {
+              "wholeWithinBudget": 73,
+              "chunksWithinBudget": 540,
+              "totalChunks": 540,
+              "allChunksWithinBudget": 97,
+              "episodes": 97
+            },
+            "2": {
+              "wholeWithinBudget": 73,
+              "chunksWithinBudget": 540,
+              "totalChunks": 540,
+              "allChunksWithinBudget": 97,
+              "episodes": 97
+            },
+            "4": {
+              "wholeWithinBudget": 73,
+              "chunksWithinBudget": 540,
+              "totalChunks": 540,
+              "allChunksWithinBudget": 97,
+              "episodes": 97
+            }
+          },
+          "multivisitEpisodesWhoseFirstChunkFits": 97,
+          "laterOverheadHeadroomMsGivenFirstFits": {
+            "count": 97,
+            "mean": 11693.113,
+            "p10": 8542.4,
+            "p50": 12345.0,
+            "p90": 13636.6,
+            "max": 14416
+          },
+          "tasksWithAnyAllChunksFitEpisode": 27,
+          "tasksWithEveryEpisodeAllChunksFit": 27
+        }
+      },
+      "taskBalanced": {
+        "3": {
+          "chunkFit": {
+            "rate": 0.77366,
+            "hierarchicalPercentile95": [
+              0.70338,
+              0.84172
+            ]
+          },
+          "everyChunkFits": {
+            "rate": 0.35617,
+            "hierarchicalPercentile95": [
+              0.20154,
+              0.52222
+            ]
+          },
+          "wholeFits": {
+            "rate": 0.05556,
+            "hierarchicalPercentile95": [
+              0.0,
+              0.14815
+            ]
+          }
+        },
+        "5": {
+          "chunkFit": {
+            "rate": 0.90616,
+            "hierarchicalPercentile95": [
+              0.84919,
+              0.9522
+            ]
+          },
+          "everyChunkFits": {
+            "rate": 0.68748,
+            "hierarchicalPercentile95": [
+              0.53131,
+              0.82359
+            ]
+          },
+          "wholeFits": {
+            "rate": 0.15741,
+            "hierarchicalPercentile95": [
+              0.03704,
+              0.30556
+            ]
+          }
+        },
+        "10": {
+          "chunkFit": {
+            "rate": 0.99744,
+            "hierarchicalPercentile95": [
+              0.99136,
+              1.0
+            ]
+          },
+          "everyChunkFits": {
+            "rate": 0.9873,
+            "hierarchicalPercentile95": [
+              0.95767,
+              1.0
+            ]
+          },
+          "wholeFits": {
+            "rate": 0.53862,
+            "hierarchicalPercentile95": [
+              0.37615,
+              0.69449
+            ]
+          }
+        },
+        "15": {
+          "chunkFit": {
+            "rate": 1.0,
+            "hierarchicalPercentile95": [
+              1.0,
+              1.0
+            ]
+          },
+          "everyChunkFits": {
+            "rate": 1,
+            "hierarchicalPercentile95": [
+              1.0,
+              1.0
+            ]
+          },
+          "wholeFits": {
+            "rate": 0.74343,
+            "hierarchicalPercentile95": [
+              0.59347,
+              0.87685
+            ]
+          }
+        }
+      }
+    }
+  },
+  "byTask": {
+    "book-flight-nodelay": {
+      "sampled": 1,
+      "usable": 1,
+      "rawRewardOne": 1,
+      "multipleVisits": 1,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 6,
+          "totalChunks": 8,
+          "allChunksWithinBudget": 0,
+          "episodes": 1
+        },
+        "5": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 7,
+          "totalChunks": 8,
+          "allChunksWithinBudget": 0,
+          "episodes": 1
+        },
+        "10": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 8,
+          "totalChunks": 8,
+          "allChunksWithinBudget": 1,
+          "episodes": 1
+        },
+        "15": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 8,
+          "totalChunks": 8,
+          "allChunksWithinBudget": 1,
+          "episodes": 1
+        }
+      }
+    },
+    "choose-date-easy": {
+      "sampled": 10,
+      "usable": 10,
+      "rawRewardOne": 10,
+      "multipleVisits": 10,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 13,
+          "totalChunks": 21,
+          "allChunksWithinBudget": 2,
+          "episodes": 10
+        },
+        "5": {
+          "wholeWithinBudget": 7,
+          "chunksWithinBudget": 20,
+          "totalChunks": 21,
+          "allChunksWithinBudget": 9,
+          "episodes": 10
+        },
+        "10": {
+          "wholeWithinBudget": 10,
+          "chunksWithinBudget": 21,
+          "totalChunks": 21,
+          "allChunksWithinBudget": 10,
+          "episodes": 10
+        },
+        "15": {
+          "wholeWithinBudget": 10,
+          "chunksWithinBudget": 21,
+          "totalChunks": 21,
+          "allChunksWithinBudget": 10,
+          "episodes": 10
+        }
+      }
+    },
+    "choose-date-medium": {
+      "sampled": 10,
+      "usable": 10,
+      "rawRewardOne": 10,
+      "multipleVisits": 10,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 12,
+          "totalChunks": 23,
+          "allChunksWithinBudget": 2,
+          "episodes": 10
+        },
+        "5": {
+          "wholeWithinBudget": 5,
+          "chunksWithinBudget": 20,
+          "totalChunks": 23,
+          "allChunksWithinBudget": 8,
+          "episodes": 10
+        },
+        "10": {
+          "wholeWithinBudget": 9,
+          "chunksWithinBudget": 23,
+          "totalChunks": 23,
+          "allChunksWithinBudget": 10,
+          "episodes": 10
+        },
+        "15": {
+          "wholeWithinBudget": 9,
+          "chunksWithinBudget": 23,
+          "totalChunks": 23,
+          "allChunksWithinBudget": 10,
+          "episodes": 10
+        }
+      }
+    },
+    "choose-date-nodelay": {
+      "sampled": 10,
+      "usable": 10,
+      "rawRewardOne": 8,
+      "multipleVisits": 10,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 29,
+          "totalChunks": 42,
+          "allChunksWithinBudget": 2,
+          "episodes": 10
+        },
+        "5": {
+          "wholeWithinBudget": 2,
+          "chunksWithinBudget": 36,
+          "totalChunks": 42,
+          "allChunksWithinBudget": 5,
+          "episodes": 10
+        },
+        "10": {
+          "wholeWithinBudget": 4,
+          "chunksWithinBudget": 42,
+          "totalChunks": 42,
+          "allChunksWithinBudget": 10,
+          "episodes": 10
+        },
+        "15": {
+          "wholeWithinBudget": 9,
+          "chunksWithinBudget": 42,
+          "totalChunks": 42,
+          "allChunksWithinBudget": 10,
+          "episodes": 10
+        }
+      }
+    },
+    "choose-list": {
+      "sampled": 10,
+      "usable": 10,
+      "rawRewardOne": 10,
+      "multipleVisits": 9,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 3,
+          "chunksWithinBudget": 14,
+          "totalChunks": 18,
+          "allChunksWithinBudget": 5,
+          "episodes": 9
+        },
+        "5": {
+          "wholeWithinBudget": 8,
+          "chunksWithinBudget": 18,
+          "totalChunks": 18,
+          "allChunksWithinBudget": 9,
+          "episodes": 9
+        },
+        "10": {
+          "wholeWithinBudget": 9,
+          "chunksWithinBudget": 18,
+          "totalChunks": 18,
+          "allChunksWithinBudget": 9,
+          "episodes": 9
+        },
+        "15": {
+          "wholeWithinBudget": 9,
+          "chunksWithinBudget": 18,
+          "totalChunks": 18,
+          "allChunksWithinBudget": 9,
+          "episodes": 9
+        }
+      }
+    },
+    "click-button": {
+      "sampled": 10,
+      "usable": 10,
+      "rawRewardOne": 10,
+      "multipleVisits": 0,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "5": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "10": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "15": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        }
+      }
+    },
+    "click-button-sequence": {
+      "sampled": 8,
+      "usable": 8,
+      "rawRewardOne": 8,
+      "multipleVisits": 1,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 1,
+          "chunksWithinBudget": 2,
+          "totalChunks": 2,
+          "allChunksWithinBudget": 1,
+          "episodes": 1
+        },
+        "5": {
+          "wholeWithinBudget": 1,
+          "chunksWithinBudget": 2,
+          "totalChunks": 2,
+          "allChunksWithinBudget": 1,
+          "episodes": 1
+        },
+        "10": {
+          "wholeWithinBudget": 1,
+          "chunksWithinBudget": 2,
+          "totalChunks": 2,
+          "allChunksWithinBudget": 1,
+          "episodes": 1
+        },
+        "15": {
+          "wholeWithinBudget": 1,
+          "chunksWithinBudget": 2,
+          "totalChunks": 2,
+          "allChunksWithinBudget": 1,
+          "episodes": 1
+        }
+      }
+    },
+    "click-checkboxes": {
+      "sampled": 10,
+      "usable": 10,
+      "rawRewardOne": 10,
+      "multipleVisits": 6,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 15,
+          "totalChunks": 19,
+          "allChunksWithinBudget": 2,
+          "episodes": 6
+        },
+        "5": {
+          "wholeWithinBudget": 1,
+          "chunksWithinBudget": 19,
+          "totalChunks": 19,
+          "allChunksWithinBudget": 6,
+          "episodes": 6
+        },
+        "10": {
+          "wholeWithinBudget": 6,
+          "chunksWithinBudget": 19,
+          "totalChunks": 19,
+          "allChunksWithinBudget": 6,
+          "episodes": 6
+        },
+        "15": {
+          "wholeWithinBudget": 6,
+          "chunksWithinBudget": 19,
+          "totalChunks": 19,
+          "allChunksWithinBudget": 6,
+          "episodes": 6
+        }
+      }
+    },
+    "click-checkboxes-large": {
+      "sampled": 10,
+      "usable": 10,
+      "rawRewardOne": 2,
+      "multipleVisits": 10,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 30,
+          "totalChunks": 52,
+          "allChunksWithinBudget": 2,
+          "episodes": 10
+        },
+        "5": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 44,
+          "totalChunks": 52,
+          "allChunksWithinBudget": 5,
+          "episodes": 10
+        },
+        "10": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 51,
+          "totalChunks": 52,
+          "allChunksWithinBudget": 9,
+          "episodes": 10
+        },
+        "15": {
+          "wholeWithinBudget": 3,
+          "chunksWithinBudget": 52,
+          "totalChunks": 52,
+          "allChunksWithinBudget": 10,
+          "episodes": 10
+        }
+      }
+    },
+    "click-checkboxes-soft": {
+      "sampled": 10,
+      "usable": 10,
+      "rawRewardOne": 7,
+      "multipleVisits": 9,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 10,
+          "totalChunks": 22,
+          "allChunksWithinBudget": 0,
+          "episodes": 9
+        },
+        "5": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 13,
+          "totalChunks": 22,
+          "allChunksWithinBudget": 1,
+          "episodes": 9
+        },
+        "10": {
+          "wholeWithinBudget": 3,
+          "chunksWithinBudget": 21,
+          "totalChunks": 22,
+          "allChunksWithinBudget": 8,
+          "episodes": 9
+        },
+        "15": {
+          "wholeWithinBudget": 8,
+          "chunksWithinBudget": 22,
+          "totalChunks": 22,
+          "allChunksWithinBudget": 9,
+          "episodes": 9
+        }
+      }
+    },
+    "click-checkboxes-transfer": {
+      "sampled": 8,
+      "usable": 8,
+      "rawRewardOne": 8,
+      "multipleVisits": 5,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 13,
+          "totalChunks": 15,
+          "allChunksWithinBudget": 3,
+          "episodes": 5
+        },
+        "5": {
+          "wholeWithinBudget": 3,
+          "chunksWithinBudget": 15,
+          "totalChunks": 15,
+          "allChunksWithinBudget": 5,
+          "episodes": 5
+        },
+        "10": {
+          "wholeWithinBudget": 5,
+          "chunksWithinBudget": 15,
+          "totalChunks": 15,
+          "allChunksWithinBudget": 5,
+          "episodes": 5
+        },
+        "15": {
+          "wholeWithinBudget": 5,
+          "chunksWithinBudget": 15,
+          "totalChunks": 15,
+          "allChunksWithinBudget": 5,
+          "episodes": 5
+        }
+      }
+    },
+    "click-collapsible": {
+      "sampled": 10,
+      "usable": 10,
+      "rawRewardOne": 10,
+      "multipleVisits": 0,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "5": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "10": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "15": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        }
+      }
+    },
+    "click-collapsible-2-nodelay": {
+      "sampled": 8,
+      "usable": 8,
+      "rawRewardOne": 8,
+      "multipleVisits": 7,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 1,
+          "chunksWithinBudget": 9,
+          "totalChunks": 15,
+          "allChunksWithinBudget": 3,
+          "episodes": 7
+        },
+        "5": {
+          "wholeWithinBudget": 2,
+          "chunksWithinBudget": 14,
+          "totalChunks": 15,
+          "allChunksWithinBudget": 6,
+          "episodes": 7
+        },
+        "10": {
+          "wholeWithinBudget": 7,
+          "chunksWithinBudget": 15,
+          "totalChunks": 15,
+          "allChunksWithinBudget": 7,
+          "episodes": 7
+        },
+        "15": {
+          "wholeWithinBudget": 7,
+          "chunksWithinBudget": 15,
+          "totalChunks": 15,
+          "allChunksWithinBudget": 7,
+          "episodes": 7
+        }
+      }
+    },
+    "click-collapsible-nodelay": {
+      "sampled": 8,
+      "usable": 7,
+      "rawRewardOne": 7,
+      "multipleVisits": 2,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 1,
+          "chunksWithinBudget": 5,
+          "totalChunks": 5,
+          "allChunksWithinBudget": 2,
+          "episodes": 2
+        },
+        "5": {
+          "wholeWithinBudget": 2,
+          "chunksWithinBudget": 5,
+          "totalChunks": 5,
+          "allChunksWithinBudget": 2,
+          "episodes": 2
+        },
+        "10": {
+          "wholeWithinBudget": 2,
+          "chunksWithinBudget": 5,
+          "totalChunks": 5,
+          "allChunksWithinBudget": 2,
+          "episodes": 2
+        },
+        "15": {
+          "wholeWithinBudget": 2,
+          "chunksWithinBudget": 5,
+          "totalChunks": 5,
+          "allChunksWithinBudget": 2,
+          "episodes": 2
+        }
+      }
+    },
+    "click-color": {
+      "sampled": 8,
+      "usable": 8,
+      "rawRewardOne": 8,
+      "multipleVisits": 0,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "5": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "10": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "15": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        }
+      }
+    },
+    "click-dialog": {
+      "sampled": 10,
+      "usable": 10,
+      "rawRewardOne": 10,
+      "multipleVisits": 0,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "5": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "10": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "15": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        }
+      }
+    },
+    "click-dialog-2": {
+      "sampled": 10,
+      "usable": 10,
+      "rawRewardOne": 10,
+      "multipleVisits": 0,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "5": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "10": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "15": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        }
+      }
+    },
+    "click-link": {
+      "sampled": 10,
+      "usable": 10,
+      "rawRewardOne": 10,
+      "multipleVisits": 0,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "5": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "10": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "15": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        }
+      }
+    },
+    "click-menu": {
+      "sampled": 10,
+      "usable": 10,
+      "rawRewardOne": 10,
+      "multipleVisits": 0,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "5": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "10": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "15": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        }
+      }
+    },
+    "click-option": {
+      "sampled": 10,
+      "usable": 10,
+      "rawRewardOne": 10,
+      "multipleVisits": 3,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 2,
+          "chunksWithinBudget": 7,
+          "totalChunks": 7,
+          "allChunksWithinBudget": 3,
+          "episodes": 3
+        },
+        "5": {
+          "wholeWithinBudget": 3,
+          "chunksWithinBudget": 7,
+          "totalChunks": 7,
+          "allChunksWithinBudget": 3,
+          "episodes": 3
+        },
+        "10": {
+          "wholeWithinBudget": 3,
+          "chunksWithinBudget": 7,
+          "totalChunks": 7,
+          "allChunksWithinBudget": 3,
+          "episodes": 3
+        },
+        "15": {
+          "wholeWithinBudget": 3,
+          "chunksWithinBudget": 7,
+          "totalChunks": 7,
+          "allChunksWithinBudget": 3,
+          "episodes": 3
+        }
+      }
+    },
+    "click-pie": {
+      "sampled": 10,
+      "usable": 10,
+      "rawRewardOne": 10,
+      "multipleVisits": 2,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 1,
+          "totalChunks": 4,
+          "allChunksWithinBudget": 0,
+          "episodes": 2
+        },
+        "5": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 3,
+          "totalChunks": 4,
+          "allChunksWithinBudget": 1,
+          "episodes": 2
+        },
+        "10": {
+          "wholeWithinBudget": 2,
+          "chunksWithinBudget": 4,
+          "totalChunks": 4,
+          "allChunksWithinBudget": 2,
+          "episodes": 2
+        },
+        "15": {
+          "wholeWithinBudget": 2,
+          "chunksWithinBudget": 4,
+          "totalChunks": 4,
+          "allChunksWithinBudget": 2,
+          "episodes": 2
+        }
+      }
+    },
+    "click-pie-nodelay": {
+      "sampled": 8,
+      "usable": 7,
+      "rawRewardOne": 7,
+      "multipleVisits": 0,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "5": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "10": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "15": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        }
+      }
+    },
+    "click-scroll-list": {
+      "sampled": 10,
+      "usable": 10,
+      "rawRewardOne": 10,
+      "multipleVisits": 7,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 1,
+          "chunksWithinBudget": 17,
+          "totalChunks": 23,
+          "allChunksWithinBudget": 2,
+          "episodes": 7
+        },
+        "5": {
+          "wholeWithinBudget": 2,
+          "chunksWithinBudget": 21,
+          "totalChunks": 23,
+          "allChunksWithinBudget": 5,
+          "episodes": 7
+        },
+        "10": {
+          "wholeWithinBudget": 6,
+          "chunksWithinBudget": 23,
+          "totalChunks": 23,
+          "allChunksWithinBudget": 7,
+          "episodes": 7
+        },
+        "15": {
+          "wholeWithinBudget": 7,
+          "chunksWithinBudget": 23,
+          "totalChunks": 23,
+          "allChunksWithinBudget": 7,
+          "episodes": 7
+        }
+      }
+    },
+    "click-shades": {
+      "sampled": 8,
+      "usable": 8,
+      "rawRewardOne": 8,
+      "multipleVisits": 8,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 26,
+          "totalChunks": 26,
+          "allChunksWithinBudget": 8,
+          "episodes": 8
+        },
+        "5": {
+          "wholeWithinBudget": 3,
+          "chunksWithinBudget": 26,
+          "totalChunks": 26,
+          "allChunksWithinBudget": 8,
+          "episodes": 8
+        },
+        "10": {
+          "wholeWithinBudget": 8,
+          "chunksWithinBudget": 26,
+          "totalChunks": 26,
+          "allChunksWithinBudget": 8,
+          "episodes": 8
+        },
+        "15": {
+          "wholeWithinBudget": 8,
+          "chunksWithinBudget": 26,
+          "totalChunks": 26,
+          "allChunksWithinBudget": 8,
+          "episodes": 8
+        }
+      }
+    },
+    "click-shape": {
+      "sampled": 8,
+      "usable": 8,
+      "rawRewardOne": 8,
+      "multipleVisits": 0,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "5": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "10": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "15": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        }
+      }
+    },
+    "click-tab": {
+      "sampled": 10,
+      "usable": 10,
+      "rawRewardOne": 10,
+      "multipleVisits": 0,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "5": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "10": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "15": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        }
+      }
+    },
+    "click-tab-2": {
+      "sampled": 10,
+      "usable": 10,
+      "rawRewardOne": 10,
+      "multipleVisits": 4,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 6,
+          "totalChunks": 9,
+          "allChunksWithinBudget": 1,
+          "episodes": 4
+        },
+        "5": {
+          "wholeWithinBudget": 2,
+          "chunksWithinBudget": 8,
+          "totalChunks": 9,
+          "allChunksWithinBudget": 3,
+          "episodes": 4
+        },
+        "10": {
+          "wholeWithinBudget": 4,
+          "chunksWithinBudget": 9,
+          "totalChunks": 9,
+          "allChunksWithinBudget": 4,
+          "episodes": 4
+        },
+        "15": {
+          "wholeWithinBudget": 4,
+          "chunksWithinBudget": 9,
+          "totalChunks": 9,
+          "allChunksWithinBudget": 4,
+          "episodes": 4
+        }
+      }
+    },
+    "click-tab-2-hard": {
+      "sampled": 10,
+      "usable": 9,
+      "rawRewardOne": 8,
+      "multipleVisits": 7,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 10,
+          "totalChunks": 18,
+          "allChunksWithinBudget": 1,
+          "episodes": 7
+        },
+        "5": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 17,
+          "totalChunks": 18,
+          "allChunksWithinBudget": 6,
+          "episodes": 7
+        },
+        "10": {
+          "wholeWithinBudget": 6,
+          "chunksWithinBudget": 18,
+          "totalChunks": 18,
+          "allChunksWithinBudget": 7,
+          "episodes": 7
+        },
+        "15": {
+          "wholeWithinBudget": 6,
+          "chunksWithinBudget": 18,
+          "totalChunks": 18,
+          "allChunksWithinBudget": 7,
+          "episodes": 7
+        }
+      }
+    },
+    "click-test": {
+      "sampled": 8,
+      "usable": 8,
+      "rawRewardOne": 8,
+      "multipleVisits": 0,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "5": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "10": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "15": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        }
+      }
+    },
+    "click-test-2": {
+      "sampled": 8,
+      "usable": 8,
+      "rawRewardOne": 8,
+      "multipleVisits": 0,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "5": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "10": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "15": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        }
+      }
+    },
+    "click-widget": {
+      "sampled": 10,
+      "usable": 10,
+      "rawRewardOne": 10,
+      "multipleVisits": 1,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 1,
+          "totalChunks": 2,
+          "allChunksWithinBudget": 0,
+          "episodes": 1
+        },
+        "5": {
+          "wholeWithinBudget": 1,
+          "chunksWithinBudget": 2,
+          "totalChunks": 2,
+          "allChunksWithinBudget": 1,
+          "episodes": 1
+        },
+        "10": {
+          "wholeWithinBudget": 1,
+          "chunksWithinBudget": 2,
+          "totalChunks": 2,
+          "allChunksWithinBudget": 1,
+          "episodes": 1
+        },
+        "15": {
+          "wholeWithinBudget": 1,
+          "chunksWithinBudget": 2,
+          "totalChunks": 2,
+          "allChunksWithinBudget": 1,
+          "episodes": 1
+        }
+      }
+    },
+    "count-shape": {
+      "sampled": 8,
+      "usable": 8,
+      "rawRewardOne": 8,
+      "multipleVisits": 0,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "5": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "10": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "15": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        }
+      }
+    },
+    "email-inbox": {
+      "sampled": 10,
+      "usable": 10,
+      "rawRewardOne": 10,
+      "multipleVisits": 5,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 23,
+          "totalChunks": 32,
+          "allChunksWithinBudget": 0,
+          "episodes": 5
+        },
+        "5": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 28,
+          "totalChunks": 32,
+          "allChunksWithinBudget": 2,
+          "episodes": 5
+        },
+        "10": {
+          "wholeWithinBudget": 2,
+          "chunksWithinBudget": 32,
+          "totalChunks": 32,
+          "allChunksWithinBudget": 5,
+          "episodes": 5
+        },
+        "15": {
+          "wholeWithinBudget": 2,
+          "chunksWithinBudget": 32,
+          "totalChunks": 32,
+          "allChunksWithinBudget": 5,
+          "episodes": 5
+        }
+      }
+    },
+    "email-inbox-forward-nl-turk": {
+      "sampled": 8,
+      "usable": 0,
+      "rawRewardOne": 0,
+      "multipleVisits": 0,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "5": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "10": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "15": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        }
+      }
+    },
+    "email-inbox-nl-turk": {
+      "sampled": 10,
+      "usable": 10,
+      "rawRewardOne": 6,
+      "multipleVisits": 7,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 11,
+          "totalChunks": 26,
+          "allChunksWithinBudget": 0,
+          "episodes": 7
+        },
+        "5": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 16,
+          "totalChunks": 26,
+          "allChunksWithinBudget": 1,
+          "episodes": 7
+        },
+        "10": {
+          "wholeWithinBudget": 1,
+          "chunksWithinBudget": 25,
+          "totalChunks": 26,
+          "allChunksWithinBudget": 6,
+          "episodes": 7
+        },
+        "15": {
+          "wholeWithinBudget": 3,
+          "chunksWithinBudget": 26,
+          "totalChunks": 26,
+          "allChunksWithinBudget": 7,
+          "episodes": 7
+        }
+      }
+    },
+    "enter-date": {
+      "sampled": 10,
+      "usable": 10,
+      "rawRewardOne": 10,
+      "multipleVisits": 10,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 32,
+          "totalChunks": 41,
+          "allChunksWithinBudget": 2,
+          "episodes": 10
+        },
+        "5": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 35,
+          "totalChunks": 41,
+          "allChunksWithinBudget": 4,
+          "episodes": 10
+        },
+        "10": {
+          "wholeWithinBudget": 9,
+          "chunksWithinBudget": 41,
+          "totalChunks": 41,
+          "allChunksWithinBudget": 10,
+          "episodes": 10
+        },
+        "15": {
+          "wholeWithinBudget": 9,
+          "chunksWithinBudget": 41,
+          "totalChunks": 41,
+          "allChunksWithinBudget": 10,
+          "episodes": 10
+        }
+      }
+    },
+    "enter-text": {
+      "sampled": 10,
+      "usable": 10,
+      "rawRewardOne": 10,
+      "multipleVisits": 10,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 3,
+          "chunksWithinBudget": 17,
+          "totalChunks": 21,
+          "allChunksWithinBudget": 6,
+          "episodes": 10
+        },
+        "5": {
+          "wholeWithinBudget": 8,
+          "chunksWithinBudget": 21,
+          "totalChunks": 21,
+          "allChunksWithinBudget": 10,
+          "episodes": 10
+        },
+        "10": {
+          "wholeWithinBudget": 10,
+          "chunksWithinBudget": 21,
+          "totalChunks": 21,
+          "allChunksWithinBudget": 10,
+          "episodes": 10
+        },
+        "15": {
+          "wholeWithinBudget": 10,
+          "chunksWithinBudget": 21,
+          "totalChunks": 21,
+          "allChunksWithinBudget": 10,
+          "episodes": 10
+        }
+      }
+    },
+    "enter-text-dynamic": {
+      "sampled": 10,
+      "usable": 10,
+      "rawRewardOne": 10,
+      "multipleVisits": 10,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 4,
+          "chunksWithinBudget": 18,
+          "totalChunks": 23,
+          "allChunksWithinBudget": 5,
+          "episodes": 10
+        },
+        "5": {
+          "wholeWithinBudget": 6,
+          "chunksWithinBudget": 21,
+          "totalChunks": 23,
+          "allChunksWithinBudget": 8,
+          "episodes": 10
+        },
+        "10": {
+          "wholeWithinBudget": 10,
+          "chunksWithinBudget": 23,
+          "totalChunks": 23,
+          "allChunksWithinBudget": 10,
+          "episodes": 10
+        },
+        "15": {
+          "wholeWithinBudget": 10,
+          "chunksWithinBudget": 23,
+          "totalChunks": 23,
+          "allChunksWithinBudget": 10,
+          "episodes": 10
+        }
+      }
+    },
+    "enter-time": {
+      "sampled": 10,
+      "usable": 9,
+      "rawRewardOne": 8,
+      "multipleVisits": 8,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 33,
+          "totalChunks": 39,
+          "allChunksWithinBudget": 2,
+          "episodes": 8
+        },
+        "5": {
+          "wholeWithinBudget": 2,
+          "chunksWithinBudget": 38,
+          "totalChunks": 39,
+          "allChunksWithinBudget": 7,
+          "episodes": 8
+        },
+        "10": {
+          "wholeWithinBudget": 6,
+          "chunksWithinBudget": 39,
+          "totalChunks": 39,
+          "allChunksWithinBudget": 8,
+          "episodes": 8
+        },
+        "15": {
+          "wholeWithinBudget": 6,
+          "chunksWithinBudget": 39,
+          "totalChunks": 39,
+          "allChunksWithinBudget": 8,
+          "episodes": 8
+        }
+      }
+    },
+    "focus-text": {
+      "sampled": 8,
+      "usable": 8,
+      "rawRewardOne": 8,
+      "multipleVisits": 1,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 2,
+          "totalChunks": 2,
+          "allChunksWithinBudget": 1,
+          "episodes": 1
+        },
+        "5": {
+          "wholeWithinBudget": 1,
+          "chunksWithinBudget": 2,
+          "totalChunks": 2,
+          "allChunksWithinBudget": 1,
+          "episodes": 1
+        },
+        "10": {
+          "wholeWithinBudget": 1,
+          "chunksWithinBudget": 2,
+          "totalChunks": 2,
+          "allChunksWithinBudget": 1,
+          "episodes": 1
+        },
+        "15": {
+          "wholeWithinBudget": 1,
+          "chunksWithinBudget": 2,
+          "totalChunks": 2,
+          "allChunksWithinBudget": 1,
+          "episodes": 1
+        }
+      }
+    },
+    "focus-text-2": {
+      "sampled": 8,
+      "usable": 8,
+      "rawRewardOne": 8,
+      "multipleVisits": 0,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "5": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "10": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "15": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        }
+      }
+    },
+    "grid-coordinate": {
+      "sampled": 8,
+      "usable": 8,
+      "rawRewardOne": 8,
+      "multipleVisits": 0,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "5": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "10": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "15": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        }
+      }
+    },
+    "guess-number": {
+      "sampled": 8,
+      "usable": 8,
+      "rawRewardOne": 8,
+      "multipleVisits": 8,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 2,
+          "chunksWithinBudget": 43,
+          "totalChunks": 44,
+          "allChunksWithinBudget": 7,
+          "episodes": 8
+        },
+        "5": {
+          "wholeWithinBudget": 2,
+          "chunksWithinBudget": 44,
+          "totalChunks": 44,
+          "allChunksWithinBudget": 8,
+          "episodes": 8
+        },
+        "10": {
+          "wholeWithinBudget": 5,
+          "chunksWithinBudget": 44,
+          "totalChunks": 44,
+          "allChunksWithinBudget": 8,
+          "episodes": 8
+        },
+        "15": {
+          "wholeWithinBudget": 8,
+          "chunksWithinBudget": 44,
+          "totalChunks": 44,
+          "allChunksWithinBudget": 8,
+          "episodes": 8
+        }
+      }
+    },
+    "identify-shape": {
+      "sampled": 8,
+      "usable": 8,
+      "rawRewardOne": 8,
+      "multipleVisits": 0,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "5": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "10": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        },
+        "15": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 0,
+          "totalChunks": 0,
+          "allChunksWithinBudget": 0,
+          "episodes": 0
+        }
+      }
+    },
+    "multi-layouts": {
+      "sampled": 8,
+      "usable": 8,
+      "rawRewardOne": 8,
+      "multipleVisits": 8,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 26,
+          "totalChunks": 35,
+          "allChunksWithinBudget": 1,
+          "episodes": 8
+        },
+        "5": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 33,
+          "totalChunks": 35,
+          "allChunksWithinBudget": 6,
+          "episodes": 8
+        },
+        "10": {
+          "wholeWithinBudget": 4,
+          "chunksWithinBudget": 35,
+          "totalChunks": 35,
+          "allChunksWithinBudget": 8,
+          "episodes": 8
+        },
+        "15": {
+          "wholeWithinBudget": 7,
+          "chunksWithinBudget": 35,
+          "totalChunks": 35,
+          "allChunksWithinBudget": 8,
+          "episodes": 8
+        }
+      }
+    },
+    "multi-orderings": {
+      "sampled": 8,
+      "usable": 8,
+      "rawRewardOne": 8,
+      "multipleVisits": 8,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 20,
+          "totalChunks": 33,
+          "allChunksWithinBudget": 1,
+          "episodes": 8
+        },
+        "5": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 27,
+          "totalChunks": 33,
+          "allChunksWithinBudget": 4,
+          "episodes": 8
+        },
+        "10": {
+          "wholeWithinBudget": 2,
+          "chunksWithinBudget": 33,
+          "totalChunks": 33,
+          "allChunksWithinBudget": 8,
+          "episodes": 8
+        },
+        "15": {
+          "wholeWithinBudget": 7,
+          "chunksWithinBudget": 33,
+          "totalChunks": 33,
+          "allChunksWithinBudget": 8,
+          "episodes": 8
+        }
+      }
+    },
+    "navigate-tree": {
+      "sampled": 10,
+      "usable": 10,
+      "rawRewardOne": 10,
+      "multipleVisits": 2,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 3,
+          "totalChunks": 4,
+          "allChunksWithinBudget": 1,
+          "episodes": 2
+        },
+        "5": {
+          "wholeWithinBudget": 2,
+          "chunksWithinBudget": 4,
+          "totalChunks": 4,
+          "allChunksWithinBudget": 2,
+          "episodes": 2
+        },
+        "10": {
+          "wholeWithinBudget": 2,
+          "chunksWithinBudget": 4,
+          "totalChunks": 4,
+          "allChunksWithinBudget": 2,
+          "episodes": 2
+        },
+        "15": {
+          "wholeWithinBudget": 2,
+          "chunksWithinBudget": 4,
+          "totalChunks": 4,
+          "allChunksWithinBudget": 2,
+          "episodes": 2
+        }
+      }
+    },
+    "search-engine": {
+      "sampled": 8,
+      "usable": 8,
+      "rawRewardOne": 8,
+      "multipleVisits": 8,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 17,
+          "totalChunks": 27,
+          "allChunksWithinBudget": 3,
+          "episodes": 8
+        },
+        "5": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 26,
+          "totalChunks": 27,
+          "allChunksWithinBudget": 7,
+          "episodes": 8
+        },
+        "10": {
+          "wholeWithinBudget": 6,
+          "chunksWithinBudget": 27,
+          "totalChunks": 27,
+          "allChunksWithinBudget": 8,
+          "episodes": 8
+        },
+        "15": {
+          "wholeWithinBudget": 8,
+          "chunksWithinBudget": 27,
+          "totalChunks": 27,
+          "allChunksWithinBudget": 8,
+          "episodes": 8
+        }
+      }
+    },
+    "social-media": {
+      "sampled": 10,
+      "usable": 10,
+      "rawRewardOne": 7,
+      "multipleVisits": 8,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 35,
+          "totalChunks": 45,
+          "allChunksWithinBudget": 2,
+          "episodes": 8
+        },
+        "5": {
+          "wholeWithinBudget": 1,
+          "chunksWithinBudget": 41,
+          "totalChunks": 45,
+          "allChunksWithinBudget": 4,
+          "episodes": 8
+        },
+        "10": {
+          "wholeWithinBudget": 3,
+          "chunksWithinBudget": 43,
+          "totalChunks": 45,
+          "allChunksWithinBudget": 6,
+          "episodes": 8
+        },
+        "15": {
+          "wholeWithinBudget": 7,
+          "chunksWithinBudget": 45,
+          "totalChunks": 45,
+          "allChunksWithinBudget": 8,
+          "episodes": 8
+        }
+      }
+    },
+    "social-media-all": {
+      "sampled": 8,
+      "usable": 8,
+      "rawRewardOne": 8,
+      "multipleVisits": 8,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 53,
+          "totalChunks": 65,
+          "allChunksWithinBudget": 0,
+          "episodes": 8
+        },
+        "5": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 60,
+          "totalChunks": 65,
+          "allChunksWithinBudget": 3,
+          "episodes": 8
+        },
+        "10": {
+          "wholeWithinBudget": 1,
+          "chunksWithinBudget": 64,
+          "totalChunks": 65,
+          "allChunksWithinBudget": 7,
+          "episodes": 8
+        },
+        "15": {
+          "wholeWithinBudget": 6,
+          "chunksWithinBudget": 65,
+          "totalChunks": 65,
+          "allChunksWithinBudget": 8,
+          "episodes": 8
+        }
+      }
+    },
+    "social-media-some": {
+      "sampled": 8,
+      "usable": 8,
+      "rawRewardOne": 8,
+      "multipleVisits": 8,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 19,
+          "totalChunks": 27,
+          "allChunksWithinBudget": 2,
+          "episodes": 8
+        },
+        "5": {
+          "wholeWithinBudget": 1,
+          "chunksWithinBudget": 24,
+          "totalChunks": 27,
+          "allChunksWithinBudget": 5,
+          "episodes": 8
+        },
+        "10": {
+          "wholeWithinBudget": 4,
+          "chunksWithinBudget": 27,
+          "totalChunks": 27,
+          "allChunksWithinBudget": 8,
+          "episodes": 8
+        },
+        "15": {
+          "wholeWithinBudget": 8,
+          "chunksWithinBudget": 27,
+          "totalChunks": 27,
+          "allChunksWithinBudget": 8,
+          "episodes": 8
+        }
+      }
+    },
+    "tic-tac-toe": {
+      "sampled": 8,
+      "usable": 8,
+      "rawRewardOne": 8,
+      "multipleVisits": 8,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 2,
+          "chunksWithinBudget": 15,
+          "totalChunks": 18,
+          "allChunksWithinBudget": 5,
+          "episodes": 8
+        },
+        "5": {
+          "wholeWithinBudget": 5,
+          "chunksWithinBudget": 17,
+          "totalChunks": 18,
+          "allChunksWithinBudget": 7,
+          "episodes": 8
+        },
+        "10": {
+          "wholeWithinBudget": 8,
+          "chunksWithinBudget": 18,
+          "totalChunks": 18,
+          "allChunksWithinBudget": 8,
+          "episodes": 8
+        },
+        "15": {
+          "wholeWithinBudget": 8,
+          "chunksWithinBudget": 18,
+          "totalChunks": 18,
+          "allChunksWithinBudget": 8,
+          "episodes": 8
+        }
+      }
+    },
+    "use-autocomplete": {
+      "sampled": 10,
+      "usable": 10,
+      "rawRewardOne": 10,
+      "multipleVisits": 10,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 0,
+          "chunksWithinBudget": 15,
+          "totalChunks": 20,
+          "allChunksWithinBudget": 5,
+          "episodes": 10
+        },
+        "5": {
+          "wholeWithinBudget": 5,
+          "chunksWithinBudget": 19,
+          "totalChunks": 20,
+          "allChunksWithinBudget": 9,
+          "episodes": 10
+        },
+        "10": {
+          "wholeWithinBudget": 10,
+          "chunksWithinBudget": 20,
+          "totalChunks": 20,
+          "allChunksWithinBudget": 10,
+          "episodes": 10
+        },
+        "15": {
+          "wholeWithinBudget": 10,
+          "chunksWithinBudget": 20,
+          "totalChunks": 20,
+          "allChunksWithinBudget": 10,
+          "episodes": 10
+        }
+      }
+    },
+    "use-autocomplete-nodelay": {
+      "sampled": 8,
+      "usable": 8,
+      "rawRewardOne": 8,
+      "multipleVisits": 8,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 1,
+          "chunksWithinBudget": 12,
+          "totalChunks": 18,
+          "allChunksWithinBudget": 3,
+          "episodes": 8
+        },
+        "5": {
+          "wholeWithinBudget": 3,
+          "chunksWithinBudget": 17,
+          "totalChunks": 18,
+          "allChunksWithinBudget": 7,
+          "episodes": 8
+        },
+        "10": {
+          "wholeWithinBudget": 8,
+          "chunksWithinBudget": 18,
+          "totalChunks": 18,
+          "allChunksWithinBudget": 8,
+          "episodes": 8
+        },
+        "15": {
+          "wholeWithinBudget": 8,
+          "chunksWithinBudget": 18,
+          "totalChunks": 18,
+          "allChunksWithinBudget": 8,
+          "episodes": 8
+        }
+      }
+    },
+    "use-spinner": {
+      "sampled": 8,
+      "usable": 8,
+      "rawRewardOne": 8,
+      "multipleVisits": 8,
+      "multivisitBudget": {
+        "3": {
+          "wholeWithinBudget": 1,
+          "chunksWithinBudget": 27,
+          "totalChunks": 29,
+          "allChunksWithinBudget": 6,
+          "episodes": 8
+        },
+        "5": {
+          "wholeWithinBudget": 6,
+          "chunksWithinBudget": 29,
+          "totalChunks": 29,
+          "allChunksWithinBudget": 8,
+          "episodes": 8
+        },
+        "10": {
+          "wholeWithinBudget": 8,
+          "chunksWithinBudget": 29,
+          "totalChunks": 29,
+          "allChunksWithinBudget": 8,
+          "episodes": 8
+        },
+        "15": {
+          "wholeWithinBudget": 8,
+          "chunksWithinBudget": 29,
+          "totalChunks": 29,
+          "allChunksWithinBudget": 8,
+          "episodes": 8
+        }
+      }
+    }
+  },
+  "bootstrap": {
+    "draws": 4000,
+    "seed": 41951,
+    "units": [
+      "task",
+      "recording"
+    ]
+  },
+  "multiVisitByOutcome": {
+    "fullReward": {
+      "3": {
+        "wholeWithinBudget": 22,
+        "chunksWithinBudget": 589,
+        "totalChunks": 785,
+        "allChunksWithinBudget": 88,
+        "episodes": 234
+      },
+      "5": {
+        "wholeWithinBudget": 83,
+        "chunksWithinBudget": 723,
+        "totalChunks": 785,
+        "allChunksWithinBudget": 180,
+        "episodes": 234
+      },
+      "10": {
+        "wholeWithinBudget": 183,
+        "chunksWithinBudget": 781,
+        "totalChunks": 785,
+        "allChunksWithinBudget": 230,
+        "episodes": 234
+      },
+      "15": {
+        "wholeWithinBudget": 216,
+        "chunksWithinBudget": 785,
+        "totalChunks": 785,
+        "allChunksWithinBudget": 234,
+        "episodes": 234
+      }
+    },
+    "otherReward": {
+      "3": {
+        "wholeWithinBudget": 0,
+        "chunksWithinBudget": 58,
+        "totalChunks": 95,
+        "allChunksWithinBudget": 3,
+        "episodes": 21
+      },
+      "5": {
+        "wholeWithinBudget": 1,
+        "chunksWithinBudget": 76,
+        "totalChunks": 95,
+        "allChunksWithinBudget": 7,
+        "episodes": 21
+      },
+      "10": {
+        "wholeWithinBudget": 3,
+        "chunksWithinBudget": 93,
+        "totalChunks": 95,
+        "allChunksWithinBudget": 19,
+        "episodes": 21
+      },
+      "15": {
+        "wholeWithinBudget": 12,
+        "chunksWithinBudget": 95,
+        "totalChunks": 95,
+        "allChunksWithinBudget": 21,
+        "episodes": 21
+      }
+    }
+  },
+  "directoryAliasSensitivity": {
+    "additionalUsableEpisodes": 8,
+    "multivisitIncludingAlias": {
+      "3": {
+        "wholeWithinBudget": 22,
+        "chunksWithinBudget": 659,
+        "totalChunks": 908,
+        "allChunksWithinBudget": 91,
+        "episodes": 263
+      },
+      "5": {
+        "wholeWithinBudget": 84,
+        "chunksWithinBudget": 816,
+        "totalChunks": 908,
+        "allChunksWithinBudget": 188,
+        "episodes": 263
+      },
+      "10": {
+        "wholeWithinBudget": 187,
+        "chunksWithinBudget": 902,
+        "totalChunks": 908,
+        "allChunksWithinBudget": 257,
+        "episodes": 263
+      },
+      "15": {
+        "wholeWithinBudget": 233,
+        "chunksWithinBudget": 908,
+        "totalChunks": 908,
+        "allChunksWithinBudget": 263,
+        "episodes": 263
+      }
+    }
+  },
+  "pooledVariantSensitivity": {
+    "familyCount": 26,
+    "taskBalanced": {
+      "3": {
+        "chunkFit": {
+          "rate": 0.71777,
+          "hierarchicalPercentile95": [
+            0.63599,
+            0.79472
+          ]
+        },
+        "everyChunkFits": {
+          "rate": 0.423,
+          "hierarchicalPercentile95": [
+            0.28321,
+            0.56232
+          ]
+        },
+        "wholeFits": {
+          "rate": 0.1306,
+          "hierarchicalPercentile95": [
+            0.04444,
+            0.23579
+          ]
+        }
+      },
+      "5": {
+        "chunkFit": {
+          "rate": 0.91624,
+          "hierarchicalPercentile95": [
+            0.87099,
+            0.95425
+          ]
+        },
+        "everyChunkFits": {
+          "rate": 0.77059,
+          "hierarchicalPercentile95": [
+            0.65395,
+            0.87225
+          ]
+        },
+        "wholeFits": {
+          "rate": 0.41841,
+          "hierarchicalPercentile95": [
+            0.27235,
+            0.57313
+          ]
+        }
+      },
+      "10": {
+        "chunkFit": {
+          "rate": 0.99618,
+          "hierarchicalPercentile95": [
+            0.98974,
+            1.0
+          ]
+        },
+        "everyChunkFits": {
+          "rate": 0.98942,
+          "hierarchicalPercentile95": [
+            0.97244,
+            1.0
+          ]
+        },
+        "wholeFits": {
+          "rate": 0.783,
+          "hierarchicalPercentile95": [
+            0.66117,
+            0.89423
+          ]
+        }
+      },
+      "15": {
+        "chunkFit": {
+          "rate": 1.0,
+          "hierarchicalPercentile95": [
+            1.0,
+            1.0
+          ]
+        },
+        "everyChunkFits": {
+          "rate": 1,
+          "hierarchicalPercentile95": [
+            1.0,
+            1.0
+          ]
+        },
+        "wholeFits": {
+          "rate": 0.8949,
+          "hierarchicalPercentile95": [
+            0.79814,
+            0.97054
+          ]
+        }
+      }
+    }
+  }
+}
