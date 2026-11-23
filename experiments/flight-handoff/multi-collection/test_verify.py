@@ -73,6 +73,10 @@ class VerifyTests(unittest.TestCase):
                 out.write(json.dumps(row)+"\n")
             with self.assertRaisesRegex(ValueError,"duplicate"):
                 verify.public_scores(dest,summary,design)
+            with gzip.open(score_path,"wt") as out:
+                out.write(json.dumps({**row,"unreleased_trace":"synthetic fixture"})+"\n")
+            with self.assertRaisesRegex(ValueError,"Unexpected columns"):
+                verify.public_scores(dest,summary,design)
 
 
 if __name__=="__main__":

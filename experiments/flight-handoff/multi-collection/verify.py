@@ -163,6 +163,8 @@ def public_scores(dest, report, design):
     with gzip.open(dest / "scores.jsonl.gz", "rt") as file:
         for line in file:
             row = json.loads(line)
+            require(set(row)=={"policy","trip","exact","end","rawReward","episodeTimedOut","decisions"},
+                    "Unexpected columns in the public score file")
             policy, trip = row["policy"], row["trip"]
             require(policy in controls+fresh and trip not in rows[policy], "Unexpected or duplicate score")
             reward = row["rawReward"]
