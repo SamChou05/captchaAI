@@ -13,6 +13,11 @@ const types = {
   '.json': 'application/json', '.png': 'image/png', '.woff': 'font/woff'
 };
 
+function launchChromium() {
+  const {chromium} = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
+  return chromium.launch({executablePath: process.env.CHROMIUM_EXECUTABLE});
+}
+
 // Serve only tracked files from the pinned tree. Working-copy edits and other
 // local files cannot change the benchmark that this test exercises.
 function benchmarkServer(checkout = path.join(__dirname, '.local', 'wge')) {
@@ -149,4 +154,4 @@ async function openTrip(browser, origin, seed, mode = 'test') {
   }
 }
 
-module.exports = {benchmarkServer, openTrip, taskPath};
+module.exports = {benchmarkServer, launchChromium, openTrip, taskPath};

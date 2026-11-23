@@ -3,8 +3,8 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs/promises');
 const path = require('node:path');
-const {playwright, listen, closeServer} = require('../../relay/tests/browser_fixture.cjs');
-const {benchmarkServer, openTrip} = require('./browser.cjs');
+const {listen, closeServer} = require('../../relay/tests/browser_fixture.cjs');
+const {launchChromium, benchmarkServer, openTrip} = require('./browser.cjs');
 const {makeTeacher, trainPolicy} = require('./policy.cjs');
 const {reconstruct} = require('./stitch.cjs');
 
@@ -132,7 +132,7 @@ async function run(designName) {
   const origin = 'http://127.0.0.1:' + await listen(server);
   let browser;
   try {
-    browser = await playwright().chromium.launch({executablePath: process.env.CHROMIUM_EXECUTABLE});
+    browser = await launchChromium();
     const collections = {};
     for (const arm of ['solo', 'relay']) {
       collections[arm] = await mapLimited(training, seed => collect(browser, origin, seed, arm));

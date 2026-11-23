@@ -1,0 +1,17 @@
+{
+  "name": "captcha-ai-flight-handoff",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "test": "node --test *.test.cjs",
+    "smoke": "node smoke.cjs",
+    "simulate": "node simulate.cjs",
+    "model-study": "node model-study.cjs"
+  },
+  "dependencies": {
+    "playwright": "1.59.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

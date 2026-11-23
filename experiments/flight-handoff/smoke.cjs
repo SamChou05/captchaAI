@@ -2,8 +2,8 @@
 
 const assert = require('node:assert/strict');
 const {once} = require('node:events');
-const {playwright, listen, closeServer} = require('../../relay/tests/browser_fixture.cjs');
-const {benchmarkServer, taskPath} = require('./browser.cjs');
+const {listen, closeServer} = require('../../relay/tests/browser_fixture.cjs');
+const {launchChromium, benchmarkServer, taskPath} = require('./browser.cjs');
 
 const preview = process.argv[2] === '--preview';
 
@@ -77,7 +77,7 @@ async function main() {
   const port = await listen(server);
   let browser;
   try {
-    browser = await playwright().chromium.launch({executablePath: process.env.CHROMIUM_EXECUTABLE});
+    browser = await launchChromium();
     for (const example of [
       {seed: 2026, action: 'correct', expectedReward: 1},
       {seed: 2026, action: 'wrong-party', expectedReward: 5 / 6},

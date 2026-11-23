@@ -10,12 +10,15 @@ The unchanged grader gives −1 for a submitted form missing required fields and
 
 ## Reproduce the preflight
 
-Run these commands from this directory. `.local` holds external code and recordings and is excluded from Git. The reference audit uses Python's standard library. The browser check uses the project's existing Node, Playwright, and Chromium setup. Set `PLAYWRIGHT_MODULE` and `CHROMIUM_EXECUTABLE` if needed.
+Run these commands from this directory with Node.js 18 or newer, npm, Git, and Python 3.8 or newer. `.local` holds external code and recordings and is excluded from Git. The reference audit uses Python's standard library. npm installs the pinned Playwright version and its CLI installs the matching Chromium browser. Existing installations can be selected with `PLAYWRIGHT_MODULE` and `CHROMIUM_EXECUTABLE`.
 
 ```sh
+npm ci
+npx playwright install chromium
 python3 reference.py
 git clone --no-checkout https://github.com/stanfordnlp/wge.git .local/wge
-node smoke.cjs
+npm test
+npm run smoke
 ```
 
 For an unrecorded practice session, run `node smoke.cjs --preview` and open the [original flight form](http://127.0.0.1:8801/flight/Alaska-auto/wrapper.html). Click the form's start cover to begin. This local preview uses the original simulated backend.
@@ -27,6 +30,26 @@ The smoke test serves the pinned authors’ source from Git on loopback, exercis
 The original training stack specifies PyTorch 0.1.12 and Selenium. Running the browser check does not train DOMNET or reproduce its learned policy. Keep a historical WGE rerun and a study using a current base model separately labeled. [Authors’ training setup](https://github.com/stanfordnlp/wge/tree/bed526657a62a64a163f80deb4a8627cb63871a3#setup)
 
 `python3 archive.py` reads seven public training logs with evaluation metadata, the default recording folder and a ten-demo cap. Each run recorded seven usable demonstrations. At the checkpoint selected by training reward, two of the four WGE jobs recorded mean test rewards of +0.846 and +0.855 over 500 episodes. The other two recorded −1. All four jobs ultimately had a failed job status. The archive covers different code revisions and training budgets and does not identify the runs behind Figure 4. These logs give a reason to check variability across training seeds in the new comparison. [Archived run](https://worksheets.codalab.org/rest/bundles/0xb9a9e17128e54ba1b042c56c75fe9c38/contents/blob/data/experiments/0_unnamed/metadata.txt) · [Checkpoint selection](https://github.com/stanfordnlp/wge/blob/bed526657a62a64a163f80deb4a8627cb63871a3/wge/training_run.py#L237-L288)
+
+## Run the pretrained-model comparison
+
+The model study uses local Apple Silicon MLX, Python 3.12 and the browser setup above. Install the two pinned model snapshots once. Subsequent collection, training and evaluation run locally.
+
+```sh
+python3.12 -m venv .local/lm-venv
+.local/lm-venv/bin/python -m pip install -r language-requirements.txt
+.local/lm-venv/bin/python language.py --role teacher --download-only
+.local/lm-venv/bin/python language.py --role student --download-only
+npm run model-study -- --dev
+npm run model-study
+```
+
+- **Collection.** For each of 48 matched synthetic trips (41001–41048), the same frozen Qwen3-4B-Instruct-2507 collector operates the real form twice. The single-session collector sees the full action history. The relay uses a new context every two field-level actions. Each session receives the trip, current visible form, and actions taken within that session. Each inference is a fresh forward pass over exactly that prompt; model weights are shared and conversations and inference caches are isolated. The same underlying browser carries the work across sessions. The contributor can enter a city or date through a UI macro. It chooses which operation to perform. Timeout, no-progress loops and exhausted action budgets remain in the denominator. A fresh browser replays each collected sequence and checks its intermediate states and submitted grade.
+- **Post-training.** Fit a whole-run adapter and a joined-relay adapter on separate fresh loads of the frozen 4-bit Qwen2.5-0.5B-Instruct student. A training example consists of the goal, form observation, preceding actions and next action. For each trip retain equal numbers of action targets in both arms, selecting by a fixed hash independent of reward. Both arms include unsuccessful prefixes. The loss is cross-entropy over 11 possible next-action tokens, with no loss on prompt text. Apply rank-8 LoRA to the query and value projections of the last four layers, train with AdamW at 0.0001 for three passes in batches of four, and repeat with paired seeds 7, 17 and 27.
+- **Evaluation.** The base student and six adapters each attempt the same 72 unseen complete trips (51001–51072) from the blank browser, with a 12-action budget and the original grader. Score exact completion first. The three training seeds reuse the same trips. Report their results separately. Collection efficiency uses replayable exact traces per attempt and model decisions per usable trace. It does not measure visitor participation, website cost or human labor.
+- **Interpretation.** Use ten percentage points as an illustrative acceptable drop in exact completion on this workflow. The exporter computes a one-sided simultaneous 95% lower bound for relay minus whole for each trained pair using exact binomial bounds on the two discordant outcomes and a Bonferroni correction across the three pairs. A close observed score can warrant more testing even when the interval is too wide for this margin. Compare with the base student to check whether training on whole demonstrations worked in the first place.
+
+The runner prints its output directory under `.local/model-study/`. Restart the same command after interruption to reuse completed trips and fits. A change to the browser, inference worker, stitching code or study runner uses a separate run directory. Each directory contains the design, per-trip decisions and states, replay audits, balanced training labels, adapter weights and aggregate scores. To export shareable synthetic examples, per-trip evaluation results and the paired analysis, run `python3 export-study.py RUN_DIRECTORY OUTPUT_DIRECTORY`.
 
 ## Local simulation with scripted contributors
 
