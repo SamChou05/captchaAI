@@ -1,0 +1,182 @@
+{
+  "designSha256": "42b9d596d95eafa6ebf6a6c717a19fc9b6ee22d3500bffcd5a4452f5c9ab842a",
+  "trainingRows": 146826,
+  "trainingPositiveRows": 4938,
+  "trainingSteps": 4434,
+  "evaluation": {
+    "within": {
+      "tasks": 183,
+      "sites": 59,
+      "steps": 1508,
+      "covered": 1417,
+      "candidateRows": 954315,
+      "conditions": {
+        "full/full": {
+          "top1": 0.13835205141189488,
+          "top5": 0.41554698680026136,
+          "reciprocalRank": 0.27094512833040135,
+          "top1AfterFirstBoundary": 0.10067738849957955
+        },
+        "local/local": {
+          "top1": 0.11178962300716508,
+          "top5": 0.38173376631757144,
+          "reciprocalRank": 0.23826647933300743,
+          "top1AfterFirstBoundary": 0.0737657904975904
+        },
+        "local/full": {
+          "top1": 0.11184017186712966,
+          "top5": 0.38691081420552126,
+          "reciprocalRank": 0.24105518883641183,
+          "top1AfterFirstBoundary": 0.0745326707810889
+        },
+        "full/local": {
+          "top1": 0.11820564482900238,
+          "top5": 0.3716131479429307,
+          "reciprocalRank": 0.24406142469100758,
+          "top1AfterFirstBoundary": 0.06897574012072916
+        },
+        "wrong/wrong": {
+          "top1": 0.10883307244824628,
+          "top5": 0.372871285490597,
+          "reciprocalRank": 0.23559198632737033,
+          "top1AfterFirstBoundary": 0.07409713350054951
+        },
+        "none/none": {
+          "top1": 0.1094263140343533,
+          "top5": 0.3642650932530467,
+          "reciprocalRank": 0.23348548771496436,
+          "top1AfterFirstBoundary": 0.07656973268663185
+        }
+      },
+      "uniformRandomTop1": 0.0038146795330153195,
+      "coverageTaskAverage": 0.9406350854446743,
+      "missingDomCandidates": 0,
+      "positiveNotInDom": 0,
+      "annotationMissingSteps": 91,
+      "contrasts": {
+        "full/full minus local/local": {
+          "difference": 0.0265624284047298,
+          "percentile95": [
+            0.012000679850441702,
+            0.04159598587540939
+          ]
+        },
+        "full/full minus local/full": {
+          "difference": 0.02651187954476522,
+          "percentile95": [
+            0.011633536075636686,
+            0.04167583737896836
+          ]
+        },
+        "full/local minus local/local": {
+          "difference": 0.006416021821837306,
+          "percentile95": [
+            -0.009157460547456121,
+            0.022073585653524807
+          ]
+        },
+        "full/full minus wrong/wrong": {
+          "difference": 0.029518978963648593,
+          "percentile95": [
+            0.017230065479090003,
+            0.043178283121227665
+          ]
+        },
+        "full/full minus none/none": {
+          "difference": 0.02892573737754158,
+          "percentile95": [
+            0.01564510372034528,
+            0.04339689899461166
+          ]
+        }
+      }
+    },
+    "unseen": {
+      "tasks": 196,
+      "sites": 14,
+      "steps": 1543,
+      "covered": 1511,
+      "candidateRows": 841972,
+      "conditions": {
+        "full/full": {
+          "top1": 0.14536630592557825,
+          "top5": 0.4067055873821195,
+          "reciprocalRank": 0.2695982781518663,
+          "top1AfterFirstBoundary": 0.13195463291438522
+        },
+        "local/local": {
+          "top1": 0.1147342561704731,
+          "top5": 0.37109379171073587,
+          "reciprocalRank": 0.2412376254444093,
+          "top1AfterFirstBoundary": 0.090864447557946
+        },
+        "local/full": {
+          "top1": 0.11060091785346131,
+          "top5": 0.3819210995180857,
+          "reciprocalRank": 0.24148212563407165,
+          "top1AfterFirstBoundary": 0.08481124637316587
+        },
+        "full/local": {
+          "top1": 0.12145426865749491,
+          "top5": 0.3779198767975549,
+          "reciprocalRank": 0.24475907641114247,
+          "top1AfterFirstBoundary": 0.09344349063389311
+        },
+        "wrong/wrong": {
+          "top1": 0.11224191224655655,
+          "top5": 0.38076760121510117,
+          "reciprocalRank": 0.24063102497030245,
+          "top1AfterFirstBoundary": 0.09372033728225677
+        },
+        "none/none": {
+          "top1": 0.10974692536025879,
+          "top5": 0.36760942808587727,
+          "reciprocalRank": 0.2361426186627419,
+          "top1AfterFirstBoundary": 0.10660765172220281
+        }
+      },
+      "uniformRandomTop1": 0.003479724015520099,
+      "coverageTaskAverage": 0.977997245101837,
+      "missingDomCandidates": 0,
+      "positiveNotInDom": 0,
+      "annotationMissingSteps": 32,
+      "contrasts": {
+        "full/full minus local/local": {
+          "difference": 0.030632049755105157,
+          "percentile95": [
+            0.012337460288707611,
+            0.0520494107213655
+          ]
+        },
+        "full/full minus local/full": {
+          "difference": 0.03476538807211694,
+          "percentile95": [
+            0.014038117216010284,
+            0.05864342967414338
+          ]
+        },
+        "full/local minus local/local": {
+          "difference": 0.006720012487021807,
+          "percentile95": [
+            -0.010564308990796243,
+            0.023022300746677406
+          ]
+        },
+        "full/full minus wrong/wrong": {
+          "difference": 0.03312439367902171,
+          "percentile95": [
+            0.012221192059543862,
+            0.05919256645304823
+          ]
+        },
+        "full/full minus none/none": {
+          "difference": 0.03561938056531947,
+          "percentile95": [
+            0.012923474036941808,
+            0.05997081233745958
+          ]
+        }
+      }
+    }
+  }
+}
