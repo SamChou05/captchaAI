@@ -1,0 +1,2465 @@
+{
+  "sampleLockSha256": "2de775a948f7ee0abfe867a93b340357a66b120b490977dc8b16e8dc88506b39",
+  "recordingAudit": {
+    "original": {
+      "exclusions": {
+        "missing initial state": 4,
+        "internal task identity differs": 8
+      },
+      "usable": 479
+    },
+    "fresh": {
+      "exclusions": {
+        "missing initial state": 2,
+        "no countable action": 1
+      },
+      "usable": 187
+    }
+  },
+  "fitCount": 15,
+  "budgetMs": 5000,
+  "scenarios": {
+    "0": {
+      "all": {
+        "episodes": 187,
+        "tasks": 22,
+        "uncutFit": 96,
+        "methods": {
+          "fixed1": {
+            "fit": 147,
+            "rate": 0.786096256684492,
+            "handoffsOnFit": {
+              "count": 147,
+              "mean": 1.925,
+              "p10": 0.0,
+              "p50": 1.0,
+              "p90": 6.4,
+              "max": 15
+            },
+            "meanModeledLaborMsOnFit": 4850.360544217687
+          },
+          "fixed2": {
+            "fit": 117,
+            "rate": 0.6256684491978609,
+            "handoffsOnFit": {
+              "count": 117,
+              "mean": 0.726,
+              "p10": 0.0,
+              "p50": 0.0,
+              "p90": 3.0,
+              "max": 7
+            },
+            "meanModeledLaborMsOnFit": 3791.5042735042734
+          },
+          "fixed3": {
+            "fit": 108,
+            "rate": 0.5775401069518716,
+            "handoffsOnFit": {
+              "count": 108,
+              "mean": 0.324,
+              "p10": 0.0,
+              "p50": 0.0,
+              "p90": 1.0,
+              "max": 5
+            },
+            "meanModeledLaborMsOnFit": 3261.814814814815
+          },
+          "adaptive": {
+            "fit": 128,
+            "rate": 0.6844919786096256,
+            "handoffsOnFit": {
+              "count": 128,
+              "mean": 0.484,
+              "p10": 0.0,
+              "p50": 0.0,
+              "p90": 1.0,
+              "max": 4
+            },
+            "meanModeledLaborMsOnFit": 4030.25
+          },
+          "hindsight": {
+            "fit": 147,
+            "rate": 0.786096256684492,
+            "handoffsOnFit": {
+              "count": 147,
+              "mean": 0.592,
+              "p10": 0.0,
+              "p50": 0.0,
+              "p90": 2.0,
+              "max": 5
+            },
+            "meanModeledLaborMsOnFit": 4850.360544217687
+          }
+        },
+        "adaptiveComparisons": {
+          "fixed1": {
+            "adaptiveOnlyFits": 0,
+            "comparisonOnlyFits": 19,
+            "commonFit": 128,
+            "pooledCoverageDifference": -0.10160427807486631,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -1.0234375
+          },
+          "fixed2": {
+            "adaptiveOnlyFits": 16,
+            "comparisonOnlyFits": 5,
+            "commonFit": 112,
+            "pooledCoverageDifference": 0.058823529411764705,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -0.23214285714285715
+          },
+          "fixed3": {
+            "adaptiveOnlyFits": 24,
+            "comparisonOnlyFits": 4,
+            "commonFit": 104,
+            "pooledCoverageDifference": 0.10695187165775401,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -0.009615384615384616
+          },
+          "hindsight": {
+            "adaptiveOnlyFits": 0,
+            "comparisonOnlyFits": 19,
+            "commonFit": 128,
+            "pooledCoverageDifference": -0.10160427807486631,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": 0.125
+          }
+        }
+      },
+      "multipleOperations": {
+        "episodes": 119,
+        "tasks": 18,
+        "uncutFit": 40,
+        "methods": {
+          "fixed1": {
+            "fit": 91,
+            "rate": 0.7647058823529411,
+            "handoffsOnFit": {
+              "count": 91,
+              "mean": 3.11,
+              "p10": 1.0,
+              "p50": 2.0,
+              "p90": 8.0,
+              "max": 15
+            },
+            "meanModeledLaborMsOnFit": 6452.3626373626375
+          },
+          "fixed2": {
+            "fit": 61,
+            "rate": 0.5126050420168067,
+            "handoffsOnFit": {
+              "count": 61,
+              "mean": 1.393,
+              "p10": 0.0,
+              "p50": 1.0,
+              "p90": 4.0,
+              "max": 7
+            },
+            "meanModeledLaborMsOnFit": 5209.311475409836
+          },
+          "fixed3": {
+            "fit": 52,
+            "rate": 0.4369747899159664,
+            "handoffsOnFit": {
+              "count": 52,
+              "mean": 0.673,
+              "p10": 0.0,
+              "p50": 0.0,
+              "p90": 2.0,
+              "max": 5
+            },
+            "meanModeledLaborMsOnFit": 4354.576923076923
+          },
+          "adaptive": {
+            "fit": 72,
+            "rate": 0.6050420168067226,
+            "handoffsOnFit": {
+              "count": 72,
+              "mean": 0.861,
+              "p10": 0.0,
+              "p50": 1.0,
+              "p90": 2.0,
+              "max": 4
+            },
+            "meanModeledLaborMsOnFit": 5417.138888888889
+          },
+          "hindsight": {
+            "fit": 91,
+            "rate": 0.7647058823529411,
+            "handoffsOnFit": {
+              "count": 91,
+              "mean": 0.956,
+              "p10": 0.0,
+              "p50": 1.0,
+              "p90": 2.0,
+              "max": 5
+            },
+            "meanModeledLaborMsOnFit": 6452.3626373626375
+          }
+        },
+        "adaptiveComparisons": {
+          "fixed1": {
+            "adaptiveOnlyFits": 0,
+            "comparisonOnlyFits": 19,
+            "commonFit": 72,
+            "pooledCoverageDifference": -0.15966386554621848,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -1.8194444444444444
+          },
+          "fixed2": {
+            "adaptiveOnlyFits": 16,
+            "comparisonOnlyFits": 5,
+            "commonFit": 56,
+            "pooledCoverageDifference": 0.09243697478991597,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -0.4642857142857143
+          },
+          "fixed3": {
+            "adaptiveOnlyFits": 24,
+            "comparisonOnlyFits": 4,
+            "commonFit": 48,
+            "pooledCoverageDifference": 0.16806722689075632,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -0.020833333333333332
+          },
+          "hindsight": {
+            "adaptiveOnlyFits": 0,
+            "comparisonOnlyFits": 19,
+            "commonFit": 72,
+            "pooledCoverageDifference": -0.15966386554621848,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": 0.2222222222222222
+          }
+        }
+      },
+      "uncutOverFiveSeconds": {
+        "episodes": 91,
+        "tasks": 19,
+        "uncutFit": 0,
+        "methods": {
+          "fixed1": {
+            "fit": 51,
+            "rate": 0.5604395604395604,
+            "handoffsOnFit": {
+              "count": 51,
+              "mean": 4.235,
+              "p10": 1.0,
+              "p50": 3.0,
+              "p90": 9.0,
+              "max": 15
+            },
+            "meanModeledLaborMsOnFit": 8915.549019607843
+          },
+          "fixed2": {
+            "fit": 21,
+            "rate": 0.23076923076923078,
+            "handoffsOnFit": {
+              "count": 21,
+              "mean": 3.095,
+              "p10": 1.0,
+              "p50": 3.0,
+              "p90": 6.0,
+              "max": 7
+            },
+            "meanModeledLaborMsOnFit": 8823.619047619048
+          },
+          "fixed3": {
+            "fit": 12,
+            "rate": 0.13186813186813187,
+            "handoffsOnFit": {
+              "count": 12,
+              "mean": 2.5,
+              "p10": 1.0,
+              "p50": 2.0,
+              "p90": 4.0,
+              "max": 5
+            },
+            "meanModeledLaborMsOnFit": 7830.5
+          },
+          "adaptive": {
+            "fit": 32,
+            "rate": 0.3516483516483517,
+            "handoffsOnFit": {
+              "count": 32,
+              "mean": 1.531,
+              "p10": 1.0,
+              "p50": 1.0,
+              "p90": 2.9,
+              "max": 4
+            },
+            "meanModeledLaborMsOnFit": 8048.8125
+          },
+          "hindsight": {
+            "fit": 51,
+            "rate": 0.5604395604395604,
+            "handoffsOnFit": {
+              "count": 51,
+              "mean": 1.706,
+              "p10": 1.0,
+              "p50": 1.0,
+              "p90": 4.0,
+              "max": 5
+            },
+            "meanModeledLaborMsOnFit": 8915.549019607843
+          }
+        },
+        "adaptiveComparisons": {
+          "fixed1": {
+            "adaptiveOnlyFits": 0,
+            "comparisonOnlyFits": 19,
+            "commonFit": 32,
+            "pooledCoverageDifference": -0.2087912087912088,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -2.40625
+          },
+          "fixed2": {
+            "adaptiveOnlyFits": 16,
+            "comparisonOnlyFits": 5,
+            "commonFit": 16,
+            "pooledCoverageDifference": 0.12087912087912088,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -1.1875
+          },
+          "fixed3": {
+            "adaptiveOnlyFits": 24,
+            "comparisonOnlyFits": 4,
+            "commonFit": 8,
+            "pooledCoverageDifference": 0.21978021978021978,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -1.125
+          },
+          "hindsight": {
+            "adaptiveOnlyFits": 0,
+            "comparisonOnlyFits": 19,
+            "commonFit": 32,
+            "pooledCoverageDifference": -0.2087912087912088,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": 0.09375
+          }
+        }
+      },
+      "atLeastSixOperations": {
+        "episodes": 23,
+        "tasks": 7,
+        "uncutFit": 2,
+        "methods": {
+          "fixed1": {
+            "fit": 20,
+            "rate": 0.8695652173913043,
+            "handoffsOnFit": {
+              "count": 20,
+              "mean": 8.2,
+              "p10": 5.0,
+              "p50": 7.5,
+              "p90": 12.2,
+              "max": 15
+            },
+            "meanModeledLaborMsOnFit": 11924.3
+          },
+          "fixed2": {
+            "fit": 14,
+            "rate": 0.6086956521739131,
+            "handoffsOnFit": {
+              "count": 14,
+              "mean": 4.214,
+              "p10": 3.0,
+              "p50": 4.0,
+              "p90": 6.7,
+              "max": 7
+            },
+            "meanModeledLaborMsOnFit": 9688.142857142857
+          },
+          "fixed3": {
+            "fit": 11,
+            "rate": 0.4782608695652174,
+            "handoffsOnFit": {
+              "count": 11,
+              "mean": 2.727,
+              "p10": 2.0,
+              "p50": 2.0,
+              "p90": 4.0,
+              "max": 5
+            },
+            "meanModeledLaborMsOnFit": 7738.090909090909
+          },
+          "adaptive": {
+            "fit": 10,
+            "rate": 0.43478260869565216,
+            "handoffsOnFit": {
+              "count": 10,
+              "mean": 1.7,
+              "p10": 0.0,
+              "p50": 1.0,
+              "p90": 4.0,
+              "max": 4
+            },
+            "meanModeledLaborMsOnFit": 9680.3
+          },
+          "hindsight": {
+            "fit": 20,
+            "rate": 0.8695652173913043,
+            "handoffsOnFit": {
+              "count": 20,
+              "mean": 2.4,
+              "p10": 0.9,
+              "p50": 2.0,
+              "p90": 4.0,
+              "max": 5
+            },
+            "meanModeledLaborMsOnFit": 11924.3
+          }
+        },
+        "adaptiveComparisons": {
+          "fixed1": {
+            "adaptiveOnlyFits": 0,
+            "comparisonOnlyFits": 10,
+            "commonFit": 10,
+            "pooledCoverageDifference": -0.43478260869565216,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -6.8
+          },
+          "fixed2": {
+            "adaptiveOnlyFits": 1,
+            "comparisonOnlyFits": 5,
+            "commonFit": 9,
+            "pooledCoverageDifference": -0.17391304347826086,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -2.5555555555555554
+          },
+          "fixed3": {
+            "adaptiveOnlyFits": 3,
+            "comparisonOnlyFits": 4,
+            "commonFit": 7,
+            "pooledCoverageDifference": -0.043478260869565216,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -1.7142857142857142
+          },
+          "hindsight": {
+            "adaptiveOnlyFits": 0,
+            "comparisonOnlyFits": 10,
+            "commonFit": 10,
+            "pooledCoverageDifference": -0.43478260869565216,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": 0.0
+          }
+        }
+      }
+    },
+    "1": {
+      "all": {
+        "episodes": 187,
+        "tasks": 22,
+        "uncutFit": 96,
+        "methods": {
+          "fixed1": {
+            "fit": 137,
+            "rate": 0.732620320855615,
+            "handoffsOnFit": {
+              "count": 137,
+              "mean": 1.774,
+              "p10": 0.0,
+              "p50": 1.0,
+              "p90": 5.4,
+              "max": 15
+            },
+            "meanModeledLaborMsOnFit": 6196.489051094891
+          },
+          "fixed2": {
+            "fit": 113,
+            "rate": 0.6042780748663101,
+            "handoffsOnFit": {
+              "count": 113,
+              "mean": 0.584,
+              "p10": 0.0,
+              "p50": 0.0,
+              "p90": 1.8,
+              "max": 7
+            },
+            "meanModeledLaborMsOnFit": 3993.433628318584
+          },
+          "fixed3": {
+            "fit": 105,
+            "rate": 0.5614973262032086,
+            "handoffsOnFit": {
+              "count": 105,
+              "mean": 0.257,
+              "p10": 0.0,
+              "p50": 0.0,
+              "p90": 1.0,
+              "max": 5
+            },
+            "meanModeledLaborMsOnFit": 3346.6
+          },
+          "adaptive": {
+            "fit": 124,
+            "rate": 0.6631016042780749,
+            "handoffsOnFit": {
+              "count": 124,
+              "mean": 0.476,
+              "p10": 0.0,
+              "p50": 0.0,
+              "p90": 1.0,
+              "max": 5
+            },
+            "meanModeledLaborMsOnFit": 4252.862903225807
+          },
+          "hindsight": {
+            "fit": 137,
+            "rate": 0.732620320855615,
+            "handoffsOnFit": {
+              "count": 137,
+              "mean": 0.54,
+              "p10": 0.0,
+              "p50": 0.0,
+              "p90": 2.0,
+              "max": 6
+            },
+            "meanModeledLaborMsOnFit": 4962.912408759124
+          }
+        },
+        "adaptiveComparisons": {
+          "fixed1": {
+            "adaptiveOnlyFits": 0,
+            "comparisonOnlyFits": 13,
+            "commonFit": 124,
+            "pooledCoverageDifference": -0.06951871657754011,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -0.8548387096774194
+          },
+          "fixed2": {
+            "adaptiveOnlyFits": 15,
+            "comparisonOnlyFits": 4,
+            "commonFit": 109,
+            "pooledCoverageDifference": 0.058823529411764705,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -0.1834862385321101
+          },
+          "fixed3": {
+            "adaptiveOnlyFits": 23,
+            "comparisonOnlyFits": 4,
+            "commonFit": 101,
+            "pooledCoverageDifference": 0.10160427807486631,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": 0.009900990099009901
+          },
+          "hindsight": {
+            "adaptiveOnlyFits": 0,
+            "comparisonOnlyFits": 13,
+            "commonFit": 124,
+            "pooledCoverageDifference": -0.06951871657754011,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": 0.14516129032258066
+          }
+        }
+      },
+      "multipleOperations": {
+        "episodes": 119,
+        "tasks": 18,
+        "uncutFit": 40,
+        "methods": {
+          "fixed1": {
+            "fit": 81,
+            "rate": 0.680672268907563,
+            "handoffsOnFit": {
+              "count": 81,
+              "mean": 3,
+              "p10": 1.0,
+              "p50": 2.0,
+              "p90": 8.0,
+              "max": 15
+            },
+            "meanModeledLaborMsOnFit": 8926.925925925925
+          },
+          "fixed2": {
+            "fit": 57,
+            "rate": 0.4789915966386555,
+            "handoffsOnFit": {
+              "count": 57,
+              "mean": 1.158,
+              "p10": 0.0,
+              "p50": 1.0,
+              "p90": 3.0,
+              "max": 7
+            },
+            "meanModeledLaborMsOnFit": 5709.122807017544
+          },
+          "fixed3": {
+            "fit": 49,
+            "rate": 0.4117647058823529,
+            "handoffsOnFit": {
+              "count": 49,
+              "mean": 0.551,
+              "p10": 0.0,
+              "p50": 0.0,
+              "p90": 2.0,
+              "max": 5
+            },
+            "meanModeledLaborMsOnFit": 4603.163265306122
+          },
+          "adaptive": {
+            "fit": 68,
+            "rate": 0.5714285714285714,
+            "handoffsOnFit": {
+              "count": 68,
+              "mean": 0.868,
+              "p10": 0.0,
+              "p50": 1.0,
+              "p90": 2.0,
+              "max": 5
+            },
+            "meanModeledLaborMsOnFit": 5904.661764705882
+          },
+          "hindsight": {
+            "fit": 81,
+            "rate": 0.680672268907563,
+            "handoffsOnFit": {
+              "count": 81,
+              "mean": 0.914,
+              "p10": 0.0,
+              "p50": 1.0,
+              "p90": 2.0,
+              "max": 6
+            },
+            "meanModeledLaborMsOnFit": 6840.506172839506
+          }
+        },
+        "adaptiveComparisons": {
+          "fixed1": {
+            "adaptiveOnlyFits": 0,
+            "comparisonOnlyFits": 13,
+            "commonFit": 68,
+            "pooledCoverageDifference": -0.1092436974789916,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -1.5588235294117647
+          },
+          "fixed2": {
+            "adaptiveOnlyFits": 15,
+            "comparisonOnlyFits": 4,
+            "commonFit": 53,
+            "pooledCoverageDifference": 0.09243697478991597,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -0.37735849056603776
+          },
+          "fixed3": {
+            "adaptiveOnlyFits": 23,
+            "comparisonOnlyFits": 4,
+            "commonFit": 45,
+            "pooledCoverageDifference": 0.15966386554621848,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": 0.022222222222222223
+          },
+          "hindsight": {
+            "adaptiveOnlyFits": 0,
+            "comparisonOnlyFits": 13,
+            "commonFit": 68,
+            "pooledCoverageDifference": -0.1092436974789916,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": 0.2647058823529412
+          }
+        }
+      },
+      "uncutOverFiveSeconds": {
+        "episodes": 91,
+        "tasks": 19,
+        "uncutFit": 0,
+        "methods": {
+          "fixed1": {
+            "fit": 41,
+            "rate": 0.45054945054945056,
+            "handoffsOnFit": {
+              "count": 41,
+              "mean": 4.293,
+              "p10": 1.0,
+              "p50": 2.0,
+              "p90": 9.0,
+              "max": 15
+            },
+            "meanModeledLaborMsOnFit": 12770.951219512195
+          },
+          "fixed2": {
+            "fit": 17,
+            "rate": 0.18681318681318682,
+            "handoffsOnFit": {
+              "count": 17,
+              "mean": 2.706,
+              "p10": 1.0,
+              "p50": 2.0,
+              "p90": 5.2,
+              "max": 7
+            },
+            "meanModeledLaborMsOnFit": 10173.411764705883
+          },
+          "fixed3": {
+            "fit": 9,
+            "rate": 0.0989010989010989,
+            "handoffsOnFit": {
+              "count": 9,
+              "mean": 2.444,
+              "p10": 1.0,
+              "p50": 2.0,
+              "p90": 4.2,
+              "max": 5
+            },
+            "meanModeledLaborMsOnFit": 9787
+          },
+          "adaptive": {
+            "fit": 28,
+            "rate": 0.3076923076923077,
+            "handoffsOnFit": {
+              "count": 28,
+              "mean": 1.643,
+              "p10": 1.0,
+              "p50": 1.0,
+              "p90": 2.3,
+              "max": 5
+            },
+            "meanModeledLaborMsOnFit": 9144.464285714286
+          },
+          "hindsight": {
+            "fit": 41,
+            "rate": 0.45054945054945056,
+            "handoffsOnFit": {
+              "count": 41,
+              "mean": 1.805,
+              "p10": 1.0,
+              "p50": 1.0,
+              "p90": 4.0,
+              "max": 6
+            },
+            "meanModeledLaborMsOnFit": 10283.146341463415
+          }
+        },
+        "adaptiveComparisons": {
+          "fixed1": {
+            "adaptiveOnlyFits": 0,
+            "comparisonOnlyFits": 13,
+            "commonFit": 28,
+            "pooledCoverageDifference": -0.14285714285714285,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -1.8571428571428572
+          },
+          "fixed2": {
+            "adaptiveOnlyFits": 15,
+            "comparisonOnlyFits": 4,
+            "commonFit": 13,
+            "pooledCoverageDifference": 0.12087912087912088,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -1.0
+          },
+          "fixed3": {
+            "adaptiveOnlyFits": 23,
+            "comparisonOnlyFits": 4,
+            "commonFit": 5,
+            "pooledCoverageDifference": 0.2087912087912088,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -1.4
+          },
+          "hindsight": {
+            "adaptiveOnlyFits": 0,
+            "comparisonOnlyFits": 13,
+            "commonFit": 28,
+            "pooledCoverageDifference": -0.14285714285714285,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": 0.17857142857142858
+          }
+        }
+      },
+      "atLeastSixOperations": {
+        "episodes": 23,
+        "tasks": 7,
+        "uncutFit": 2,
+        "methods": {
+          "fixed1": {
+            "fit": 16,
+            "rate": 0.6956521739130435,
+            "handoffsOnFit": {
+              "count": 16,
+              "mean": 8.375,
+              "p10": 5.5,
+              "p50": 8.0,
+              "p90": 12.5,
+              "max": 15
+            },
+            "meanModeledLaborMsOnFit": 19443.3125
+          },
+          "fixed2": {
+            "fit": 10,
+            "rate": 0.43478260869565216,
+            "handoffsOnFit": {
+              "count": 10,
+              "mean": 4,
+              "p10": 2.9,
+              "p50": 3.5,
+              "p90": 7.0,
+              "max": 7
+            },
+            "meanModeledLaborMsOnFit": 11728.6
+          },
+          "fixed3": {
+            "fit": 9,
+            "rate": 0.391304347826087,
+            "handoffsOnFit": {
+              "count": 9,
+              "mean": 2.556,
+              "p10": 1.8,
+              "p50": 2.0,
+              "p90": 4.2,
+              "max": 5
+            },
+            "meanModeledLaborMsOnFit": 9718
+          },
+          "adaptive": {
+            "fit": 7,
+            "rate": 0.30434782608695654,
+            "handoffsOnFit": {
+              "count": 7,
+              "mean": 1.857,
+              "p10": 0.0,
+              "p50": 1.0,
+              "p90": 4.4,
+              "max": 5
+            },
+            "meanModeledLaborMsOnFit": 10675
+          },
+          "hindsight": {
+            "fit": 16,
+            "rate": 0.6956521739130435,
+            "handoffsOnFit": {
+              "count": 16,
+              "mean": 2.438,
+              "p10": 0.5,
+              "p50": 2.0,
+              "p90": 5.0,
+              "max": 6
+            },
+            "meanModeledLaborMsOnFit": 13505.8125
+          }
+        },
+        "adaptiveComparisons": {
+          "fixed1": {
+            "adaptiveOnlyFits": 0,
+            "comparisonOnlyFits": 9,
+            "commonFit": 7,
+            "pooledCoverageDifference": -0.391304347826087,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -6.857142857142857
+          },
+          "fixed2": {
+            "adaptiveOnlyFits": 1,
+            "comparisonOnlyFits": 4,
+            "commonFit": 6,
+            "pooledCoverageDifference": -0.13043478260869565,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -3.0
+          },
+          "fixed3": {
+            "adaptiveOnlyFits": 2,
+            "comparisonOnlyFits": 4,
+            "commonFit": 5,
+            "pooledCoverageDifference": -0.08695652173913043,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -2.0
+          },
+          "hindsight": {
+            "adaptiveOnlyFits": 0,
+            "comparisonOnlyFits": 9,
+            "commonFit": 7,
+            "pooledCoverageDifference": -0.391304347826087,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": 0.2857142857142857
+          }
+        }
+      }
+    },
+    "2": {
+      "all": {
+        "episodes": 187,
+        "tasks": 22,
+        "uncutFit": 96,
+        "methods": {
+          "fixed1": {
+            "fit": 118,
+            "rate": 0.6310160427807486,
+            "handoffsOnFit": {
+              "count": 118,
+              "mean": 1.5,
+              "p10": 0.0,
+              "p50": 1.0,
+              "p90": 3.0,
+              "max": 15
+            },
+            "meanModeledLaborMsOnFit": 6751.64406779661
+          },
+          "fixed2": {
+            "fit": 103,
+            "rate": 0.5508021390374331,
+            "handoffsOnFit": {
+              "count": 103,
+              "mean": 0.379,
+              "p10": 0.0,
+              "p50": 0.0,
+              "p90": 1.0,
+              "max": 7
+            },
+            "meanModeledLaborMsOnFit": 3692.21359223301
+          },
+          "fixed3": {
+            "fit": 100,
+            "rate": 0.5347593582887701,
+            "handoffsOnFit": {
+              "count": 100,
+              "mean": 0.15,
+              "p10": 0.0,
+              "p50": 0.0,
+              "p90": 0.0,
+              "max": 5
+            },
+            "meanModeledLaborMsOnFit": 3144.56
+          },
+          "adaptive": {
+            "fit": 118,
+            "rate": 0.6310160427807486,
+            "handoffsOnFit": {
+              "count": 118,
+              "mean": 0.517,
+              "p10": 0.0,
+              "p50": 0.0,
+              "p90": 2.0,
+              "max": 7
+            },
+            "meanModeledLaborMsOnFit": 4644.762711864407
+          },
+          "hindsight": {
+            "fit": 122,
+            "rate": 0.6524064171122995,
+            "handoffsOnFit": {
+              "count": 122,
+              "mean": 0.434,
+              "p10": 0.0,
+              "p50": 0.0,
+              "p90": 1.0,
+              "max": 7
+            },
+            "meanModeledLaborMsOnFit": 4686.680327868852
+          }
+        },
+        "adaptiveComparisons": {
+          "fixed1": {
+            "adaptiveOnlyFits": 4,
+            "comparisonOnlyFits": 4,
+            "commonFit": 114,
+            "pooledCoverageDifference": 0.0,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -0.7807017543859649
+          },
+          "fixed2": {
+            "adaptiveOnlyFits": 17,
+            "comparisonOnlyFits": 2,
+            "commonFit": 101,
+            "pooledCoverageDifference": 0.08021390374331551,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -0.0891089108910891
+          },
+          "fixed3": {
+            "adaptiveOnlyFits": 19,
+            "comparisonOnlyFits": 1,
+            "commonFit": 99,
+            "pooledCoverageDifference": 0.0962566844919786,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": 0.06060606060606061
+          },
+          "hindsight": {
+            "adaptiveOnlyFits": 0,
+            "comparisonOnlyFits": 4,
+            "commonFit": 118,
+            "pooledCoverageDifference": -0.0213903743315508,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": 0.1694915254237288
+          }
+        }
+      },
+      "multipleOperations": {
+        "episodes": 119,
+        "tasks": 18,
+        "uncutFit": 40,
+        "methods": {
+          "fixed1": {
+            "fit": 62,
+            "rate": 0.5210084033613446,
+            "handoffsOnFit": {
+              "count": 62,
+              "mean": 2.855,
+              "p10": 1.0,
+              "p50": 2.0,
+              "p90": 7.0,
+              "max": 15
+            },
+            "meanModeledLaborMsOnFit": 10820.258064516129
+          },
+          "fixed2": {
+            "fit": 47,
+            "rate": 0.3949579831932773,
+            "handoffsOnFit": {
+              "count": 47,
+              "mean": 0.83,
+              "p10": 0.0,
+              "p50": 1.0,
+              "p90": 1.8,
+              "max": 7
+            },
+            "meanModeledLaborMsOnFit": 5414.04255319149
+          },
+          "fixed3": {
+            "fit": 44,
+            "rate": 0.3697478991596639,
+            "handoffsOnFit": {
+              "count": 44,
+              "mean": 0.341,
+              "p10": 0.0,
+              "p50": 0.0,
+              "p90": 1.0,
+              "max": 5
+            },
+            "meanModeledLaborMsOnFit": 4286.772727272727
+          },
+          "adaptive": {
+            "fit": 62,
+            "rate": 0.5210084033613446,
+            "handoffsOnFit": {
+              "count": 62,
+              "mean": 0.984,
+              "p10": 0.0,
+              "p50": 1.0,
+              "p90": 2.0,
+              "max": 7
+            },
+            "meanModeledLaborMsOnFit": 6810.387096774193
+          },
+          "hindsight": {
+            "fit": 66,
+            "rate": 0.5546218487394958,
+            "handoffsOnFit": {
+              "count": 66,
+              "mean": 0.803,
+              "p10": 0.0,
+              "p50": 0.0,
+              "p90": 2.0,
+              "max": 7
+            },
+            "meanModeledLaborMsOnFit": 6756.621212121212
+          }
+        },
+        "adaptiveComparisons": {
+          "fixed1": {
+            "adaptiveOnlyFits": 4,
+            "comparisonOnlyFits": 4,
+            "commonFit": 58,
+            "pooledCoverageDifference": 0.0,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -1.5344827586206897
+          },
+          "fixed2": {
+            "adaptiveOnlyFits": 17,
+            "comparisonOnlyFits": 2,
+            "commonFit": 45,
+            "pooledCoverageDifference": 0.12605042016806722,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -0.2
+          },
+          "fixed3": {
+            "adaptiveOnlyFits": 19,
+            "comparisonOnlyFits": 1,
+            "commonFit": 43,
+            "pooledCoverageDifference": 0.15126050420168066,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": 0.13953488372093023
+          },
+          "hindsight": {
+            "adaptiveOnlyFits": 0,
+            "comparisonOnlyFits": 4,
+            "commonFit": 62,
+            "pooledCoverageDifference": -0.03361344537815126,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": 0.3225806451612903
+          }
+        }
+      },
+      "uncutOverFiveSeconds": {
+        "episodes": 91,
+        "tasks": 19,
+        "uncutFit": 0,
+        "methods": {
+          "fixed1": {
+            "fit": 25,
+            "rate": 0.27472527472527475,
+            "handoffsOnFit": {
+              "count": 25,
+              "mean": 4.52,
+              "p10": 1.0,
+              "p50": 3.0,
+              "p90": 8.6,
+              "max": 15
+            },
+            "meanModeledLaborMsOnFit": 16944.76
+          },
+          "fixed2": {
+            "fit": 8,
+            "rate": 0.08791208791208792,
+            "handoffsOnFit": {
+              "count": 8,
+              "mean": 2.625,
+              "p10": 1.0,
+              "p50": 2.0,
+              "p90": 4.9,
+              "max": 7
+            },
+            "meanModeledLaborMsOnFit": 11294.125
+          },
+          "fixed3": {
+            "fit": 5,
+            "rate": 0.054945054945054944,
+            "handoffsOnFit": {
+              "count": 5,
+              "mean": 2.2,
+              "p10": 1.0,
+              "p50": 2.0,
+              "p90": 3.8,
+              "max": 5
+            },
+            "meanModeledLaborMsOnFit": 10502.2
+          },
+          "adaptive": {
+            "fit": 22,
+            "rate": 0.24175824175824176,
+            "handoffsOnFit": {
+              "count": 22,
+              "mean": 2.091,
+              "p10": 1.0,
+              "p50": 2.0,
+              "p90": 3.0,
+              "max": 7
+            },
+            "meanModeledLaborMsOnFit": 11807.818181818182
+          },
+          "hindsight": {
+            "fit": 26,
+            "rate": 0.2857142857142857,
+            "handoffsOnFit": {
+              "count": 26,
+              "mean": 2.038,
+              "p10": 1.0,
+              "p50": 1.0,
+              "p90": 4.0,
+              "max": 7
+            },
+            "meanModeledLaborMsOnFit": 12056.346153846154
+          }
+        },
+        "adaptiveComparisons": {
+          "fixed1": {
+            "adaptiveOnlyFits": 1,
+            "comparisonOnlyFits": 4,
+            "commonFit": 21,
+            "pooledCoverageDifference": -0.03296703296703297,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -1.9047619047619047
+          },
+          "fixed2": {
+            "adaptiveOnlyFits": 16,
+            "comparisonOnlyFits": 2,
+            "commonFit": 6,
+            "pooledCoverageDifference": 0.15384615384615385,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -1.0
+          },
+          "fixed3": {
+            "adaptiveOnlyFits": 18,
+            "comparisonOnlyFits": 1,
+            "commonFit": 4,
+            "pooledCoverageDifference": 0.18681318681318682,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -1.25
+          },
+          "hindsight": {
+            "adaptiveOnlyFits": 0,
+            "comparisonOnlyFits": 4,
+            "commonFit": 22,
+            "pooledCoverageDifference": -0.04395604395604396,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": 0.22727272727272727
+          }
+        }
+      },
+      "atLeastSixOperations": {
+        "episodes": 23,
+        "tasks": 7,
+        "uncutFit": 2,
+        "methods": {
+          "fixed1": {
+            "fit": 11,
+            "rate": 0.4782608695652174,
+            "handoffsOnFit": {
+              "count": 11,
+              "mean": 8.455,
+              "p10": 6.0,
+              "p50": 7.0,
+              "p90": 14.0,
+              "max": 15
+            },
+            "meanModeledLaborMsOnFit": 26244.18181818182
+          },
+          "fixed2": {
+            "fit": 5,
+            "rate": 0.21739130434782608,
+            "handoffsOnFit": {
+              "count": 5,
+              "mean": 4,
+              "p10": 3.0,
+              "p50": 3.0,
+              "p90": 5.8,
+              "max": 7
+            },
+            "meanModeledLaborMsOnFit": 14081.6
+          },
+          "fixed3": {
+            "fit": 4,
+            "rate": 0.17391304347826086,
+            "handoffsOnFit": {
+              "count": 4,
+              "mean": 2.75,
+              "p10": 2.0,
+              "p50": 2.0,
+              "p90": 4.1,
+              "max": 5
+            },
+            "meanModeledLaborMsOnFit": 11631.25
+          },
+          "adaptive": {
+            "fit": 7,
+            "rate": 0.30434782608695654,
+            "handoffsOnFit": {
+              "count": 7,
+              "mean": 2.429,
+              "p10": 0.0,
+              "p50": 1.0,
+              "p90": 5.8,
+              "max": 7
+            },
+            "meanModeledLaborMsOnFit": 13856.142857142857
+          },
+          "hindsight": {
+            "fit": 11,
+            "rate": 0.4782608695652174,
+            "handoffsOnFit": {
+              "count": 11,
+              "mean": 2.545,
+              "p10": 0.0,
+              "p50": 2.0,
+              "p90": 6.0,
+              "max": 7
+            },
+            "meanModeledLaborMsOnFit": 14426
+          }
+        },
+        "adaptiveComparisons": {
+          "fixed1": {
+            "adaptiveOnlyFits": 0,
+            "comparisonOnlyFits": 4,
+            "commonFit": 7,
+            "pooledCoverageDifference": -0.17391304347826086,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -6.571428571428571
+          },
+          "fixed2": {
+            "adaptiveOnlyFits": 4,
+            "comparisonOnlyFits": 2,
+            "commonFit": 3,
+            "pooledCoverageDifference": 0.08695652173913043,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -3.6666666666666665
+          },
+          "fixed3": {
+            "adaptiveOnlyFits": 4,
+            "comparisonOnlyFits": 1,
+            "commonFit": 3,
+            "pooledCoverageDifference": 0.13043478260869565,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -2.3333333333333335
+          },
+          "hindsight": {
+            "adaptiveOnlyFits": 0,
+            "comparisonOnlyFits": 4,
+            "commonFit": 7,
+            "pooledCoverageDifference": -0.17391304347826086,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": 0.14285714285714285
+          }
+        }
+      }
+    },
+    "3": {
+      "all": {
+        "episodes": 187,
+        "tasks": 22,
+        "uncutFit": 96,
+        "methods": {
+          "fixed1": {
+            "fit": 97,
+            "rate": 0.5187165775401069,
+            "handoffsOnFit": {
+              "count": 97,
+              "mean": 1,
+              "p10": 0.0,
+              "p50": 0.0,
+              "p90": 2.0,
+              "max": 15
+            },
+            "meanModeledLaborMsOnFit": 6087.020618556701
+          },
+          "fixed2": {
+            "fit": 100,
+            "rate": 0.5347593582887701,
+            "handoffsOnFit": {
+              "count": 100,
+              "mean": 0.31,
+              "p10": 0.0,
+              "p50": 0.0,
+              "p90": 1.0,
+              "max": 7
+            },
+            "meanModeledLaborMsOnFit": 3796.43
+          },
+          "fixed3": {
+            "fit": 98,
+            "rate": 0.5240641711229946,
+            "handoffsOnFit": {
+              "count": 98,
+              "mean": 0.122,
+              "p10": 0.0,
+              "p50": 0.0,
+              "p90": 0.0,
+              "max": 5
+            },
+            "meanModeledLaborMsOnFit": 3169.4591836734694
+          },
+          "adaptive": {
+            "fit": 109,
+            "rate": 0.5828877005347594,
+            "handoffsOnFit": {
+              "count": 109,
+              "mean": 0.385,
+              "p10": 0.0,
+              "p50": 0.0,
+              "p90": 1.2,
+              "max": 6
+            },
+            "meanModeledLaborMsOnFit": 4346.128440366972
+          },
+          "hindsight": {
+            "fit": 110,
+            "rate": 0.5882352941176471,
+            "handoffsOnFit": {
+              "count": 110,
+              "mean": 0.218,
+              "p10": 0.0,
+              "p50": 0.0,
+              "p90": 1.0,
+              "max": 6
+            },
+            "meanModeledLaborMsOnFit": 3856.818181818182
+          }
+        },
+        "adaptiveComparisons": {
+          "fixed1": {
+            "adaptiveOnlyFits": 12,
+            "comparisonOnlyFits": 0,
+            "commonFit": 97,
+            "pooledCoverageDifference": 0.06417112299465241,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -0.5773195876288659
+          },
+          "fixed2": {
+            "adaptiveOnlyFits": 10,
+            "comparisonOnlyFits": 1,
+            "commonFit": 99,
+            "pooledCoverageDifference": 0.0481283422459893,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -0.050505050505050504
+          },
+          "fixed3": {
+            "adaptiveOnlyFits": 12,
+            "comparisonOnlyFits": 1,
+            "commonFit": 97,
+            "pooledCoverageDifference": 0.058823529411764705,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": 0.10309278350515463
+          },
+          "hindsight": {
+            "adaptiveOnlyFits": 0,
+            "comparisonOnlyFits": 1,
+            "commonFit": 109,
+            "pooledCoverageDifference": -0.0053475935828877,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": 0.1651376146788991
+          }
+        }
+      },
+      "multipleOperations": {
+        "episodes": 119,
+        "tasks": 18,
+        "uncutFit": 40,
+        "methods": {
+          "fixed1": {
+            "fit": 41,
+            "rate": 0.3445378151260504,
+            "handoffsOnFit": {
+              "count": 41,
+              "mean": 2.366,
+              "p10": 1.0,
+              "p50": 2.0,
+              "p90": 3.0,
+              "max": 15
+            },
+            "meanModeledLaborMsOnFit": 11331.780487804877
+          },
+          "fixed2": {
+            "fit": 44,
+            "rate": 0.3697478991596639,
+            "handoffsOnFit": {
+              "count": 44,
+              "mean": 0.705,
+              "p10": 0.0,
+              "p50": 0.0,
+              "p90": 1.0,
+              "max": 7
+            },
+            "meanModeledLaborMsOnFit": 5768.295454545455
+          },
+          "fixed3": {
+            "fit": 42,
+            "rate": 0.35294117647058826,
+            "handoffsOnFit": {
+              "count": 42,
+              "mean": 0.286,
+              "p10": 0.0,
+              "p50": 0.0,
+              "p90": 1.0,
+              "max": 5
+            },
+            "meanModeledLaborMsOnFit": 4399.261904761905
+          },
+          "adaptive": {
+            "fit": 53,
+            "rate": 0.44537815126050423,
+            "handoffsOnFit": {
+              "count": 53,
+              "mean": 0.792,
+              "p10": 0.0,
+              "p50": 0.0,
+              "p90": 2.0,
+              "max": 6
+            },
+            "meanModeledLaborMsOnFit": 6563.962264150943
+          },
+          "hindsight": {
+            "fit": 54,
+            "rate": 0.453781512605042,
+            "handoffsOnFit": {
+              "count": 54,
+              "mean": 0.444,
+              "p10": 0.0,
+              "p50": 0.0,
+              "p90": 1.7,
+              "max": 6
+            },
+            "meanModeledLaborMsOnFit": 5526.148148148148
+          }
+        },
+        "adaptiveComparisons": {
+          "fixed1": {
+            "adaptiveOnlyFits": 12,
+            "comparisonOnlyFits": 0,
+            "commonFit": 41,
+            "pooledCoverageDifference": 0.10084033613445378,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -1.3658536585365855
+          },
+          "fixed2": {
+            "adaptiveOnlyFits": 10,
+            "comparisonOnlyFits": 1,
+            "commonFit": 43,
+            "pooledCoverageDifference": 0.07563025210084033,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -0.11627906976744186
+          },
+          "fixed3": {
+            "adaptiveOnlyFits": 12,
+            "comparisonOnlyFits": 1,
+            "commonFit": 41,
+            "pooledCoverageDifference": 0.09243697478991597,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": 0.24390243902439024
+          },
+          "hindsight": {
+            "adaptiveOnlyFits": 0,
+            "comparisonOnlyFits": 1,
+            "commonFit": 53,
+            "pooledCoverageDifference": -0.008403361344537815,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": 0.33962264150943394
+          }
+        }
+      },
+      "uncutOverFiveSeconds": {
+        "episodes": 91,
+        "tasks": 19,
+        "uncutFit": 0,
+        "methods": {
+          "fixed1": {
+            "fit": 14,
+            "rate": 0.15384615384615385,
+            "handoffsOnFit": {
+              "count": 14,
+              "mean": 3.857,
+              "p10": 1.0,
+              "p50": 2.0,
+              "p90": 7.7,
+              "max": 15
+            },
+            "meanModeledLaborMsOnFit": 18281.428571428572
+          },
+          "fixed2": {
+            "fit": 6,
+            "rate": 0.06593406593406594,
+            "handoffsOnFit": {
+              "count": 6,
+              "mean": 2.667,
+              "p10": 1.0,
+              "p50": 2.0,
+              "p90": 5.0,
+              "max": 7
+            },
+            "meanModeledLaborMsOnFit": 14207.166666666666
+          },
+          "fixed3": {
+            "fit": 4,
+            "rate": 0.04395604395604396,
+            "handoffsOnFit": {
+              "count": 4,
+              "mean": 2.5,
+              "p10": 1.3,
+              "p50": 2.0,
+              "p90": 4.1,
+              "max": 5
+            },
+            "meanModeledLaborMsOnFit": 13801.75
+          },
+          "adaptive": {
+            "fit": 14,
+            "rate": 0.15384615384615385,
+            "handoffsOnFit": {
+              "count": 14,
+              "mean": 2,
+              "p10": 1.0,
+              "p50": 2.0,
+              "p90": 2.7,
+              "max": 6
+            },
+            "meanModeledLaborMsOnFit": 12710
+          },
+          "hindsight": {
+            "fit": 14,
+            "rate": 0.15384615384615385,
+            "handoffsOnFit": {
+              "count": 14,
+              "mean": 1.714,
+              "p10": 1.0,
+              "p50": 1.0,
+              "p90": 2.0,
+              "max": 6
+            },
+            "meanModeledLaborMsOnFit": 11852.857142857143
+          }
+        },
+        "adaptiveComparisons": {
+          "fixed1": {
+            "adaptiveOnlyFits": 0,
+            "comparisonOnlyFits": 0,
+            "commonFit": 14,
+            "pooledCoverageDifference": 0.0,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -1.8571428571428572
+          },
+          "fixed2": {
+            "adaptiveOnlyFits": 8,
+            "comparisonOnlyFits": 0,
+            "commonFit": 6,
+            "pooledCoverageDifference": 0.08791208791208792,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -0.6666666666666666
+          },
+          "fixed3": {
+            "adaptiveOnlyFits": 10,
+            "comparisonOnlyFits": 0,
+            "commonFit": 4,
+            "pooledCoverageDifference": 0.10989010989010989,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -0.5
+          },
+          "hindsight": {
+            "adaptiveOnlyFits": 0,
+            "comparisonOnlyFits": 0,
+            "commonFit": 14,
+            "pooledCoverageDifference": 0.0,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": 0.2857142857142857
+          }
+        }
+      },
+      "atLeastSixOperations": {
+        "episodes": 23,
+        "tasks": 7,
+        "uncutFit": 2,
+        "methods": {
+          "fixed1": {
+            "fit": 4,
+            "rate": 0.17391304347826086,
+            "handoffsOnFit": {
+              "count": 4,
+              "mean": 9,
+              "p10": 6.3,
+              "p50": 7.5,
+              "p90": 12.9,
+              "max": 15
+            },
+            "meanModeledLaborMsOnFit": 35201
+          },
+          "fixed2": {
+            "fit": 3,
+            "rate": 0.13043478260869565,
+            "handoffsOnFit": {
+              "count": 3,
+              "mean": 4.333,
+              "p10": 3.0,
+              "p50": 3.0,
+              "p90": 6.2,
+              "max": 7
+            },
+            "meanModeledLaborMsOnFit": 19660
+          },
+          "fixed3": {
+            "fit": 3,
+            "rate": 0.13043478260869565,
+            "handoffsOnFit": {
+              "count": 3,
+              "mean": 3,
+              "p10": 2.0,
+              "p50": 2.0,
+              "p90": 4.4,
+              "max": 5
+            },
+            "meanModeledLaborMsOnFit": 15660
+          },
+          "adaptive": {
+            "fit": 6,
+            "rate": 0.2608695652173913,
+            "handoffsOnFit": {
+              "count": 6,
+              "mean": 2.167,
+              "p10": 0.0,
+              "p50": 2.0,
+              "p90": 4.5,
+              "max": 6
+            },
+            "meanModeledLaborMsOnFit": 13452.333333333334
+          },
+          "hindsight": {
+            "fit": 6,
+            "rate": 0.2608695652173913,
+            "handoffsOnFit": {
+              "count": 6,
+              "mean": 1.833,
+              "p10": 0.0,
+              "p50": 1.5,
+              "p90": 4.0,
+              "max": 6
+            },
+            "meanModeledLaborMsOnFit": 12452.333333333334
+          }
+        },
+        "adaptiveComparisons": {
+          "fixed1": {
+            "adaptiveOnlyFits": 2,
+            "comparisonOnlyFits": 0,
+            "commonFit": 4,
+            "pooledCoverageDifference": 0.08695652173913043,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -5.75
+          },
+          "fixed2": {
+            "adaptiveOnlyFits": 3,
+            "comparisonOnlyFits": 0,
+            "commonFit": 3,
+            "pooledCoverageDifference": 0.13043478260869565,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -2.0
+          },
+          "fixed3": {
+            "adaptiveOnlyFits": 3,
+            "comparisonOnlyFits": 0,
+            "commonFit": 3,
+            "pooledCoverageDifference": 0.13043478260869565,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -0.6666666666666666
+          },
+          "hindsight": {
+            "adaptiveOnlyFits": 0,
+            "comparisonOnlyFits": 0,
+            "commonFit": 6,
+            "pooledCoverageDifference": 0.0,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": 0.3333333333333333
+          }
+        }
+      }
+    },
+    "4": {
+      "all": {
+        "episodes": 187,
+        "tasks": 22,
+        "uncutFit": 96,
+        "methods": {
+          "fixed1": {
+            "fit": 69,
+            "rate": 0.3689839572192513,
+            "handoffsOnFit": {
+              "count": 69,
+              "mean": 0.478,
+              "p10": 0.0,
+              "p50": 0.0,
+              "p90": 1.2,
+              "max": 15
+            },
+            "meanModeledLaborMsOnFit": 4266.463768115942
+          },
+          "fixed2": {
+            "fit": 91,
+            "rate": 0.48663101604278075,
+            "handoffsOnFit": {
+              "count": 91,
+              "mean": 0.132,
+              "p10": 0.0,
+              "p50": 0.0,
+              "p90": 1.0,
+              "max": 1
+            },
+            "meanModeledLaborMsOnFit": 3119.3076923076924
+          },
+          "fixed3": {
+            "fit": 93,
+            "rate": 0.49732620320855614,
+            "handoffsOnFit": {
+              "count": 93,
+              "mean": 0.011,
+              "p10": 0.0,
+              "p50": 0.0,
+              "p90": 0.0,
+              "max": 1
+            },
+            "meanModeledLaborMsOnFit": 2672.1827956989246
+          },
+          "adaptive": {
+            "fit": 92,
+            "rate": 0.4919786096256685,
+            "handoffsOnFit": {
+              "count": 92,
+              "mean": 0.217,
+              "p10": 0.0,
+              "p50": 0.0,
+              "p90": 0.0,
+              "max": 8
+            },
+            "meanModeledLaborMsOnFit": 3518.717391304348
+          },
+          "hindsight": {
+            "fit": 98,
+            "rate": 0.5240641711229946,
+            "handoffsOnFit": {
+              "count": 98,
+              "mean": 0.051,
+              "p10": 0.0,
+              "p50": 0.0,
+              "p90": 0.0,
+              "max": 4
+            },
+            "meanModeledLaborMsOnFit": 2967.4795918367345
+          }
+        },
+        "adaptiveComparisons": {
+          "fixed1": {
+            "adaptiveOnlyFits": 23,
+            "comparisonOnlyFits": 0,
+            "commonFit": 69,
+            "pooledCoverageDifference": 0.12299465240641712,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -0.2753623188405797
+          },
+          "fixed2": {
+            "adaptiveOnlyFits": 5,
+            "comparisonOnlyFits": 4,
+            "commonFit": 87,
+            "pooledCoverageDifference": 0.0053475935828877,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -0.04597701149425287
+          },
+          "fixed3": {
+            "adaptiveOnlyFits": 4,
+            "comparisonOnlyFits": 5,
+            "commonFit": 88,
+            "pooledCoverageDifference": -0.0053475935828877,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": 0.09090909090909091
+          },
+          "hindsight": {
+            "adaptiveOnlyFits": 0,
+            "comparisonOnlyFits": 6,
+            "commonFit": 92,
+            "pooledCoverageDifference": -0.03208556149732621,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": 0.16304347826086957
+          }
+        }
+      },
+      "multipleOperations": {
+        "episodes": 119,
+        "tasks": 18,
+        "uncutFit": 40,
+        "methods": {
+          "fixed1": {
+            "fit": 13,
+            "rate": 0.1092436974789916,
+            "handoffsOnFit": {
+              "count": 13,
+              "mean": 2.538,
+              "p10": 1.0,
+              "p50": 2.0,
+              "p90": 2.0,
+              "max": 15
+            },
+            "meanModeledLaborMsOnFit": 12965.23076923077
+          },
+          "fixed2": {
+            "fit": 35,
+            "rate": 0.29411764705882354,
+            "handoffsOnFit": {
+              "count": 35,
+              "mean": 0.343,
+              "p10": 0.0,
+              "p50": 0.0,
+              "p90": 1.0,
+              "max": 1
+            },
+            "meanModeledLaborMsOnFit": 4514.828571428571
+          },
+          "fixed3": {
+            "fit": 37,
+            "rate": 0.31092436974789917,
+            "handoffsOnFit": {
+              "count": 37,
+              "mean": 0.027,
+              "p10": 0.0,
+              "p50": 0.0,
+              "p90": 0.0,
+              "max": 1
+            },
+            "meanModeledLaborMsOnFit": 3315.5405405405404
+          },
+          "adaptive": {
+            "fit": 36,
+            "rate": 0.3025210084033613,
+            "handoffsOnFit": {
+              "count": 36,
+              "mean": 0.556,
+              "p10": 0.0,
+              "p50": 0.0,
+              "p90": 1.0,
+              "max": 8
+            },
+            "meanModeledLaborMsOnFit": 5496.777777777777
+          },
+          "hindsight": {
+            "fit": 42,
+            "rate": 0.35294117647058826,
+            "handoffsOnFit": {
+              "count": 42,
+              "mean": 0.119,
+              "p10": 0.0,
+              "p50": 0.0,
+              "p90": 0.0,
+              "max": 4
+            },
+            "meanModeledLaborMsOnFit": 3927.9761904761904
+          }
+        },
+        "adaptiveComparisons": {
+          "fixed1": {
+            "adaptiveOnlyFits": 23,
+            "comparisonOnlyFits": 0,
+            "commonFit": 13,
+            "pooledCoverageDifference": 0.19327731092436976,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -1.4615384615384615
+          },
+          "fixed2": {
+            "adaptiveOnlyFits": 5,
+            "comparisonOnlyFits": 4,
+            "commonFit": 31,
+            "pooledCoverageDifference": 0.008403361344537815,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -0.12903225806451613
+          },
+          "fixed3": {
+            "adaptiveOnlyFits": 4,
+            "comparisonOnlyFits": 5,
+            "commonFit": 32,
+            "pooledCoverageDifference": -0.008403361344537815,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": 0.25
+          },
+          "hindsight": {
+            "adaptiveOnlyFits": 0,
+            "comparisonOnlyFits": 6,
+            "commonFit": 36,
+            "pooledCoverageDifference": -0.05042016806722689,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": 0.4166666666666667
+          }
+        }
+      },
+      "uncutOverFiveSeconds": {
+        "episodes": 91,
+        "tasks": 19,
+        "uncutFit": 0,
+        "methods": {
+          "fixed1": {
+            "fit": 1,
+            "rate": 0.01098901098901099,
+            "handoffsOnFit": {
+              "count": 1,
+              "mean": 15,
+              "p10": 15.0,
+              "p50": 15.0,
+              "p90": 15.0,
+              "max": 15
+            },
+            "meanModeledLaborMsOnFit": 67100
+          },
+          "fixed2": {
+            "fit": 0,
+            "rate": 0.0,
+            "handoffsOnFit": null,
+            "meanModeledLaborMsOnFit": null
+          },
+          "fixed3": {
+            "fit": 0,
+            "rate": 0.0,
+            "handoffsOnFit": null,
+            "meanModeledLaborMsOnFit": null
+          },
+          "adaptive": {
+            "fit": 2,
+            "rate": 0.02197802197802198,
+            "handoffsOnFit": {
+              "count": 2,
+              "mean": 6,
+              "p10": 4.4,
+              "p50": 6.0,
+              "p90": 7.6,
+              "max": 8
+            },
+            "meanModeledLaborMsOnFit": 30251.5
+          },
+          "hindsight": {
+            "fit": 2,
+            "rate": 0.02197802197802198,
+            "handoffsOnFit": {
+              "count": 2,
+              "mean": 2.5,
+              "p10": 1.3,
+              "p50": 2.5,
+              "p90": 3.7,
+              "max": 4
+            },
+            "meanModeledLaborMsOnFit": 16251.5
+          }
+        },
+        "adaptiveComparisons": {
+          "fixed1": {
+            "adaptiveOnlyFits": 1,
+            "comparisonOnlyFits": 0,
+            "commonFit": 1,
+            "pooledCoverageDifference": 0.01098901098901099,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -7.0
+          },
+          "fixed2": {
+            "adaptiveOnlyFits": 2,
+            "comparisonOnlyFits": 0,
+            "commonFit": 0,
+            "pooledCoverageDifference": 0.02197802197802198,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": null
+          },
+          "fixed3": {
+            "adaptiveOnlyFits": 2,
+            "comparisonOnlyFits": 0,
+            "commonFit": 0,
+            "pooledCoverageDifference": 0.02197802197802198,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": null
+          },
+          "hindsight": {
+            "adaptiveOnlyFits": 0,
+            "comparisonOnlyFits": 0,
+            "commonFit": 2,
+            "pooledCoverageDifference": 0.0,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": 3.5
+          }
+        }
+      },
+      "atLeastSixOperations": {
+        "episodes": 23,
+        "tasks": 7,
+        "uncutFit": 2,
+        "methods": {
+          "fixed1": {
+            "fit": 1,
+            "rate": 0.043478260869565216,
+            "handoffsOnFit": {
+              "count": 1,
+              "mean": 15,
+              "p10": 15.0,
+              "p50": 15.0,
+              "p90": 15.0,
+              "max": 15
+            },
+            "meanModeledLaborMsOnFit": 67100
+          },
+          "fixed2": {
+            "fit": 0,
+            "rate": 0.0,
+            "handoffsOnFit": null,
+            "meanModeledLaborMsOnFit": null
+          },
+          "fixed3": {
+            "fit": 0,
+            "rate": 0.0,
+            "handoffsOnFit": null,
+            "meanModeledLaborMsOnFit": null
+          },
+          "adaptive": {
+            "fit": 4,
+            "rate": 0.17391304347826086,
+            "handoffsOnFit": {
+              "count": 4,
+              "mean": 3,
+              "p10": 0.0,
+              "p50": 2.0,
+              "p90": 6.8,
+              "max": 8
+            },
+            "meanModeledLaborMsOnFit": 17353.25
+          },
+          "hindsight": {
+            "fit": 4,
+            "rate": 0.17391304347826086,
+            "handoffsOnFit": {
+              "count": 4,
+              "mean": 1.25,
+              "p10": 0.0,
+              "p50": 0.5,
+              "p90": 3.1,
+              "max": 4
+            },
+            "meanModeledLaborMsOnFit": 10353.25
+          }
+        },
+        "adaptiveComparisons": {
+          "fixed1": {
+            "adaptiveOnlyFits": 3,
+            "comparisonOnlyFits": 0,
+            "commonFit": 1,
+            "pooledCoverageDifference": 0.13043478260869565,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": -7.0
+          },
+          "fixed2": {
+            "adaptiveOnlyFits": 4,
+            "comparisonOnlyFits": 0,
+            "commonFit": 0,
+            "pooledCoverageDifference": 0.17391304347826086,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": null
+          },
+          "fixed3": {
+            "adaptiveOnlyFits": 4,
+            "comparisonOnlyFits": 0,
+            "commonFit": 0,
+            "pooledCoverageDifference": 0.17391304347826086,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": null
+          },
+          "hindsight": {
+            "adaptiveOnlyFits": 0,
+            "comparisonOnlyFits": 0,
+            "commonFit": 4,
+            "pooledCoverageDifference": 0.0,
+            "meanAdaptiveMinusComparisonHandoffsCommonFit": 1.75
+          }
+        }
+      }
+    }
+  },
+  "primaryContrast": {
+    "unit": "named task, then recording",
+    "repetitions": 4000,
+    "seed": 21879,
+    "taskBalancedDifference": 0.13421516754850088,
+    "percentile95": [
+      0.048831569664902985,
+      0.23666225749559086
+    ]
+  },
+  "primaryByTask": {
+    "choose-date-nodelay": {
+      "eligible": 10,
+      "fullReward": 9,
+      "fit": {
+        "fixed1": 3,
+        "fixed2": 2,
+        "fixed3": 1,
+        "adaptive": 1,
+        "hindsight": 3
+      }
+    },
+    "choose-list": {
+      "eligible": 8,
+      "fullReward": 8,
+      "fit": {
+        "fixed1": 8,
+        "fixed2": 6,
+        "fixed3": 6,
+        "adaptive": 8,
+        "hindsight": 8
+      }
+    },
+    "click-button": {
+      "eligible": 1,
+      "fullReward": 1,
+      "fit": {
+        "fixed1": 0,
+        "fixed2": 0,
+        "fixed3": 0,
+        "adaptive": 0,
+        "hindsight": 0
+      }
+    },
+    "click-checkboxes": {
+      "eligible": 6,
+      "fullReward": 6,
+      "fit": {
+        "fixed1": 6,
+        "fixed2": 4,
+        "fixed3": 4,
+        "adaptive": 5,
+        "hindsight": 6
+      }
+    },
+    "click-checkboxes-large": {
+      "eligible": 9,
+      "fullReward": 2,
+      "fit": {
+        "fixed1": 3,
+        "fixed2": 0,
+        "fixed3": 0,
+        "adaptive": 2,
+        "hindsight": 3
+      }
+    },
+    "click-checkboxes-soft": {
+      "eligible": 9,
+      "fullReward": 5,
+      "fit": {
+        "fixed1": 1,
+        "fixed2": 1,
+        "fixed3": 1,
+        "adaptive": 2,
+        "hindsight": 2
+      }
+    },
+    "click-option": {
+      "eligible": 8,
+      "fullReward": 8,
+      "fit": {
+        "fixed1": 8,
+        "fixed2": 8,
+        "fixed3": 8,
+        "adaptive": 8,
+        "hindsight": 8
+      }
+    },
+    "click-tab-2": {
+      "eligible": 7,
+      "fullReward": 7,
+      "fit": {
+        "fixed1": 7,
+        "fixed2": 5,
+        "fixed3": 2,
+        "adaptive": 7,
+        "hindsight": 7
+      }
+    },
+    "click-tab-2-hard": {
+      "eligible": 7,
+      "fullReward": 7,
+      "fit": {
+        "fixed1": 6,
+        "fixed2": 4,
+        "fixed3": 4,
+        "adaptive": 6,
+        "hindsight": 6
+      }
+    },
+    "click-widget": {
+      "eligible": 1,
+      "fullReward": 1,
+      "fit": {
+        "fixed1": 1,
+        "fixed2": 1,
+        "fixed3": 1,
+        "adaptive": 1,
+        "hindsight": 1
+      }
+    },
+    "email-inbox": {
+      "eligible": 6,
+      "fullReward": 6,
+      "fit": {
+        "fixed1": 1,
+        "fixed2": 0,
+        "fixed3": 0,
+        "adaptive": 1,
+        "hindsight": 1
+      }
+    },
+    "email-inbox-nl-turk": {
+      "eligible": 6,
+      "fullReward": 6,
+      "fit": {
+        "fixed1": 0,
+        "fixed2": 0,
+        "fixed3": 0,
+        "adaptive": 0,
+        "hindsight": 0
+      }
+    },
+    "enter-date": {
+      "eligible": 8,
+      "fullReward": 8,
+      "fit": {
+        "fixed1": 0,
+        "fixed2": 1,
+        "fixed3": 1,
+        "adaptive": 1,
+        "hindsight": 1
+      }
+    },
+    "enter-text": {
+      "eligible": 8,
+      "fullReward": 8,
+      "fit": {
+        "fixed1": 5,
+        "fixed2": 5,
+        "fixed3": 5,
+        "adaptive": 6,
+        "hindsight": 6
+      }
+    },
+    "enter-text-dynamic": {
+      "eligible": 8,
+      "fullReward": 8,
+      "fit": {
+        "fixed1": 6,
+        "fixed2": 5,
+        "fixed3": 6,
+        "adaptive": 6,
+        "hindsight": 6
+      }
+    },
+    "enter-time": {
+      "eligible": 9,
+      "fullReward": 9,
+      "fit": {
+        "fixed1": 5,
+        "fixed2": 4,
+        "fixed3": 4,
+        "adaptive": 5,
+        "hindsight": 5
+      }
+    },
+    "navigate-tree": {
+      "eligible": 2,
+      "fullReward": 2,
+      "fit": {
+        "fixed1": 1,
+        "fixed2": 1,
+        "fixed3": 1,
+        "adaptive": 2,
+        "hindsight": 2
+      }
+    },
+    "social-media": {
+      "eligible": 6,
+      "fullReward": 5,
+      "fit": {
+        "fixed1": 1,
+        "fixed2": 0,
+        "fixed3": 0,
+        "adaptive": 1,
+        "hindsight": 1
+      }
+    }
+  },
+  "primaryByOutcome": {
+    "fullReward": {
+      "episodes": 106,
+      "tasks": 18,
+      "uncutFit": 40,
+      "methods": {
+        "fixed1": {
+          "fit": 60,
+          "rate": 0.5660377358490566,
+          "handoffsOnFit": {
+            "count": 60,
+            "mean": 2.683,
+            "p10": 1.0,
+            "p50": 2.0,
+            "p90": 7.0,
+            "max": 15
+          },
+          "meanModeledLaborMsOnFit": 10208.716666666667
+        },
+        "fixed2": {
+          "fit": 47,
+          "rate": 0.44339622641509435,
+          "handoffsOnFit": {
+            "count": 47,
+            "mean": 0.83,
+            "p10": 0.0,
+            "p50": 1.0,
+            "p90": 1.8,
+            "max": 7
+          },
+          "meanModeledLaborMsOnFit": 5414.04255319149
+        },
+        "fixed3": {
+          "fit": 44,
+          "rate": 0.41509433962264153,
+          "handoffsOnFit": {
+            "count": 44,
+            "mean": 0.341,
+            "p10": 0.0,
+            "p50": 0.0,
+            "p90": 1.0,
+            "max": 5
+          },
+          "meanModeledLaborMsOnFit": 4286.772727272727
+        },
+        "adaptive": {
+          "fit": 62,
+          "rate": 0.5849056603773585,
+          "handoffsOnFit": {
+            "count": 62,
+            "mean": 0.984,
+            "p10": 0.0,
+            "p50": 1.0,
+            "p90": 2.0,
+            "max": 7
+          },
+          "meanModeledLaborMsOnFit": 6810.387096774193
+        },
+        "hindsight": {
+          "fit": 64,
+          "rate": 0.6037735849056604,
+          "handoffsOnFit": {
+            "count": 64,
+            "mean": 0.688,
+            "p10": 0.0,
+            "p50": 0.0,
+            "p90": 2.0,
+            "max": 6
+          },
+          "meanModeledLaborMsOnFit": 6275.0625
+        }
+      },
+      "adaptiveComparisons": {
+        "fixed1": {
+          "adaptiveOnlyFits": 4,
+          "comparisonOnlyFits": 2,
+          "commonFit": 58,
+          "pooledCoverageDifference": 0.018867924528301886,
+          "meanAdaptiveMinusComparisonHandoffsCommonFit": -1.5344827586206897
+        },
+        "fixed2": {
+          "adaptiveOnlyFits": 17,
+          "comparisonOnlyFits": 2,
+          "commonFit": 45,
+          "pooledCoverageDifference": 0.14150943396226415,
+          "meanAdaptiveMinusComparisonHandoffsCommonFit": -0.2
+        },
+        "fixed3": {
+          "adaptiveOnlyFits": 19,
+          "comparisonOnlyFits": 1,
+          "commonFit": 43,
+          "pooledCoverageDifference": 0.16981132075471697,
+          "meanAdaptiveMinusComparisonHandoffsCommonFit": 0.13953488372093023
+        },
+        "hindsight": {
+          "adaptiveOnlyFits": 0,
+          "comparisonOnlyFits": 2,
+          "commonFit": 62,
+          "pooledCoverageDifference": -0.018867924528301886,
+          "meanAdaptiveMinusComparisonHandoffsCommonFit": 0.3225806451612903
+        }
+      }
+    },
+    "other": {
+      "episodes": 13,
+      "tasks": 4,
+      "uncutFit": 0,
+      "methods": {
+        "fixed1": {
+          "fit": 2,
+          "rate": 0.15384615384615385,
+          "handoffsOnFit": {
+            "count": 2,
+            "mean": 8,
+            "p10": 7.2,
+            "p50": 8.0,
+            "p90": 8.8,
+            "max": 9
+          },
+          "meanModeledLaborMsOnFit": 29166.5
+        },
+        "fixed2": {
+          "fit": 0,
+          "rate": 0.0,
+          "handoffsOnFit": null,
+          "meanModeledLaborMsOnFit": null
+        },
+        "fixed3": {
+          "fit": 0,
+          "rate": 0.0,
+          "handoffsOnFit": null,
+          "meanModeledLaborMsOnFit": null
+        },
+        "adaptive": {
+          "fit": 0,
+          "rate": 0.0,
+          "handoffsOnFit": null,
+          "meanModeledLaborMsOnFit": null
+        },
+        "hindsight": {
+          "fit": 2,
+          "rate": 0.15384615384615385,
+          "handoffsOnFit": {
+            "count": 2,
+            "mean": 4.5,
+            "p10": 2.5,
+            "p50": 4.5,
+            "p90": 6.5,
+            "max": 7
+          },
+          "meanModeledLaborMsOnFit": 22166.5
+        }
+      },
+      "adaptiveComparisons": {
+        "fixed1": {
+          "adaptiveOnlyFits": 0,
+          "comparisonOnlyFits": 2,
+          "commonFit": 0,
+          "pooledCoverageDifference": -0.15384615384615385,
+          "meanAdaptiveMinusComparisonHandoffsCommonFit": null
+        },
+        "fixed2": {
+          "adaptiveOnlyFits": 0,
+          "comparisonOnlyFits": 0,
+          "commonFit": 0,
+          "pooledCoverageDifference": 0.0,
+          "meanAdaptiveMinusComparisonHandoffsCommonFit": null
+        },
+        "fixed3": {
+          "adaptiveOnlyFits": 0,
+          "comparisonOnlyFits": 0,
+          "commonFit": 0,
+          "pooledCoverageDifference": 0.0,
+          "meanAdaptiveMinusComparisonHandoffsCommonFit": null
+        },
+        "hindsight": {
+          "adaptiveOnlyFits": 0,
+          "comparisonOnlyFits": 2,
+          "commonFit": 0,
+          "pooledCoverageDifference": -0.15384615384615385,
+          "meanAdaptiveMinusComparisonHandoffsCommonFit": null
+        }
+      }
+    }
+  },
+  "multiOperationCountDistribution": {
+    "count": 119,
+    "mean": 4.193,
+    "p10": 2.0,
+    "p50": 3.0,
+    "p90": 9.0,
+    "max": 31
+  },
+  "crossFamilyFallbackQ75Ms": {
+    "choose-date": 1907,
+    "choose-list": 2001,
+    "click-button": 2014,
+    "click-checkboxes": 2041,
+    "click-dialog": 1982,
+    "click-link": 1989,
+    "click-option": 2031,
+    "click-tab": 2056,
+    "click-widget": 1989,
+    "email-inbox": 1933,
+    "enter-date": 2032,
+    "enter-text": 1960,
+    "enter-time": 2056,
+    "navigate-tree": 2001,
+    "social-media": 1982
+  }
+}
