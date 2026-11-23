@@ -1,0 +1,9 @@
+{
+  "indexedProducts": 1000,
+  "eligibleHumanGoals": 13,
+  "visibleCandidates": 10,
+  "selectedOptionDimensions": 1,
+  "nativeCorrect": 1.0,
+  "nativeOmittedOptions": 0.6666666666666666,
+  "nativeOtherCandidate": 0.3333333333333333
+}

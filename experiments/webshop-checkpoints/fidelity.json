@@ -1,0 +1,61 @@
+{
+  "originalSourceRevision": "64fa2a5c15c7daa698b9ac93f5bb5437b634c9bd",
+  "mirrorRevision": "ce990fff5aee388db2706f07820c578ab68e0453",
+  "catalogHashes": {
+    "items_shuffle_1000.json": {
+      "method": "sha256",
+      "value": "30a4765c3a327af72d9a9a95a6b2486d516f0fa1d3ecd83681901ce82a21b269"
+    },
+    "items_ins_v2_1000.json": {
+      "method": "sha256",
+      "value": "f88a36314a397b53b3d9c3fa5878e5f7b26d35019a51ec83fbedeca61a948f6f"
+    },
+    "items_shuffle_10000.json": {
+      "method": "sha256",
+      "value": "f17c8776cf9f34ad77a2e24b01fd9e722d2a3dbc210fd703c4a45bc43d806a0f"
+    },
+    "items_ins_v2_10000.json": {
+      "method": "gitblob",
+      "value": "d35282dd19fd8d5c0a7b8046d1b355ba9b8e0cf8"
+    }
+  },
+  "parsedProducts": 10000,
+  "distinctPurchasedProductsCovered": 15,
+  "coveredPurchases": 15,
+  "matches": 12,
+  "targetProduct": 1,
+  "alternativeProduct": 14,
+  "selectedDimensions": 14,
+  "unselectedMenuDimensions": 3,
+  "allSelectionsInNativeMenu": 15,
+  "ordersWithSelections": 11,
+  "loggedScoreTiers": {
+    "partial": 8,
+    "exact": 6,
+    "zero": 1
+  },
+  "maximumAbsoluteError": 0.9,
+  "disagreementAbsoluteErrors": [
+    0.25,
+    0.9,
+    0.9
+  ],
+  "disagreementLoggedScoreTiers": {
+    "exact": 2,
+    "partial": 1
+  },
+  "disagreementLoggedVersusNativeComponents": {
+    "r_type": 2,
+    "title_score": 3,
+    "r_option": 1
+  },
+  "previewProductsIn10k": 1000,
+  "previewRawRowsEqual": 1000,
+  "previewAttributeRowsEqual": 1000,
+  "runtime": {
+    "spacy": "3.8.11",
+    "en_core_web_sm": "3.8.0",
+    "thefuzz": "0.19.0",
+    "pyserini": "0.17.0"
+  }
+}

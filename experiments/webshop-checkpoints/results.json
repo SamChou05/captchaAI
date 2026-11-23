@@ -1,0 +1,167 @@
+{
+  "archiveSha256": "346af5cf6b26cc218d5fe21058d0294c103022180510a3d999c34a37f84bc32f",
+  "clustered": {
+    "groups": 1573,
+    "maxEpisodesPerGoal": 3,
+    "rates": {
+      "eventualChoiceReach": {
+        "episodeWeighted": 0.8289713937918441,
+        "goalClusterBootstrap95": [
+          0.8105134474327629,
+          0.8470948012232415
+        ],
+        "oneVotePerGoal": 0.828353464717101
+      },
+      "verifiedExactAndChoiceReach": {
+        "episodeWeighted": 0.42422398052343274,
+        "goalClusterBootstrap95": [
+          0.39950980392156865,
+          0.4480440097799511
+        ],
+        "oneVotePerGoal": 0.42466624284806104
+      }
+    }
+  },
+  "episodes": 1643,
+  "episodesWithDuplicateInitialAsin": 0,
+  "initialSlate": {
+    "max": 10,
+    "mean": 10,
+    "median": 10,
+    "p90": 10,
+    "total": 16430
+  },
+  "initialSlateLengths": {
+    "10": 1643
+  },
+  "inspections": {
+    "atLeastTwoFirstSlate": 447,
+    "detailTabViews": 1305,
+    "distinctProducts": {
+      "max": 33,
+      "mean": 1.931223371880706,
+      "median": 1,
+      "p90": 4,
+      "total": 3173
+    },
+    "episodesWithDetailsTab": 571,
+    "firstPageInspectionFraction": 0.13828362751065126,
+    "firstSlate": {
+      "max": 9,
+      "mean": 1.3828362751065124,
+      "median": 1,
+      "p90": 3,
+      "total": 2272
+    },
+    "multipleProducts": 581,
+    "outsideFirstSlate": {
+      "max": 28,
+      "mean": 0.5483870967741935,
+      "median": 0,
+      "p90": 2,
+      "total": 901
+    }
+  },
+  "issues": {
+    "missingFinalPurchase": 1
+  },
+  "options": {
+    "adjacentOptionChanges": 2223,
+    "configuredTerminalPurchases": 1073,
+    "episodesWithAdjacentOptionChange": 1111,
+    "episodesWithOptionedItemView": 1111,
+    "goalsRequestingOptions": 1274,
+    "selectedDimensionCount": {
+      "0": 569,
+      "1": 532,
+      "2": 493,
+      "3": 43,
+      "4": 5
+    }
+  },
+  "reachByReward": {
+    "all": {
+      "episodes": 1643,
+      "exposure": {
+        "differentQuery": 197,
+        "initialPage": 1362,
+        "sameQueryDifferentPage": 83,
+        "unverifiedPurchaseOrCheckpoint": 1
+      },
+      "firstPagePrefix": {
+        "1": 798,
+        "10": 1362,
+        "2": 1032,
+        "4": 1203,
+        "8": 1323
+      },
+      "verifiedChoiceAtCheckpoint": 1642
+    },
+    "exact": {
+      "episodes": 777,
+      "exposure": {
+        "differentQuery": 52,
+        "initialPage": 697,
+        "sameQueryDifferentPage": 28
+      },
+      "firstPagePrefix": {
+        "1": 464,
+        "10": 697,
+        "2": 563,
+        "4": 636,
+        "8": 680
+      },
+      "verifiedChoiceAtCheckpoint": 777
+    },
+    "partial": {
+      "episodes": 816,
+      "exposure": {
+        "differentQuery": 134,
+        "initialPage": 631,
+        "sameQueryDifferentPage": 51
+      },
+      "firstPagePrefix": {
+        "1": 309,
+        "10": 631,
+        "2": 441,
+        "4": 536,
+        "8": 610
+      },
+      "verifiedChoiceAtCheckpoint": 816
+    },
+    "unverified": {
+      "episodes": 1,
+      "exposure": {
+        "unverifiedPurchaseOrCheckpoint": 1
+      },
+      "firstPagePrefix": {
+        "1": 0,
+        "10": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0
+      },
+      "verifiedChoiceAtCheckpoint": 0
+    },
+    "zero": {
+      "episodes": 49,
+      "exposure": {
+        "differentQuery": 11,
+        "initialPage": 34,
+        "sameQueryDifferentPage": 4
+      },
+      "firstPagePrefix": {
+        "1": 25,
+        "10": 34,
+        "2": 28,
+        "4": 31,
+        "8": 33
+      },
+      "verifiedChoiceAtCheckpoint": 49
+    }
+  },
+  "recomposedScore": 1642,
+  "validTerminalPurchase": 1642,
+  "withFinalDone": 1642,
+  "withFirstCheckpoint": 1643
+}
