@@ -12,6 +12,10 @@
 
 Repeating the same kind of task also mattered. In a separate sample of submitted Mechanical Turk assignments, the second trial's first deliberate input came 1.07 seconds sooner on average after giving each of seven task types equal weight. A first-time visitor entering another person's workflow may behave differently. [First and repeated trials](human-session-budgets/repeated-trials/)
 
+On 24 fresh rental applicants, pruning repeated no-change training actions raised field accuracy from 10.0% to 37.9% for relay students and from 18.1% to 34.6% for whole-session students. Every policy still scored zero on fully correct applications. [Pruning results](form-handoff/results/qwen-pruned/)
+
+A separate study of genuine crowd-contributed dialogues found that a learner trained to update its own compact 15-slot booking state recovered every tracked field on 26.7% of 847 active development conversations, versus 14.9% from linked text and 5.3% for a compact learner trained to predict all slot values directly. The strongest updater reached 25/204 on long multidomain conversations. This measures booking-state recovery from observed human dialogue. [Crowd collection and first comparison](crowd-dialogue-handoffs/) · [Compact checkpoint test](crowd-dialogue-handoffs/recovery/)
+
 ## Original whole-session and relay training comparisons
 
 | Held-out measure | Base student | Whole-run training | Joined relay training |
