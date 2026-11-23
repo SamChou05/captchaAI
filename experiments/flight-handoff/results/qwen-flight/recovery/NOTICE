@@ -1,0 +1,14 @@
+Flight search LoRA control adapters
+
+Qwen2.5-0.5B-Instruct
+Copyright 2024 Alibaba Cloud
+https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct
+
+The MLX Community converted the Qwen instruction model to four-bit MLX format.
+https://huggingface.co/mlx-community/Qwen2.5-0.5B-Instruct-4bit/tree/a5339a4131f135d0fdc6a5c8b5bbed2753bbe0f3
+
+The Captcha AI project trained the six separate adapter deltas on its synthetic
+flight-search demonstrations. They add low-rank updates to the query and value
+projections in four layers. The base model remains frozen. The bundle contains
+these new deltas, their configurations and numerical fit records. Apache License
+2.0 applies to this recovery bundle. See the accompanying LICENSE.
