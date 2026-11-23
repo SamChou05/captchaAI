@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Captcha AI · Single editor</title>
+    <link rel="stylesheet" href="/static/widget.css" />
+    <link rel="stylesheet" href="/static/solo.css" />
+    <script defer src="/static/solo.js"></script>
+  </head>
+  <body>
+    <main class="studio solo">
+      <header class="mast">
+        <span class="wordmark"><span class="mark" aria-hidden="true"></span>Captcha AI</span
+        ><span class="stage">Single editor</span>
+      </header>
+      <section id="intro" class="heading">
+        <h1 id="title">Opening edit…</h1>
+        <p class="help" id="brief"></p>
+      </section>
+      <section id="consent" class="stack" hidden>
+        <p>
+          Choose the footage, trim the shots, and set their running order. This session records your editing
+          actions, timings, and submitted reel.
+        </p>
+        <div class="actions"><button type="button" id="start" class="btn primary">Start editing</button></div>
+      </section>
+      <section id="workbench" hidden>
+        <div class="work-grid">
+          <div class="editor-panel">
+            <div class="monitor">
+              <p id="media-title" class="monitor-label"></p>
+              <div class="picture">
+                <video id="footage" playsinline muted preload="metadata" aria-label="Editing monitor"></video>
+              </div>
+              <div class="transport">
+                <button id="play" class="btn transport-button" type="button" aria-label="Play footage">
+                  ▶
+                </button>
+                <input
+                  id="seek"
+                  type="range"
+                  step="1"
+                  min="0"
+                  value="0"
+                  class="range"
+                  aria-label="Scrub footage"
+                />
+                <span id="time" class="numeric"></span>
+              </div>
+            </div>
+            <div class="trim-group" role="group" aria-labelledby="trim-title">
+              <p id="trim-title" class="meta"></p>
+              <div class="controls-grid">
+                <label class="trim-label"
+                  >Start
+                  <input
+                    id="trim-in"
+                    aria-label="Start time"
+                    type="range"
+                    step="1"
+                    min="0"
+                    class="range" /><output id="in-label" for="trim-in"></output
+                ></label>
+                <label class="trim-label"
+                  >End
+                  <input
+                    id="trim-out"
+                    aria-label="End time"
+                    type="range"
+                    step="1"
+                    min="0"
+                    class="range" /><output id="out-label" for="trim-out"></output
+                ></label>
+              </div>
+            </div>
+            <div class="inline-controls">
+              <button id="preview-shot" type="button" class="btn small">Preview trimmed shot</button>
+              <button id="preview-reel" type="button" class="btn small">Preview full reel</button>
+            </div>
+          </div>
+          <div class="editor-panel timeline-panel">
+            <div class="heading">
+              <h2>Timeline</h2>
+              <p class="help">
+                Select a shot to edit it. Check the shots you want in the reel and arrange their order.
+              </p>
+            </div>
+            <ol id="clips" class="sequence-list"></ol>
+            <p id="length" class="timing"></p>
+            <div class="actions">
+              <button type="button" id="submit" class="btn primary">Submit finished reel</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="delivery" class="stack" hidden>
+        <h2 id="delivery-title"></h2>
+        <p id="delivery-info" class="help"></p>
+        <div class="actions">
+          <button type="button" id="retry" class="btn primary" hidden>Retry submission</button>
+        </div>
+      </section>
+      <p id="notice" aria-live="polite" role="status" hidden></p>
+      <noscript>Enable JavaScript to edit the reel.</noscript>
+    </main>
+  </body>
+</html>

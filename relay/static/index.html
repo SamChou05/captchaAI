@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ffffff" />
+    <title>Tasks · Captcha AI</title>
+    <link rel="stylesheet" href="/console.css" />
+    <script src="/console.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <aside class="sidebar">
+      <a class="brand" href="#tasks"><span class="brand-mark" aria-hidden="true"></span>Captcha AI</a>
+      <nav aria-label="Workspace">
+        <a data-view="tasks" href="#tasks"><span class="nav-icon" aria-hidden="true">▤</span>Tasks</a>
+        <a data-view="tests" href="#tests"><span class="nav-icon" aria-hidden="true">◷</span>Test history</a>
+        <a data-view="runs" href="#runs"><span class="nav-icon" aria-hidden="true">▥</span>Runs</a>
+        <a data-view="publishers" href="#publishers"><span class="nav-icon" aria-hidden="true">◎</span>Publishers</a>
+      </nav>
+      <div class="sidebar-foot"><span id="connection">Connecting</span></div>
+    </aside>
+    <main id="main" tabindex="-1">
+      <p id="notice" class="notice" role="alert" hidden></p>
+      <div id="workspace">
+        <h1>Tasks</h1>
+        <p aria-live="polite">Loading tasks…</p>
+      </div>
+    </main>
+    <dialog id="media-dialog">
+      <div class="dialog-head">
+        <h2 id="media-title">Preview</h2>
+        <button data-close class="close" type="button" aria-label="Close">×</button>
+      </div>
+      <video controls playsinline preload="metadata" id="monitor"></video>
+      <p id="media-message" role="status" hidden></p>
+    </dialog>
+    <dialog id="run-dialog">
+      <form id="run-form">
+        <div class="dialog-head">
+          <h2>New run</h2>
+          <button data-close class="close" type="button" aria-label="Close">×</button>
+        </div>
+        <p id="run-dialog-brief"></p>
+        <label for="run-title">Run name</label>
+        <input
+          id="run-title"
+          name="title"
+          required
+          maxlength="100"
+          autocomplete="off"
+          placeholder="e.g. Collection run 02"
+        />
+        <p class="form-error" role="alert" hidden></p>
+        <button class="button primary" type="submit">Create run</button>
+      </form>
+    </dialog>
+    <dialog id="publisher-dialog">
+      <form id="publisher-form">
+        <div class="dialog-head">
+          <h2>Add publisher</h2>
+          <button data-close class="close" type="button" aria-label="Close">×</button>
+        </div>
+        <label for="publisher-name">Publisher name</label>
+        <input id="publisher-name" required maxlength="100" placeholder="e.g. North Journal" />
+        <label for="publisher-origin">Website origin</label>
+        <input
+          id="publisher-origin"
+          type="url"
+          required
+          placeholder="https://example.com"
+          spellcheck="false"
+          autocomplete="url"
+        />
+        <p class="form-error" role="alert" hidden></p>
+        <button class="button primary" type="submit">Register publisher</button>
+      </form>
+    </dialog>
+    <dialog id="solo-dialog">
+      <form id="solo-form">
+        <div class="dialog-head">
+          <h2>Create single-editor control</h2>
+          <button data-close class="close" type="button" aria-label="Close">×</button>
+        </div>
+        <label for="solo-title">Control name</label>
+        <input id="solo-title" required maxlength="100" placeholder="e.g. Editor baseline A" autocomplete="off" />
+        <p class="form-error" role="alert" hidden></p>
+        <button class="button primary" type="submit">Create invite</button>
+      </form>
+    </dialog>
+    <dialog id="auth-dialog">
+      <form id="auth-form">
+        <div class="dialog-head"><h2>Operator access</h2></div>
+        <label for="operator-token">Operator token</label>
+        <input id="operator-token" type="password" required autocomplete="off" />
+        <p class="form-error" role="alert" hidden></p>
+        <button class="button primary" type="submit">Open studio</button>
+      </form>
+    </dialog>
+  </body>
+</html>

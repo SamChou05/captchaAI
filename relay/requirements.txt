@@ -1,0 +1,2 @@
+gunicorn==23.0.0
+# To render without FFmpeg on PATH, install imageio-ffmpeg==0.6.0 locally.

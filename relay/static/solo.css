@@ -1,0 +1,51 @@
+.solo {
+  max-width: 1050px;
+}
+.solo .work-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: clamp(20px, 4vw, 42px);
+}
+.solo .timeline-panel {
+  align-content: start;
+}
+.solo .trim-group {
+  display: grid;
+  gap: 8px;
+}
+.solo .shot-button {
+  flex: 1;
+  min-width: 0;
+  text-align: left;
+  background: transparent;
+  border: 0;
+  border-radius: 3px;
+  color: var(--ink);
+  padding: 6px 3px;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.solo .shot-button[aria-pressed='true'] {
+  color: var(--rust);
+  font-weight: 700;
+}
+.solo .shot-button:hover {
+  text-decoration: underline;
+}
+.solo .trim-label output {
+  color: var(--accent);
+  font:
+    500 12px ui-monospace,
+    monospace;
+}
+.solo #length.over {
+  color: var(--rust);
+}
+.solo .sequence-list li {
+  gap: 4px;
+}
+@media (max-width: 690px) {
+  .solo .work-grid {
+    grid-template-columns: 1fr;
+  }
+}

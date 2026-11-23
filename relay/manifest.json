@@ -1,0 +1,60 @@
+{
+  "id": "goodsin-visual-rough-cut-v1",
+  "title": "Goodsin Studios · Visual rough cut",
+  "brief": "Make a fast visual-effects reel of up to 12 seconds. Open with a strong shot and choose cuts that keep the action clear.",
+  "max_duration_ms": 12000,
+  "width": 960,
+  "height": 540,
+  "fps": 24,
+  "audio": false,
+  "source": {
+    "dataset": "OpenAI GDPval",
+    "task_id": "75401f7c-396d-406d-b08e-938874ad1045",
+    "url": "https://huggingface.co/datasets/openai/gdpval/viewer/default/train?row=58",
+    "revision": "11e7900cdcac61bc4daf59e65feb238acda98fbf",
+    "archive_url": "https://huggingface.co/datasets/openai/gdpval/resolve/11e7900cdcac61bc4daf59e65feb238acda98fbf/reference_files/04fe2846f45b476d5231b53beeae767a/reel%20footage.zip",
+    "archive_sha256": "04fe2846f45b476d5231b53beeae767a58192af99dda94de9011bc2fb24919af",
+    "scope": "Three silent excerpts from the 13 source videos for the Goodsin Studios showreel. This pilot tests handoffs and exports a rough cut with its own 12-second brief."
+  },
+  "clips": [
+    {
+      "id": "castle",
+      "title": "Castle explosion",
+      "duration_ms": 7500,
+      "src": "/media/castle-3cf483636e2de116.mp4",
+      "poster": "/media/castle-d6f7baa1fba015bc.jpg",
+      "sha256": "3cf483636e2de116a96781005ff95f454072cb540ac8acb88c2243acd84c5eeb",
+      "poster_sha256": "d6f7baa1fba015bc154b22f2a9a8bef7b0894816a7f9e3c343d0a1bf7dddba5c",
+      "poster_offset_ms": 800,
+      "source_member": "reel footage/CastleExplosion(TyFlow+Phoenix).mp4",
+      "source_offset_ms": 0,
+      "source_sha256": "1848297ae1f812a6cbc5eadecdbdc20ff847c55c388371ea8ee5dfa81660b06f"
+    },
+    {
+      "id": "ocean",
+      "title": "Ocean encounter",
+      "duration_ms": 7500,
+      "src": "/media/ocean-982fa202c503e4e0.mp4",
+      "poster": "/media/ocean-d3e03aa22a949963.jpg",
+      "sha256": "982fa202c503e4e080b1802da9218300c97f685e416e28cfc7c6644a15a4ac42",
+      "poster_sha256": "d3e03aa22a949963d2c63f6643ed0a745868914451090a27ed62fc3313ca9661",
+      "poster_offset_ms": 5920,
+      "source_member": "reel footage/Boat_OceanSim_w_Tentacles(TyFlow+Phoenix).mp4",
+      "source_offset_ms": 4250,
+      "source_sha256": "3cac08e696f63a3ec34005c2401f59b0bdde25942a3be0058270a490a72ea0b3"
+    },
+    {
+      "id": "helicopter",
+      "title": "Helicopter landing",
+      "duration_ms": 5000,
+      "src": "/media/helicopter-16e341cbb21b543d.mp4",
+      "poster": "/media/helicopter-2182a27c088d6116.jpg",
+      "sha256": "16e341cbb21b543d110b7ddd2f1f075f5feedaf8b46b419009afe90a78bd97d4",
+      "poster_sha256": "2182a27c088d6116f6f2d7a88bf4e053b51c763744aa9efc9421c48923877c62",
+      "poster_offset_ms": 750,
+      "source_member": "reel footage/Helicopter_DustSim(TyFlow+Phoenix).mp4",
+      "source_offset_ms": 0,
+      "source_sha256": "123c994a265a9703f01242dcc3251c237899a8187bff25c71f3ef027ce49525c"
+    }
+  ]
+}

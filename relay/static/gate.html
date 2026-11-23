@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Challenge · Captcha AI</title>
+    <link rel="stylesheet" href="/static/gate.css" />
+    <script defer src="/static/gate.js"></script>
+  </head>
+  <body>
+    <main id="gate" aria-labelledby="prompt">
+      <header>
+        <span class="brand">Captcha AI</span>
+        <span class="duration"><span aria-hidden="true" class="clock"></span>One choice</span>
+      </header>
+      <section class="question">
+        <h1 id="prompt" tabindex="-1">Loading challenge…</h1>
+        <p id="instruction"></p>
+        <div id="options" role="group" aria-labelledby="prompt"></div>
+        <button type="button" id="motion" hidden>Play previews</button>
+        <p id="status" role="status" aria-live="polite"></p>
+        <button type="button" id="retry" hidden>Try saving again</button>
+      </section>
+      <footer>
+        <p>Your choice and response time are saved for editing research.</p>
+        <button id="skip" type="button">Skip</button>
+      </footer>
+      <noscript>Enable JavaScript to open the challenge.</noscript>
+    </main>
+  </body>
+</html>

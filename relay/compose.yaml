@@ -1,0 +1,18 @@
+services:
+  cutroom:
+    build: .
+    environment:
+      RELAY_PUBLIC_ORIGIN: ${RELAY_PUBLIC_ORIGIN:?Set the externally reachable Cutroom origin}
+      RELAY_ADMIN_TOKEN: ${RELAY_ADMIN_TOKEN:?Set a private operator token}
+      RELAY_DATA_DIR: /data
+    # Point an HTTPS reverse proxy at this port for embeds on public sites.
+    ports:
+      - "${RELAY_BIND_ADDRESS:-127.0.0.1}:${RELAY_PORT:-8080}:8080"
+    volumes:
+      - cutroom-data:/data
+    restart: unless-stopped
+    init: true
+    stop_grace_period: 35s
+
+volumes:
+  cutroom-data:

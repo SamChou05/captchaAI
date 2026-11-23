@@ -1,0 +1,15 @@
+# Optional TLS ingress for a domain pointing at this Docker host.
+services:
+  proxy:
+    image: caddy:2-alpine
+    command: ["caddy", "reverse-proxy", "--from", "${RELAY_DOMAIN:?Set the DNS name}", "--to", "cutroom:8080"]
+    ports: ["80:80", "443:443", "443:443/udp"]
+    volumes:
+      - cutroom-tls:/data
+      - cutroom-caddy-config:/config
+    depends_on: [cutroom]
+    restart: unless-stopped
+
+volumes:
+  cutroom-tls:
+  cutroom-caddy-config:
