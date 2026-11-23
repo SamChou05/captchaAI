@@ -1,0 +1,86 @@
+{
+  "designHash": "06b452c018a75fcd",
+  "design": {
+    "revision": "b7ef0d669d77d2afd41ff4d51ab31becbdeff30b",
+    "split": {
+      "train": [
+        8,
+        45,
+        6,
+        27,
+        13,
+        43,
+        12,
+        31,
+        24,
+        26,
+        29,
+        20,
+        30,
+        11,
+        19,
+        37,
+        33,
+        17,
+        49,
+        36,
+        25,
+        50,
+        41
+      ],
+      "test": [
+        10,
+        28,
+        47,
+        35,
+        44,
+        42,
+        46,
+        9,
+        7,
+        21,
+        48,
+        5,
+        23,
+        22,
+        15,
+        14,
+        34,
+        18,
+        16,
+        32,
+        40,
+        38,
+        39
+      ],
+      "seeds": [
+        7,
+        17,
+        27
+      ]
+    },
+    "development": false,
+    "batch": 4,
+    "maxProposals": 30,
+    "proposalsPerSession": 2,
+    "fitConfig": {
+      "epochs": 3,
+      "batch_size": 4
+    },
+    "sources": {
+      "study.cjs": "4a6f2a26043c448ffeae4131965d18d8ded4f1aa2ee0e917a74b8cc3571b1d41",
+      "environment.cjs": "1e85029cfcffb3772eeafd8c0ebf19aa809a74e85c94cbec81dbc298045673aa",
+      "grade.py": "ab18ec2547c1d06456e7189fd072cabbb3d365e755d72c618dbe10c8acb28092",
+      "model.py": "6dbacbfd4c3f70fe62d88d038296bfeddb080afa2a4cdf5ef9bd85f0caa54ec1",
+      "../flight-handoff/language.py": "7c60b44a5e919ba154f00e54f129b2f88255886d2ded5f90d0d2e9f77d315bff",
+      "../flight-handoff/browser.cjs": "a2d63f647a55ff072bca959e7d8b2e8f6b13a5315a6369ef97874b7642aac0b0"
+    },
+    "treatment": "Whole history or new independent session with restored browser after two proposed field edits.",
+    "primary": "Explicit submission accepted by native validation with all published scored fields matching.",
+    "secondary": [
+      "per-applicant fraction of exact fields",
+      "upstream evaluator similarity",
+      "attempted edits, actual edits and yield"
+    ]
+  }
+}

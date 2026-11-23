@@ -6,3 +6,4 @@ Captcha AI distributes short tasks across websites and lets an operator inspect 
 - [Embed a challenge](relay/README.md#host-the-widget-on-another-website) on a publisher page.
 - [Explore the research prototypes](research/) behind the collection experiments.
 - [Run the flight-search model study](experiments/flight-handoff/#run-the-pretrained-model-comparison) to collect whole and checkpointed demonstrations, fine-tune matched student models locally, and evaluate them on fresh trips.
+- [Run the longer rental-application study](experiments/form-handoff/) to repeat the comparison with free-text values and validated handoffs between separate browser contexts.
