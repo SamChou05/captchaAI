@@ -235,8 +235,8 @@ function balanced(whole,relay) {
   return result;
 }
 
-async function score(rows) {
-  const scores=await gradeSubmissions(rows.map(row => ({caseId:row.caseId,predictions:row.snapshot.predictions})));
+async function score(rows, grade=gradeSubmissions) {
+  const scores=await grade(rows.map(row => ({caseId:row.caseId,predictions:row.snapshot.predictions})));
   assert.deepEqual(scores.map(x => x.caseId),rows.map(x => x.caseId));
   return scores.map((g,i) => {
     const row=rows[i];
@@ -367,4 +367,4 @@ if (require.main===module) {
   }
   run(args[0]==='--dev',args[0]==='--lock').catch(error=>{console.error(error);process.exitCode=1;});
 }
-module.exports={splitCases,joined,balanced,statistics,match,fieldSchema,values};
+module.exports={splitCases,joined,balanced,statistics,match,fieldSchema,values,collect,workerFor,fit,score,save};
