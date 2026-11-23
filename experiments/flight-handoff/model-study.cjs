@@ -90,12 +90,25 @@ function makeSegments(seed, goal, steps, width) {
   return result.reverse();
 }
 
+// Keep the original pinned browser interface and read its terminal reason only
+// for evaluation diagnostics. Each trip opens its own context, even in batches.
+async function openScoredTrip(browser, origin, seed, mode) {
+  let context;
+  const trip = await openTrip({newContext: async options => {
+    context = await browser.newContext(options);
+    return context;
+  }}, origin, seed, mode);
+  const [page] = context.pages();
+  return {...trip, episodeTimedOut: () => page.evaluate(() =>
+    WOB_DONE_GLOBAL && WOB_REWARD_REASON === 'timed out')};
+}
+
 async function rolloutBatch(browser, origin, worker, adapter, seeds, mode, width) {
   const live = [];
   try {
     // Open after model loading, including a warm-up forward pass, so setup time
     // does not use the original benchmark's 60-second episode timer.
-    const opened = await Promise.allSettled(seeds.map(seed => openTrip(browser, origin, seed, mode)));
+    const opened = await Promise.allSettled(seeds.map(seed => openScoredTrip(browser, origin, seed, mode)));
     for (const [i, result] of opened.entries()) {
       if (result.status === 'fulfilled') {
         live.push({trip: result.value, seed: seeds[i], goal: result.value.goal, steps: [], decisions: [],
@@ -154,15 +167,18 @@ async function rolloutBatch(browser, origin, worker, adapter, seeds, mode, width
         }
         if (!row.end && row.steps.length === actionBudget) row.end = 'action-budget';
       }));
-      for (const row of active) if (row.end) row.finished = Date.now();
+      await Promise.all(active.filter(row => row.end).map(async row => {
+        row.finished = Date.now();
+        row.episodeTimedOut = row.rawReward !== null && await row.trip.episodeTimedOut();
+      }));
     }
-    return live.map(({seed, goal, steps, decisions, rawReward, end, started, finished, actionError}) => {
+    return live.map(({seed, goal, steps, decisions, rawReward, end, started, finished, actionError, episodeTimedOut}) => {
       assert.ok(end, 'Missing termination reason');
       const segments = makeSegments(seed, goal, steps, width);
       // Validate before admitting any labels to training. A rejected first
       // action has a decision log but correctly yields zero training examples.
       if (segments.length) reconstruct(segments);
-      return {seed, goal, segments, decisions, rawReward, end, actionError, wallMs: finished - started};
+      return {seed, goal, segments, decisions, rawReward, end, actionError, episodeTimedOut, wallMs: finished - started};
     });
   } finally { await Promise.all(live.map(row => row.trip.close())); }
 }
@@ -397,4 +413,4 @@ if (require.main === module) {
   if (args.length && !(args.length === 1 && args[0] === '--dev')) throw new Error('Usage: node model-study.cjs [--dev]');
   run(args.length ? 'development' : 'main').catch(error => { console.error(error); process.exitCode = 1; });
 }
-module.exports = {makeSegments, balance, describe};
+module.exports = {makeSegments, balance, describe, collectPhase, keyFor, languageWorker, warmup, fit, save};
