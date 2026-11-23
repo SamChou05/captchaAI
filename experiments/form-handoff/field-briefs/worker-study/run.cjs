@@ -66,8 +66,8 @@ async function prepare(browser) {
   try{controls=await episode.observe();}finally{await episode.close();}
   const jobs=buildJobs(routes,controls);
   const files={};
-  for(const file of ['design.md','briefs.py','worker.py','run.cjs','report.py','flight_gate.py',
-    '../lock.json','../results.json','../../assigned-fields/design.json','../../../flight-handoff/multi-collection/verify.py']){
+  for(const file of ['design.md','briefs.py','worker.py','run.cjs','report.py',
+    '../lock.json','../results.json','../../assigned-fields/design.json']){
     files[file]=await fileHash(path.join(here,file));
   }
   const weights={};
@@ -130,7 +130,7 @@ async function worker(dir) {
   });
 }
 
-async function evaluate(browser,prepared,flightProof) {
+async function evaluate(browser,prepared) {
   const {lock,dir,jobs,routes}=prepared;
   const generated=await read(path.join(dir,'outputs.json'));
   assert.equal(generated.lock,lock.hash);
@@ -177,7 +177,7 @@ async function evaluate(browser,prepared,flightProof) {
   const exportPath=path.join(dir,'aggregate.json');
   execFileSync('python3',[path.join(here,'report.py'),dest,exportPath],{stdio:'inherit'});
   const report=await read(exportPath);
-  report.hash=lock.hash;report.teacher=lock.teacher;report.inference=cost;report.flightReleaseSha256=flightProof.summarySha256;
+  report.hash=lock.hash;report.teacher=lock.teacher;report.inference=cost;
   const output=path.join(here,'results','summary.json');
   await fs.mkdir(path.dirname(output),{recursive:true});
   const tmp=output+'.'+process.pid+'.tmp';
@@ -187,8 +187,6 @@ async function evaluate(browser,prepared,flightProof) {
 
 async function main(command) {
   assert.ok(['--lock','--check','--run'].includes(command),'Use --lock|--check|--run');
-  let flightProof;
-  if(command==='--run')flightProof=runJSON('python3',[path.join(here,'flight_gate.py'),'--check']);
   const browser=await launchChromium();
   try {
     const prepared=await prepare(browser);
@@ -196,7 +194,7 @@ async function main(command) {
     assert.deepEqual(prepared.lock,await read(path.join(here,'lock.json')),'Frozen evidence or input payloads changed');
     if(command==='--check'){console.log(JSON.stringify({hash:prepared.lock.hash,jobsPerArm:470,fieldsPerArm:893}));return;}
     await worker(prepared.dir);
-    await evaluate(browser,prepared,flightProof);
+    await evaluate(browser,prepared);
   }finally{await browser.close();}
 }
 

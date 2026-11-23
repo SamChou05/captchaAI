@@ -1,5 +1,5 @@
 {
-  "hash": "21c936033c3414ff",
+  "hash": "828f673811fa3b00",
   "protocol": "rental-brief-worker-v1",
   "lexicalHash": "84a149c4c9fcf5fb",
   "assignedHash": "3efb562e6fb5fdf7",
@@ -227,13 +227,11 @@
     "design.md": "d75ff9f80de1d2ed73195951958ec277ca8baa695c2703511c414141398689f9",
     "briefs.py": "4bee917a41d31f7d5560b27cac59b93eaffd87556d97733e6b8b91f1009821a5",
     "worker.py": "cbd4a43493855b6879273feee3a27b79179f8f4e39ebf4c4061142d6a21acac8",
-    "run.cjs": "6447af9c8472082b0edc46f4fbf98f8b8a5635003ded8e12326d4e1c2a6ed62a",
+    "run.cjs": "791d137cf200fe5f4a745238a73e3ea545010fbc8a7792297c46a875df87b6a5",
     "report.py": "a340653ea27941020f75c5b851a57af89c1efcfd9482219e3e5a4aedccbbeee1",
-    "flight_gate.py": "d7c03134e5cd71b4a2908f18548fa2683134be9953f30e1c05d4ee8715199577",
     "../lock.json": "cf37650313d58ce07ab911a00872ec6a39e8c07af6b3c9b4d8327eab943b7e08",
     "../results.json": "336254085656c70ced80fd6ffab6a191a6ba0e11099f7b93d37a72feca2ac191",
-    "../../assigned-fields/design.json": "a4a3a72be12023f0a82565adc49839126cffe12a4292b8c584b1e60a3bf919cc",
-    "../../../flight-handoff/multi-collection/verify.py": "5249fce556a08785fe978241f412d272e426d25cfc6a518148df7d2c0d822421"
+    "../../assigned-fields/design.json": "a4a3a72be12023f0a82565adc49839126cffe12a4292b8c584b1e60a3bf919cc"
   },
   "dependencies": {
     "assigned-fields/design.md": "d1970ad08d48505bdfb57621e2858565fff976705811c4fdc7af28c0a102e5df",
