@@ -1,0 +1,1880 @@
+{
+  "testDialogues": 1000,
+  "testUserTurns": 7372,
+  "testMultivaluedSlotTargets": 0,
+  "testSlotTargetsWithoutAnyTrainSeenValue": 9,
+  "slots": [
+    "attraction-area",
+    "attraction-type",
+    "hotel-area",
+    "hotel-bookday",
+    "hotel-bookpeople",
+    "hotel-bookstay",
+    "hotel-internet",
+    "hotel-parking",
+    "hotel-pricerange",
+    "hotel-stars",
+    "hotel-type",
+    "restaurant-area",
+    "restaurant-bookday",
+    "restaurant-bookpeople",
+    "restaurant-pricerange"
+  ],
+  "turnLevel": {
+    "local": {
+      "turns": 7372,
+      "jointCorrect": 2132,
+      "jointRate": 0.2892023874118285,
+      "updateTurns": 2375,
+      "jointCorrectOnUpdateTurns": 310,
+      "jointRateOnUpdateTurns": 0.13052631578947368,
+      "updates": {
+        "allUpdates": {
+          "count": 3955,
+          "correct": 1853,
+          "accuracy": 0.46852085967130214
+        },
+        "added": {
+          "count": 3664,
+          "correct": 1690,
+          "accuracy": 0.46124454148471616
+        },
+        "replaced": {
+          "count": 246,
+          "correct": 128,
+          "accuracy": 0.5203252032520326
+        },
+        "cleared": {
+          "count": 45,
+          "correct": 35,
+          "accuracy": 0.7777777777777778
+        },
+        "unseenTargets": {
+          "count": 9,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "bySlot": {
+        "attraction-area": {
+          "present": 1662,
+          "presentCorrect": 273,
+          "presentAccuracy": 0.16425992779783394,
+          "absent": 5710,
+          "falsePositives": 65,
+          "absentFalsePositiveRate": 0.01138353765323993
+        },
+        "attraction-type": {
+          "present": 1659,
+          "presentCorrect": 234,
+          "presentAccuracy": 0.1410488245931284,
+          "absent": 5713,
+          "falsePositives": 32,
+          "absentFalsePositiveRate": 0.005601260283563802
+        },
+        "hotel-area": {
+          "present": 1258,
+          "presentCorrect": 103,
+          "presentAccuracy": 0.08187599364069953,
+          "absent": 6114,
+          "falsePositives": 37,
+          "absentFalsePositiveRate": 0.006051684658161596
+        },
+        "hotel-bookday": {
+          "present": 1048,
+          "presentCorrect": 165,
+          "presentAccuracy": 0.15744274809160305,
+          "absent": 6324,
+          "falsePositives": 6,
+          "absentFalsePositiveRate": 0.0009487666034155598
+        },
+        "hotel-bookpeople": {
+          "present": 1031,
+          "presentCorrect": 140,
+          "presentAccuracy": 0.13579049466537343,
+          "absent": 6341,
+          "falsePositives": 14,
+          "absentFalsePositiveRate": 0.0022078536508437154
+        },
+        "hotel-bookstay": {
+          "present": 1047,
+          "presentCorrect": 245,
+          "presentAccuracy": 0.23400191021967526,
+          "absent": 6325,
+          "falsePositives": 15,
+          "absentFalsePositiveRate": 0.0023715415019762848
+        },
+        "hotel-internet": {
+          "present": 1125,
+          "presentCorrect": 182,
+          "presentAccuracy": 0.16177777777777777,
+          "absent": 6247,
+          "falsePositives": 40,
+          "absentFalsePositiveRate": 0.006403073475268129
+        },
+        "hotel-parking": {
+          "present": 1065,
+          "presentCorrect": 209,
+          "presentAccuracy": 0.19624413145539907,
+          "absent": 6307,
+          "falsePositives": 58,
+          "absentFalsePositiveRate": 0.00919613128270176
+        },
+        "hotel-pricerange": {
+          "present": 1427,
+          "presentCorrect": 145,
+          "presentAccuracy": 0.10161177295024527,
+          "absent": 5945,
+          "falsePositives": 47,
+          "absentFalsePositiveRate": 0.007905803195962994
+        },
+        "hotel-stars": {
+          "present": 1188,
+          "presentCorrect": 141,
+          "presentAccuracy": 0.11868686868686869,
+          "absent": 6184,
+          "falsePositives": 41,
+          "absentFalsePositiveRate": 0.006630012936610608
+        },
+        "hotel-type": {
+          "present": 1293,
+          "presentCorrect": 243,
+          "presentAccuracy": 0.18793503480278423,
+          "absent": 6079,
+          "falsePositives": 105,
+          "absentFalsePositiveRate": 0.01727257772659977
+        },
+        "restaurant-area": {
+          "present": 2033,
+          "presentCorrect": 438,
+          "presentAccuracy": 0.21544515494343336,
+          "absent": 5339,
+          "falsePositives": 91,
+          "absentFalsePositiveRate": 0.017044390335268778
+        },
+        "restaurant-bookday": {
+          "present": 1311,
+          "presentCorrect": 198,
+          "presentAccuracy": 0.15102974828375287,
+          "absent": 6061,
+          "falsePositives": 5,
+          "absentFalsePositiveRate": 0.0008249463784853984
+        },
+        "restaurant-bookpeople": {
+          "present": 1335,
+          "presentCorrect": 184,
+          "presentAccuracy": 0.13782771535580524,
+          "absent": 6037,
+          "falsePositives": 6,
+          "absentFalsePositiveRate": 0.0009938711280437303
+        },
+        "restaurant-pricerange": {
+          "present": 1966,
+          "presentCorrect": 401,
+          "presentAccuracy": 0.20396744659206512,
+          "absent": 5406,
+          "falsePositives": 91,
+          "absentFalsePositiveRate": 0.016833148353681094
+        }
+      }
+    },
+    "two": {
+      "turns": 7372,
+      "jointCorrect": 2438,
+      "jointRate": 0.33071079761258815,
+      "updateTurns": 2375,
+      "jointCorrectOnUpdateTurns": 386,
+      "jointRateOnUpdateTurns": 0.16252631578947369,
+      "updates": {
+        "allUpdates": {
+          "count": 3955,
+          "correct": 1793,
+          "accuracy": 0.4533501896333755
+        },
+        "added": {
+          "count": 3664,
+          "correct": 1646,
+          "accuracy": 0.449235807860262
+        },
+        "replaced": {
+          "count": 246,
+          "correct": 119,
+          "accuracy": 0.483739837398374
+        },
+        "cleared": {
+          "count": 45,
+          "correct": 28,
+          "accuracy": 0.6222222222222222
+        },
+        "unseenTargets": {
+          "count": 9,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "bySlot": {
+        "attraction-area": {
+          "present": 1662,
+          "presentCorrect": 468,
+          "presentAccuracy": 0.2815884476534296,
+          "absent": 5710,
+          "falsePositives": 81,
+          "absentFalsePositiveRate": 0.014185639229422066
+        },
+        "attraction-type": {
+          "present": 1659,
+          "presentCorrect": 408,
+          "presentAccuracy": 0.24593128390596744,
+          "absent": 5713,
+          "falsePositives": 52,
+          "absentFalsePositiveRate": 0.009102047960791178
+        },
+        "hotel-area": {
+          "present": 1258,
+          "presentCorrect": 247,
+          "presentAccuracy": 0.19634340222575516,
+          "absent": 6114,
+          "falsePositives": 84,
+          "absentFalsePositiveRate": 0.013738959764474975
+        },
+        "hotel-bookday": {
+          "present": 1048,
+          "presentCorrect": 365,
+          "presentAccuracy": 0.3482824427480916,
+          "absent": 6324,
+          "falsePositives": 7,
+          "absentFalsePositiveRate": 0.0011068943706514865
+        },
+        "hotel-bookpeople": {
+          "present": 1031,
+          "presentCorrect": 319,
+          "presentAccuracy": 0.30940834141610085,
+          "absent": 6341,
+          "falsePositives": 18,
+          "absentFalsePositiveRate": 0.0028386689796562055
+        },
+        "hotel-bookstay": {
+          "present": 1047,
+          "presentCorrect": 452,
+          "presentAccuracy": 0.43170964660936006,
+          "absent": 6325,
+          "falsePositives": 16,
+          "absentFalsePositiveRate": 0.0025296442687747036
+        },
+        "hotel-internet": {
+          "present": 1125,
+          "presentCorrect": 326,
+          "presentAccuracy": 0.2897777777777778,
+          "absent": 6247,
+          "falsePositives": 68,
+          "absentFalsePositiveRate": 0.010885224907955819
+        },
+        "hotel-parking": {
+          "present": 1065,
+          "presentCorrect": 364,
+          "presentAccuracy": 0.34178403755868547,
+          "absent": 6307,
+          "falsePositives": 88,
+          "absentFalsePositiveRate": 0.013952750911685428
+        },
+        "hotel-pricerange": {
+          "present": 1427,
+          "presentCorrect": 290,
+          "presentAccuracy": 0.20322354590049055,
+          "absent": 5945,
+          "falsePositives": 62,
+          "absentFalsePositiveRate": 0.010428931875525653
+        },
+        "hotel-stars": {
+          "present": 1188,
+          "presentCorrect": 267,
+          "presentAccuracy": 0.22474747474747475,
+          "absent": 6184,
+          "falsePositives": 64,
+          "absentFalsePositiveRate": 0.01034928848641656
+        },
+        "hotel-type": {
+          "present": 1293,
+          "presentCorrect": 420,
+          "presentAccuracy": 0.3248259860788863,
+          "absent": 6079,
+          "falsePositives": 162,
+          "absentFalsePositiveRate": 0.026649119921039646
+        },
+        "restaurant-area": {
+          "present": 2033,
+          "presentCorrect": 688,
+          "presentAccuracy": 0.33841613379242497,
+          "absent": 5339,
+          "falsePositives": 103,
+          "absentFalsePositiveRate": 0.019292002247611913
+        },
+        "restaurant-bookday": {
+          "present": 1311,
+          "presentCorrect": 397,
+          "presentAccuracy": 0.30282227307398935,
+          "absent": 6061,
+          "falsePositives": 10,
+          "absentFalsePositiveRate": 0.0016498927569707968
+        },
+        "restaurant-bookpeople": {
+          "present": 1335,
+          "presentCorrect": 382,
+          "presentAccuracy": 0.2861423220973783,
+          "absent": 6037,
+          "falsePositives": 9,
+          "absentFalsePositiveRate": 0.0014908066920655955
+        },
+        "restaurant-pricerange": {
+          "present": 1966,
+          "presentCorrect": 691,
+          "presentAccuracy": 0.3514750762970498,
+          "absent": 5406,
+          "falsePositives": 104,
+          "absentFalsePositiveRate": 0.019237883832778396
+        }
+      }
+    },
+    "linked": {
+      "turns": 7372,
+      "jointCorrect": 2889,
+      "jointRate": 0.3918882257189365,
+      "updateTurns": 2375,
+      "jointCorrectOnUpdateTurns": 455,
+      "jointRateOnUpdateTurns": 0.19157894736842104,
+      "updates": {
+        "allUpdates": {
+          "count": 3955,
+          "correct": 1691,
+          "accuracy": 0.4275600505689001
+        },
+        "added": {
+          "count": 3664,
+          "correct": 1552,
+          "accuracy": 0.42358078602620086
+        },
+        "replaced": {
+          "count": 246,
+          "correct": 117,
+          "accuracy": 0.47560975609756095
+        },
+        "cleared": {
+          "count": 45,
+          "correct": 22,
+          "accuracy": 0.4888888888888889
+        },
+        "unseenTargets": {
+          "count": 9,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "bySlot": {
+        "attraction-area": {
+          "present": 1662,
+          "presentCorrect": 795,
+          "presentAccuracy": 0.47833935018050544,
+          "absent": 5710,
+          "falsePositives": 86,
+          "absentFalsePositiveRate": 0.015061295971978984
+        },
+        "attraction-type": {
+          "present": 1659,
+          "presentCorrect": 675,
+          "presentAccuracy": 0.40687160940325495,
+          "absent": 5713,
+          "falsePositives": 58,
+          "absentFalsePositiveRate": 0.01015228426395939
+        },
+        "hotel-area": {
+          "present": 1258,
+          "presentCorrect": 477,
+          "presentAccuracy": 0.37917329093799684,
+          "absent": 6114,
+          "falsePositives": 90,
+          "absentFalsePositiveRate": 0.014720314033366046
+        },
+        "hotel-bookday": {
+          "present": 1048,
+          "presentCorrect": 540,
+          "presentAccuracy": 0.5152671755725191,
+          "absent": 6324,
+          "falsePositives": 8,
+          "absentFalsePositiveRate": 0.001265022137887413
+        },
+        "hotel-bookpeople": {
+          "present": 1031,
+          "presentCorrect": 505,
+          "presentAccuracy": 0.489815712900097,
+          "absent": 6341,
+          "falsePositives": 19,
+          "absentFalsePositiveRate": 0.002996372811859328
+        },
+        "hotel-bookstay": {
+          "present": 1047,
+          "presentCorrect": 659,
+          "presentAccuracy": 0.6294173829990449,
+          "absent": 6325,
+          "falsePositives": 11,
+          "absentFalsePositiveRate": 0.0017391304347826088
+        },
+        "hotel-internet": {
+          "present": 1125,
+          "presentCorrect": 626,
+          "presentAccuracy": 0.5564444444444444,
+          "absent": 6247,
+          "falsePositives": 74,
+          "absentFalsePositiveRate": 0.011845685929246038
+        },
+        "hotel-parking": {
+          "present": 1065,
+          "presentCorrect": 696,
+          "presentAccuracy": 0.6535211267605634,
+          "absent": 6307,
+          "falsePositives": 78,
+          "absentFalsePositiveRate": 0.01236721103535754
+        },
+        "hotel-pricerange": {
+          "present": 1427,
+          "presentCorrect": 562,
+          "presentAccuracy": 0.39383321653819203,
+          "absent": 5945,
+          "falsePositives": 53,
+          "absentFalsePositiveRate": 0.008915054667788058
+        },
+        "hotel-stars": {
+          "present": 1188,
+          "presentCorrect": 564,
+          "presentAccuracy": 0.47474747474747475,
+          "absent": 6184,
+          "falsePositives": 41,
+          "absentFalsePositiveRate": 0.006630012936610608
+        },
+        "hotel-type": {
+          "present": 1293,
+          "presentCorrect": 699,
+          "presentAccuracy": 0.5406032482598608,
+          "absent": 6079,
+          "falsePositives": 156,
+          "absentFalsePositiveRate": 0.02566211547951966
+        },
+        "restaurant-area": {
+          "present": 2033,
+          "presentCorrect": 1149,
+          "presentAccuracy": 0.5651746187899656,
+          "absent": 5339,
+          "falsePositives": 104,
+          "absentFalsePositiveRate": 0.019479303240307173
+        },
+        "restaurant-bookday": {
+          "present": 1311,
+          "presentCorrect": 724,
+          "presentAccuracy": 0.5522501906941266,
+          "absent": 6061,
+          "falsePositives": 9,
+          "absentFalsePositiveRate": 0.0014849034812737172
+        },
+        "restaurant-bookpeople": {
+          "present": 1335,
+          "presentCorrect": 715,
+          "presentAccuracy": 0.5355805243445693,
+          "absent": 6037,
+          "falsePositives": 4,
+          "absentFalsePositiveRate": 0.0006625807520291535
+        },
+        "restaurant-pricerange": {
+          "present": 1966,
+          "presentCorrect": 1204,
+          "presentAccuracy": 0.612410986775178,
+          "absent": 5406,
+          "falsePositives": 114,
+          "absentFalsePositiveRate": 0.021087680355160933
+        }
+      }
+    },
+    "linkedTrainLocalInput": {
+      "turns": 7372,
+      "jointCorrect": 1965,
+      "jointRate": 0.2665491047205643,
+      "updateTurns": 2375,
+      "jointCorrectOnUpdateTurns": 214,
+      "jointRateOnUpdateTurns": 0.09010526315789473,
+      "updates": {
+        "allUpdates": {
+          "count": 3955,
+          "correct": 1096,
+          "accuracy": 0.2771175726927939
+        },
+        "added": {
+          "count": 3664,
+          "correct": 1005,
+          "accuracy": 0.27429039301310043
+        },
+        "replaced": {
+          "count": 246,
+          "correct": 46,
+          "accuracy": 0.18699186991869918
+        },
+        "cleared": {
+          "count": 45,
+          "correct": 45,
+          "accuracy": 1.0
+        },
+        "unseenTargets": {
+          "count": 9,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "bySlot": {
+        "attraction-area": {
+          "present": 1662,
+          "presentCorrect": 56,
+          "presentAccuracy": 0.03369434416365824,
+          "absent": 5710,
+          "falsePositives": 6,
+          "absentFalsePositiveRate": 0.0010507880910683013
+        },
+        "attraction-type": {
+          "present": 1659,
+          "presentCorrect": 57,
+          "presentAccuracy": 0.034358047016274866,
+          "absent": 5713,
+          "falsePositives": 1,
+          "absentFalsePositiveRate": 0.00017503938386136881
+        },
+        "hotel-area": {
+          "present": 1258,
+          "presentCorrect": 8,
+          "presentAccuracy": 0.006359300476947536,
+          "absent": 6114,
+          "falsePositives": 1,
+          "absentFalsePositiveRate": 0.00016355904481517829
+        },
+        "hotel-bookday": {
+          "present": 1048,
+          "presentCorrect": 65,
+          "presentAccuracy": 0.06202290076335878,
+          "absent": 6324,
+          "falsePositives": 0,
+          "absentFalsePositiveRate": 0.0
+        },
+        "hotel-bookpeople": {
+          "present": 1031,
+          "presentCorrect": 61,
+          "presentAccuracy": 0.05916585838991271,
+          "absent": 6341,
+          "falsePositives": 2,
+          "absentFalsePositiveRate": 0.00031540766440624505
+        },
+        "hotel-bookstay": {
+          "present": 1047,
+          "presentCorrect": 117,
+          "presentAccuracy": 0.11174785100286533,
+          "absent": 6325,
+          "falsePositives": 3,
+          "absentFalsePositiveRate": 0.0004743083003952569
+        },
+        "hotel-internet": {
+          "present": 1125,
+          "presentCorrect": 101,
+          "presentAccuracy": 0.08977777777777778,
+          "absent": 6247,
+          "falsePositives": 3,
+          "absentFalsePositiveRate": 0.00048023051064510964
+        },
+        "hotel-parking": {
+          "present": 1065,
+          "presentCorrect": 125,
+          "presentAccuracy": 0.11737089201877934,
+          "absent": 6307,
+          "falsePositives": 9,
+          "absentFalsePositiveRate": 0.0014269858886951008
+        },
+        "hotel-pricerange": {
+          "present": 1427,
+          "presentCorrect": 10,
+          "presentAccuracy": 0.00700770847932726,
+          "absent": 5945,
+          "falsePositives": 3,
+          "absentFalsePositiveRate": 0.0005046257359125315
+        },
+        "hotel-stars": {
+          "present": 1188,
+          "presentCorrect": 81,
+          "presentAccuracy": 0.06818181818181818,
+          "absent": 6184,
+          "falsePositives": 1,
+          "absentFalsePositiveRate": 0.00016170763260025875
+        },
+        "hotel-type": {
+          "present": 1293,
+          "presentCorrect": 85,
+          "presentAccuracy": 0.065738592420727,
+          "absent": 6079,
+          "falsePositives": 7,
+          "absentFalsePositiveRate": 0.001151505181773318
+        },
+        "restaurant-area": {
+          "present": 2033,
+          "presentCorrect": 121,
+          "presentAccuracy": 0.059517953762911954,
+          "absent": 5339,
+          "falsePositives": 6,
+          "absentFalsePositiveRate": 0.0011238059561715678
+        },
+        "restaurant-bookday": {
+          "present": 1311,
+          "presentCorrect": 81,
+          "presentAccuracy": 0.06178489702517163,
+          "absent": 6061,
+          "falsePositives": 1,
+          "absentFalsePositiveRate": 0.00016498927569707968
+        },
+        "restaurant-bookpeople": {
+          "present": 1335,
+          "presentCorrect": 87,
+          "presentAccuracy": 0.0651685393258427,
+          "absent": 6037,
+          "falsePositives": 2,
+          "absentFalsePositiveRate": 0.00033129037601457677
+        },
+        "restaurant-pricerange": {
+          "present": 1966,
+          "presentCorrect": 148,
+          "presentAccuracy": 0.0752797558494405,
+          "absent": 5406,
+          "falsePositives": 10,
+          "absentFalsePositiveRate": 0.001849796522382538
+        }
+      }
+    },
+    "compact": {
+      "turns": 7372,
+      "jointCorrect": 2330,
+      "jointRate": 0.3160607704829083,
+      "updateTurns": 2375,
+      "jointCorrectOnUpdateTurns": 283,
+      "jointRateOnUpdateTurns": 0.1191578947368421,
+      "updates": {
+        "allUpdates": {
+          "count": 3955,
+          "correct": 1041,
+          "accuracy": 0.2632111251580278
+        },
+        "added": {
+          "count": 3664,
+          "correct": 963,
+          "accuracy": 0.26282751091703055
+        },
+        "replaced": {
+          "count": 246,
+          "correct": 43,
+          "accuracy": 0.17479674796747968
+        },
+        "cleared": {
+          "count": 45,
+          "correct": 35,
+          "accuracy": 0.7777777777777778
+        },
+        "unseenTargets": {
+          "count": 9,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "bySlot": {
+        "attraction-area": {
+          "present": 1662,
+          "presentCorrect": 287,
+          "presentAccuracy": 0.1726835138387485,
+          "absent": 5710,
+          "falsePositives": 35,
+          "absentFalsePositiveRate": 0.006129597197898424
+        },
+        "attraction-type": {
+          "present": 1659,
+          "presentCorrect": 200,
+          "presentAccuracy": 0.12055455093429777,
+          "absent": 5713,
+          "falsePositives": 1,
+          "absentFalsePositiveRate": 0.00017503938386136881
+        },
+        "hotel-area": {
+          "present": 1258,
+          "presentCorrect": 108,
+          "presentAccuracy": 0.08585055643879173,
+          "absent": 6114,
+          "falsePositives": 3,
+          "absentFalsePositiveRate": 0.0004906771344455348
+        },
+        "hotel-bookday": {
+          "present": 1048,
+          "presentCorrect": 195,
+          "presentAccuracy": 0.18606870229007633,
+          "absent": 6324,
+          "falsePositives": 4,
+          "absentFalsePositiveRate": 0.0006325110689437065
+        },
+        "hotel-bookpeople": {
+          "present": 1031,
+          "presentCorrect": 207,
+          "presentAccuracy": 0.20077594568380214,
+          "absent": 6341,
+          "falsePositives": 2,
+          "absentFalsePositiveRate": 0.00031540766440624505
+        },
+        "hotel-bookstay": {
+          "present": 1047,
+          "presentCorrect": 399,
+          "presentAccuracy": 0.38108882521489973,
+          "absent": 6325,
+          "falsePositives": 5,
+          "absentFalsePositiveRate": 0.0007905138339920949
+        },
+        "hotel-internet": {
+          "present": 1125,
+          "presentCorrect": 537,
+          "presentAccuracy": 0.47733333333333333,
+          "absent": 6247,
+          "falsePositives": 23,
+          "absentFalsePositiveRate": 0.003681767248279174
+        },
+        "hotel-parking": {
+          "present": 1065,
+          "presentCorrect": 663,
+          "presentAccuracy": 0.6225352112676056,
+          "absent": 6307,
+          "falsePositives": 47,
+          "absentFalsePositiveRate": 0.007452037418741082
+        },
+        "hotel-pricerange": {
+          "present": 1427,
+          "presentCorrect": 103,
+          "presentAccuracy": 0.07217939733707078,
+          "absent": 5945,
+          "falsePositives": 12,
+          "absentFalsePositiveRate": 0.002018502943650126
+        },
+        "hotel-stars": {
+          "present": 1188,
+          "presentCorrect": 426,
+          "presentAccuracy": 0.35858585858585856,
+          "absent": 6184,
+          "falsePositives": 11,
+          "absentFalsePositiveRate": 0.0017787839586028461
+        },
+        "hotel-type": {
+          "present": 1293,
+          "presentCorrect": 461,
+          "presentAccuracy": 0.3565351894818252,
+          "absent": 6079,
+          "falsePositives": 20,
+          "absentFalsePositiveRate": 0.0032900148050666227
+        },
+        "restaurant-area": {
+          "present": 2033,
+          "presentCorrect": 814,
+          "presentAccuracy": 0.40039350713231675,
+          "absent": 5339,
+          "falsePositives": 24,
+          "absentFalsePositiveRate": 0.004495223824686271
+        },
+        "restaurant-bookday": {
+          "present": 1311,
+          "presentCorrect": 408,
+          "presentAccuracy": 0.3112128146453089,
+          "absent": 6061,
+          "falsePositives": 1,
+          "absentFalsePositiveRate": 0.00016498927569707968
+        },
+        "restaurant-bookpeople": {
+          "present": 1335,
+          "presentCorrect": 413,
+          "presentAccuracy": 0.3093632958801498,
+          "absent": 6037,
+          "falsePositives": 2,
+          "absentFalsePositiveRate": 0.00033129037601457677
+        },
+        "restaurant-pricerange": {
+          "present": 1966,
+          "presentCorrect": 769,
+          "presentAccuracy": 0.39114954221770093,
+          "absent": 5406,
+          "falsePositives": 26,
+          "absentFalsePositiveRate": 0.004809470958194599
+        }
+      }
+    },
+    "persistPreviousCompact": {
+      "turns": 7372,
+      "jointCorrect": 2052,
+      "jointRate": 0.27835051546391754,
+      "updateTurns": 2375,
+      "jointCorrectOnUpdateTurns": 8,
+      "jointRateOnUpdateTurns": 0.003368421052631579,
+      "updates": {
+        "allUpdates": {
+          "count": 3955,
+          "correct": 67,
+          "accuracy": 0.016940581542351455
+        },
+        "added": {
+          "count": 3664,
+          "correct": 21,
+          "accuracy": 0.005731441048034935
+        },
+        "replaced": {
+          "count": 246,
+          "correct": 11,
+          "accuracy": 0.044715447154471545
+        },
+        "cleared": {
+          "count": 45,
+          "correct": 35,
+          "accuracy": 0.7777777777777778
+        },
+        "unseenTargets": {
+          "count": 9,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "bySlot": {
+        "attraction-area": {
+          "present": 1662,
+          "presentCorrect": 237,
+          "presentAccuracy": 0.14259927797833935,
+          "absent": 5710,
+          "falsePositives": 30,
+          "absentFalsePositiveRate": 0.005253940455341506
+        },
+        "attraction-type": {
+          "present": 1659,
+          "presentCorrect": 167,
+          "presentAccuracy": 0.10066305003013863,
+          "absent": 5713,
+          "falsePositives": 1,
+          "absentFalsePositiveRate": 0.00017503938386136881
+        },
+        "hotel-area": {
+          "present": 1258,
+          "presentCorrect": 90,
+          "presentAccuracy": 0.07154213036565978,
+          "absent": 6114,
+          "falsePositives": 2,
+          "absentFalsePositiveRate": 0.00032711808963035657
+        },
+        "hotel-bookday": {
+          "present": 1048,
+          "presentCorrect": 150,
+          "presentAccuracy": 0.1431297709923664,
+          "absent": 6324,
+          "falsePositives": 2,
+          "absentFalsePositiveRate": 0.00031625553447185326
+        },
+        "hotel-bookpeople": {
+          "present": 1031,
+          "presentCorrect": 160,
+          "presentAccuracy": 0.15518913676042678,
+          "absent": 6341,
+          "falsePositives": 0,
+          "absentFalsePositiveRate": 0.0
+        },
+        "hotel-bookstay": {
+          "present": 1047,
+          "presentCorrect": 302,
+          "presentAccuracy": 0.28844317096466093,
+          "absent": 6325,
+          "falsePositives": 2,
+          "absentFalsePositiveRate": 0.00031620553359683795
+        },
+        "hotel-internet": {
+          "present": 1125,
+          "presentCorrect": 454,
+          "presentAccuracy": 0.40355555555555556,
+          "absent": 6247,
+          "falsePositives": 21,
+          "absentFalsePositiveRate": 0.0033616135745157677
+        },
+        "hotel-parking": {
+          "present": 1065,
+          "presentCorrect": 560,
+          "presentAccuracy": 0.5258215962441315,
+          "absent": 6307,
+          "falsePositives": 38,
+          "absentFalsePositiveRate": 0.006025051530045981
+        },
+        "hotel-pricerange": {
+          "present": 1427,
+          "presentCorrect": 86,
+          "presentAccuracy": 0.060266292922214436,
+          "absent": 5945,
+          "falsePositives": 10,
+          "absentFalsePositiveRate": 0.001682085786375105
+        },
+        "hotel-stars": {
+          "present": 1188,
+          "presentCorrect": 363,
+          "presentAccuracy": 0.3055555555555556,
+          "absent": 6184,
+          "falsePositives": 10,
+          "absentFalsePositiveRate": 0.0016170763260025874
+        },
+        "hotel-type": {
+          "present": 1293,
+          "presentCorrect": 396,
+          "presentAccuracy": 0.3062645011600928,
+          "absent": 6079,
+          "falsePositives": 14,
+          "absentFalsePositiveRate": 0.002303010363546636
+        },
+        "restaurant-area": {
+          "present": 2033,
+          "presentCorrect": 696,
+          "presentAccuracy": 0.3423512051155927,
+          "absent": 5339,
+          "falsePositives": 18,
+          "absentFalsePositiveRate": 0.003371417868514703
+        },
+        "restaurant-bookday": {
+          "present": 1311,
+          "presentCorrect": 328,
+          "presentAccuracy": 0.2501906941266209,
+          "absent": 6061,
+          "falsePositives": 0,
+          "absentFalsePositiveRate": 0.0
+        },
+        "restaurant-bookpeople": {
+          "present": 1335,
+          "presentCorrect": 332,
+          "presentAccuracy": 0.24868913857677902,
+          "absent": 6037,
+          "falsePositives": 0,
+          "absentFalsePositiveRate": 0.0
+        },
+        "restaurant-pricerange": {
+          "present": 1966,
+          "presentCorrect": 647,
+          "presentAccuracy": 0.32909460834181076,
+          "absent": 5406,
+          "falsePositives": 22,
+          "absentFalsePositiveRate": 0.004069552349241583
+        }
+      }
+    },
+    "linkedCompact": {
+      "turns": 7372,
+      "jointCorrect": 2363,
+      "jointRate": 0.3205371676614216,
+      "updateTurns": 2375,
+      "jointCorrectOnUpdateTurns": 301,
+      "jointRateOnUpdateTurns": 0.12673684210526315,
+      "updates": {
+        "allUpdates": {
+          "count": 3955,
+          "correct": 1160,
+          "accuracy": 0.29329962073324906
+        },
+        "added": {
+          "count": 3664,
+          "correct": 1088,
+          "accuracy": 0.29694323144104806
+        },
+        "replaced": {
+          "count": 246,
+          "correct": 39,
+          "accuracy": 0.15853658536585366
+        },
+        "cleared": {
+          "count": 45,
+          "correct": 33,
+          "accuracy": 0.7333333333333333
+        },
+        "unseenTargets": {
+          "count": 9,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "bySlot": {
+        "attraction-area": {
+          "present": 1662,
+          "presentCorrect": 335,
+          "presentAccuracy": 0.20156438026474127,
+          "absent": 5710,
+          "falsePositives": 49,
+          "absentFalsePositiveRate": 0.008581436077057794
+        },
+        "attraction-type": {
+          "present": 1659,
+          "presentCorrect": 191,
+          "presentAccuracy": 0.11512959614225438,
+          "absent": 5713,
+          "falsePositives": 1,
+          "absentFalsePositiveRate": 0.00017503938386136881
+        },
+        "hotel-area": {
+          "present": 1258,
+          "presentCorrect": 126,
+          "presentAccuracy": 0.10015898251192369,
+          "absent": 6114,
+          "falsePositives": 3,
+          "absentFalsePositiveRate": 0.0004906771344455348
+        },
+        "hotel-bookday": {
+          "present": 1048,
+          "presentCorrect": 267,
+          "presentAccuracy": 0.2547709923664122,
+          "absent": 6324,
+          "falsePositives": 1,
+          "absentFalsePositiveRate": 0.00015812776723592663
+        },
+        "hotel-bookpeople": {
+          "present": 1031,
+          "presentCorrect": 252,
+          "presentAccuracy": 0.24442289039767218,
+          "absent": 6341,
+          "falsePositives": 2,
+          "absentFalsePositiveRate": 0.00031540766440624505
+        },
+        "hotel-bookstay": {
+          "present": 1047,
+          "presentCorrect": 463,
+          "presentAccuracy": 0.44221585482330467,
+          "absent": 6325,
+          "falsePositives": 8,
+          "absentFalsePositiveRate": 0.0012648221343873518
+        },
+        "hotel-internet": {
+          "present": 1125,
+          "presentCorrect": 576,
+          "presentAccuracy": 0.512,
+          "absent": 6247,
+          "falsePositives": 26,
+          "absentFalsePositiveRate": 0.004161997758924283
+        },
+        "hotel-parking": {
+          "present": 1065,
+          "presentCorrect": 677,
+          "presentAccuracy": 0.6356807511737089,
+          "absent": 6307,
+          "falsePositives": 44,
+          "absentFalsePositiveRate": 0.006976375455842714
+        },
+        "hotel-pricerange": {
+          "present": 1427,
+          "presentCorrect": 186,
+          "presentAccuracy": 0.13034337771548704,
+          "absent": 5945,
+          "falsePositives": 8,
+          "absentFalsePositiveRate": 0.001345668629100084
+        },
+        "hotel-stars": {
+          "present": 1188,
+          "presentCorrect": 428,
+          "presentAccuracy": 0.3602693602693603,
+          "absent": 6184,
+          "falsePositives": 11,
+          "absentFalsePositiveRate": 0.0017787839586028461
+        },
+        "hotel-type": {
+          "present": 1293,
+          "presentCorrect": 437,
+          "presentAccuracy": 0.3379737045630317,
+          "absent": 6079,
+          "falsePositives": 12,
+          "absentFalsePositiveRate": 0.001974008883039974
+        },
+        "restaurant-area": {
+          "present": 2033,
+          "presentCorrect": 854,
+          "presentAccuracy": 0.42006886374815544,
+          "absent": 5339,
+          "falsePositives": 22,
+          "absentFalsePositiveRate": 0.004120621839295748
+        },
+        "restaurant-bookday": {
+          "present": 1311,
+          "presentCorrect": 499,
+          "presentAccuracy": 0.38062547673531655,
+          "absent": 6061,
+          "falsePositives": 3,
+          "absentFalsePositiveRate": 0.000494967827091239
+        },
+        "restaurant-bookpeople": {
+          "present": 1335,
+          "presentCorrect": 484,
+          "presentAccuracy": 0.36254681647940074,
+          "absent": 6037,
+          "falsePositives": 3,
+          "absentFalsePositiveRate": 0.0004969355640218651
+        },
+        "restaurant-pricerange": {
+          "present": 1966,
+          "presentCorrect": 841,
+          "presentAccuracy": 0.42777212614445576,
+          "absent": 5406,
+          "falsePositives": 19,
+          "absentFalsePositiveRate": 0.003514613392526822
+        }
+      }
+    },
+    "allEmpty": {
+      "turns": 7372,
+      "jointCorrect": 1747,
+      "jointRate": 0.23697775366250678,
+      "updateTurns": 2375,
+      "jointCorrectOnUpdateTurns": 2,
+      "jointRateOnUpdateTurns": 0.0008421052631578948,
+      "updates": {
+        "allUpdates": {
+          "count": 3955,
+          "correct": 45,
+          "accuracy": 0.011378002528445006
+        },
+        "added": {
+          "count": 3664,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "replaced": {
+          "count": 246,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "cleared": {
+          "count": 45,
+          "correct": 45,
+          "accuracy": 1.0
+        },
+        "unseenTargets": {
+          "count": 9,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "bySlot": {
+        "attraction-area": {
+          "present": 1662,
+          "presentCorrect": 0,
+          "presentAccuracy": 0.0,
+          "absent": 5710,
+          "falsePositives": 0,
+          "absentFalsePositiveRate": 0.0
+        },
+        "attraction-type": {
+          "present": 1659,
+          "presentCorrect": 0,
+          "presentAccuracy": 0.0,
+          "absent": 5713,
+          "falsePositives": 0,
+          "absentFalsePositiveRate": 0.0
+        },
+        "hotel-area": {
+          "present": 1258,
+          "presentCorrect": 0,
+          "presentAccuracy": 0.0,
+          "absent": 6114,
+          "falsePositives": 0,
+          "absentFalsePositiveRate": 0.0
+        },
+        "hotel-bookday": {
+          "present": 1048,
+          "presentCorrect": 0,
+          "presentAccuracy": 0.0,
+          "absent": 6324,
+          "falsePositives": 0,
+          "absentFalsePositiveRate": 0.0
+        },
+        "hotel-bookpeople": {
+          "present": 1031,
+          "presentCorrect": 0,
+          "presentAccuracy": 0.0,
+          "absent": 6341,
+          "falsePositives": 0,
+          "absentFalsePositiveRate": 0.0
+        },
+        "hotel-bookstay": {
+          "present": 1047,
+          "presentCorrect": 0,
+          "presentAccuracy": 0.0,
+          "absent": 6325,
+          "falsePositives": 0,
+          "absentFalsePositiveRate": 0.0
+        },
+        "hotel-internet": {
+          "present": 1125,
+          "presentCorrect": 0,
+          "presentAccuracy": 0.0,
+          "absent": 6247,
+          "falsePositives": 0,
+          "absentFalsePositiveRate": 0.0
+        },
+        "hotel-parking": {
+          "present": 1065,
+          "presentCorrect": 0,
+          "presentAccuracy": 0.0,
+          "absent": 6307,
+          "falsePositives": 0,
+          "absentFalsePositiveRate": 0.0
+        },
+        "hotel-pricerange": {
+          "present": 1427,
+          "presentCorrect": 0,
+          "presentAccuracy": 0.0,
+          "absent": 5945,
+          "falsePositives": 0,
+          "absentFalsePositiveRate": 0.0
+        },
+        "hotel-stars": {
+          "present": 1188,
+          "presentCorrect": 0,
+          "presentAccuracy": 0.0,
+          "absent": 6184,
+          "falsePositives": 0,
+          "absentFalsePositiveRate": 0.0
+        },
+        "hotel-type": {
+          "present": 1293,
+          "presentCorrect": 0,
+          "presentAccuracy": 0.0,
+          "absent": 6079,
+          "falsePositives": 0,
+          "absentFalsePositiveRate": 0.0
+        },
+        "restaurant-area": {
+          "present": 2033,
+          "presentCorrect": 0,
+          "presentAccuracy": 0.0,
+          "absent": 5339,
+          "falsePositives": 0,
+          "absentFalsePositiveRate": 0.0
+        },
+        "restaurant-bookday": {
+          "present": 1311,
+          "presentCorrect": 0,
+          "presentAccuracy": 0.0,
+          "absent": 6061,
+          "falsePositives": 0,
+          "absentFalsePositiveRate": 0.0
+        },
+        "restaurant-bookpeople": {
+          "present": 1335,
+          "presentCorrect": 0,
+          "presentAccuracy": 0.0,
+          "absent": 6037,
+          "falsePositives": 0,
+          "absentFalsePositiveRate": 0.0
+        },
+        "restaurant-pricerange": {
+          "present": 1966,
+          "presentCorrect": 0,
+          "presentAccuracy": 0.0,
+          "absent": 5406,
+          "falsePositives": 0,
+          "absentFalsePositiveRate": 0.0
+        }
+      }
+    },
+    "trainMode": {
+      "turns": 7372,
+      "jointCorrect": 1747,
+      "jointRate": 0.23697775366250678,
+      "updateTurns": 2375,
+      "jointCorrectOnUpdateTurns": 2,
+      "jointRateOnUpdateTurns": 0.0008421052631578948,
+      "updates": {
+        "allUpdates": {
+          "count": 3955,
+          "correct": 45,
+          "accuracy": 0.011378002528445006
+        },
+        "added": {
+          "count": 3664,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "replaced": {
+          "count": 246,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "cleared": {
+          "count": 45,
+          "correct": 45,
+          "accuracy": 1.0
+        },
+        "unseenTargets": {
+          "count": 9,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "bySlot": {
+        "attraction-area": {
+          "present": 1662,
+          "presentCorrect": 0,
+          "presentAccuracy": 0.0,
+          "absent": 5710,
+          "falsePositives": 0,
+          "absentFalsePositiveRate": 0.0
+        },
+        "attraction-type": {
+          "present": 1659,
+          "presentCorrect": 0,
+          "presentAccuracy": 0.0,
+          "absent": 5713,
+          "falsePositives": 0,
+          "absentFalsePositiveRate": 0.0
+        },
+        "hotel-area": {
+          "present": 1258,
+          "presentCorrect": 0,
+          "presentAccuracy": 0.0,
+          "absent": 6114,
+          "falsePositives": 0,
+          "absentFalsePositiveRate": 0.0
+        },
+        "hotel-bookday": {
+          "present": 1048,
+          "presentCorrect": 0,
+          "presentAccuracy": 0.0,
+          "absent": 6324,
+          "falsePositives": 0,
+          "absentFalsePositiveRate": 0.0
+        },
+        "hotel-bookpeople": {
+          "present": 1031,
+          "presentCorrect": 0,
+          "presentAccuracy": 0.0,
+          "absent": 6341,
+          "falsePositives": 0,
+          "absentFalsePositiveRate": 0.0
+        },
+        "hotel-bookstay": {
+          "present": 1047,
+          "presentCorrect": 0,
+          "presentAccuracy": 0.0,
+          "absent": 6325,
+          "falsePositives": 0,
+          "absentFalsePositiveRate": 0.0
+        },
+        "hotel-internet": {
+          "present": 1125,
+          "presentCorrect": 0,
+          "presentAccuracy": 0.0,
+          "absent": 6247,
+          "falsePositives": 0,
+          "absentFalsePositiveRate": 0.0
+        },
+        "hotel-parking": {
+          "present": 1065,
+          "presentCorrect": 0,
+          "presentAccuracy": 0.0,
+          "absent": 6307,
+          "falsePositives": 0,
+          "absentFalsePositiveRate": 0.0
+        },
+        "hotel-pricerange": {
+          "present": 1427,
+          "presentCorrect": 0,
+          "presentAccuracy": 0.0,
+          "absent": 5945,
+          "falsePositives": 0,
+          "absentFalsePositiveRate": 0.0
+        },
+        "hotel-stars": {
+          "present": 1188,
+          "presentCorrect": 0,
+          "presentAccuracy": 0.0,
+          "absent": 6184,
+          "falsePositives": 0,
+          "absentFalsePositiveRate": 0.0
+        },
+        "hotel-type": {
+          "present": 1293,
+          "presentCorrect": 0,
+          "presentAccuracy": 0.0,
+          "absent": 6079,
+          "falsePositives": 0,
+          "absentFalsePositiveRate": 0.0
+        },
+        "restaurant-area": {
+          "present": 2033,
+          "presentCorrect": 0,
+          "presentAccuracy": 0.0,
+          "absent": 5339,
+          "falsePositives": 0,
+          "absentFalsePositiveRate": 0.0
+        },
+        "restaurant-bookday": {
+          "present": 1311,
+          "presentCorrect": 0,
+          "presentAccuracy": 0.0,
+          "absent": 6061,
+          "falsePositives": 0,
+          "absentFalsePositiveRate": 0.0
+        },
+        "restaurant-bookpeople": {
+          "present": 1335,
+          "presentCorrect": 0,
+          "presentAccuracy": 0.0,
+          "absent": 6037,
+          "falsePositives": 0,
+          "absentFalsePositiveRate": 0.0
+        },
+        "restaurant-pricerange": {
+          "present": 1966,
+          "presentCorrect": 0,
+          "presentAccuracy": 0.0,
+          "absent": 5406,
+          "falsePositives": 0,
+          "absentFalsePositiveRate": 0.0
+        }
+      }
+    }
+  },
+  "final": {
+    "primaryActive": {
+      "dialogues": 849,
+      "models": {
+        "local": {
+          "jointCorrect": 3,
+          "jointRate": 0.0035335689045936395
+        },
+        "two": {
+          "jointCorrect": 47,
+          "jointRate": 0.05535924617196702
+        },
+        "linked": {
+          "jointCorrect": 137,
+          "jointRate": 0.16136631330977622
+        },
+        "linkedTrainLocalInput": {
+          "jointCorrect": 0,
+          "jointRate": 0.0
+        },
+        "compact": {
+          "jointCorrect": 62,
+          "jointRate": 0.07302709069493522
+        },
+        "persistPreviousCompact": {
+          "jointCorrect": 62,
+          "jointRate": 0.07302709069493522
+        },
+        "linkedCompact": {
+          "jointCorrect": 67,
+          "jointRate": 0.07891637220259129
+        },
+        "allEmpty": {
+          "jointCorrect": 0,
+          "jointRate": 0.0
+        },
+        "trainMode": {
+          "jointCorrect": 0,
+          "jointRate": 0.0
+        }
+      },
+      "paired": {
+        "linkedMinusLocal": {
+          "dialogues": 849,
+          "gainedOnly": 136,
+          "lostOnly": 2,
+          "difference": 0.15783274440518258,
+          "pairedDialoguePercentile95": [
+            0.1330977620730271,
+            0.18256772673733804
+          ]
+        },
+        "linkedMinusTwo": {
+          "dialogues": 849,
+          "gainedOnly": 105,
+          "lostOnly": 15,
+          "difference": 0.10600706713780919,
+          "pairedDialoguePercentile95": [
+            0.08244994110718493,
+            0.1295936395759713
+          ]
+        },
+        "compactMinusLocal": {
+          "dialogues": 849,
+          "gainedOnly": 62,
+          "lostOnly": 3,
+          "difference": 0.06949352179034157,
+          "pairedDialoguePercentile95": [
+            0.05182567726737338,
+            0.08833922261484099
+          ]
+        },
+        "linkedMinusCompact": {
+          "dialogues": 849,
+          "gainedOnly": 104,
+          "lostOnly": 29,
+          "difference": 0.08833922261484099,
+          "pairedDialoguePercentile95": [
+            0.0624263839811543,
+            0.1154299175500589
+          ]
+        },
+        "linkedCompactMinusCompact": {
+          "dialogues": 849,
+          "gainedOnly": 12,
+          "lostOnly": 7,
+          "difference": 0.005889281507656066,
+          "pairedDialoguePercentile95": [
+            -0.0035335689045936395,
+            0.016489988221436984
+          ]
+        },
+        "linkedTrainLocalInputMinusLocal": {
+          "dialogues": 849,
+          "gainedOnly": 0,
+          "lostOnly": 3,
+          "difference": -0.0035335689045936395,
+          "pairedDialoguePercentile95": [
+            -0.008244994110718492,
+            0.0
+          ]
+        }
+      }
+    },
+    "all": {
+      "dialogues": 1000,
+      "models": {
+        "local": {
+          "jointCorrect": 150,
+          "jointRate": 0.15
+        },
+        "two": {
+          "jointCorrect": 192,
+          "jointRate": 0.192
+        },
+        "linked": {
+          "jointCorrect": 283,
+          "jointRate": 0.283
+        },
+        "linkedTrainLocalInput": {
+          "jointCorrect": 151,
+          "jointRate": 0.151
+        },
+        "compact": {
+          "jointCorrect": 212,
+          "jointRate": 0.212
+        },
+        "persistPreviousCompact": {
+          "jointCorrect": 212,
+          "jointRate": 0.212
+        },
+        "linkedCompact": {
+          "jointCorrect": 217,
+          "jointRate": 0.217
+        },
+        "allEmpty": {
+          "jointCorrect": 151,
+          "jointRate": 0.151
+        },
+        "trainMode": {
+          "jointCorrect": 151,
+          "jointRate": 0.151
+        }
+      },
+      "paired": {
+        "linkedMinusLocal": {
+          "dialogues": 1000,
+          "gainedOnly": 138,
+          "lostOnly": 5,
+          "difference": 0.133,
+          "pairedDialoguePercentile95": [
+            0.112,
+            0.155
+          ]
+        },
+        "linkedMinusTwo": {
+          "dialogues": 1000,
+          "gainedOnly": 109,
+          "lostOnly": 18,
+          "difference": 0.091,
+          "pairedDialoguePercentile95": [
+            0.07,
+            0.113
+          ]
+        },
+        "compactMinusLocal": {
+          "dialogues": 1000,
+          "gainedOnly": 66,
+          "lostOnly": 4,
+          "difference": 0.062,
+          "pairedDialoguePercentile95": [
+            0.047,
+            0.078
+          ]
+        },
+        "linkedMinusCompact": {
+          "dialogues": 1000,
+          "gainedOnly": 105,
+          "lostOnly": 34,
+          "difference": 0.071,
+          "pairedDialoguePercentile95": [
+            0.049,
+            0.094
+          ]
+        },
+        "linkedCompactMinusCompact": {
+          "dialogues": 1000,
+          "gainedOnly": 12,
+          "lostOnly": 7,
+          "difference": 0.005,
+          "pairedDialoguePercentile95": [
+            -0.003,
+            0.014
+          ]
+        },
+        "linkedTrainLocalInputMinusLocal": {
+          "dialogues": 1000,
+          "gainedOnly": 4,
+          "lostOnly": 3,
+          "difference": 0.001,
+          "pairedDialoguePercentile95": [
+            -0.004,
+            0.006
+          ]
+        }
+      }
+    },
+    "allEmpty": {
+      "dialogues": 151,
+      "models": {
+        "local": {
+          "jointCorrect": 147,
+          "jointRate": 0.9735099337748344
+        },
+        "two": {
+          "jointCorrect": 145,
+          "jointRate": 0.9602649006622517
+        },
+        "linked": {
+          "jointCorrect": 146,
+          "jointRate": 0.9668874172185431
+        },
+        "linkedTrainLocalInput": {
+          "jointCorrect": 151,
+          "jointRate": 1.0
+        },
+        "compact": {
+          "jointCorrect": 150,
+          "jointRate": 0.9933774834437086
+        },
+        "persistPreviousCompact": {
+          "jointCorrect": 150,
+          "jointRate": 0.9933774834437086
+        },
+        "linkedCompact": {
+          "jointCorrect": 150,
+          "jointRate": 0.9933774834437086
+        },
+        "allEmpty": {
+          "jointCorrect": 151,
+          "jointRate": 1.0
+        },
+        "trainMode": {
+          "jointCorrect": 151,
+          "jointRate": 1.0
+        }
+      },
+      "paired": {
+        "linkedMinusLocal": {
+          "dialogues": 151,
+          "gainedOnly": 2,
+          "lostOnly": 3,
+          "difference": -0.006622516556291391,
+          "pairedDialoguePercentile95": [
+            -0.033112582781456956,
+            0.019867549668874173
+          ]
+        },
+        "linkedMinusTwo": {
+          "dialogues": 151,
+          "gainedOnly": 4,
+          "lostOnly": 3,
+          "difference": 0.006622516556291391,
+          "pairedDialoguePercentile95": [
+            -0.026490066225165563,
+            0.039735099337748346
+          ]
+        },
+        "compactMinusLocal": {
+          "dialogues": 151,
+          "gainedOnly": 4,
+          "lostOnly": 1,
+          "difference": 0.019867549668874173,
+          "pairedDialoguePercentile95": [
+            -0.006622516556291391,
+            0.052980132450331126
+          ]
+        },
+        "linkedMinusCompact": {
+          "dialogues": 151,
+          "gainedOnly": 1,
+          "lostOnly": 5,
+          "difference": -0.026490066225165563,
+          "pairedDialoguePercentile95": [
+            -0.059602649006622516,
+            0.0
+          ]
+        },
+        "linkedCompactMinusCompact": {
+          "dialogues": 151,
+          "gainedOnly": 0,
+          "lostOnly": 0,
+          "difference": 0.0,
+          "pairedDialoguePercentile95": [
+            0.0,
+            0.0
+          ]
+        },
+        "linkedTrainLocalInputMinusLocal": {
+          "dialogues": 151,
+          "gainedOnly": 4,
+          "lostOnly": 0,
+          "difference": 0.026490066225165563,
+          "pairedDialoguePercentile95": [
+            0.006622516556291391,
+            0.052980132450331126
+          ]
+        }
+      }
+    },
+    "longMulti": {
+      "dialogues": 180,
+      "models": {
+        "local": {
+          "jointCorrect": 0,
+          "jointRate": 0.0
+        },
+        "two": {
+          "jointCorrect": 0,
+          "jointRate": 0.0
+        },
+        "linked": {
+          "jointCorrect": 2,
+          "jointRate": 0.011111111111111112
+        },
+        "linkedTrainLocalInput": {
+          "jointCorrect": 0,
+          "jointRate": 0.0
+        },
+        "compact": {
+          "jointCorrect": 0,
+          "jointRate": 0.0
+        },
+        "persistPreviousCompact": {
+          "jointCorrect": 0,
+          "jointRate": 0.0
+        },
+        "linkedCompact": {
+          "jointCorrect": 0,
+          "jointRate": 0.0
+        },
+        "allEmpty": {
+          "jointCorrect": 0,
+          "jointRate": 0.0
+        },
+        "trainMode": {
+          "jointCorrect": 0,
+          "jointRate": 0.0
+        }
+      },
+      "paired": {
+        "linkedMinusLocal": {
+          "dialogues": 180,
+          "gainedOnly": 2,
+          "lostOnly": 0,
+          "difference": 0.011111111111111112,
+          "pairedDialoguePercentile95": [
+            0.0,
+            0.027777777777777776
+          ]
+        },
+        "linkedMinusTwo": {
+          "dialogues": 180,
+          "gainedOnly": 2,
+          "lostOnly": 0,
+          "difference": 0.011111111111111112,
+          "pairedDialoguePercentile95": [
+            0.0,
+            0.027777777777777776
+          ]
+        },
+        "compactMinusLocal": {
+          "dialogues": 180,
+          "gainedOnly": 0,
+          "lostOnly": 0,
+          "difference": 0.0,
+          "pairedDialoguePercentile95": [
+            0.0,
+            0.0
+          ]
+        },
+        "linkedMinusCompact": {
+          "dialogues": 180,
+          "gainedOnly": 2,
+          "lostOnly": 0,
+          "difference": 0.011111111111111112,
+          "pairedDialoguePercentile95": [
+            0.0,
+            0.027777777777777776
+          ]
+        },
+        "linkedCompactMinusCompact": {
+          "dialogues": 180,
+          "gainedOnly": 0,
+          "lostOnly": 0,
+          "difference": 0.0,
+          "pairedDialoguePercentile95": [
+            0.0,
+            0.0
+          ]
+        },
+        "linkedTrainLocalInputMinusLocal": {
+          "dialogues": 180,
+          "gainedOnly": 0,
+          "lostOnly": 0,
+          "difference": 0.0,
+          "pairedDialoguePercentile95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "designHash": "f240ad70b0b9f4a5",
+  "trainDialogues": 8437,
+  "trainUserTurns": 56776,
+  "trainMultivaluedSlotTargets": 98,
+  "trainTargetClasses": {
+    "attraction-area": 7,
+    "attraction-type": 16,
+    "hotel-area": 7,
+    "hotel-bookday": 9,
+    "hotel-bookpeople": 9,
+    "hotel-bookstay": 9,
+    "hotel-internet": 4,
+    "hotel-parking": 5,
+    "hotel-pricerange": 5,
+    "hotel-stars": 8,
+    "hotel-type": 4,
+    "restaurant-area": 7,
+    "restaurant-bookday": 9,
+    "restaurant-bookpeople": 9,
+    "restaurant-pricerange": 5
+  },
+  "fittedWeightHashes": {
+    "local": "f6e2c60f3c6f34d3544d8220d3c2186e317769d9e24d1423fe71f99fa2450075",
+    "two": "c267b1e8db52dbce76c1c9e20be433d7cde7e19e52abf088913e40c5a5765474",
+    "linked": "e4984c0dbe267af44aab7eb6bf67eb65f6a9558a33ab0a352155ae26a917c912",
+    "compact": "52a6b5386b4df704380876edf90d0fe005b510e7199018c29390aeed61782093",
+    "linkedCompact": "23a66743b595063191848c8acac99b7cc436672d2cfcbbdbfad55a5b60602c2f"
+  }
+}

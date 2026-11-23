@@ -1,0 +1,132 @@
+{
+  "designHash": "f240ad70b0b9f4a5",
+  "status": "verified",
+  "models": {
+    "linkedCompact": {
+      "presentAndUnchanged": {
+        "correct": 5489,
+        "count": 16538
+      },
+      "newOrChangedOrCleared": {
+        "correct": 1160,
+        "count": 3955
+      },
+      "finalPresentAndUnchanged": {
+        "correct": 1136,
+        "count": 3605
+      }
+    },
+    "compact": {
+      "presentAndUnchanged": {
+        "correct": 4984,
+        "count": 16538
+      },
+      "newOrChangedOrCleared": {
+        "correct": 1041,
+        "count": 3955
+      },
+      "finalPresentAndUnchanged": {
+        "correct": 1011,
+        "count": 3605
+      }
+    },
+    "persistPreviousCompact": {
+      "presentAndUnchanged": {
+        "correct": 4936,
+        "count": 16538
+      },
+      "newOrChangedOrCleared": {
+        "correct": 67,
+        "count": 3955
+      },
+      "finalPresentAndUnchanged": {
+        "correct": 1014,
+        "count": 3605
+      }
+    },
+    "two": {
+      "presentAndUnchanged": {
+        "correct": 4319,
+        "count": 16538
+      },
+      "newOrChangedOrCleared": {
+        "correct": 1793,
+        "count": 3955
+      },
+      "finalPresentAndUnchanged": {
+        "correct": 596,
+        "count": 3605
+      }
+    },
+    "local": {
+      "presentAndUnchanged": {
+        "correct": 1483,
+        "count": 16538
+      },
+      "newOrChangedOrCleared": {
+        "correct": 1853,
+        "count": 3955
+      },
+      "finalPresentAndUnchanged": {
+        "correct": 75,
+        "count": 3605
+      }
+    },
+    "linked": {
+      "presentAndUnchanged": {
+        "correct": 8921,
+        "count": 16538
+      },
+      "newOrChangedOrCleared": {
+        "correct": 1691,
+        "count": 3955
+      },
+      "finalPresentAndUnchanged": {
+        "correct": 1650,
+        "count": 3605
+      }
+    },
+    "linkedTrainLocalInput": {
+      "presentAndUnchanged": {
+        "correct": 152,
+        "count": 16538
+      },
+      "newOrChangedOrCleared": {
+        "correct": 1096,
+        "count": 3955
+      },
+      "finalPresentAndUnchanged": {
+        "correct": 0,
+        "count": 3605
+      }
+    },
+    "allEmpty": {
+      "presentAndUnchanged": {
+        "correct": 0,
+        "count": 16538
+      },
+      "newOrChangedOrCleared": {
+        "correct": 45,
+        "count": 3955
+      },
+      "finalPresentAndUnchanged": {
+        "correct": 0,
+        "count": 3605
+      }
+    },
+    "trainMode": {
+      "presentAndUnchanged": {
+        "correct": 0,
+        "count": 16538
+      },
+      "newOrChangedOrCleared": {
+        "correct": 45,
+        "count": 3955
+      },
+      "finalPresentAndUnchanged": {
+        "correct": 0,
+        "count": 3605
+      }
+    }
+  }
+}
