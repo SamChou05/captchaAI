@@ -33,6 +33,8 @@ The original training stack specifies PyTorch 0.1.12 and Selenium. Running the b
 
 ## Run the pretrained-model comparison
 
+The [completed flight study](results/qwen-flight/) includes the two synthetic training datasets, exact scores for each held-out trip, and an analysis of which fields the trained models missed.
+
 The model study uses local Apple Silicon MLX, Python 3.12 and the browser setup above. Install the two pinned model snapshots once. Subsequent collection, training and evaluation run locally.
 
 ```sh

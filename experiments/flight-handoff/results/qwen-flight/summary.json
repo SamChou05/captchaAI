@@ -1,0 +1,421 @@
+{
+  "spec": {
+    "name": "main",
+    "design": {
+      "trainStart": 41001,
+      "trainCount": 48,
+      "testStart": 51001,
+      "testCount": 72,
+      "fitSeeds": [
+        7,
+        17,
+        27
+      ]
+    },
+    "sourceHashes": {
+      "model-study.cjs": "b359b996548602f30e6acaae8fceefbd1f6c2fd90fc988c5d063561accb72754",
+      "browser.cjs": "a2d63f647a55ff072bca959e7d8b2e8f6b13a5315a6369ef97874b7642aac0b0",
+      "stitch.cjs": "e16327d7cac36d14f7f11e590b98f88dc26cac0e14b04983de9d3f8076552259",
+      "language.py": "7c60b44a5e919ba154f00e54f129b2f88255886d2ded5f90d0d2e9f77d315bff"
+    },
+    "actionBudget": 12,
+    "segmentSize": 2,
+    "parallelTrips": 4,
+    "training": {
+      "epochs": 3,
+      "batch_size": 4
+    },
+    "trainingSelection": "Equal number of executed action labels per paired trip; include incomplete trips, hash-subsample by seed and step.",
+    "evaluation": "Paired full-request exact success; illustrative 10 percentage point noninferiority margin."
+  },
+  "teacher": {
+    "ok": true,
+    "model": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+    "revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+    "menu": {
+      "Origin": "from",
+      "Destination": "to",
+      "Depart": "departure",
+      "Return": "returning",
+      "One": "oneWay",
+      "Round": "roundTrip",
+      "Add": "morePassengers",
+      "Remove": "fewerPassengers",
+      "First": "first",
+      "Coach": "coach",
+      "Submit": "submit"
+    },
+    "device": "Apple M2 Max"
+  },
+  "student": {
+    "ok": true,
+    "model": "mlx-community/Qwen2.5-0.5B-Instruct-4bit",
+    "revision": "a5339a4131f135d0fdc6a5c8b5bbed2753bbe0f3",
+    "menu": {
+      "Origin": "from",
+      "Destination": "to",
+      "Depart": "departure",
+      "Return": "returning",
+      "One": "oneWay",
+      "Round": "roundTrip",
+      "Add": "morePassengers",
+      "Remove": "fewerPassengers",
+      "First": "first",
+      "Coach": "coach",
+      "Submit": "submit"
+    },
+    "device": "Apple M2 Max"
+  },
+  "training": {
+    "solo": {
+      "attempts": 48,
+      "decisions": 361,
+      "sessions": 48,
+      "recordedActions": 361,
+      "handoffs": 0,
+      "submitted": 48,
+      "graded": 48,
+      "exact": 45,
+      "inferenceSecondsProratedAcrossBatch": 134.447362088,
+      "meanRewardWithUnfinishedMinusOne": 0.9900793650793651,
+      "exactPer100Decisions": 12.465373961218837,
+      "ends": {
+        "submitted": 48
+      }
+    },
+    "stitched": {
+      "attempts": 48,
+      "decisions": 321,
+      "sessions": 173,
+      "recordedActions": 321,
+      "handoffs": 125,
+      "submitted": 48,
+      "graded": 48,
+      "exact": 46,
+      "inferenceSecondsProratedAcrossBatch": 116.20758275099989,
+      "meanRewardWithUnfinishedMinusOne": 0.9935515873015873,
+      "exactPer100Decisions": 14.330218068535826,
+      "ends": {
+        "submitted": 48
+      }
+    },
+    "replay": {
+      "solo": {
+        "attempts": 48,
+        "actionsReproduced": 361,
+        "divergences": 0,
+        "exactReplays": 45
+      },
+      "stitched": {
+        "attempts": 48,
+        "actionsReproduced": 321,
+        "divergences": 0,
+        "exactReplays": 46
+      }
+    },
+    "matchedLabelsPerArm": 318,
+    "tripsWithMatchedLabels": 48,
+    "fits": {
+      "solo-7": {
+        "ok": true,
+        "adapter": "solo-7",
+        "examples": 318,
+        "examples_seen": 954,
+        "updates": 240,
+        "first_loss": 4.2515740394592285,
+        "last_loss": 1.5519888401031494,
+        "mean_loss": 0.907828705374656,
+        "seed": 7,
+        "batch_size": 4,
+        "model_revision": "a5339a4131f135d0fdc6a5c8b5bbed2753bbe0f3",
+        "trainable_parameters": 90112,
+        "seconds": 34.29
+      },
+      "stitched-7": {
+        "ok": true,
+        "adapter": "stitched-7",
+        "examples": 318,
+        "examples_seen": 954,
+        "updates": 240,
+        "first_loss": 3.166100025177002,
+        "last_loss": 0.8447890877723694,
+        "mean_loss": 0.6748765112793383,
+        "seed": 7,
+        "batch_size": 4,
+        "model_revision": "a5339a4131f135d0fdc6a5c8b5bbed2753bbe0f3",
+        "trainable_parameters": 90112,
+        "seconds": 39.13
+      },
+      "solo-17": {
+        "ok": true,
+        "adapter": "solo-17",
+        "examples": 318,
+        "examples_seen": 954,
+        "updates": 240,
+        "first_loss": 5.382504463195801,
+        "last_loss": 0.004510374274104834,
+        "mean_loss": 0.8822492878631844,
+        "seed": 17,
+        "batch_size": 4,
+        "model_revision": "a5339a4131f135d0fdc6a5c8b5bbed2753bbe0f3",
+        "trainable_parameters": 90112,
+        "seconds": 39.36
+      },
+      "stitched-17": {
+        "ok": true,
+        "adapter": "stitched-17",
+        "examples": 318,
+        "examples_seen": 954,
+        "updates": 240,
+        "first_loss": 3.0317282676696777,
+        "last_loss": 0.0021834583021700382,
+        "mean_loss": 0.7064713829594742,
+        "seed": 17,
+        "batch_size": 4,
+        "model_revision": "a5339a4131f135d0fdc6a5c8b5bbed2753bbe0f3",
+        "trainable_parameters": 90112,
+        "seconds": 37.38
+      },
+      "solo-27": {
+        "ok": true,
+        "adapter": "solo-27",
+        "examples": 318,
+        "examples_seen": 954,
+        "updates": 240,
+        "first_loss": 3.7716453075408936,
+        "last_loss": 0.11691891402006149,
+        "mean_loss": 0.9334340282386013,
+        "seed": 27,
+        "batch_size": 4,
+        "model_revision": "a5339a4131f135d0fdc6a5c8b5bbed2753bbe0f3",
+        "trainable_parameters": 90112,
+        "seconds": 59.84
+      },
+      "stitched-27": {
+        "ok": true,
+        "adapter": "stitched-27",
+        "examples": 318,
+        "examples_seen": 954,
+        "updates": 240,
+        "first_loss": 3.0333008766174316,
+        "last_loss": 1.1122151613235474,
+        "mean_loss": 0.6198649144159086,
+        "seed": 27,
+        "batch_size": 4,
+        "model_revision": "a5339a4131f135d0fdc6a5c8b5bbed2753bbe0f3",
+        "trainable_parameters": 90112,
+        "seconds": 38.95
+      }
+    }
+  },
+  "evaluation": {
+    "base": {
+      "attempts": 72,
+      "decisions": 120,
+      "sessions": 72,
+      "recordedActions": 120,
+      "handoffs": 0,
+      "submitted": 48,
+      "graded": 48,
+      "exact": 0,
+      "inferenceSecondsProratedAcrossBatch": 2.9193069219999597,
+      "meanRewardWithUnfinishedMinusOne": -1,
+      "exactPer100Decisions": 0,
+      "ends": {
+        "repeated-no-op": 24,
+        "submitted": 48
+      }
+    },
+    "solo-7": {
+      "attempts": 72,
+      "decisions": 495,
+      "sessions": 72,
+      "recordedActions": 495,
+      "handoffs": 0,
+      "submitted": 72,
+      "graded": 72,
+      "exact": 16,
+      "inferenceSecondsProratedAcrossBatch": 15.390872788000326,
+      "meanRewardWithUnfinishedMinusOne": 0.8115079365079363,
+      "exactPer100Decisions": 3.2323232323232323,
+      "ends": {
+        "submitted": 72
+      }
+    },
+    "stitched-7": {
+      "attempts": 72,
+      "decisions": 499,
+      "sessions": 72,
+      "recordedActions": 499,
+      "handoffs": 0,
+      "submitted": 72,
+      "graded": 72,
+      "exact": 10,
+      "inferenceSecondsProratedAcrossBatch": 17.56302866599994,
+      "meanRewardWithUnfinishedMinusOne": 0.8227513227513223,
+      "exactPer100Decisions": 2.004008016032064,
+      "ends": {
+        "submitted": 72
+      }
+    },
+    "solo-17": {
+      "attempts": 72,
+      "decisions": 503,
+      "sessions": 72,
+      "recordedActions": 503,
+      "handoffs": 0,
+      "submitted": 72,
+      "graded": 72,
+      "exact": 29,
+      "inferenceSecondsProratedAcrossBatch": 17.456063882999818,
+      "meanRewardWithUnfinishedMinusOne": 0.8892195767195763,
+      "exactPer100Decisions": 5.7654075546719685,
+      "ends": {
+        "submitted": 72
+      }
+    },
+    "stitched-17": {
+      "attempts": 72,
+      "decisions": 453,
+      "sessions": 72,
+      "recordedActions": 453,
+      "handoffs": 0,
+      "submitted": 72,
+      "graded": 72,
+      "exact": 12,
+      "inferenceSecondsProratedAcrossBatch": 16.338251586000318,
+      "meanRewardWithUnfinishedMinusOne": 0.8115079365079362,
+      "exactPer100Decisions": 2.6490066225165565,
+      "ends": {
+        "submitted": 72
+      }
+    },
+    "solo-27": {
+      "attempts": 72,
+      "decisions": 419,
+      "sessions": 72,
+      "recordedActions": 419,
+      "handoffs": 0,
+      "submitted": 72,
+      "graded": 72,
+      "exact": 9,
+      "inferenceSecondsProratedAcrossBatch": 23.781720799000706,
+      "meanRewardWithUnfinishedMinusOne": 0.7900132275132274,
+      "exactPer100Decisions": 2.1479713603818618,
+      "ends": {
+        "submitted": 72
+      }
+    },
+    "stitched-27": {
+      "attempts": 72,
+      "decisions": 464,
+      "sessions": 72,
+      "recordedActions": 464,
+      "handoffs": 0,
+      "submitted": 72,
+      "graded": 72,
+      "exact": 17,
+      "inferenceSecondsProratedAcrossBatch": 22.962262870999638,
+      "meanRewardWithUnfinishedMinusOne": 0.8538359788359787,
+      "exactPer100Decisions": 3.663793103448276,
+      "ends": {
+        "submitted": 72
+      }
+    }
+  },
+  "paired": {
+    "7": {
+      "both": 7,
+      "soloOnly": 9,
+      "stitchedOnly": 3,
+      "neither": 53
+    },
+    "17": {
+      "both": 10,
+      "soloOnly": 19,
+      "stitchedOnly": 2,
+      "neither": 41
+    },
+    "27": {
+      "both": 2,
+      "soloOnly": 7,
+      "stitchedOnly": 15,
+      "neither": 48
+    }
+  },
+  "pairedInference": {
+    "7": {
+      "trips": 72,
+      "wholeExact": 16,
+      "relayExact": 10,
+      "relayOnly": 3,
+      "wholeOnly": 9,
+      "difference": -0.08333333333333333,
+      "simultaneousLower95": -0.2413470385216674,
+      "clearsTenPointMargin": false
+    },
+    "17": {
+      "trips": 72,
+      "wholeExact": 29,
+      "relayExact": 12,
+      "relayOnly": 2,
+      "wholeOnly": 19,
+      "difference": -0.2361111111111111,
+      "simultaneousLower95": -0.40465907420338065,
+      "clearsTenPointMargin": false
+    },
+    "27": {
+      "trips": 72,
+      "wholeExact": 9,
+      "relayExact": 17,
+      "relayOnly": 15,
+      "wholeOnly": 7,
+      "difference": 0.1111111111111111,
+      "simultaneousLower95": -0.10532066093227987,
+      "clearsTenPointMargin": false
+    }
+  },
+  "pairedGainsOverBase": {
+    "solo-7": {
+      "difference": 0.2222222222222222,
+      "trainedOnly": 16,
+      "baseOnly": 0,
+      "simultaneousLower95": 0.03573300713609462
+    },
+    "stitched-7": {
+      "difference": 0.1388888888888889,
+      "trainedOnly": 10,
+      "baseOnly": 0,
+      "simultaneousLower95": -0.021039722335177924
+    },
+    "solo-17": {
+      "difference": 0.4027777777777778,
+      "trainedOnly": 29,
+      "baseOnly": 0,
+      "simultaneousLower95": 0.18143230111958042
+    },
+    "stitched-17": {
+      "difference": 0.16666666666666666,
+      "trainedOnly": 12,
+      "baseOnly": 0,
+      "simultaneousLower95": -0.00315836514828427
+    },
+    "solo-27": {
+      "difference": 0.125,
+      "trainedOnly": 9,
+      "baseOnly": 0,
+      "simultaneousLower95": -0.0294869473815611
+    },
+    "stitched-27": {
+      "difference": 0.2361111111111111,
+      "trainedOnly": 17,
+      "baseOnly": 0,
+      "simultaneousLower95": 0.045991682261449895
+    }
+  },
+  "collectionActionSequences": {
+    "matchedTrips": 48,
+    "identicalAcrossArms": 16,
+    "differAcrossArms": 32
+  }
+}

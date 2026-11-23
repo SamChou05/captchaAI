@@ -78,6 +78,7 @@ def export(source, destination):
             outcomes[policy].append(row['rawReward'] == 1)
             scores.append({'policy': policy, 'trip': seed, 'goal': row['goal'],
                            'end': row['end'], 'rawReward': row['rawReward'],
+                           'lastDecisionScreen': row['decisions'][-1]['observation'] if row['decisions'] else None,
                            'actions': [x['action'] for x in row['decisions']]})
         if sum(outcomes[policy]) != report['evaluation'][policy]['exact']:
             raise ValueError(f'Exact successes disagree with summary for {policy}')
