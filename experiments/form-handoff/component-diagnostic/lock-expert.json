@@ -1,0 +1,308 @@
+{
+  "hash": "6aea43556de07302",
+  "design": {
+    "group": "expert",
+    "sourceStudy": "d95f088c9d1b0ee0",
+    "cohort": [
+      {
+        "caseId": 1001,
+        "template": "applicant-email",
+        "documentHash": "c2c54ed5a79ca3a5efb55855aa14cefed7ea43babe41366f8813d7883292e677",
+        "referenceHash": "93fd07c29383339fa2f08a946c22e177bfa99ece7e61bae042d343b8132f3411"
+      },
+      {
+        "caseId": 1002,
+        "template": "intake-note",
+        "documentHash": "666160c345b461d4560197c134fd3efa06eb1d8b666a0fd2f244741ff7460950",
+        "referenceHash": "ff06c544eabda26dec36a4ee0ed5aa4a016332627702e662927ee566530f6444"
+      },
+      {
+        "caseId": 1003,
+        "template": "cover-letter",
+        "documentHash": "b4dafd1af77c43100d892fa23cffed4e7aa3557dfccdfd5547a9a67533a2f8e7",
+        "referenceHash": "36f54fdd9f75fd0d0cfba7d6096198682a5bc038741e11c745b14149b19ef07d"
+      },
+      {
+        "caseId": 1004,
+        "template": "interview",
+        "documentHash": "bb2598d0a7cf1d3a673aa7ced721847ffac3a70f2dc0e3215de71ff879d82c57",
+        "referenceHash": "1891ecede491ba60c8fc43d842e0a7d7316cda9eeaf16ac77f548bfc830364da"
+      },
+      {
+        "caseId": 1005,
+        "template": "applicant-email",
+        "documentHash": "d8968c8db6e023a1069c6f1c7d328152bd1fde263badef65477decb20de479dd",
+        "referenceHash": "018cf8fdb77900ad376ed37953776422878ba340181bef03159e724f17e46012"
+      },
+      {
+        "caseId": 1006,
+        "template": "intake-note",
+        "documentHash": "47ea7d141a9553d7a647dbd15df1dc44cc61dc1852dfb391da449275a6f1bf13",
+        "referenceHash": "bc46f03f4fc1e8bbfe1d529a33d88620f858c147bf09cacadf736a107346d0d1"
+      },
+      {
+        "caseId": 1007,
+        "template": "cover-letter",
+        "documentHash": "2e6a1d9e7cd958d4d3bad1ec2ec4c9ddb1af3e28538cdf2951c534d433aa74e0",
+        "referenceHash": "daedd91a72c9860794ca6b1329ccc925ae0f19935ea84c75fb9f71c8cea30150"
+      },
+      {
+        "caseId": 1008,
+        "template": "interview",
+        "documentHash": "fe0a0086d2b939b551d95762befeeb62bec6e7937886fead7da73ba31fc62705",
+        "referenceHash": "97c36f12033f96941d3159a57aac0b1ff7ccde905c73787a4cf4dc6310c6bf6c"
+      },
+      {
+        "caseId": 1009,
+        "template": "applicant-email",
+        "documentHash": "f7fa20b58502a909585123813fb60d714c456d28283585eda1700ec5f228830f",
+        "referenceHash": "d4fb1848ce623966ef9947620088cb7f13702e6a47f2528b69c28e810d96da4a"
+      },
+      {
+        "caseId": 1010,
+        "template": "intake-note",
+        "documentHash": "60da5855490d5c23062c0072f1b99f09bf3e44b50b15ad968c457527748075a6",
+        "referenceHash": "d5b9af032d1fc627061f360dbb4aeb8630be0584f773d3d859208137521a611b"
+      },
+      {
+        "caseId": 1011,
+        "template": "cover-letter",
+        "documentHash": "623e6d3b81f612361fc6ced204e2fb3957c5b410eade97330390179224185af4",
+        "referenceHash": "5a4a9c8c769fd603ee94d3d4a244e7c3c49c102b85c1cf9ece61215341d3be55"
+      },
+      {
+        "caseId": 1012,
+        "template": "interview",
+        "documentHash": "3520cb9c96404cc53b18b78a3d98a24ee8b2c6b37b911efc308ad5a6df4ddc72",
+        "referenceHash": "ab00565240dd5b1c380395cfe477122f23df7a7422017caee6a0e735f6470882"
+      },
+      {
+        "caseId": 1013,
+        "template": "applicant-email",
+        "documentHash": "37de6a837915d999877df3cb2a89e1414b72fa6848a7183ef4fae93a72fb5715",
+        "referenceHash": "4bd130bd806e22850a18388c0836e4144a2f5d959f61989d5574b4ccb36bc9fa"
+      },
+      {
+        "caseId": 1014,
+        "template": "intake-note",
+        "documentHash": "8d1d9f02e041442976e1537717100acd18a5f6391e23f3e23bfb7c409c4d4cfa",
+        "referenceHash": "c2b9038ecb130482f65ef75c3ab4ddea05c7f722a648ef96fe8393819bac6a1a"
+      },
+      {
+        "caseId": 1015,
+        "template": "cover-letter",
+        "documentHash": "052b7db061c204f50a08dc03849e2736ca34b5ab1c7de0a4dc4918e6531774ee",
+        "referenceHash": "e5f02f8f0ffeb2d1bc1ac1f5837cb4ed1365396420e6d1761ec992b070dfdac6"
+      },
+      {
+        "caseId": 1016,
+        "template": "interview",
+        "documentHash": "3cc69e2236fe666285ad1c7b8bff7fe9ab6b95c3062dbea6bc9b130c3e015902",
+        "referenceHash": "f0bf87b0bdde331b861abd4bd4e48b393ba8886b7efd69887f34d7d0cc2f6297"
+      },
+      {
+        "caseId": 1017,
+        "template": "applicant-email",
+        "documentHash": "16f1bc50e5a0558373fc568bffd4303cc8ec763db2e8503de38704f03a51e7c5",
+        "referenceHash": "3a960ee90bf7bad3d22b8114870cbf6b8db88d02fe19a9e647160e144116c930"
+      },
+      {
+        "caseId": 1018,
+        "template": "intake-note",
+        "documentHash": "f311443ea4947333fd2fbb934ecaf4ac7791bfab15bb128b60ea314cea61b30a",
+        "referenceHash": "d992c8ec15cc566ccc8341d64b4954be7064dd5fc2d47ae209517d86d294de27"
+      },
+      {
+        "caseId": 1019,
+        "template": "cover-letter",
+        "documentHash": "c2ab1560ad5e264c1fb44be9309fc2d8137d9440cd954470cd924fb66edebba6",
+        "referenceHash": "639f8e1bdbe6431c3e36a7f0941c4b4a08c28fb05a787562e6de93b0ca46717e"
+      },
+      {
+        "caseId": 1020,
+        "template": "interview",
+        "documentHash": "16291fb1ac01ab9b5baa76cea5fbbf8e8c2b4bfceda9d006f371742db34ac084",
+        "referenceHash": "b2a54f7d40459909e99d0533669e4605d6ad8efb84fb4781ac9ebe28f4da7601"
+      },
+      {
+        "caseId": 1021,
+        "template": "applicant-email",
+        "documentHash": "f83155d4caa595725e22f9f72ace300041af1a590a8f2a4f3e1df19bfb90c097",
+        "referenceHash": "1592e2cc01b37fff30ade9d6e97aa6e0a984f791588e08bf7e845798ddb1a21c"
+      },
+      {
+        "caseId": 1022,
+        "template": "intake-note",
+        "documentHash": "80817b6e6f9d31eb851f87ec0f71b1207931f4a0aed0b22a28109399939909c0",
+        "referenceHash": "cda2e3cc481a830875cad60d39f1d00a88d2052769d97acef3c260314e9d8326"
+      },
+      {
+        "caseId": 1023,
+        "template": "cover-letter",
+        "documentHash": "6818197850023b8a74fefe67d3b2a56b834953c947067ade1084270a24f9772a",
+        "referenceHash": "3f8f7dcd71efd51b8a3263b3f3939baaeafa39bbebed5bad340e89d48e413780"
+      },
+      {
+        "caseId": 1024,
+        "template": "interview",
+        "documentHash": "788cf49216d82b82aaf8ddd07f9e5d22c606ede5059ab58425ab1afa33155506",
+        "referenceHash": "fe0cc984df08720737d089ecd31d7d5e49a1550e3d2efdf2209fc20600f944c9"
+      }
+    ],
+    "seeds": [
+      7,
+      17,
+      27
+    ],
+    "student": {
+      "ok": true,
+      "model": "mlx-community/Qwen2.5-0.5B-Instruct-4bit",
+      "revision": "a5339a4131f135d0fdc6a5c8b5bbed2753bbe0f3",
+      "device": "Apple M2 Max",
+      "max_value_tokens": 40
+    },
+    "core": {
+      "design.md": "fd81131d9e2a05905e703391b0314a1f2397d7acdde6098c1f4f5fcdf25976ca",
+      "run.cjs": "fd39a01a55099915f9e9ccdeeb7d8255974cf8450b52511e2842be5c9ee83cd3",
+      "worker.py": "f95717d927bad658df8050f378b065170338ae1158a1ac544742c10a92809d1c",
+      "report.cjs": "f33727c57f7f62668818276fc6cb714f03dbef6b706745a1aa07c8b9cf862d92",
+      "assigned-fields/worker.py": "fc5df0ec89834317560c95c6503b9084a5065dfc47c186fda047cf52249d6f6a"
+    },
+    "sourceHashes": {
+      "expert-control/control.cjs": "9f9b22a7884cfa33960eeb2b2e42c3ff3b53a06a235ba690094c7a05a36fa5a5",
+      "expert-control/coverage.py": "60550b203b4d49e12a5bdfec5782e664b844d7f5a4ee986f6b271a913f0b9122",
+      "expert-control/design.md": "fb2fec9b328d0223eaa8a45066eb166aa8d92ca12819856985e4c84ca4d2b9ed",
+      "study.cjs": "168534348a41780c7d1db37abcb23309155a3a9d64dd1179270cb28c8f4ae2ed",
+      "environment.cjs": "1e85029cfcffb3772eeafd8c0ebf19aa809a74e85c94cbec81dbc298045673aa",
+      "grade.py": "ab18ec2547c1d06456e7189fd072cabbb3d365e755d72c618dbe10c8acb28092",
+      "narrative_coverage.py": "037032e2eaa14d8fe9e754b1bf0b3058c56480d7da75ee3dbc7772fceba48c12",
+      "model.py": "6dbacbfd4c3f70fe62d88d038296bfeddb080afa2a4cdf5ef9bd85f0caa54ec1",
+      "followup-environment.cjs": "71f19028ddaaa3e1747d9c4b322dfe89f5b45ea2ba26a4a4d21b4d4c2f36e979",
+      "followup-cases.cjs": "d8dbae0fe9fc493384e7a13efc5545a7a01997db7e0c0893a980ea0219d0ba6a",
+      "../flight-handoff/browser.cjs": "a2d63f647a55ff072bca959e7d8b2e8f6b13a5315a6369ef97874b7642aac0b0",
+      "../flight-handoff/language.py": "7c60b44a5e919ba154f00e54f129b2f88255886d2ded5f90d0d2e9f77d315bff",
+      "../flight-handoff/language-requirements.txt": "b391704a225476ef9fa244465d59e284081860e4dd410ee5383bf05e09440b17",
+      "../flight-handoff/package-lock.json": "c9ce940c4f114c7554783e464208317868914f7b8e132da87c05fad5535d3db9"
+    },
+    "modelFiles": {
+      "added_tokens.json": "58b54bbe36fc752f79a24a271ef66a0a0830054b4dfad94bde757d851968060b",
+      "config.json": "b045e57ea90b8f1b35f89f954b176a5c1faa02bd0af2c89bcec191239d66cef4",
+      "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+      "model.safetensors": "ddffab9cbc7bf6dde941c6724841eeca8981fcfa81ca20ff8efff1396326d153",
+      "model.safetensors.index.json": "54001cb4c11197119c206dde28e7be08e5872aab6c6d271aed339ec77e84f870",
+      "special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+      "tokenizer.json": "a8506e7111b80c6d8635951a02eab0f4e1a8e4e5772da83846579e97b16f61bf",
+      "tokenizer_config.json": "f7c61e32b7a17d19bf8e7037dcb74079a833e53ea9801f24008cac68458f03b7",
+      "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    },
+    "publicHashes": {
+      "design.json": "71dd6397c3dec098b928f86afe7e6022298a8d8e534e55738cf962c4902eac34",
+      "results/summary.json": "4e85f6fd412b2b9b72532f997976610e10b65dc57718083745d96c19f1d16838",
+      "results/scores.jsonl.gz": "af569ac13ea1ed65c6c8ddd99d7401614b716c51b98a91cff89bb4b363c6a25c"
+    },
+    "original": {
+      "expert-7": {
+        "files": {
+          "adapters.safetensors": "28ab5c468ad37810c8b90315f912d2bf4f656c1d2fc0c19b028962a9ea59c492",
+          "adapter_config.json": "c772f8a8ecf35fc00611640eede9b308fc17d0f5ee6aad0738de0f99474b1a50",
+          "training.json": "f3ee333b6ffd55209eea59ad0b24e2f1ab62137bdaf476725d12df4071ccaebd"
+        },
+        "traces": {
+          "1001": "cc62eb3fb88c235cdf3d0189a4b1deaeff654614ed736c1c31ab547b66061122",
+          "1002": "107a7cd0ccba1e74c7559c4e71d1235433e32d82d9a0a7f72725f17b721a13b2",
+          "1003": "bd7e6e844f42eb9e1bcbde498270ad9bea0d0f25ade451af0c1fb9ac8556bda6",
+          "1004": "d3dcfa9739b736967ac255a1851bbdbdf64528a907e9af93f6a83eebc52273ab",
+          "1005": "fe9c0e998f1f21ab270b6f06d774dcd025db325cfe901ed4462af4ee3e2509af",
+          "1006": "6a13cdf372b45ba18aee0aa050bb31daf3b395088969bd1e86f9880fa1831a4a",
+          "1007": "10f15acaf885dbaa281529a7ed05ad5f9684b5964000dc0c1047b3fb8b589504",
+          "1008": "9c9ad62a983e8bfe823d0b8219a50283843c7a1ca6a4b115e2c21134ffa67ea2",
+          "1009": "d85a7f11513e4e29374114f3b5a3fc6610a9b1372504fdafc68934857b3990c1",
+          "1010": "a0ff3df936d2bb0b277a80b1c98b9661c36119a1f7dcaf230854d5bfcc00bb3d",
+          "1011": "c5a2c80e7b0e74b7cca44946269da230d4a4f8974556d2976820a0ee9dcb497d",
+          "1012": "3e8513abd93477b428728c90e8a3e38b70f3aae77b1c4f645a61ee3f71ca3c65",
+          "1013": "03db3b3987c3722755e3e191103cb1569053f165ef2f898eea47a1b17dff45c7",
+          "1014": "18e74c653c008b5bd6f38a58451711dda8e434e7d9fa9f25ce658ca7b1d0c089",
+          "1015": "a9f6dd8bc86eee08db0c723e478db3fe8bf344195286ba6ec5035b1ef4d77d3b",
+          "1016": "5a4e7428f8dfd2213d42afb69fd3fe2c159b357fc37268a9d79127ec1dbd96d7",
+          "1017": "30dc212ce1a0edbf5483e3d852f42c177f59c229d8c2620c5269569cb197ca1d",
+          "1018": "19b89e5a3c505e60642ad540e3ee58a02389a2de99f5d6c785bd60185d880bca",
+          "1019": "d30215ea1c8273ff4349ffd514e56220e92de5dfc2f8703be16bb6b9ef7f9652",
+          "1020": "33628bd8a4ed3dcab6eff35c897b6f649e436a65b7e8655c0f0c296ce4198840",
+          "1021": "a511f0199cc7b2193fd1df95c146946b3030e2af713b3f7aa7e0c6c2360d59b5",
+          "1022": "d99eb6882c6a0c4d57eecd4e7014f62b0360ad9bb0c05856974ac79ea842e023",
+          "1023": "386447728a52cedc7f2e6e8e72a8f82166bb0e8e79435e306c2cb15246732ede",
+          "1024": "ef2709d25f5fe1fdc5677acfe0802069da84f76548f8004fa0bcb20ffe1fe6dd"
+        },
+        "scoreSha256": "abbef6f60ed3806caac77420e46b74001e9169fef8f2aa1eab9b7b32edb68824"
+      },
+      "expert-17": {
+        "files": {
+          "adapters.safetensors": "ef2378ad9c1e072b5f2bc81137421ae4e13fa17a0903b08da24194d755806203",
+          "adapter_config.json": "c772f8a8ecf35fc00611640eede9b308fc17d0f5ee6aad0738de0f99474b1a50",
+          "training.json": "883572cef2f6936776a9a3a65dfb253ae8697738aee58064d797bce754020a12"
+        },
+        "traces": {
+          "1001": "a9356d943db3145ece413190f1d8bf7bc207dfc43a4ae19f35ee768528613fde",
+          "1002": "ca5fd5f9e5c78750ea93c06b0db95adcf59b3e926e398bc4b44f52a6b4141766",
+          "1003": "92ce7c146fa38fffd6b4f47eb0143e7133863cd4a1a902bec5e720c5f6d88dd9",
+          "1004": "9e38c0b50a1886a640927d108445910bc112af6192f491f5bbec6075c61bc5f7",
+          "1005": "0b4bde51f899b667869243efc2793f95f07a7fb7b5d6d734c6c85f971f529a56",
+          "1006": "92e2c3a826c05f02a0116cbc9b4bda5ff5ce005ed728b88eb5a8fa9c995670e6",
+          "1007": "c3aa4d53f25528df49c1606e952b68f7d588cede8b57e91420284560250dac06",
+          "1008": "6a081a9dc2a803731944161cd56583d965e060267d139053406ae1a63dd7a48d",
+          "1009": "e4b885551b3eab2681c8a300f0d5560aa73286c5dd56bca66bdca6c9d9996f60",
+          "1010": "536e0599221fbbe1902741f8f1cff4417c9bb445f9d74643ba6bd291f7211d13",
+          "1011": "8090666a77dca2c5cf632bebba12473d11772bc4349a7e6fc0d3e34e59a60ab0",
+          "1012": "b775bd2f8dc1166e6f334ee1bcd8202a6b070fa455cd5f8aebd8df4d6278645a",
+          "1013": "9d5337d7ec9b53b56b43d9de7515e64aa5e1a678c357feced1237cea537bfefd",
+          "1014": "d5f84374070aef7f833e4297055d3858bf8604c652022da662a667033166059d",
+          "1015": "bcc695594f866cd2fd7cd7e50c89fe0156fdb85efaff25f8f15d1484dba64bd0",
+          "1016": "d0746f3286b4a2d70dbe438fb1ad6824dc1d7be283d5f8c9ad8d891714223665",
+          "1017": "c3b614f9664a5cca029ff90bfeed14cb711b7a66feadde083735492d12f6f2e6",
+          "1018": "af390477f069fe6134958eaf1861e06c41ff54cf28908cc559ea29926eddc2c7",
+          "1019": "e95fc56b9573b23fc92654758325aa2bf79ccb58743314d28e0f53a8c33e96e3",
+          "1020": "cdd2af224a1a56ddd32424e5853164c596733094f1222162332c8c6e44f5d057",
+          "1021": "b0ca0a00aed75aa7c3ed7d1c8caee7234b515d1c33806347728eb00fa7ddd7b6",
+          "1022": "7ae8cf17d38c20ca1fa55cae2f8416081ecb1210b9ed894554290afb1e4f0053",
+          "1023": "e6d626717804a4ba3f0f90177a5161e210c05057b41e567802a28dbe7f543afb",
+          "1024": "6511cfb786660a5b296ea881ef4be1a3958ddd30159b59b8980026aa69e21ded"
+        },
+        "scoreSha256": "2ba5205e1101fbeeed137de7ab5602adcd61e376e9bf15a9fafcd107acf7e3e5"
+      },
+      "expert-27": {
+        "files": {
+          "adapters.safetensors": "b53902c5d27be6ffe0997a417bbf19b9717e78be15b04b827efab01420f8fd42",
+          "adapter_config.json": "c772f8a8ecf35fc00611640eede9b308fc17d0f5ee6aad0738de0f99474b1a50",
+          "training.json": "f1200cd8bcc19d57c5767cc90d508be43f7c73be417ebf4fc6d4a35b157373e1"
+        },
+        "traces": {
+          "1001": "2620065b35b6d12a8b982626d4f4d91f8639f7e0dcb0cba12c1a4f2b7678144e",
+          "1002": "6fa009c35916d246f0bcd7bc1ca493bd7be10fb59c5e40fce691151d983579d4",
+          "1003": "c95cbb3d9e9e16f4c2d17a77e54709da979b488d35892681d4bbbf3358f18ded",
+          "1004": "d1f95639c28a66550cd393ebfc0d7fae7e5f73b7995e874f1cc7575891ca3890",
+          "1005": "df102f743c80cf5ca7fffa00d7b9ab990f6c2c6e5d9078ae760d8e3181a99c99",
+          "1006": "2b771840f7c7612a690baf82f5385d3c5a193d43745fccb01799f9b4391740c5",
+          "1007": "fbf390b4f021aab89d46880de9ba6dd397592cd193d43f0f393303b8845e690c",
+          "1008": "934b12c5f4af0e5159db59096d7ea9539e47c8f3e7d0df2e846a7073954baca3",
+          "1009": "95037419928a606c020ca57aa9420d0026e89505d7686c6cab9254875f8aae32",
+          "1010": "02be2dcf67c35189b8e1fb791b18ec49b84f7389f9abf7ed02c56d120f0a02ab",
+          "1011": "2d4b5b2ce8612144c5321ef9a66bc687004460e96c5e265d6f83253e34600ca4",
+          "1012": "01c52f7bd9db84690f692ce7b0697764d2e47daa4fdf64f1111c515685ebf279",
+          "1013": "86a741003999dab5bf73c0b60a46315572392bd1a695aad8f393bbbe8af4ee1d",
+          "1014": "ebbc35774b19fad0ea0d03fc108e445aecf0ca604b75431acbd270bfb39f1c4c",
+          "1015": "937db1514804a53efdb695d037cbfbb1fcfd1610a0a532a44beb9f0a30312949",
+          "1016": "27a7e41e32543cbe9f1be5d6d677fc6797a6a74784d23cafc3319eb047ab4e02",
+          "1017": "91d01ebc6fdeb0daf4f61e29ffc0e31e4727ebbd3ff14809ac06c0bc97a508de",
+          "1018": "9027d540b6237e62cc865fa1e46dba367996406708cd8ee0c6496392d15f0018",
+          "1019": "2bff6ba4e14d40cfaa57c67af7dc45752bd9c64514d9eed3920b06a1a7a31b07",
+          "1020": "7e342841e87283d92f9ad9b1fbd7bcee4a90c1fee634e47bf3c09d4981f21732",
+          "1021": "71090dd72928fc02b2cedaad7caffb26c94d0269abaafbccabd9f5dd3c004f24",
+          "1022": "d65851fb8b38ac2ce1cff0c75307f36bfba4e4f88988d18fc99e9ed2a44ca8d3",
+          "1023": "0833d7ea947257af2740d6edd2758b640b1643d5c2fee9187ff8b791a75f9073",
+          "1024": "a03ae30b55c6f33c281f92bd0450407493812d8da6c19424fffdb55e06ce7411"
+        },
+        "scoreSha256": "174246851bf844d99feeab7771354b658ad0b60ad280d3180ff5a7ad8c912b71"
+      }
+    }
+  }
+}
